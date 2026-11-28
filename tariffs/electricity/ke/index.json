@@ -36,5 +36,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "kenya-power": {
+      "name": "Kenya Power",
+      "tariffs": {
+        "domestic": {
+          "name": "Domestic, with the month's surcharges",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6566150cadd510603db4d397321aa8953ce8c77deec3987f5b644aa20d24eabd",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }
