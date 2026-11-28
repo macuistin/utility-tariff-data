@@ -9,6 +9,6 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Octopus Energy Italia | Octopus Fissa 12M | import | Current | 2026-11-26 | open | 1 | 2026-11-26 | it-octopus |
-| Octopus Energy Italia | Octopus Fissa 24M | import | Current | 2026-11-26 | open | 1 | 2026-11-26 | it-octopus |
+| Octopus Energy Italia | Octopus Fissa 12M | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | it-octopus |
+| Octopus Energy Italia | Octopus Fissa 24M | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | it-octopus |
 | Octopus Energy Italia | PLACET Fissa Domestico | import | Current | 2026-11-26 | open | 1 | 2026-11-26 | it-octopus |
