@@ -1620,6 +1620,24 @@
         }
       }
     },
+    "synergy": {
+      "name": "Synergy",
+      "tariffs": {
+        "a1-a2-residential": {
+          "name": "Synergy Home Plan A1 and A2 (Western Australia)",
+          "regions": [
+            "AU-WA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7a7ae7f128b581535fe74edef2dd8b67b3933aa4cf6d8ff1e4a980de05243931",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "tango": {
       "name": "Tango Energy",
       "tariffs": {

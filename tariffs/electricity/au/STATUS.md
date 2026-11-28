@@ -5,7 +5,7 @@ Last updated: 2026-11-28
 [All countries](../STATUS.md)
 
 - Coverage: partial. Retailer plans, about 8 per retailer for 17 of 20 retailers. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped. Retailer plans are held for New South Wales, Victoria, ACT and Tasmania, and none yet for Queensland and South Australia. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.
-- Held: 17 providers and 128 tariffs. 124 current, 0 upcoming, 4 ended, as of the date above.
+- Held: 18 providers and 129 tariffs. 125 current, 0 upcoming, 4 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -129,6 +129,7 @@ Last updated: 2026-11-28
 | Powershop | Power House (Essential Energy + Essential Energy Standard + Essential Energy Far West) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | au-cdr-energy |
 | Powershop | Solar Sharer (Ausgrid) | import | Current | 2026-10-01 | open | 2 | 2026-11-13 | au-cdr-energy |
 | Powershop | Solar Sharer (Ausgrid) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | au-cdr-energy |
+| Synergy | Synergy Home Plan A1 and A2 (Western Australia) | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-wa-synergy |
 | Tango Energy | Bonus Booster (Jemena) | import | Current | 2026-09-28 | open | 2 | 2026-11-13 | au-cdr-energy |
 | Tango Energy | Bonus Booster (Jemena) export | export | Current | 2026-09-28 | open | 1 | 2026-09-28 | au-cdr-energy |
 | Tango Energy | Bonus Booster (Powercor) | import | Current | 2026-09-28 | open | 2 | 2026-11-13 | au-cdr-energy |
