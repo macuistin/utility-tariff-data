@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "name": "Residential R-1/TR 900 VA-RTM, regular (postpaid)",
+  "provider": "PLN (Perusahaan Listrik Negara)",
+  "effective_from": "2026-10-01",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "id-pln-tariff-adjustment",
+    "url": "https://www.pln.co.id/webapi/media/file/webkorp/asset/TARIFF-ADJUSTMENT-Okt-Des-2026.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "amount": "48672",
+      "kind": "minimum",
+      "of": {
+        "kind": "energy_by_band",
+        "round_bands": false
+      },
+      "per": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1352"
+      },
+      "standing": "0"
+    }
+  }
+}

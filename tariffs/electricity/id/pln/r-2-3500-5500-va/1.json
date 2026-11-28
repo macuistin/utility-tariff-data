@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "name": "Residential R-2/TR 3,500 VA s,d, 5,500 VA, regular (postpaid)",
+  "provider": "PLN (Perusahaan Listrik Negara)",
+  "effective_from": "2026-10-01",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "id-pln-tariff-adjustment",
+    "url": "https://www.pln.co.id/webapi/media/file/webkorp/asset/TARIFF-ADJUSTMENT-Okt-Des-2026.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "energy_by_band",
+      "round_bands": false
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1699.53"
+      },
+      "standing": "0"
+    }
+  }
+}
