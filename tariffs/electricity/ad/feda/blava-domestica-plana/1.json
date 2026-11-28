@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "name": "Tarifa blava domèstica, flat (BDP)",
+  "provider": "Forces Elèctriques d'Andorra (FEDA)",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "ad-feda",
+    "url": "https://www.feda.ad/fitxers/documents/tarifes-electriques-2026"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "IGI",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "block_1": {
+                "from_kwh": "0",
+                "price": "0.1266",
+                "upto_kwh": "3.33"
+              },
+              "block_2": {
+                "from_kwh": "3.33",
+                "price": "0.1266",
+                "upto_kwh": "20"
+              },
+              "block_3": {
+                "from_kwh": "20",
+                "price": "0.192",
+                "upto_kwh": "33.33"
+              },
+              "block_4": {
+                "from_kwh": "33.33",
+                "price": "0.2271"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "day"
+          },
+          "power": {
+            "bands": {
+              "all": {
+                "price": "2.26"
+              }
+            },
+            "kind": "connected_load",
+            "load": "contracted_power",
+            "per": "month"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.1266"
+      },
+      "standing": "0"
+    }
+  }
+}

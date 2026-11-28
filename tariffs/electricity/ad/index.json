@@ -42,5 +42,21 @@
       "percent": "$country.vat_percent"
     }
   },
-  "providers": {}
+  "providers": {
+    "feda": {
+      "name": "Forces Elèctriques d'Andorra (FEDA)",
+      "tariffs": {
+        "blava-domestica-plana": {
+          "name": "Tarifa blava domèstica, flat (BDP)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:296ed5f9e3a612ef98129506735f669a195ab5aac54771da4669c1da4471a68a",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }
