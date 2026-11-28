@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "service": "heating-oil",
+  "source": "es-butano-cap",
+  "fuel": "butane, commercial cylinders of 8 to under 20 kg, maximum price before taxes (butano comercial envasado)",
+  "currency": "EUR",
+  "unit": "kg",
+  "price_date": "2026-11-17",
+  "fetched": "2026-11-28",
+  "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23896",
+  "credit": "Source: Bolet\u00edn Oficial del Estado (BOE), resolution of the Direcci\u00f3n General de Pol\u00edtica Energ\u00e9tica y Minas. The price is the legal maximum before taxes; a seller may charge less.",
+  "conversion": {
+    "from_unit": "euro cent per kg",
+    "kg_per_unit": "1",
+    "note": "The BOE gives euro cents per kilogram. This store divides by 100 for euro per kilogram."
+  },
+  "rows": [
+    {
+      "label": "maximum",
+      "scope": {
+        "country": "ES"
+      },
+      "price": "1.277838",
+      "source_price": "127.7838"
+    }
+  ]
+}
