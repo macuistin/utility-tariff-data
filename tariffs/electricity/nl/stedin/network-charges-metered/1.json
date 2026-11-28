@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "name": "Network charges for a metered connection (no energy price)",
+  "provider": "Stedin (grid operator)",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "nl-netbeheer-tariff-sheets",
+    "url": "https://www.stedin.net/-/media/project/online/files/tarieven/tarieven-2026/tarieven-2026_elektriciteit_kleinverbruik.pdf"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "10a": {
+      "label": "Connection up to 1 x 10 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "0.380082"
+    },
+    "25a": {
+      "label": "Connection up to 3 x 25 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "1.079507"
+    },
+    "35a": {
+      "label": "Connection 3 x 35 or 3 x 40 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "4.357014"
+    },
+    "50a": {
+      "label": "Connection 3 x 50 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "6.35537"
+    },
+    "63a": {
+      "label": "Connection 3 x 63 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "8.353726"
+    },
+    "80a": {
+      "label": "Connection 3 x 80 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "10.352082"
+    }
+  }
+}

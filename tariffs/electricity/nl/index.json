@@ -42,5 +42,51 @@
       "percent": "$country.vat_percent"
     }
   },
-  "providers": {}
+  "providers": {
+    "enexis": {
+      "name": "Enexis (grid operator)",
+      "tariffs": {
+        "network-charges-metered": {
+          "name": "Network charges for a metered connection (no energy price)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2301f61a91b03879a2ba3f723ad2031d1256b54f0130719ef96cfc54295d576a",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
+    "liander": {
+      "name": "Liander (grid operator)",
+      "tariffs": {
+        "network-charges-metered": {
+          "name": "Network charges for a metered connection (no energy price)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5a18e990181ed3f1342d98df5f4fe6de7383f52028d88e3d326d7bacfc792eb3",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
+    "stedin": {
+      "name": "Stedin (grid operator)",
+      "tariffs": {
+        "network-charges-metered": {
+          "name": "Network charges for a metered connection (no energy price)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:55e992e1374b1872a14e1382faf3c42b1196a264453d09449c3e56b952254acf",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    }
+  }
 }
