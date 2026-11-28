@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "name": "Domestic, general tariff",
+  "provider": "Tenaga Nasional Berhad",
+  "effective_from": "2025-07-01",
+  "source": {
+    "id": "my-tnb",
+    "url": "https://myenergystats.st.gov.my/documents/d/guest/jadual-tarif-tnb-terkini"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "afa": {
+          "cases": {
+            "exempt": {
+              "of": {
+                "amount": "0",
+                "kind": "per_kwh"
+              },
+              "upto_kwh": "800"
+            },
+            "surcharged": {
+              "of": {
+                "amount": "0.0360",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "kind": "by_total",
+          "limits": "month"
+        },
+        "energy": {
+          "cases": {
+            "large": {
+              "of": {
+                "first_kwh": "800",
+                "first_percent": "0",
+                "kind": "tax",
+                "limits": "month",
+                "mode": "added",
+                "name": "Service tax",
+                "of": {
+                  "kind": "tax",
+                  "mode": "added",
+                  "name": "Renewable energy fund",
+                  "of": {
+                    "blocks": {
+                      "over_1500": {
+                        "fixed": "10.00",
+                        "from_kwh": "1500",
+                        "price": "0.5443"
+                      },
+                      "to_1500": {
+                        "fixed": "10.00",
+                        "from_kwh": "800",
+                        "price": "0.4443",
+                        "upto_kwh": "1500"
+                      },
+                      "to_800": {
+                        "from_kwh": "0",
+                        "price": "0.4443",
+                        "upto_kwh": "800"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "month",
+                    "pricing": "whole"
+                  },
+                  "percent": "1.6"
+                },
+                "percent": "8"
+              }
+            },
+            "small": {
+              "of": {
+                "blocks": {
+                  "over_1500": {
+                    "fixed": "10.00",
+                    "from_kwh": "1500",
+                    "price": "0.5443"
+                  },
+                  "to_1500": {
+                    "fixed": "10.00",
+                    "from_kwh": "800",
+                    "price": "0.4443",
+                    "upto_kwh": "1500"
+                  },
+                  "to_800": {
+                    "from_kwh": "0",
+                    "price": "0.4443",
+                    "upto_kwh": "800"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month",
+                "pricing": "whole"
+              },
+              "upto_kwh": "300"
+            }
+          },
+          "kind": "by_total",
+          "limits": "month"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.4443"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "name": "Residential end-user tariff",
+  "provider": "Public Utilities Regulatory Commission",
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "gh-purc",
+    "url": "https://purc.com.gh/attachment/346541-20260729120703.pdf"
+  },
+  "bill": {
+    "total": {
+      "cases": {
+        "lifeline": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "0.899315",
+                "kind": "per_kwh",
+                "on": "import"
+              },
+              "service": {
+                "amount": "2.13",
+                "kind": "per_period",
+                "per": "month",
+                "share": "days_in_period"
+              }
+            }
+          },
+          "upto_kwh": "30"
+        },
+        "standard": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "blocks": {
+                  "first": {
+                    "from_kwh": "0",
+                    "price": "2.037509",
+                    "upto_kwh": "300"
+                  },
+                  "rest": {
+                    "from_kwh": "300",
+                    "price": "2.692235"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month"
+              },
+              "service": {
+                "amount": "10.730886",
+                "kind": "per_period",
+                "per": "month",
+                "share": "days_in_period"
+              }
+            }
+          }
+        }
+      },
+      "kind": "by_total",
+      "limits": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "2.037509"
+      },
+      "standing": "0"
+    }
+  }
+}

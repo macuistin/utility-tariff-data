@@ -36,5 +36,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "tnb": {
+      "name": "Tenaga Nasional Berhad",
+      "tariffs": {
+        "domestic-general": {
+          "name": "Domestic, general tariff",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9d06b4ceeb5e68f08260459cd37711fd78d9ac938936b2ef8049aaa86ce2d781",
+              "effective_from": "2025-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

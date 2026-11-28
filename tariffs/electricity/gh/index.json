@@ -32,5 +32,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "purc": {
+      "name": "Public Utilities Regulatory Commission",
+      "tariffs": {
+        "residential": {
+          "name": "Residential end-user tariff",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c4563607766ea7f5274344a9688900a3d56adfc41a11ea164ad5fe0de2dfbf10",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }
