@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "irs-residential-clean-energy-credit",
+  "period": "2026",
+  "fetched": "2026-11-28",
+  "source_url": "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+  "credit": "Source: US Internal Revenue Service, Residential Clean Energy Credit.",
+  "rows": [
+    {
+      "kind": "tax-credit-percent",
+      "item": "battery-installed",
+      "scope": {
+        "country": "US"
+      },
+      "percent": "30",
+      "valid_from": "2023-01-01",
+      "valid_to": "2025-12-31",
+      "eligibility": "federal income tax, not refundable",
+      "means_tested": false,
+      "note": "Battery storage technology (beginning in 2023) under the federal credit, for property placed in service in the years the page states."
+    },
+    {
+      "kind": "tax-credit-percent",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "US"
+      },
+      "percent": "30",
+      "valid_from": "2022-01-01",
+      "valid_to": "2025-12-31",
+      "eligibility": "federal income tax, not refundable",
+      "means_tested": false,
+      "note": "Geothermal heat pumps under the federal credit, for property placed in service in the years the page states.",
+      "size": "geothermal"
+    },
+    {
+      "kind": "tax-credit-percent",
+      "item": "solar-installed",
+      "scope": {
+        "country": "US"
+      },
+      "percent": "30",
+      "valid_from": "2022-01-01",
+      "valid_to": "2025-12-31",
+      "eligibility": "federal income tax, not refundable",
+      "means_tested": false,
+      "note": "Solar electric panels under the federal credit, for property placed in service in the years the page states."
+    }
+  ]
+}

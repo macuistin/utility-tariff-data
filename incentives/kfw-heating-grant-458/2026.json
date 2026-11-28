@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "kfw-heating-grant-458",
+  "period": "2026",
+  "fetched": "2026-11-28",
+  "source_url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilien/F%C3%B6rderprodukte/Heizungsf%C3%B6rderung-f%C3%BCr-Privatpersonen-Wohngeb%C3%A4ude-(458)/",
+  "credit": "Source: KfW Bankengruppe, Heizungsf\u00f6rderung f\u00fcr Privatpersonen (458).",
+  "rows": [
+    {
+      "kind": "grant-percent",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "DE"
+      },
+      "percent": "30",
+      "means_tested": false,
+      "note": "Share of eligible cost, read from the funding bank's page. The page says the base could fall to 15% for some pumps.",
+      "size": "base",
+      "eligibility": "base grant"
+    },
+    {
+      "kind": "grant-percent",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "DE"
+      },
+      "percent": "40",
+      "means_tested": true,
+      "note": "Share of eligible cost, read from the funding bank's page.",
+      "size": "income bonus to 30000 EUR",
+      "eligibility": "owner occupied home, taxable household income up to 30000 EUR"
+    },
+    {
+      "kind": "grant-percent",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "DE"
+      },
+      "percent": "30",
+      "means_tested": true,
+      "note": "Share of eligible cost, read from the funding bank's page.",
+      "size": "income bonus to 40000 EUR",
+      "eligibility": "owner occupied home, taxable household income up to 40000 EUR"
+    },
+    {
+      "kind": "grant-percent",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "DE"
+      },
+      "percent": "10",
+      "means_tested": true,
+      "note": "Share of eligible cost, read from the funding bank's page.",
+      "size": "income bonus to 50000 EUR",
+      "eligibility": "owner occupied home, taxable household income up to 50000 EUR"
+    },
+    {
+      "kind": "grant-percent",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "DE"
+      },
+      "percent": "12",
+      "means_tested": false,
+      "note": "Share of eligible cost, read from the funding bank's page.",
+      "eligibility": "speed bonus for the owner occupied home when replacing an old or working heating",
+      "valid_to": "2027-07-31",
+      "valid_from": "2027-02-01"
+    },
+    {
+      "kind": "grant-percent",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "DE"
+      },
+      "percent": "8",
+      "means_tested": false,
+      "note": "Share of eligible cost, read from the funding bank's page.",
+      "eligibility": "speed bonus for the owner occupied home when replacing an old or working heating",
+      "valid_to": "2028-01-31",
+      "valid_from": "2027-08-01"
+    },
+    {
+      "kind": "grant-percent",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "DE"
+      },
+      "percent": "4",
+      "means_tested": false,
+      "note": "Share of eligible cost, read from the funding bank's page.",
+      "eligibility": "speed bonus for the owner occupied home when replacing an old or working heating",
+      "valid_to": "2028-07-31",
+      "valid_from": "2028-02-01"
+    },
+    {
+      "kind": "grant-percent",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "DE"
+      },
+      "percent": "16",
+      "means_tested": false,
+      "note": "Share of eligible cost, read from the funding bank's page.",
+      "eligibility": "speed bonus for the owner occupied home when replacing an old or working heating",
+      "valid_to": "2027-01-31"
+    }
+  ]
+}
