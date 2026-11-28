@@ -131,15 +131,15 @@
     },
     "CO": {
       "availability": "partial",
-      "checksum": "sha256:544b17a4be61de0f1b24aad4540e7362f593935673eb180343389156b20e517e",
+      "checksum": "sha256:8c79d3b3f87037cc03523dfff51684979603b5120e717300e088591dd1ca73f4",
       "path": "co/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the regulated residential tariffs of one distributor, CHEC (Central Hidroeléctrica de Caldas), from its monthly table, for voltage level 1 customers whose network assets are CHEC's: estratos 1 to 3 pay a subsidised price up to the subsistence consumption, which is 173 kWh a month below 1,000 m of altitude and 130 kWh at or above it (a plan for each altitude) and the unit cost above it, estrato 4 pays the unit cost, and estratos 5 and 6 the unit cost plus a 20% contribution. The prices change every month. The table has no tax: municipal public lighting taxes are not in it. Other Colombian distributors and other classes are not held.",
       "reason_local": {
         "language": "es",
         "text": "Solo las tarifas reguladas residenciales de un distribuidor, CHEC (Central Hidroeléctrica de Caldas), de su tabla mensual, para usuarios de nivel de tensión 1 con activos de CHEC: los estratos 1 a 3 pagan un precio subsidiado hasta el consumo de subsistencia, de 173 kWh al mes para alturas inferiores a 1.000 m y de 130 kWh a partir de esa altura (un plan para cada altura) y el costo unitario por encima, el estrato 4 paga el costo unitario y los estratos 5 y 6 el costo unitario más una contribución del 20 %. Los precios cambian cada mes. La tabla no incluye impuestos: el impuesto municipal de alumbrado público no está incluido. No se incluyen otros distribuidores colombianos ni otras clases."
       },
-      "tariffs": 0
+      "tariffs": 8
     },
     "CZ": {
       "availability": "partial",
@@ -466,15 +466,15 @@
     },
     "SE": {
       "availability": "partial",
-      "checksum": "sha256:ad08038a5ea4105d905de4c8cb18915eeef60929e0e2dd7563e5e852a86d6697",
+      "checksum": "sha256:a8b3b0c2f84db4f10ea176936f2f5fe5de7f0436d8d4e5eba4047fdacea92c8f",
       "path": "se/index.json",
-      "providers": 0,
+      "providers": 7,
       "reason": "Only the grid charge of eight grid companies (Göteborg Energi Nät, Tekniska verken, Kraftringen, Skånska Energi, Falu Elnät, Nätkraft Borås, Norrtälje Energi, Halmstads Energi och Miljö), read from their Eltariff APIs (RISE's common format): fixed fees, a transfer fee per kWh, the electricity tax and, where there is one, a monthly power charge. Tariffs with a power price by hour or season, a day and night price or a spot price are not held, and no supplier price: many Swedish contracts are spot price plus a markup, which the format cannot express. A plan is a bill without the energy price. More grid companies are added as they publish.",
       "reason_local": {
         "language": "sv",
         "text": "Endast elnätsavgiften för åtta nätbolag (Göteborg Energi Nät, Tekniska verken, Kraftringen, Skånska Energi, Falu Elnät, Nätkraft Borås, Norrtälje Energi, Halmstads Energi och Miljö), läst från deras Eltariff-API (RISE:s gemensamma format): fasta avgifter, överföringsavgift per kWh, energiskatt och, där det finns, en månatlig effektavgift. Tariffer med effektpris per timme eller säsong, dag- och nattpris eller spotpris ingår inte, inte heller elhandelspriset: många svenska avtal är spotpris plus påslag, vilket formatet inte kan uttrycka. Fler nätbolag läggs till när de publicerar."
       },
-      "tariffs": 0
+      "tariffs": 33
     },
     "SG": {
       "availability": "available",

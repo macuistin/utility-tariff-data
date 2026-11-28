@@ -42,5 +42,371 @@
       "percent": "$country.vat_percent"
     }
   },
-  "providers": {}
+  "providers": {
+    "goteborg-energi-nat-ab": {
+      "name": "Göteborg Energi Nät AB (grid company)",
+      "tariffs": {
+        "elnat-gnm63": {
+          "name": "Småhus och företag, Max 63A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:281b62bb63ef313c0a5845bed5d8530c98e3bb93223ec9bf449eb886a7773035",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-gno63": {
+          "name": "Normaltariff - Över 63A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c769e51bfcb740f919aea52d5d1bf6e31c8c8ba9babbb9fcdeb6475bea67c263",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
+    "halmstads-energi-och-miljo-nat-ab": {
+      "name": "Halmstads Energi och Miljö Nät AB (grid company)",
+      "tariffs": {
+        "elnat-net-consume-apartment": {
+          "name": "Lägenhet, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e0c3b4a0211c51907ee9494b5efa8dfd81a7e0e102d10a366e749c2692e22e89",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-16a": {
+          "name": "Säkring 16 A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2e3ab3607b8ccb193d82a8d9c3049da440a07704cc2d2ebf5b5491d8b538c653",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-20a": {
+          "name": "Säkring 20 A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2cda7dc7fab933dcfbd7ecd1275136c5efcb9940716651126359e10ac34dea0b",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-25a": {
+          "name": "Säkring 25 A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7465a4cbed7e4a4582b6dd798848e770438c7174f50ecd53d706fc48a073ee69",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-35a": {
+          "name": "Säkring 35 A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:82fa74151a78bc804e4cd89c20ee72acfa3c6e877073eed3143dd6d6b3a0b89c",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-50a": {
+          "name": "Säkring 50 A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9882df46e26cda318898702598177a749a5aa4361122146ef6ab136041d174b6",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-63a": {
+          "name": "Säkring 63 A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:94f8f2c12ccc6273ccab56d18e8435a591242a1199a98bce9cb0d21af04eb2af",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
+    "mjolby-kraftnat-ab": {
+      "name": "Mjölby Kraftnät AB (grid company)",
+      "tariffs": {
+        "elnat-net-mby-cons-fuse-lgh": {
+          "name": "Prislista 16A (lägenhet) säkringsabonnemang, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2c05bb75454a4bc7c5b2fb3485b524a431e1fda7c02705d18f25e334eae1f309",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
+    "natkraft-boras-infra-ab": {
+      "name": "Nätkraft Borås Infra AB (grid company)",
+      "tariffs": {
+        "elnat-net-consume-fuse-standard-100": {
+          "name": "Säkringsabonnemang 100 ampere – utan effektavgift, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dd34270afbae6da87bbe8c9788274da64877d787e8a496e37f3b9a448127840e",
+              "effective_from": "2026-09-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-standard-125": {
+          "name": "Säkringsabonnemang 125 ampere – utan effektavgift, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d5e293684cc44dd12b652a99111fb7696ad52bae262933843510146fa6ef5e32",
+              "effective_from": "2026-09-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-standard-16": {
+          "name": "Säkringsabonnemang 16 ampere – utan effektavgift, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:97a970a5170329ce3e175c6cd12fb52a4f0211dc0d837a759002c4e9d08c6893",
+              "effective_from": "2026-09-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-standard-16-apartment": {
+          "name": "Säkringsabonnemang 16 ampere, lägenhet – utan effektavgift, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7927fd460712bb66abe88cab1646e86f0e8730919525cc7f738eb2d4b8ead9f1",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-standard-160": {
+          "name": "Säkringsabonnemang 160 ampere – utan effektavgift, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:226e55b813d576951579d59cfcf43f5b7c01887253430c517ef556ed3cd4b046",
+              "effective_from": "2026-09-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-standard-20": {
+          "name": "Säkringsabonnemang 20 ampere – utan effektavgift, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d0a40c5b559c0961aedb51d08f3074177f488b0fefb9a1bc4774c05b78ffde74",
+              "effective_from": "2026-09-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-standard-200": {
+          "name": "Säkringsabonnemang 200 ampere – utan effektavgift, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a7400d998ffc5f9e26db640bc45c03fa5c1b80ac549f56decb9dc20cf0fa2b37",
+              "effective_from": "2026-09-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-standard-25": {
+          "name": "Säkringsabonnemang 25 ampere – utan effektavgift, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b426db858b5c51b56fbe0f7c7a9ca056549a1298cbb1d09d3c06bca246c6255b",
+              "effective_from": "2026-09-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-standard-35": {
+          "name": "Säkringsabonnemang 35 ampere – utan effektavgift, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8a76f7ec5352b55e580ae53645bd2d5a9eea65e8806d594c81840b0171e35c47",
+              "effective_from": "2026-09-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-standard-50": {
+          "name": "Säkringsabonnemang 50 ampere – utan effektavgift, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:50f049b0999b3c7096b486e8c68a3f439cd8ec7b13174057fea8c65ce41b7c80",
+              "effective_from": "2026-09-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-standard-63": {
+          "name": "Säkringsabonnemang 63 ampere – utan effektavgift, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7ab4cd801b0525ae7d4c27b723444573a915c180f164dd363f97425bd26b765f",
+              "effective_from": "2026-09-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-consume-fuse-standard-80": {
+          "name": "Säkringsabonnemang 80 ampere – utan effektavgift, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1e56e4cadd72e4194c428fcc890e9001e5b7332b75b37e183f3305c0bc7d142e",
+              "effective_from": "2026-09-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
+    "norrtalje-energi-ab": {
+      "name": "Norrtälje Energi AB (grid company)",
+      "tariffs": {
+        "elnat-ne-16a": {
+          "name": "Säkring 16 A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4a758828d8790c146323afd4c41fb1fafba23bae575930007bb150e8c9470d99",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-ne-20a": {
+          "name": "Säkring 20 A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a6ae5c07caf9319569417086b4a6e53f49caff607849c95fc85aecb0c99a21c2",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-ne-25a": {
+          "name": "Säkring 25 A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b93c332f22f709e8a12bb2365e07ce5d692de8f711c694197d2b39441d30edd4",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-ne-35a": {
+          "name": "Säkring 35 A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:43472fd5edb14c7dcbc5247ad94417e1131e208970d9b8e795c11737da6fd7d2",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-ne-50a": {
+          "name": "Säkring 50 A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1977b23b355056ba322774b0009b68554d47921b089ab58aedc611f010d69b81",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-ne-63a": {
+          "name": "Säkring 63 A, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e4c717c0da1ac0de61ad3a99beab024065ba9e221d7807f9968273bde7ff6025",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-ne-lgh": {
+          "name": "Lägenhet, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:be9a8b7587e24b38991c745c76177d6723f807e9265620468cbe34fdd5af6626",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
+    "tekniska-verken-katrineholm-nat-ab": {
+      "name": "Tekniska verken Katrineholm Nät AB (grid company)",
+      "tariffs": {
+        "elnat-net-khb-cons-fuse-lgh": {
+          "name": "Prislista Lägenhet 16-25A säkringsabonnemang, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c0c88fa142d9927a154c5d1ded4c2162e4dff5fdc594653e4c86a243001485c0",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
+    "tekniska-verken-linkoping-nat-ab": {
+      "name": "Tekniska verken Linköping Nät AB (grid company)",
+      "tariffs": {
+        "elnat-net-lnk-cons-fuse-16a": {
+          "name": "Prislista Elnät, 1-fas 16A säkringsabonnemang, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:21628d9b662e4ed270285f0445c0f4a9477ea70fb87414a1dabbcfa6b1a6f741",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-lnk-cons-fuse-20a-25a": {
+          "name": "Prislista Elnät, 1-fas 20-25A säkringsabonnemang, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ae1ce8e1b1d84730ee81b793b84c5bb2baba34302dc15b1d7e2d0f94a9ba9d2b",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "elnat-net-lnk-cons-fuse-lgh": {
+          "name": "Prislista Lägenhet 16-25A säkringsabonnemang, grid charge",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3ebe3cc19271befebbff2f0ec2f2db4ae4480d7f4bfec25e6a9cdb74519b11ce",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    }
+  }
 }

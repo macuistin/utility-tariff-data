@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "name": "Normaltariff - Över 63A, grid charge",
+  "provider": "Göteborg Energi Nät AB (grid company)",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "se-eltariff-api",
+    "url": "https://api.goteborgenergi.cloud/gridtariff/v0/tariffs"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "demand",
+            "per": "month",
+            "price": "66.3",
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.36",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.105"
+      },
+      "standing": "26.30137"
+    }
+  }
+}

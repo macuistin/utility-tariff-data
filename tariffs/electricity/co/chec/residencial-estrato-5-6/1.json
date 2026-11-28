@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "Residencial estratos 5 y 6, nivel 1 (with contribution)",
+  "provider": "CHEC (Central Hidroeléctrica de Caldas)",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "co-chec-tarifas",
+    "url": "https://www.chec.com.co/content/dam/chec/documentos/main/transparencia/planeacion-presupuestos-e-informes/publicaciones-de-tarifas/2026/20261001_Tarifas_octubre_2026.pdf"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1142.2321"
+      },
+      "standing": "0"
+    }
+  }
+}

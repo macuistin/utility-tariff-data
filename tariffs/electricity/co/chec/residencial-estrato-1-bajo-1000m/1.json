@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "Residencial estrato 1, nivel 1, altitude below 1,000 m (subsistence 173 kWh)",
+  "provider": "CHEC (Central Hidroeléctrica de Caldas)",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "co-chec-tarifas",
+    "url": "https://www.chec.com.co/content/dam/chec/documentos/main/transparencia/planeacion-presupuestos-e-informes/publicaciones-de-tarifas/2026/20261001_Tarifas_octubre_2026.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "blocks": {
+        "above_subsistence": {
+          "from_kwh": "173",
+          "price": "951.8601"
+        },
+        "subsistence": {
+          "from_kwh": "0",
+          "price": "461.0721",
+          "upto_kwh": "173"
+        }
+      },
+      "kind": "tiered_energy",
+      "limits": "month",
+      "pricing": "marginal"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "461.0721"
+      },
+      "standing": "0"
+    }
+  }
+}

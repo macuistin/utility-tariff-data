@@ -36,5 +36,91 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "chec": {
+      "name": "CHEC (Central Hidroeléctrica de Caldas)",
+      "tariffs": {
+        "residencial-estrato-1-bajo-1000m": {
+          "name": "Residencial estrato 1, nivel 1, altitude below 1,000 m (subsistence 173 kWh)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:efd246006773ae9b4e4b641dcf870a8e1d970a92f3e6a5280e33cc18b573ad24",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residencial-estrato-1-sobre-1000m": {
+          "name": "Residencial estrato 1, nivel 1, altitude at or above 1,000 m (subsistence 130 kWh)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f06d7c22072c4de9747b5968e39241599473de4c6a2b752351b0dc3630421551",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residencial-estrato-2-bajo-1000m": {
+          "name": "Residencial estrato 2, nivel 1, altitude below 1,000 m (subsistence 173 kWh)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0428ea3fbe0a6cbc81e6e707d19be2b13e5579c394992fb3eb4f1d35e0e43343",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residencial-estrato-2-sobre-1000m": {
+          "name": "Residencial estrato 2, nivel 1, altitude at or above 1,000 m (subsistence 130 kWh)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f70ef5c002fb534f7ae96793e0ab8d92bcde5829457344663db22b917de6e03f",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residencial-estrato-3-bajo-1000m": {
+          "name": "Residencial estrato 3, nivel 1, altitude below 1,000 m (subsistence 173 kWh)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d7adb7909b072c7b3a6d7f50f5412a5031e36456da0c533b2ea52aff39c3a188",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residencial-estrato-3-sobre-1000m": {
+          "name": "Residencial estrato 3, nivel 1, altitude at or above 1,000 m (subsistence 130 kWh)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:488b6467bb86b6af149d363c70b957ba1eebbcd7bb088a788ff395e21814e3d9",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residencial-estrato-4": {
+          "name": "Residencial estrato 4, nivel 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:de73221f12131b434551442bf676878142b5ae70aa6b5e9057854bd28fc5b3cb",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residencial-estrato-5-6": {
+          "name": "Residencial estratos 5 y 6, nivel 1 (with contribution)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:81f2ab73b885dd01e82cd31674f3c60c693ef63d4780fec31ab9b15a1e362697",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

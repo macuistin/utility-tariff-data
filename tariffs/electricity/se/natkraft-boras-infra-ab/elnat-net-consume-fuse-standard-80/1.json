@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "name": "Säkringsabonnemang 80 ampere – utan effektavgift, grid charge",
+  "provider": "Nätkraft Borås Infra AB (grid company)",
+  "effective_from": "2026-09-01",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "se-eltariff-api",
+    "url": "https://api.natkraftboras.se/tariffs/tariffs"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "electricity_tax": {
+            "amount": "0.36",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.1256"
+      },
+      "standing": "59.046575"
+    }
+  }
+}
