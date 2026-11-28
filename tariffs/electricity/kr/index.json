@@ -36,5 +36,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "kepco": {
+      "name": "KEPCO (Korea Electric Power Corporation)",
+      "tariffs": {
+        "residential-low-voltage": {
+          "name": "Residential, low voltage, progressive tariff",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3e5afde6057e6f4f5a3f6cd7ff2e5355f7e3f42e6f65798edaa0c6869e19cea9",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "name": "Residential, low voltage, progressive tariff",
+  "provider": "KEPCO (Korea Electric Power Corporation)",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "kr-kepco",
+    "url": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT and power industry fund",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "climate": {
+            "amount": "9",
+            "kind": "per_kwh"
+          },
+          "standard": {
+            "bands": [
+              "Standard"
+            ],
+            "blocks": {
+              "first": {
+                "fixed": "910",
+                "from_kwh": "0",
+                "price": "120",
+                "upto_kwh": "200"
+              },
+              "second": {
+                "fixed": "1600",
+                "from_kwh": "200",
+                "price": "214.6",
+                "upto_kwh": "400"
+              },
+              "third": {
+                "fixed": "7300",
+                "from_kwh": "400",
+                "price": "307.3"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month"
+          },
+          "summer": {
+            "bands": [
+              "Summer"
+            ],
+            "blocks": {
+              "first": {
+                "fixed": "910",
+                "from_kwh": "0",
+                "price": "120",
+                "upto_kwh": "300"
+              },
+              "second": {
+                "fixed": "1600",
+                "from_kwh": "300",
+                "price": "214.6",
+                "upto_kwh": "450"
+              },
+              "super": {
+                "fixed": "7300",
+                "from_kwh": "1000",
+                "price": "736.2"
+              },
+              "third": {
+                "fixed": "7300",
+                "from_kwh": "450",
+                "price": "307.3",
+                "upto_kwh": "1000"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month"
+          },
+          "winter": {
+            "bands": [
+              "Winter"
+            ],
+            "blocks": {
+              "first": {
+                "fixed": "910",
+                "from_kwh": "0",
+                "price": "120",
+                "upto_kwh": "200"
+              },
+              "second": {
+                "fixed": "1600",
+                "from_kwh": "200",
+                "price": "214.6",
+                "upto_kwh": "400"
+              },
+              "super": {
+                "fixed": "7300",
+                "from_kwh": "1000",
+                "price": "736.2"
+              },
+              "third": {
+                "fixed": "7300",
+                "from_kwh": "400",
+                "price": "307.3",
+                "upto_kwh": "1000"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month"
+          }
+        }
+      },
+      "percent": "13.7"
+    }
+  },
+  "bands": [
+    {
+      "name": "Standard"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        7,
+        8
+      ],
+      "name": "Summer"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "name": "Winter"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Standard": "120",
+        "Summer": "120",
+        "Winter": "120"
+      },
+      "standing": "0"
+    }
+  }
+}

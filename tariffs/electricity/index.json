@@ -230,15 +230,15 @@
     },
     "GR": {
       "availability": "partial",
-      "checksum": "sha256:e40a5e16633cfed1455293357754d264837c24cb33deab549babde6102b49f99",
+      "checksum": "sha256:4e25b9682846cb11d48c7ba8e6a9e6fce602db654c737a9606cc97e1e7e1de36",
       "path": "gr/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the household programmes of HERON that state one final price for the month, from its pages: Basic Home and Yellow One Home. The bill holds the supplier's energy price and monthly fixed charge and the regulated charges of a home with no hourly meter from HERON's price list of regulated charges (transmission, distribution, the renewables levy and the public service charge by the day use of four months), and needs the agreed power in kVA. Excise duty, the 0.5% special fee, VAT, the broadcasting fee and municipal charges are not in it, so a bill is lower than a real one. Night meters, programmes shown as a base charge plus a monthly adjustment, programmes with prices that depend on use or meter type, dynamic hourly programmes and every other supplier are not held. The regulator's site (raaey.gr) and the comparison site energycost.gr refuse automated requests.",
       "reason_local": {
         "language": "el",
         "text": "Μόνο τα οικιακά προγράμματα της HERON που δείχνουν μία τελική τιμή για τον μήνα, από τις σελίδες της: Basic Home και Yellow One Home. Ο λογαριασμός περιλαμβάνει την τιμή ενέργειας και το πάγιο του προμηθευτή και τις ρυθμιζόμενες χρεώσεις για παροχή χωρίς ωριαίο μετρητή από τον τιμοκατάλογο ρυθμιζόμενων χρεώσεων της HERON (σύστημα μεταφοράς, δίκτυο διανομής, ΕΤΜΕΑΡ και ΥΚΩ ανά κλίμακα τετραμήνου), και χρειάζεται τη συμφωνημένη ισχύ σε kVA. Δεν περιλαμβάνονται ο ΕΦΚ, το ειδικό τέλος 5‰, ο ΦΠΑ, το τέλος ΕΡΤ και τα δημοτικά τέλη, οπότε ένας πραγματικός λογαριασμός είναι υψηλότερος. Δεν περιλαμβάνονται νυχτερινοί μετρητές, προγράμματα με βασική χρέωση και μηνιαία προσαρμογή, προγράμματα με τιμές που εξαρτώνται από την κατανάλωση ή τον μετρητή, δυναμικά ωριαία προγράμματα και οι υπόλοιποι προμηθευτές."
       },
-      "tariffs": 0
+      "tariffs": 2
     },
     "ID": {
       "availability": "partial",
@@ -317,15 +317,15 @@
     },
     "KR": {
       "availability": "partial",
-      "checksum": "sha256:3a073cf50f6ac60e3f2ab66453550844a9cc5ec686e275beccc918c14b1f9f9d",
+      "checksum": "sha256:aa75a4a9e1cd5119e753af5fa13400eb33158839084ec8edffae28a2051cef15",
       "path": "kr/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the residential low-voltage tariff of KEPCO: three steps by the month's kWh, the wider limits of July and August, and the super user rate above 1,000 kWh in summer and winter. The steps match KEPCO's page. The climate charge, VAT and the power industry fund come from a blog and are not confirmed. The fuel cost adjustment, other tariffs and discounts are not held.",
       "reason_local": {
         "language": "ko",
         "text": "한국전력의 주택용 저압 요금만 있습니다. 월 사용량에 따른 3단계, 7~8월의 넓은 구간, 여름과 겨울의 1,000kWh 초과 슈퍼유저요금을 포함합니다. 단계별 요금은 한국전력 페이지와 일치합니다. 기후환경요금, 부가가치세, 전력산업기반기금은 블로그에서 옮긴 값으로 확인되지 않았습니다. 연료비조정요금, 다른 요금제와 할인은 포함하지 않습니다."
       },
-      "tariffs": 0
+      "tariffs": 1
     },
     "LK": {
       "availability": "partial",
