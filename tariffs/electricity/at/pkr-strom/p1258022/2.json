@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "name": "Strom Daheim Aktiv",
+  "provider": "PKR Strom",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Supplier's part only, without grid costs",
+      "rates": {
+        "All day": "0.1726"
+      },
+      "standing": "0.131507"
+    },
+    "energie-klagenfurt-gmbh": {
+      "label": "Grid area of Energie Klagenfurt GmbH, grid costs included",
+      "rates": {
+        "All day": "0.27095"
+      },
+      "standing": "0.420866"
+    },
+    "energienetze-steiermark-gmbh": {
+      "label": "Grid area of Energienetze Steiermark GmbH, grid costs included",
+      "rates": {
+        "All day": "0.27136"
+      },
+      "standing": "0.420866"
+    },
+    "innsbrucker-kommunalbetriebe-ag": {
+      "label": "Grid area of Innsbrucker Kommunalbetriebe AG, grid costs included",
+      "rates": {
+        "All day": "0.26463"
+      },
+      "standing": "0.420866"
+    },
+    "kng-karnten-netz-gmbh": {
+      "label": "Grid area of KNG-Kärnten Netz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.28018"
+      },
+      "standing": "0.420866"
+    },
+    "linz-netz-gmbh": {
+      "label": "Grid area of LINZ NETZ GmbH, grid costs included",
+      "rates": {
+        "All day": "0.24037"
+      },
+      "standing": "0.420208"
+    },
+    "netz-burgenland-gmbh": {
+      "label": "Grid area of Netz Burgenland GmbH, grid costs included",
+      "rates": {
+        "All day": "0.2644"
+      },
+      "standing": "0.420866"
+    },
+    "netz-niederosterreich-gmbh": {
+      "label": "Grid area of Netz Niederösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.27154"
+      },
+      "standing": "0.413633"
+    },
+    "netz-oberosterreich-gmbh": {
+      "label": "Grid area of Netz Oberösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.24798"
+      },
+      "standing": "0.413633"
+    },
+    "salzburg-netz-gmbh": {
+      "label": "Grid area of Salzburg Netz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.253059"
+      },
+      "standing": "0.417578"
+    },
+    "stromnetz-graz-gmbh": {
+      "label": "Grid area of Stromnetz Graz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.23808"
+      },
+      "standing": "0.411003"
+    },
+    "tinetz-tiroler-netze-gmbh": {
+      "label": "Grid area of TINETZ-Tiroler Netze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.25083"
+      },
+      "standing": "0.420866"
+    },
+    "wiener-netze-gmbh": {
+      "label": "Grid area of Wiener Netze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.261976"
+      },
+      "standing": "0.429006"
+    }
+  }
+}

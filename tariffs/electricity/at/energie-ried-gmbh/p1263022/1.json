@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "POWER+26",
+  "provider": "ENERGIE RIED GMBH",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "energie-ried-gmbh": {
+      "label": "Grid area of Energie Ried GmbH, grid costs included",
+      "rates": {
+        "All day": "0.26198"
+      },
+      "standing": "0.397852"
+    }
+  }
+}

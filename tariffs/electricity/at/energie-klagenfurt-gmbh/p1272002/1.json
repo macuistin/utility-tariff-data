@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Strom \"Loyal\"",
+  "provider": "Energie Klagenfurt GmbH",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "energie-klagenfurt-gmbh": {
+      "label": "Grid area of Energie Klagenfurt GmbH, grid costs included",
+      "rates": {
+        "All day": "0.21335"
+      },
+      "standing": "0.453414"
+    }
+  }
+}

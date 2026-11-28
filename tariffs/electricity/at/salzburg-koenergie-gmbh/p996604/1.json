@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Öko Privat Strom 24",
+  "provider": "Salzburg Ökoenergie GmbH",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "salzburg-netz-gmbh": {
+      "label": "Grid area of Salzburg Netz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.259459"
+      },
+      "standing": "0.368263"
+    }
+  }
+}

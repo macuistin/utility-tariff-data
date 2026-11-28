@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Mein Naturstrom Regional",
+  "provider": "LINZ ÖKO-Energievertriebs GmbH",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "linz-netz-gmbh": {
+      "label": "Grid area of LINZ NETZ GmbH, grid costs included",
+      "rates": {
+        "All day": "0.26417"
+      },
+      "standing": "0.431633"
+    }
+  }
+}

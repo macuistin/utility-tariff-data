@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "name": "Optimal Strom 112026",
+  "provider": "fairnando - eine Marke der redgas GmbH",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Supplier's part only, without grid costs",
+      "rates": {
+        "All day": "0.219"
+      },
+      "standing": "0.251178"
+    },
+    "elektrizitatswerke-reutte-ag": {
+      "label": "Grid area of Elektrizitätswerke Reutte AG, grid costs included",
+      "rates": {
+        "All day": "0.29723"
+      },
+      "standing": "0.540537"
+    },
+    "energie-klagenfurt-gmbh": {
+      "label": "Grid area of Energie Klagenfurt GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31735"
+      },
+      "standing": "0.540537"
+    },
+    "energie-ried-gmbh": {
+      "label": "Grid area of Energie Ried GmbH, grid costs included",
+      "rates": {
+        "All day": "0.29438"
+      },
+      "standing": "0.540537"
+    },
+    "energienetze-steiermark-gmbh": {
+      "label": "Grid area of Energienetze Steiermark GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31776"
+      },
+      "standing": "0.540537"
+    },
+    "feistritzwerke-steweag-gmbh": {
+      "label": "Grid area of Feistritzwerke-STEWEAG GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31776"
+      },
+      "standing": "0.540537"
+    },
+    "innsbrucker-kommunalbetriebe-ag": {
+      "label": "Grid area of Innsbrucker Kommunalbetriebe AG, grid costs included",
+      "rates": {
+        "All day": "0.31103"
+      },
+      "standing": "0.540537"
+    },
+    "kng-karnten-netz-gmbh": {
+      "label": "Grid area of KNG-Kärnten Netz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.32658"
+      },
+      "standing": "0.540537"
+    },
+    "linz-netz-gmbh": {
+      "label": "Grid area of LINZ NETZ GmbH, grid costs included",
+      "rates": {
+        "All day": "0.28677"
+      },
+      "standing": "0.539879"
+    },
+    "netz-burgenland-gmbh": {
+      "label": "Grid area of Netz Burgenland GmbH, grid costs included",
+      "rates": {
+        "All day": "0.3108"
+      },
+      "standing": "0.540537"
+    },
+    "netz-niederosterreich-gmbh": {
+      "label": "Grid area of Netz Niederösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31794"
+      },
+      "standing": "0.533304"
+    },
+    "netz-oberosterreich-gmbh": {
+      "label": "Grid area of Netz Oberösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.29438"
+      },
+      "standing": "0.533304"
+    },
+    "salzburg-netz-gmbh": {
+      "label": "Grid area of Salzburg Netz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.299459"
+      },
+      "standing": "0.537249"
+    },
+    "stromnetz-graz-gmbh": {
+      "label": "Grid area of Stromnetz Graz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.28448"
+      },
+      "standing": "0.530674"
+    },
+    "tinetz-tiroler-netze-gmbh": {
+      "label": "Grid area of TINETZ-Tiroler Netze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.29723"
+      },
+      "standing": "0.540537"
+    },
+    "vorarlberger-energienetze-gmbh": {
+      "label": "Grid area of Vorarlberger Energienetze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.27973"
+      },
+      "standing": "0.514236"
+    },
+    "wiener-netze-gmbh": {
+      "label": "Grid area of Wiener Netze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.308376"
+      },
+      "standing": "0.548677"
+    }
+  }
+}

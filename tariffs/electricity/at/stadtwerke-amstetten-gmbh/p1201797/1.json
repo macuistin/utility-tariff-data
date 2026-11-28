@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Wohnen",
+  "provider": "Stadtwerke Amstetten GmbH",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "netz-niederosterreich-gmbh": {
+      "label": "Grid area of Netz Niederösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.25394"
+      },
+      "standing": "0.397195"
+    }
+  }
+}

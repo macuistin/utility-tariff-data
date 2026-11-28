@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Strom Duo Öko+",
+  "provider": "vkw",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "vorarlberger-energienetze-gmbh": {
+      "label": "Grid area of Vorarlberger Energienetze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.18973"
+      },
+      "standing": "0.361688"
+    }
+  }
+}

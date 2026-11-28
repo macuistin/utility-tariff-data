@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "Haushalt für Vertragsabschlüsse ab 15.10.2026",
+  "provider": "Stadtwerke Kapfenberg",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "energienetze-steiermark-gmbh": {
+      "label": "Grid area of Energienetze Steiermark GmbH, grid costs included",
+      "rates": {
+        "All day": "0.2608"
+      },
+      "standing": "0.434564"
+    },
+    "feistritzwerke-steweag-gmbh": {
+      "label": "Grid area of Feistritzwerke-STEWEAG GmbH, grid costs included",
+      "rates": {
+        "All day": "0.2608"
+      },
+      "standing": "0.434564"
+    },
+    "stromnetz-graz-gmbh": {
+      "label": "Grid area of Stromnetz Graz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.22752"
+      },
+      "standing": "0.424701"
+    }
+  }
+}

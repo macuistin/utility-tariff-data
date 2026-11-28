@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "lechtal.PLUS (ET)",
+  "provider": "Elektrizitätswerke Reutte AG",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "innsbrucker-kommunalbetriebe-ag": {
+      "label": "Grid area of Innsbrucker Kommunalbetriebe AG, grid costs included",
+      "rates": {
+        "All day": "0.21903"
+      },
+      "standing": "0.431058"
+    },
+    "tinetz-tiroler-netze-gmbh": {
+      "label": "Grid area of TINETZ-Tiroler Netze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.20523"
+      },
+      "standing": "0.431058"
+    }
+  }
+}

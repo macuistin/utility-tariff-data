@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "IKB-comfort",
+  "provider": "Innsbrucker Kommunalbetriebe AG",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "innsbrucker-kommunalbetriebe-ag": {
+      "label": "Grid area of Innsbrucker Kommunalbetriebe AG, grid costs included",
+      "rates": {
+        "All day": "0.19199"
+      },
+      "standing": "0.344153"
+    }
+  }
+}
