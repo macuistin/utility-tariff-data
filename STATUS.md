@@ -7,3 +7,4 @@ open source was found, not that the price is zero. Prices are in the files, not 
 | --- | --- | --- | --- | --- |
 | GB | desnz-solar-pv-cost 2026 |  |  |  |
 | IE | seai-median-costs 2026 |  | seai-median-costs 2026 |  |
+| US |  | nrel-atb 2025 |  |  |

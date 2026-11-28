@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "nrel-atb",
+  "period": "2025",
+  "fetched": "2026-11-28",
+  "source_url": "https://atb.nrel.gov/electricity/",
+  "credit": "Source: NREL, Annual Technology Baseline (residential battery storage).",
+  "rows": [
+    {
+      "item": "battery-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "US"
+      },
+      "currency": "USD",
+      "typical": "2989",
+      "basis": "benchmark",
+      "vat": "unknown",
+      "size": "5 kW, 20 kWh",
+      "note": "NREL modelled benchmark for a 5 kW, 20 kWh home battery (four hours), the Moderate case, overnight capital cost for 2025, in the constant US dollars of the 2025 edition. Not a count of installations."
+    }
+  ]
+}
