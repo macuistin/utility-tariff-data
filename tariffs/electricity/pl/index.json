@@ -72,6 +72,21 @@
           }
         }
       }
+    },
+    "pge": {
+      "name": "PGE Obrót",
+      "tariffs": {
+        "g11": {
+          "name": "G11, PGE Dystrybucja network",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2003d36e947d8e1bb618e24e2a9fb481d2228ec18022538a65d3305051ff1679",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
     }
   }
 }

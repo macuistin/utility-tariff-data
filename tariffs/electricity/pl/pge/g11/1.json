@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "name": "G11, PGE Dystrybucja network",
+  "provider": "PGE Obrót",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "pl-pge",
+    "url": "https://bip.ure.gov.pl/download/3/20342/PGEObrot.pdf"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "1-phase-1200-2800": {
+      "label": "G11, single-phase supply, 1,200 to 2,800 kWh a year",
+      "rates": {
+        "All day": "0.8935"
+      },
+      "standing": "0.819616"
+    },
+    "1-phase-500-1200": {
+      "label": "G11, single-phase supply, 500 to 1,200 kWh a year",
+      "rates": {
+        "All day": "0.8935"
+      },
+      "standing": "0.593753"
+    },
+    "1-phase-over-2800": {
+      "label": "G11, single-phase supply, over 2,800 kWh a year",
+      "rates": {
+        "All day": "0.8935"
+      },
+      "standing": "1.045479"
+    },
+    "1-phase-under-500": {
+      "label": "G11, single-phase supply, under 500 kWh a year",
+      "rates": {
+        "All day": "0.8935"
+      },
+      "standing": "0.395836"
+    },
+    "3-phase-1200-2800": {
+      "label": "G11, three-phase supply, 1,200 to 2,800 kWh a year",
+      "rates": {
+        "All day": "0.8935"
+      },
+      "standing": "0.966904"
+    },
+    "3-phase-500-1200": {
+      "label": "G11, three-phase supply, 500 to 1,200 kWh a year",
+      "rates": {
+        "All day": "0.8935"
+      },
+      "standing": "0.741041"
+    },
+    "3-phase-over-2800": {
+      "label": "G11, three-phase supply, over 2,800 kWh a year",
+      "rates": {
+        "All day": "0.8935"
+      },
+      "standing": "1.192767"
+    },
+    "3-phase-under-500": {
+      "label": "G11, three-phase supply, under 500 kWh a year",
+      "rates": {
+        "All day": "0.8935"
+      },
+      "standing": "0.543123"
+    }
+  }
+}
