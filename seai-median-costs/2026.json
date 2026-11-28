@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "seai-median-costs",
+  "period": "2026",
+  "fetched": "2026-11-28",
+  "source_url": "https://www.seai.ie/grants/home-energy-grants/",
+  "credit": "Source: SEAI, Median costs of individual energy upgrades (Better Energy Homes and Solar PV Scheme).",
+  "rows": [
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "typical": "9025",
+      "basis": "median",
+      "vat": "unknown",
+      "size": "apartment",
+      "note": "Median of 23,412 upgrades completed January to June 2026, as submitted to SEAI at grant payment (the leaflet lists the grant separately). Not per kW."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "typical": "17000",
+      "basis": "median",
+      "vat": "unknown",
+      "size": "detached",
+      "note": "Median of 23,412 upgrades completed January to June 2026, as submitted to SEAI at grant payment (the leaflet lists the grant separately). Not per kW."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "typical": "16000",
+      "basis": "median",
+      "vat": "unknown",
+      "size": "mid terrace",
+      "note": "Median of 23,412 upgrades completed January to June 2026, as submitted to SEAI at grant payment (the leaflet lists the grant separately). Not per kW."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "typical": "16741",
+      "basis": "median",
+      "vat": "unknown",
+      "size": "semi-d / end terrace",
+      "note": "Median of 23,412 upgrades completed January to June 2026, as submitted to SEAI at grant payment (the leaflet lists the grant separately). Not per kW."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "typical": "9075",
+      "basis": "median",
+      "vat": "unknown",
+      "size": "apartment",
+      "note": "Median of 23,412 upgrades completed January to June 2026, as submitted to SEAI at grant payment (the leaflet lists the grant separately). Not per kW."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "typical": "11100",
+      "basis": "median",
+      "vat": "unknown",
+      "size": "detached",
+      "note": "Median of 23,412 upgrades completed January to June 2026, as submitted to SEAI at grant payment (the leaflet lists the grant separately). Not per kW."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "typical": "9250",
+      "basis": "median",
+      "vat": "unknown",
+      "size": "mid terrace",
+      "note": "Median of 23,412 upgrades completed January to June 2026, as submitted to SEAI at grant payment (the leaflet lists the grant separately). Not per kW."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "typical": "9500",
+      "basis": "median",
+      "vat": "unknown",
+      "size": "semi-d / end terrace",
+      "note": "Median of 23,412 upgrades completed January to June 2026, as submitted to SEAI at grant payment (the leaflet lists the grant separately). Not per kW."
+    }
+  ]
+}

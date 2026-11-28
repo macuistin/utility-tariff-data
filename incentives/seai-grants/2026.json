@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "seai-grants",
+  "period": "2026",
+  "fetched": "2026-11-28",
+  "source_url": "https://www.seai.ie/grants/home-energy-grants/",
+  "credit": "Source: SEAI, Median costs of individual energy upgrades (Better Energy Homes and Solar PV Scheme).",
+  "rows": [
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "amount": "9500",
+      "size": "apartment",
+      "means_tested": false,
+      "note": "The fixed grant for this house type. The leaflet says the maximum grant includes \u20ac6,500 for the heat pump, \u20ac2,000 for upgrading radiators and pipework and a renewable heating bonus of \u20ac4,000."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "amount": "12500",
+      "size": "detached",
+      "means_tested": false,
+      "note": "The fixed grant for this house type. The leaflet says the maximum grant includes \u20ac6,500 for the heat pump, \u20ac2,000 for upgrading radiators and pipework and a renewable heating bonus of \u20ac4,000."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "amount": "12500",
+      "size": "mid terrace",
+      "means_tested": false,
+      "note": "The fixed grant for this house type. The leaflet says the maximum grant includes \u20ac6,500 for the heat pump, \u20ac2,000 for upgrading radiators and pipework and a renewable heating bonus of \u20ac4,000."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "amount": "12500",
+      "size": "semi-d / end terrace",
+      "means_tested": false,
+      "note": "The fixed grant for this house type. The leaflet says the maximum grant includes \u20ac6,500 for the heat pump, \u20ac2,000 for upgrading radiators and pipework and a renewable heating bonus of \u20ac4,000."
+    },
+    {
+      "kind": "grant-per-unit",
+      "item": "solar-installed",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "unit": "per-kw",
+      "cap": "1800",
+      "means_tested": false,
+      "amount": "200",
+      "up_to": "4",
+      "eligibility": "each kWp above 2 kWp, up to 4 kWp",
+      "note": "For each kWp above 2 kWp, up to 4 kWp. The grant is capped at 1800 euro."
+    },
+    {
+      "kind": "grant-per-unit",
+      "item": "solar-installed",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "unit": "per-kw",
+      "cap": "1800",
+      "means_tested": false,
+      "amount": "700",
+      "up_to": "2",
+      "eligibility": "each kWp up to 2 kWp",
+      "note": "For each kWp up to 2 kWp. The grant is capped at 1800 euro."
+    }
+  ]
+}
