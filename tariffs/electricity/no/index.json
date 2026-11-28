@@ -46,12 +46,122 @@
     "agva-kraft": {
       "name": "Agva Kraft",
       "tariffs": {
+        "agva-flyttespot-12614": {
+          "name": "Agva Flyttespot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f1335f3b78ab04b7d41a8cbcb12c2123885020e5fc7d87ac8faaae0eabf1e26a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "agva-garantert-11598": {
+          "name": "Agva garantert",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d4cf097d01057c76c43812c421b82454b3da81341428ccad141a93ca167f0bc3",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "agva-garantert-strom-11599": {
+          "name": "Agva garantert strøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b6c9ca8095d7656ffef08d6ba2fac2f1d0d1023d8ec15bb3fdcb8f7e649f2eed",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "agva-kraft-spot-10507": {
+          "name": "Agva Kraft Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f3ad5a8b0dacff44815985dafdf32e98111212df2664e519ac6445c9ee27284e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "agva-kraft-variabel-11438": {
           "name": "Agva Kraft Variabel",
           "revisions": {
             "1": {
               "checksum": "sha256:8ecbedd865af99fa54ad68ecdcd636d07c0b10e2a935a8e3d99e2f91020dc0be",
               "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
+        "agva-lavpris-spot-12147": {
+          "name": "Agva Lavpris - Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dcbc9ea9ce177b67fde3fedacf104e776e8677d97f4a8493a06937f6ee02a912",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "agva-light-12650": {
+          "name": "Agva Light",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:71658af1ee1521f78a0f21f371a3aaa646d9557f702b1baa0a361631cf48a70e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "agva-pris-11602": {
+          "name": "Agva Pris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6f132bc01b3d19bdd4d5589bc306ba173686b99da79406055a8f4e383448a29a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "agva-spotpris-10893": {
+          "name": "Agva Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b8e3405b29cfa81ec01ac3e69a5fe2ff90ed69da8911c3603759a4787327f145",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "agva-spotstrom-11287": {
+          "name": "Agva Spotstrøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ae2b59dc38d2b58be577bf5fc2a882856971adc0fc8139ecd0b4f3e677eb0b5f",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "agva-tilleggsmaler-12421": {
+          "name": "Agva Tilleggsmåler",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b078646d9577ba8da181613c2e6bac0c87777ae657d5f07ce16765eafbb2dbe2",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "agva-timespot-11837": {
+          "name": "Agva Timespot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3eac6a047cf69c116deab680375f1bcd014bda534ae928a473d64b481e0a1fe8",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -65,18 +175,58 @@
               "effective_to": null
             }
           }
+        },
+        "strom-manedsgebyr-12749": {
+          "name": "Strøm månedsgebyr",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8fe6d0f0b67892d894c9a5563238d5a9d75ea9bed3bb60a97f6dcf66260202e0",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "austevoll-kraftlag-sa": {
+      "name": "Austevoll Kraftlag SA",
+      "tariffs": {
+        "austevoll-kraft-time-11742": {
+          "name": "Austevoll Kraft Time",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:852d636b1bc6bcc890f4f22921f99b22e853c30b4567f883c36eb8a4a1c8d597",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
     "baerum-energiomsetning-as": {
       "name": "Bærum Energiomsetning AS",
       "tariffs": {
+        "baerum-spotpris-12725": {
+          "name": "Bærum spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:930ef02ddfbf4324a3bfa884e1dcc32c40ee4a32787abacd45661c8430361521",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "fastpris-1-ar-12593": {
           "name": "Fastpris 1 år",
           "revisions": {
             "1": {
               "checksum": "sha256:e07a588b48ac979b2e71f7ddc7dab8033f5eca8b08816a32b7785943aea142b7",
               "effective_from": "2026-11-19",
+              "effective_to": "2026-11-27"
+            },
+            "2": {
+              "checksum": "sha256:cbaea5f4fb5224dfe64d0297b1250c3d4dc9eed489ce009287fd804e9ae5c69e",
+              "effective_from": "2026-11-27",
               "effective_to": null
             }
           }
@@ -97,6 +247,11 @@
             "1": {
               "checksum": "sha256:1283b8623851deede4a3c2c54806a9251eb2be42f2e314e0661e3fcd3f21c3a8",
               "effective_from": "2026-11-20",
+              "effective_to": "2026-11-27"
+            },
+            "2": {
+              "checksum": "sha256:6ae5f57b6d40dadddb618ee2817e26ae64ab3d487cbf38a2f617063a900971cb",
+              "effective_from": "2026-11-27",
               "effective_to": null
             }
           }
@@ -107,6 +262,11 @@
             "1": {
               "checksum": "sha256:d3896cf071409629d8a6658a7fdc7ab0344a219679f12ce0ee2165c66dc3d640",
               "effective_from": "2026-11-19",
+              "effective_to": "2026-11-27"
+            },
+            "2": {
+              "checksum": "sha256:8da3d5c780816cc5899a49d6c3df66515af76866d827d266316df7d90fdb3665",
+              "effective_from": "2026-11-27",
               "effective_to": null
             }
           }
@@ -117,6 +277,56 @@
             "1": {
               "checksum": "sha256:0bf2b2b26168985e843edef3b62ec320c12617b765b73fc65e68ebad4fa6502c",
               "effective_from": "2026-09-23",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-on-12396": {
+          "name": "SPOT ON!",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:27761f435ed6d84f96cc1038edf205c1b632eb81590e98b0cd5b394f6b9975d7",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-2024-5-9-11952": {
+          "name": "Spotpris 2024 5.9",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bb15842537c6b06b1f8ee992fac55968bb13f5fb34d824a7d2d4ff2be20ffe70",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-4-9-11971": {
+          "name": "Spotpris 4.9",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6f4a50a6f65a2598bc83af3d18b9675676703b0f139a58dd75e10118ec58745e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "standardavtale-11566": {
+          "name": "Standardavtale",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:88879afd0c6a8e728641769a523ad1bb232df820602676df1cb3e91c097e9e2d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "vanlig-spotpris-12124": {
+          "name": "Vanlig spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5673193785eca563cef715207b06c55c5caf6321b6aacf8e35e57dbf47ebbda9",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -145,12 +355,32 @@
               "effective_to": null
             }
           }
+        },
+        "spotpris-11098": {
+          "name": "Spotpris ",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2aaf3ba0ca4a31f0e75c04ff4242b0969e17c9709e1587ff518fd7e18a857b86",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
     "cheap-energy-norge-as": {
       "name": "Cheap Energy Norge AS",
       "tariffs": {
+        "alltid-cheap-12505": {
+          "name": "Alltid Cheap",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e178437b99a20c702c7c9c34fe031e3864d7d705c37f6ebd7b8cbea81190531a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "cheap-fast-12-12442": {
           "name": "Cheap fast 12",
           "revisions": {
@@ -160,12 +390,92 @@
               "effective_to": null
             }
           }
+        },
+        "cheap-spot-12-12668": {
+          "name": "Cheap spot 12",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c9c8dd93a867ea4ff15e2b3eb1ab39895fc1108d6d113170ae5737a12f97b2ac",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "cheap-spot-12441": {
+          "name": "Cheap spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bab4864ad1eeace19dc7cc680ab016e8cab3d0d5a502b9fff7d4a17704b4307a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "cheap-spotpris-12506": {
+          "name": "Cheap spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b141a5787b2013e1f78bdf3e5d655c6a8e9fa5815ebd294244fc305763f8e952",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "cheap-start-12507": {
+          "name": "Cheap start",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5f1aac9167c9bc0726d0aac6e2abea4f9918f5f5af676da1bd7e55a225f231c2",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
     "dalane-energisalg-as": {
       "name": "Dalane Energisalg AS",
       "tariffs": {
+        "kraft-til-heimen-11779": {
+          "name": "Kraft til heimen",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:02fdc7fea0170f775de228e8eab35dc69a2ea3db3f96933e8c32f852fa8d1ae0",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "kraft24-10328": {
+          "name": "Kraft24",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:72aac8258fdfb89bad5e104e3de794e48513d83159c6170013bd55efa4de6f12",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "kraft365-11667": {
+          "name": "Kraft365",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:832062f112a6b92fc4f7bf080b0b6d38b346516128b7d2cedfffc77f73a025f8",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "kraftspot-11893": {
+          "name": "Kraftspot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d34ea12087e4aaacaa2982f8d3b1fd0b55043806272f07f8e50028e4ae352925",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "standard-variabel-10676": {
           "name": "Standard Variabel",
           "revisions": {
@@ -181,12 +491,202 @@
     "dragefossen-as": {
       "name": "Dragefossen AS",
       "tariffs": {
+        "boligstrom-10439": {
+          "name": "Boligstrøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:981c4ef23d9985fd9d504565764704b78cfea3b8e8d0355cce3acff8f2fa8e77",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "fastpris-2-ar-11665": {
           "name": "Fastpris 2 år",
           "revisions": {
             "1": {
               "checksum": "sha256:f81d4dc93938fc1fff3875fabf6df3ef1447015ddde0b72d9e7b040b7544b437",
               "effective_from": "2026-03-26",
+              "effective_to": null
+            }
+          }
+        },
+        "strom-til-spotpris-12469": {
+          "name": "Strøm til spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4e0df64e8c47ab93c77fd4b8fb40802ff16921249664a83f2545d28b9b1e23d3",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "drangedal-kraft-as": {
+      "name": "Drangedal Kraft AS",
+      "tariffs": {
+        "drangedal-enkel-10536": {
+          "name": "Drangedal Enkel",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8d37ed234615ef5b16673e7e70e07c79af124db0fc440ca8b9c7809f7c4dbc78",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "drangedal-spot-10537": {
+          "name": "Drangedal Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:571bfe9a8796e4c5c34cea9037babc2392f10437e8069064d68b75709e47a844",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "eidefoss-strom-as": {
+      "name": "Eidefoss Strøm AS",
+      "tariffs": {
+        "spotpris-10495": {
+          "name": "Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0ac1c1a05d93185beba53cbb324ab5c25ba1bc7c82344ca863e33a832eb2f378",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "eiker-strom-as": {
+      "name": "Eiker Strøm AS",
+      "tariffs": {
+        "3050-spot-12717": {
+          "name": "3050 Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ba94b4e62d800a7401d12f3e0a8d360918262a7b8229e81143d4b9dc143d818e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "eiker-energi-spot-12343": {
+          "name": "Eiker Energi Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0c2bf166116d88f2ab5dc501a9cc1293513f45741618843536b58fd09d3c1f7c",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "eiker-ski-spot-12296": {
+          "name": "Eiker Ski Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:450315ca2b9ed37142b261ee82005bf360f42741c6602c6bdb631a697e3c1acb",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "eiker-timespot-11473": {
+          "name": "Eiker Timespot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0dad3dc22769e587c65c3fad4a26be36e4351e9feb69a87f26c7856677d67516",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "gronn-kraft-vestfossen-10726": {
+          "name": "Grønn Kraft - Vestfossen",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fd004566843ed9b84f15016f81e496e502e0e34288fd2a5e2d648306c2cbbf22",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "hil-spot-12233": {
+          "name": "HIL Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c1e642a53331debaa0931d530532de7c07626c487bc3019938af4a8d7406267a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "if-eiker-kvikk-spot-12266": {
+          "name": "IF Eiker Kvikk Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:518c394a56f8d02aed5166e18d75c17f2f0bbe09c91ed874fe3d8796cf13f5a4",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "vif-spot-12232": {
+          "name": "VIF Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ed7d77a18084c446ad3de6905b39a6023d75b41521dc74e6075009704e8023be",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "eletra-energy-as": {
+      "name": "Eletra Energy AS",
+      "tariffs": {
+        "eletra-spot-11670": {
+          "name": "Eletra Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:73383f648e8c35bbcf88c5b915b488ed5259d680c6ed2d5342eaa99db28ae28a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "energihuset-marked-as": {
+      "name": "Energihuset Marked AS",
+      "tariffs": {
+        "kraft-spot-12663": {
+          "name": "Kraft Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:32b7c46a95203cc6ca7723884e73434b0d30f465d60df07be3b36a2900839e49",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "fitjar-kraftlag-sa": {
+      "name": "Fitjar Kraftlag SA",
+      "tariffs": {
+        "spot-time-for-time-10922": {
+          "name": "Spot time for time",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c2ea2b750c4295b093b8f983c51b3257b4f77d78e1eafa75a5d7ebf840da8386",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -226,12 +726,42 @@
             }
           }
         },
+        "spotpris-nord-11169": {
+          "name": "Spotpris Nord",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1f9d774605e2520ef5cc9f8dded154d10132698ae3bd9e649abf37ce8fda0654",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "stabil-strompris-10383": {
           "name": "Stabil Strømpris",
           "revisions": {
             "1": {
               "checksum": "sha256:6c4416cfe6a250a80f384ada4a75dcc6b0e7514ddff9f7a5352cfdd953adc28e",
               "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
+        "strom-til-spotpris-11044": {
+          "name": "Strøm til Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6fedabc2b3fc60d511f1483192c29c3f6eb75d3bff251ed9ce288fd3af4faab3",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "timespot-11418": {
+          "name": "Timespot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9df989f4a94987dc8af3d1107cdb052b1357bc7c8d2d3f71fee422a6fa5145f6",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -248,9 +778,244 @@
         }
       }
     },
+    "folkekraft": {
+      "name": "Folkekraft",
+      "tariffs": {
+        "spotpris-aksjer-11619": {
+          "name": "Spotpris + aksjer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f3bcf5b40007824879be99559d2ee58789d9549618b0ff16e61676abd65c225b",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-kundeutbytte-12568": {
+          "name": "Spotpris Kundeutbytte",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c06905076da7babb6791f2644a43eab30643f93c26deabef256af817e943f5ef",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "fortum": {
       "name": "Fortum",
       "tariffs": {
+        "fortum-enkel-12279": {
+          "name": "Fortum Enkel",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:98c58d1b2249aed47965f6ee7c417afa28af927efe69493ba3ddfb589b1f071c",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "fortum-flyt-12374": {
+          "name": "Fortum Flyt ",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3f6cc24294d5e71122ff27686487513b8401788f3320befdfbee682310c914a0",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "fortum-strom-11253": {
+          "name": "Fortum Strøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:24069a7afd8695bfd355a8c2745010e84fa2e690b2bddf3f5af9cf8029bde71c",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "fortum-webspot-11477": {
+          "name": "Fortum webSpot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f31de3b107653c3273abbcbfef06b28330e11a0c3ed0959b145b24662b560726",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "gul-spotpris-12024": {
+          "name": "Gul spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0332e0cce78303a8b10737bb77752f9999080997bdc7033407273121b59f36cf",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-basis-12193": {
+          "name": "Spot Basis",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4c9175c96863221feb1e309910a44be8d73ae059a2680b42377221eecfc33d2d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-basis-inngatt-for-01-09-2023-12191": {
+          "name": "Spot Basis - inngått før 01.09.2023",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e387366be962b60d6b1cd89fd01b2194bec8369da1d14707bbf8bc43f6012716",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-smart-12190": {
+          "name": "Spot Smart",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2e5d176b13b2c57be4b10e5d7b914e91f8cacebdbf446a0c27ab3d019453d1bb",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-smart-inngatt-for-01-09-2023-12188": {
+          "name": "Spot Smart - inngått før 01.09.2023",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:196db65304fbee8104a4ccc315117323d0552119a232c1e62f9c254905fbb8a8",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-12238": {
+          "name": "Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:077cb949886bbb931675e72e363f58a3bb98dd25abef6a9ebc7b633e8795ea51",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-elbil-12680": {
+          "name": "Spotpris Elbil",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e59efe1a6a9ccc5cb1ce714f2d6882b3f5c9283de5b11b2ba42ba4afacbc88b3",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-elbil-inngatt-for-02-06-26-12707": {
+          "name": "Spotpris Elbil - inngått før 02.06.26",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:084561b55fd1ba95025853f56ff19cb1851eeab5c9bdbd6445005b8b8143a26a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-elbil-litt-12450": {
+          "name": "Spotpris Elbil Litt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:479c2a1ed28381f4f5caeabf74a75e48c4da6fcad4ff242957079fcf30fcabd3",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-elbil-mer-12451": {
+          "name": "Spotpris Elbil Mer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9f7c6b2fe7cf40c46a110d25ffd58569e8f49939e36ea55d64bd4b1b19d5c6ab",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-elbil-mest-12452": {
+          "name": "Spotpris Elbil Mest",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:02c59645cc5a558a2ec41de411723d2519d3771843127400866be5d1d0279b09",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-inngatt-for-02-06-26-12701": {
+          "name": "Spotpris - inngått før 02.06.26",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:24b307624e5caf8cbc9c49267e3652db99614593909160fcdf6ed0a697e6acfe",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-kampanje-12239": {
+          "name": "Spotpris Kampanje",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:415d490c13eac344d34eac3c50622a02d874f15c111bc1297a637e16c6f7f22d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-kampanje-6-mnd-12591": {
+          "name": "Spotpris Kampanje 6 mnd",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7a58f5fecfe8105b6c695dce09eb99ee07f02675f4e934af358b7eb37f10f0de",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-kampanje-6-mnd-inngatt-for-02-06-26-12704": {
+          "name": "Spotpris Kampanje 6 mnd - inngått før 02.06.26",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4cad7033c6573a99ef6b02551155d735da433e4f4f78b3469a3f6168ef70df66",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-kampanje-inngatt-for-02-06-26-12703": {
+          "name": "Spotpris Kampanje - inngått før 02.06.26",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fbcbd9592c0ebb205b2f846bc70419b3826f53bde8ab24e0301c39bc856e7a25",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "strom-til-spotpris-12020": {
+          "name": "Strøm til spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ee3b21245fdef413797f9f490f4f291ade3b9e12867e5968a10f40d84848b7d3",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "variabelpris-12030": {
           "name": "Variabelpris",
           "revisions": {
@@ -275,12 +1040,152 @@
               "effective_to": null
             }
           }
+        },
+        "kystkraft-11444": {
+          "name": "Kystkraft",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:98c346c46be619d73af31579e78cd03791876bd53c8c933eb067f24ec18dad13",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "markedskraft-10244": {
+          "name": "Markedskraft",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:05c3e1e6f405064ebe93217ca0b44c314466d958480c7cb0882c0838571dff4f",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "timekraft-2-12736": {
+          "name": "Timekraft 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ed8b0fff47a20bc28f13b1a1a40e690faac1af69e8842b69113be0a3b02d9519",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "grasrot-energi": {
+      "name": "GrasrotEnergi AS",
+      "tariffs": {
+        "grasrotenergi-spot-12681": {
+          "name": "GrasrotEnergi Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:09d9177a07fb1b25e46133d9f914ed4d380d0ea1e8615b1e162e82377cdd271a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gudbrandsdal-energi-as": {
+      "name": "Gudbrandsdal Energi AS",
+      "tariffs": {
+        "markedskraft-11855": {
+          "name": "Markedskraft",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7eb3634aa49c6e1e66306a3083d52ae7bdcbee7f92a4770e8b055f3c4e1f9546",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "markedskraft-spotpris-10219": {
+          "name": "Markedskraft (spotpris)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f4a8d173c398ce9f8a739ffb3846a36d7dac8fb5fe6d848dafd3c87eeddf6dc4",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-goo-15-10221": {
+          "name": "Spotpris Goo 15",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d2464068d2aaf8b30503cfa43de582250cd8d0ebb67aaf62c741f8bd150fbb79",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "standard-timespot-12004": {
+          "name": "Standard Timespot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b2aa8da495a285bff4009055ef1196b9685068ee8c458f33dba25f0f52c5bd6e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "hammerfest-energi-kraftomsetning": {
+      "name": "Hammerfest Energi Kraftomsetning",
+      "tariffs": {
+        "spotkraft-11544": {
+          "name": "Spotkraft",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:31465b745b3788ae8cfde2cf5ed15bbc507ee5a14fa922f10ecf276752a846da",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "hardanger-energi-as": {
+      "name": "Hardanger Energi AS",
+      "tariffs": {
+        "hardanger-spot-12111": {
+          "name": "Hardanger Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:62a01289055e956ecf03b0aaa228188cccfb946a2a77bf619cc299a4aef4da5d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-marknadspris-10950": {
+          "name": "Spot marknadspris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:11defddce0720006d124ae309b55f3cc92c3ffbecee36f53497185c9125142e5",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
     "haugaland-kraft-energi-as": {
       "name": "Haugaland Kraft Energi AS",
       "tariffs": {
+        "blakraft-10205": {
+          "name": "BLÅKRAFT",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:266a518a2e4bc0dc0916d94e624c1fdc65d91df630c53b3338c3af2f1b2474d1",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "fastpris-5-ar-12178": {
           "name": "Fastpris 5 år",
           "revisions": {
@@ -290,12 +1195,52 @@
               "effective_to": null
             }
           }
+        },
+        "folg-markedet-10200": {
+          "name": "Følg Markedet",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:834e40a73cb96b11e54a9c46de2861cbaadfcf19d73feb9ac27bb412a63da046",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nordvik-spot-12715": {
+          "name": "Nordvik Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9738b010d6a9c12d459ef4e8cdd70886cb1349b34614aa3a7b42c2c99f96f1a5",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "stordastraum-11496": {
+          "name": "Stordastraum",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:52038bbbc5cbe9bb346d6e71c36a8fe9bca33180d942e182f2b1f3be53fbc4e6",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
     "helgeland-kraft-strom-as": {
       "name": "Helgeland Kraft Strøm AS",
       "tariffs": {
+        "100-fornybar-strom-12334": {
+          "name": "100% Fornybar Strøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:82071ab7a7c3a6a01be80494b69e0a0ad80691cfc8de7f0d62a3b8778424ff40",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "fastpris-1-ar-10042": {
           "name": "Fastpris 1 år",
           "revisions": {
@@ -312,6 +1257,66 @@
             "1": {
               "checksum": "sha256:259f9d2280919c3c5a0ca0211324626bd7607038d213261c34e9d710db1d6a15",
               "effective_from": "2026-09-23",
+              "effective_to": null
+            }
+          }
+        },
+        "helgelendingen-spot-10108": {
+          "name": "Helgelendingen spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5089c14990106092426e23550a787ba570c5811a5fd01f0f1772ffa818e4fa61",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-privat-med-fastbelop-11841": {
+          "name": "Spot privat med fastbeløp",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f1516bf435cc31474031011408b313421c65b3cdbbf7e549e44e2e1fb2dc553b",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-11944": {
+          "name": "Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:df8557ad202ec292886015e42b08a8b07a20455e2e60a4e3575df40e2ff06e04",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-privat-11843": {
+          "name": "Spotpris privat",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8d5e9e8ad2cb14dc48cc1b17edd4ff9fa3cd8ac91e58aae0c64ce4995d98dbd1",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "trygg-innkjopspris-10104": {
+          "name": "Trygg innkjøpspris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3a01162650f9dc597f853cb7b46819e85b5e6c6c4f97e0b7f8d17b633b36313e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "vannkraft-11842": {
+          "name": "Vannkraft",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bf9a4e621e49a8f586f38e5841d9f1609c76726cdc70ed912b088b9b55c4af12",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -335,18 +1340,98 @@
               "effective_to": null
             }
           }
+        },
+        "vm-spot-11760": {
+          "name": "VM-Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a4c326ac10aac7bcc73d2ae5a09a06b67830d5637175f8e83cc7b60562276d17",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "webspot-10109": {
+          "name": "Webspot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fbc912bf2a76892a8b03aab4adb51af6ee5a32f7c926ca36daf5df15217b3ef3",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
     "hurum-kraft-as": {
       "name": "Hurum Kraft AS",
       "tariffs": {
+        "bare-strom-12042": {
+          "name": "Bare Strøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4e32059486cb142792e3fb72c9fc0cc14b4ba0972583dd5e5e102bb68ae36639",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "hurum-kraft-innkjopspris-12215": {
+          "name": "Hurum Kraft Innkjøpspris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4dc30cea968f2c702dc7b6fef39c9df79dd57ac4b74143159e3066bb41d11623",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "hurum-kraft-lavpris-10499": {
           "name": "Hurum Kraft Lavpris",
           "revisions": {
             "1": {
               "checksum": "sha256:4206a35e64041e1ded5b56a9cfc91fe8cb7fdac11ee12787ff522da2642c61de",
               "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
+        "hurum-kraft-null-12753": {
+          "name": "Hurum Kraft Null",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4599abab41c71c004a85214bcea1fbb52d770121a47f6cabc6533fd99f2c1fbf",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "hurum-kraft-spot-10885": {
+          "name": "Hurum Kraft Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9cf4da7bec3af20163fb6fff83ce1c7c0f5af68104e219666d8352f8061899da",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-kampanje-11572": {
+          "name": "Spot kampanje",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8097b144cae16449c9e5f8397338e3355e06c012354f1bb2b7b944b3ed1533ee",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-privatkunder-12216": {
+          "name": "Spotpris privatkunder",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a485a148fbb11f6708d11233b867e33c81ccb90fac7bca8b26b9943c022ab67d",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -395,6 +1480,56 @@
               "effective_to": null
             }
           }
+        },
+        "ishavsspot-11775": {
+          "name": "Ishavsspot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8d2ade3aaec6c2a7d4d0dcff34696c6c95e55fd4fff8f855cc5e11ed904385da",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-nord-12499": {
+          "name": "Spotpris Nord",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:09af52d48828748ed4739581511a91dd33f8ff9ab71243934ccfc221a534fb23",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-privat-n-12392": {
+          "name": "Spotpris privat n",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7e93f0e5898af0910995b2772db982e1bd9f54d2ae93ca831a0927503a711955",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-privat-s-12393": {
+          "name": "Spotpris privat s",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:29991d1bfd97b5d992c36b72127dae00f75b5cc1ded2ab320cf00300f01a290b",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-sor-12500": {
+          "name": "Spotpris Sør",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4694fe4ec4c1415f882bda5460e29ce3e06e546850934f4a6d88a2d650412b12",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -430,18 +1565,138 @@
               "effective_to": null
             }
           }
+        },
+        "istad-kraft-web-11879": {
+          "name": "Istad Kraft Web",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b04d312cfc1d7df7a780c28691344ed70ffbea3e757946e70eff54655a9a7c99",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "istad-lokal-11144": {
+          "name": "Istad Lokal",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:940a5101135cdfa31c03b59dc7fee042c5432573a29b6b5342fc88fb4d96c8b1",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "istad-spot-10084": {
+          "name": "Istad Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b25565096cee1f506fca9563d9974ad244f2c47ab9ef98fd38d96ed125cc6165",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "istad-spot-web-12243": {
+          "name": "Istad Spot Web",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2e4892ca57d67729e657e66010a1f5b7602686ca689c8dfbeebb2024d263deb8",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "istad-web-10120": {
+          "name": "Istad Web ",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ac7ed1d14ed1c3b6f9ea83b11d70c2e4453f8acb427448de6f358cd7a57b719e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "istad-web-pris-12694": {
+          "name": "Istad Web pris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a663fba9e405e8f5deb062e0f37346b572c1b348ca0307ff99f6767f7c1dd936",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "istad-web-spot-11347": {
+          "name": "Istad Web Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cbb709fc1d5d849c2122a1c4df721a11abd2403abd6b3042edf29ea3544b6a1a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "wattever-energi-11556": {
+          "name": "Wattever Energi",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:436afd12abd86f43b91398c91a11dad99214240154f61e6298ed1222fe4f918a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "jaerkraft-as": {
+      "name": "Jærkraft AS",
+      "tariffs": {
+        "kun-strom-11987": {
+          "name": "Kun strøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7a3483ab5e5b717395041ffce70803b479b80c0eab385e41a641aabdabab047f",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "kun-strom-med-app-11985": {
+          "name": "Kun strøm med app",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cc7d544850a787f87d873b88129cce5d55c257ac8f7543de0191a60de3a3d361",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
     "kilden-kraft-as": {
       "name": "Kilden Kraft AS",
       "tariffs": {
+        "family-11452": {
+          "name": "Family",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f197c9661d80ce07835f3e28370401c0d885557b0e7651ec652f6217aa1bbca5",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "fastpris-1-ar-12258": {
           "name": "Fastpris 1 år",
           "revisions": {
             "1": {
               "checksum": "sha256:8f9129365ce94fb547a7b069c550e736ff183a429d01c5a073f016a94a6f0ebe",
               "effective_from": "2026-11-19",
+              "effective_to": "2026-11-27"
+            },
+            "2": {
+              "checksum": "sha256:21c83d1a449cad96f9267026a4f9796f7e1d7a1523443943d5b72aac33200004",
+              "effective_from": "2026-11-27",
               "effective_to": null
             }
           }
@@ -462,6 +1717,11 @@
             "1": {
               "checksum": "sha256:480201f05975557dc7fa45a4f3c215806679e2a45dc50879b5082eb5fbc3f73a",
               "effective_from": "2026-11-19",
+              "effective_to": "2026-11-27"
+            },
+            "2": {
+              "checksum": "sha256:893aa5773427c9d814d9d715ff7e6f6ab731f717a1f811aeacac8fb26dfd772c",
+              "effective_from": "2026-11-27",
               "effective_to": null
             }
           }
@@ -472,6 +1732,11 @@
             "1": {
               "checksum": "sha256:5d397aa10e83609d8e9b45291cb24039ccd2cadf6558c8c0f61d643067ac0cc4",
               "effective_from": "2026-11-19",
+              "effective_to": "2026-11-27"
+            },
+            "2": {
+              "checksum": "sha256:56bc19b72b1de0c6450b46f8d64c5d4b024ad38aeeefc7992bc01f46745aa206",
+              "effective_from": "2026-11-27",
               "effective_to": null
             }
           }
@@ -495,18 +1760,268 @@
               "effective_to": null
             }
           }
+        },
+        "marked-11451": {
+          "name": "Marked",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:177c530cd3f452647105e0cf2bc2ab4e7c30ad01050b4218b118984a169db537",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "marked-online-10692": {
+          "name": "Marked Online",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:35cbc891bf1fc005d29c915d97b04ed6dcb457bfa1a21af85f590a8b7072dddd",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-garanti-12160": {
+          "name": "Spot Garanti",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4f2a6ab3a2ddb620c952d2a96dbbcd57bcf6f139e528bbd81368b15dd44b807b",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-standard-12038": {
+          "name": "Spot Standard",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ca6090a748e17b3977bacfed20ac0888a9e578cff83ac7220edcb3a3bcb3ff38",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-12728": {
+          "name": "Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3e6e7f901c6874f45f66fb827d105dcb34b45170ade08a256127fd494a28d465",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "klarkraft-as": {
+      "name": "Klarkraft AS",
+      "tariffs": {
+        "standard-spotavtale-privat-11682": {
+          "name": "Standard spotavtale privat",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f3d90ccfd0efccbc667a83c2d17ebb6b6bc49b32fb426b4c5ebc77c28493c957",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
     "kraftriket-as": {
       "name": "Kraftriket AS",
       "tariffs": {
+        "digitalstrom-11211": {
+          "name": "Digitalstrøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8f219f025d4ac3105d26c4bd518c86a1c9c72463320733f5e8f0ca83c8dc8c2d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "flexispot-11520": {
+          "name": "Flexispot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3eda8b0021a350f3558f4d246ead1502c257413363e2498ac5352f3a8fba66e7",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "idrettsstrom-12617": {
+          "name": "Idrettsstrøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:99a455d0cbaa4ded20b0edf029e1b71ab41cebe215b1c070f753855b4a160ca2",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "lokalstrom-11145": {
+          "name": "Lokalstrøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5635562f3c63107726f97162b7c78cf52f969325f1bc51a8bdd5b152bcc2bc57",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nmk-medlemsspot-11916": {
+          "name": "NMK Medlemsspot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e509257a3f103275c469cc862276f011311cb369a76dfe7eca00532af7ad2c7b",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "smartspot-11515": {
+          "name": "SmartSpot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:33fb14e6fb8888ff3d51ddefd438982743f396c3c8cd65771b5d94adb35fe25f",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-ordinaer-11514": {
+          "name": "Spot Ordinær",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0b67860b6b417a70845d609bfa4b88e7fea5a6c5c92c1972849dda7754df96d0",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "strom-til-lavpris-11608": {
+          "name": "Strøm til lavpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fda597662db9b4df28199b53436897d0ab59fda361b7fdbffd3e839edfdbcd58",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "variabelstrom-11309": {
           "name": "Variabelstrøm",
           "revisions": {
             "1": {
               "checksum": "sha256:8e6f9b031c67903f66ad8000ab19443b20acbc2923dcfd0becf4907d043d1f72",
               "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
+        "varmepumpestrom-12015": {
+          "name": "Varmepumpestrøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d62583c4529d300ddf8ae5fa604a109d3324800d61277f5c6d05403a7da954db",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kvam-kraftverk-as": {
+      "name": "Kvam Kraftverk AS",
+      "tariffs": {
+        "kvam-kraftverk-spotpris-12653": {
+          "name": "Kvam Kraftverk Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e30448105c8483ffe2be35907bdf432ecd4ffb8bf114476006c5c9ce0dc615a9",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "luster-energi-as": {
+      "name": "Luster Energi AS",
+      "tariffs": {
+        "lustrakraft-standard-timespot-11866": {
+          "name": "Lustrakraft - standard timespot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9f31732358006056ceffba503c9c2087ef91b5dd6c0a60d40b03c384ab552d99",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lyse-energi-as": {
+      "name": "Lyse Energi AS",
+      "tariffs": {
+        "lyse-spotpris-10215": {
+          "name": "Lyse Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cd0c5620000a2d9788aecd3f0e5aaf9b30b618e0f6d3f38ebddf2ca14fdb0124",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "midt-energi-as": {
+      "name": "Midt Energi AS",
+      "tariffs": {
+        "espot-11531": {
+          "name": "eSpot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b911951a04210165187146bf7a83c04841b6f88b02d1199d573abaaff360d1d9",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "fornybar-energi-10797": {
+          "name": "Fornybar Energi",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0df0ebe88e562e7216cee943088f2c4e213472d633f12e4043a561fda0982dc1",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotkraft-10452": {
+          "name": "Spotkraft",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7b4d92c1bab450a8a919a79b750d97e6a33fad155db715fe039c953600c939c8",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "motkraft-as": {
+      "name": "Motkraft AS",
+      "tariffs": {
+        "motkraft-spot-11504": {
+          "name": "Motkraft Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2428a1a50f15e2a1159d399ca2b47b0518db6452e7e13d05885d397372e9e41d",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -555,12 +2070,52 @@
               "effective_to": null
             }
           }
+        },
+        "neas-spot-10183": {
+          "name": "NEAS Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:278a037eca9f73066a551ae4bae9757deb01ab347d3c27da88856742c9275f64",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "neas-spot-lokal-fornybar-12395": {
+          "name": "NEAS Spot Lokal Fornybar",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:72b6c4ee16e8f8310103464fe7276f376213579dbb4fb6a9adca0c9c60e5dda0",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
     "notodden-energi-as": {
       "name": "Notodden Energi AS",
       "tariffs": {
+        "kraftsalg-ansatte-lopende-avtale-12711": {
+          "name": "Kraftsalg Ansatte - Løpende avtale",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f519a077c76b4fbbbb8a8783991e9848821fb12b7321e01333e0dd913dac37cb",
+              "effective_from": "2026-11-28",
+              "effective_to": "2027-06-30"
+            }
+          }
+        },
+        "lions-rode-fjaer-strom-12634": {
+          "name": "Lions Røde Fjær Strøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:784a584ee5342d35c014c459541d3b2c66c985d6e76c3e1ac72ff432412773fd",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "ne-fastpris-1-ar-12138": {
           "name": "NE Fastpris 1 år",
           "revisions": {
@@ -570,12 +2125,72 @@
               "effective_to": null
             }
           }
+        },
+        "ne-sponsor-12106": {
+          "name": "NE Sponsor",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d5c55fe453c48e50184fb1b67539179924996a067869c0d56f701798503968d4",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "ne-spot-11793": {
+          "name": "NE Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:60a4a2652313d254f7c5acce61e07c1bc7e0862ee204f174dfdb334b55146066",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "tinfos-spot-med-paslag-lopende-avtale-12712": {
+          "name": "Tinfos spot med påslag - Løpende avtale",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:279a63a188d681525ca8c6c397490bd944e4c21d2563f9a6d9ceea703834202d",
+              "effective_from": "2026-11-28",
+              "effective_to": "2027-06-30"
+            }
+          }
         }
       }
     },
     "nte-marked-as": {
       "name": "NTE Marked AS",
       "tariffs": {
+        "spotpris-12219": {
+          "name": "Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:05a09aa034aff1612a3f66a6229897bb1076d639ac41034da6621d27f4738f93",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-privat-individuell-12444": {
+          "name": "Spotpris privat individuell ",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:268de94c8f03b4caa9d8ee3832a496fa700a6317ef9419654e33e97969367c72",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-privat-individuell-uten-fastbelop-12415": {
+          "name": "Spotpris privat individuell uten fastbeløp",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:91e5f3b99278d12fc65cc353087709d6775d72d7c9bb1e86d8ddce4651e4d9a3",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "variabel-12698": {
           "name": "Variabel",
           "revisions": {
@@ -591,6 +2206,26 @@
     "polar-kraft-as": {
       "name": "Polar Kraft AS",
       "tariffs": {
+        "idrettsstrom-spot-11918": {
+          "name": "Idrettsstrøm Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2dfc2d82b5dfea9b2f7eea292562f14639faf1283af1106cc7c387c6be0e80f9",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "luftambulansestrom-spot-11921": {
+          "name": "Luftambulansestrøm spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5728dd18e907d35f44ed93c6487d236363b93610afaea4036cdb1c0741be21a9",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "polar-fast-5-ar-10988": {
           "name": "Polar Fast 5 år",
           "revisions": {
@@ -641,12 +2276,72 @@
             }
           }
         },
+        "polar-fornybar-10985": {
+          "name": "Polar Fornybar",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ac6b8483e50014af27cd3c0190f6cb180f16dc7d0d3cc31f95b1b5284316974e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "polar-garantikraft-11800": {
+          "name": "Polar Garantikraft",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6377aea1dbead8469430e7409ee2e8f029c9d427374fb1669ce8fbe1d91c6830",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "polar-spot-11733": {
+          "name": "Polar Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ca9b938f24ffa59c2808fdaa7a96409a189a111f858311edb271019faed3102f",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "polar-spot-lavpris-10983": {
+          "name": "Polar Spot Lavpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:64e522acc4b6bd11d3a52aeb6d9013b9f4f77f119e9155a4b006c3f9054adbdc",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "polar-spot-mobil-10984": {
+          "name": "Polar Spot Mobil",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1083f6799329d73e0b68e1681fda9a9c76853749bfe56d73041662c473214ef7",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "polar-variabel-10995": {
           "name": "Polar Variabel",
           "revisions": {
             "1": {
               "checksum": "sha256:53f74424bec148656bd1b7d9bf59148ee0a72159b79c030c908487f6720ce585",
               "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
+        "varmepumpestrom-12134": {
+          "name": "Varmepumpestrøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b4367939634639b1fc049629aaaca7ad630423af3bb34c13935678a5c85386ca",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -675,6 +2370,126 @@
               "effective_to": null
             }
           }
+        },
+        "hot-spot-12112": {
+          "name": "Hot Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:94f4d2ee77b2b93013295d9df48a8011d3ffb19b6097083e21972cc4f286fab5",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-11008": {
+          "name": "Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4b9a2255edd22eb544dbde66eff035882ad8f07a8e4efe50d3d8842db98fe3fb",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-2-11340": {
+          "name": "Spot 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d7122bea3fb37b680ec5efe13ece77e40ad68894235a086006649b7edeadab62",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-mannen-11006": {
+          "name": "Spot Mannen",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:74b47a2a8cd90ec0a0973d35cf48e1d5b744045389aafbcb571470d00ca4d554",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-romsdalseggen-11017": {
+          "name": "Spot Romsdalseggen",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:77dc23d6ce5b62f99aa46dbf04aa848e8947656791268934f3b61ffd35a04f7d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-web-11005": {
+          "name": "Spot web",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ea8dd2eddf621ee1624ffbaf25ec4dd6f38e97b9a6c060fcb13b01f9e33f03f1",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ren-roros-strm-as": {
+      "name": "REN Røros Strøm AS",
+      "tariffs": {
+        "ren-strom-11492": {
+          "name": "Ren Strøm ",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:03b9a37386da2c87d4e3a87dfcc0f65bffa86c551fb15f55b45923fb13fd3cff",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "roros-spot-11857": {
+          "name": "Røros spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a0ce792dc8553de92f9e751d81e90aebbb85ddeeaab90b9d1ba7ca9c927479de",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "rissa-kraftlag-sa": {
+      "name": "RK Energi og Fiber As",
+      "tariffs": {
+        "elbilavtale-spotpris-11060": {
+          "name": "Elbilavtale - Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fc62290baa573b76aab5744659b188ccbb5e657803f592f0a5d7bcf1c7df105c",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "fornybar-energi-spotpris-11266": {
+          "name": "Fornybar Energi - Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fef13982f57fd60beb5e5178dfafd1fb9537d65f9c38ef85eff867aef0984222",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "markedskraft-spotpris-11870": {
+          "name": "Markedskraft - Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2269d12cc06ac3ec32dfa3a27308e7cefd217cc727f020db4cc0be4af19bf7db",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -691,12 +2506,142 @@
             }
           }
         },
+        "spotpris-11676": {
+          "name": "SPOTPRIS",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5fd1e26142d96dc1d07b54d551db3fefd0aae6f1090aff2c6f33cef7d4d6a654",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-mer-12599": {
+          "name": "SPOTPRIS mer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:256fceffe5e56121aa4d281f89df80f6f0c861f67bb50ab0dc20f52e75576510",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "vari-energi-introduksjonskampanje-12301": {
           "name": "Vari Energi – introduksjonskampanje",
           "revisions": {
             "1": {
               "checksum": "sha256:ad0b40d3dbe35ba05c87af86377bbc6c0b71381c8f7e060dfc3600abc26f6c89",
               "effective_from": "2026-08-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "skandiaenergi": {
+      "name": "SkandiaEnergi",
+      "tariffs": {
+        "agva-spotpris-12091": {
+          "name": "Agva Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:944d0a0aa43acfe13cb4f0b8d7fe5ce4825e562cbd8efc8d6866ea7fe5ed9bff",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "greenspot-11610": {
+          "name": "greenSpot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7b2d41bbefcb8bbd32e971eaedf962f28cc2b76668eb179a41a193ada6f3fb6f",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-11612": {
+          "name": "Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:38ec935195b66e130a7be733b3c8c6eab3848e8b417e9463982b59d65235cb9c",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "sweetspot-11816": {
+          "name": "sweetSpot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:049e1b5c7ae0d09523193059654a53cb7cdf8898cd297ac36b66c2c53768a40e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "sweetspot-24-12376": {
+          "name": "sweetSpot 24",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1b48079c114a35ad4da665f3ce68296cc42ac545d7883e0dc67f6238081fad11",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "smart-energi": {
+      "name": "Smart Energi",
+      "tariffs": {
+        "boligstrom-total-11734": {
+          "name": "Boligstrøm Total",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6796072f8f391993462032645b3be89eb88ffec3699609397257f2cfdabe6048",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "idrettsstrom-12758": {
+          "name": "Idrettsstrøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1565799651fd8786df675ed35f73700bf4d285eb047e8c69521cdd2507d1f6c9",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-strom-10841": {
+          "name": "Smart Strøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0803cfca5071bc531f238726eed90fdf3d7a71ad50264839597aef80bf4aca03",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-time-10888": {
+          "name": "Spot Time",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:472f58999ed7e53a010d8ca9350a1faefc456215030e0a861c9af136f17c197e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "varmepumpestrom-12280": {
+          "name": "Varmepumpestrøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:22b43b11ac284357f63e98f692510e600ac5f0029cdf7973b8283690ad5c7b68",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -725,6 +2670,51 @@
               "effective_to": null
             }
           }
+        },
+        "sodvin-spot-11073": {
+          "name": "Sodvin Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:293c059b13a4df386072431ed8611715de381ebb5bfec36eb5ea30b211775c67",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "vip-timespot-11299": {
+          "name": "VIP timespot ",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a26731853063dc340e5f5b47288003afa3e8a4277c2386d00fa100d0f2fbeb55",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "stroyma-as": {
+      "name": "Strøyma AS",
+      "tariffs": {
+        "stroyma-garantert-10262": {
+          "name": "Strøyma Garantert",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2c9494974b24fc9868511582eb2d7a89d1e188df8d97981e1e499822baae6209",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "stroyma-timespot-10761": {
+          "name": "Strøyma TimeSpot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:748078ff42fed4ed77739c127e5a4aeb62fd888676b9448848222b024df2ea0f",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -741,12 +2731,27 @@
             }
           }
         },
+        "sunndal-timespot-12709": {
+          "name": "Sunndal Timespot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:682b84edf2be9b432728667b343e86e6851bcc0ef45b7dde5dfe23d99b25a307",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "sunndal-variabel-pris-11172": {
           "name": "Sunndal variabel pris",
           "revisions": {
             "1": {
               "checksum": "sha256:194edca262d115d46643309085e7cfb20bf69a3ba2a65ddaa69f060fe9a41056",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:02e3a300f33e5ae4668ab3a34838847f7adb120bb668d70056ab070d8f4c3ac4",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -756,12 +2761,102 @@
     "svorka-as": {
       "name": "Svorka AS",
       "tariffs": {
+        "buvik-il-spotpris-12608": {
+          "name": "Buvik IL Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0cf5fc1d3d47d325702f064e3d919c2ed36e23ea60eff159c562ac48f80b7a92",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "ranheim-strom-12562": {
+          "name": "Ranheim strøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6b2f7767d272e40987d57d1c3a184e3fe3250235fc56f881d557151b158699c6",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "svorka-fastpris-11859": {
           "name": "Svorka Fastpris",
           "revisions": {
             "1": {
               "checksum": "sha256:d735cf02d41618d35a6158b9c09c91bbf62348bb017c19fe9e7db3f311a2e3a5",
               "effective_from": "2025-10-07",
+              "effective_to": null
+            }
+          }
+        },
+        "svorka-strom-10637": {
+          "name": "Svorka STRØM",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7902a66771ba2f30eb667b55afe4464b0ced2d9e5d4d742d5362a8945111ad90",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "svorka-webspot-10634": {
+          "name": "Svorka WebSpot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4b9f5a1776617f37bd993f8c4ccafe3bc6e8031d6469ed88958ea2f9ad601d11",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "telemark-kraft-as": {
+      "name": "Telemark Kraft AS",
+      "tariffs": {
+        "spotpris-privat-fritid-12066": {
+          "name": "Spotpris privat/fritid ",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:29950f1f477589e24375996661793c9825919bfb4ea748ad11a1231f313c6388",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tibber": {
+      "name": "Tibber",
+      "tariffs": {
+        "smart-stromavtale-12603": {
+          "name": "Smart Strømavtale",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:39933d2c33c20eca8c113e2c6a25b8d258dfe9bdfc65dade9d81b0ed3add6e59",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-stromavtale-12765": {
+          "name": "Smart Strømavtale",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c6f59779c3265ee448da3490fe9ec7a39e8caf47a6f48dd78f98649d83089369",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-stromavtale-elbil-12584": {
+          "name": "Smart strømavtale - Elbil",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7819daf45f8855e3d656e5c4a7a884923f33cb9b53af29e5c051ecf0670a518f",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -790,6 +2885,91 @@
               "effective_to": null
             }
           }
+        },
+        "timespot-11423": {
+          "name": "Timespot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:93657979ba4ad8b1c82cd1ce8135f39fa0f2b4afd4b2977b1ec6f0d0b351546b",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "tronderspot-11045": {
+          "name": "Trønderspot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:83548cb222dc5e803ed35f02d57c9b750584ca3e82fc7eb20b6c517e399575d0",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ustekveikja-energi-as": {
+      "name": "Ustekveikja Energi AS",
+      "tariffs": {
+        "ustekveikja-lavpris-12281": {
+          "name": "Ustekveikja Lavpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d5c615a556006e2b3d9c9362be370c0dc5ea1738f620759d8e3e3c12ac3ef3c6",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "ustekveikja-medlemsspot-12094": {
+          "name": "Ustekveikja Medlemsspot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d79aa18d2f562ccd83e60d03b956011284276863ec1fbd85e91cba889a19f558",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "ustekveikja-medlemsstrom-12624": {
+          "name": "Ustekveikja Medlemsstrøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d409db0a256b1753f2cb7bcced7e22d4757cda59050bd41004fe7837a0536748",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "ustekveikja-minispot-10957": {
+          "name": "Ustekveikja Minispot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:29d27bc9338a8c579b6a905c75c48d5efc4210d1b0ada0e77d87ae4f366ab61a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "ustekveikja-spotpris-10956": {
+          "name": "Ustekveikja Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9060072297fa5f17bfbf496a46759549e82e714a77a3e73dc68e35c74aacc21e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "varmepumpestrom-12270": {
+          "name": "Varmepumpestrøm",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cec7feec247d7fb9b300fe2bcf544ec940ec3ea2322b35d745eeef2af8135a93",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -815,18 +2995,208 @@
               "effective_to": null
             }
           }
+        },
+        "spotavtale-11356": {
+          "name": "Spotavtale",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:97b50f05d04b704c0526cd643f12e2785eb701a1c5f92b3f8d070da4d1a7d070",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "standard-markedspris-11350": {
+          "name": "Standard Markedspris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:33b4e3f3783ba0b2095c75ca00d3be0e7008223ef9b78b77e7bb1e977cece63c",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "varanger-flyt-10171": {
+          "name": "Varanger Flyt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9b4f30e1209d9ab5f7832563395db9fee0b25a4f0ee9f593035a5815b072a807",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vest-telemark-kraftlag-as": {
+      "name": "Vest-Telemark Kraftlag AS",
+      "tariffs": {
+        "vtk-spot-12613": {
+          "name": "VTK Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6668991378702836169c9fff203a89e861efa87625d5d2ce1fd9d4e190928dde",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vev-romerike-as": {
+      "name": "VEV Romerike AS",
+      "tariffs": {
+        "vev-spot-standard-12737": {
+          "name": "VEV Spot Standard",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b7f50d46a498520eba21ee50feedc06f065a0413c1ee8c47ca636bd6d6751d1e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
         }
       }
     },
     "vibb-as": {
       "name": "Vibb AS",
       "tariffs": {
+        "a-digitalspot-12532": {
+          "name": "Å Digitalspot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eccc3c15fd47346c5c2fc5271ddab5a541a3daafaee847c8442006d295a19233",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "a-spotpris-12533": {
+          "name": "Å Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8e7f9a767948f864ce3e216bd56983eb6e9aa165f468eb55f5d1ca83cf6b5cb6",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "innkjopspris-time-12530": {
+          "name": "Innkjøpspris time",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f586d3259f1e3da684ec03ecc9042aa9f2dff656fe8df92f9d14ee7ca41a41a9",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
         "variabel-strom-12531": {
           "name": "Variabel strøm",
           "revisions": {
             "1": {
               "checksum": "sha256:85695ddccf3fb4fb117cbcb193175d9139a98888da0fe28b05d059392ae4298a",
               "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
+        "vibb-10877": {
+          "name": "Vibb",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:659e5c8ba806e0b872c28a175c7c627236084052a5f0fd0d59db3a8ce7535942",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "vibb-spot-12467": {
+          "name": "Vibb Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1981ddc82863b53dd232af1074a9566e400571bc69b64208796c61263e63841e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "vibb-spotpris-12092": {
+          "name": "Vibb Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1910ec08f8d807fb18d7b4873ab185f674b463a368ebb576b26c740467f297f6",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "viddakraft-as": {
+      "name": "Viddakraft AS",
+      "tariffs": {
+        "spot-11232": {
+          "name": "Spot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:174fa06ae4072e2102580b68499e881c60a93ce13720c4f0b1520d1325199e4a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-ikke-stress-12457": {
+          "name": "Spot ikke stress",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3de38d4bb225011e97c5c5c4ee8d76702649d9b7c40023a42c101b4568816d60",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-zero-11993": {
+          "name": "SPOT ZERO",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:62bfd392c0a109a333a6507c1a2923af9e663d97b8fa1e302055c873b9f9607d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vokks-kraft-as": {
+      "name": "VOKKS Kraft AS",
+      "tariffs": {
+        "smaforbruk-spot-privat-11280": {
+          "name": "Småforbruk Spot privat",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c2ef1164e7759eda17ab4d817a85d3bd385ef0982948ef92482b42267c50154b",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "storforbruk-spot-privat-11281": {
+          "name": "Storforbruk Spot privat",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6054060bd2e1e5a135ea27334c42ac7d776c69ba3f8cede47487a26c90b5076d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "vanlig-forbruk-spot-privat-11278": {
+          "name": "Vanlig forbruk spot privat",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:16480989dccaa36d2c943541357ab73b3469d09fa434f3ba6cc40c835afe9a6a",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -842,6 +3212,81 @@
             "1": {
               "checksum": "sha256:964a74776fce906752e5cba87b3faad4bafa1f434a99cc0ace5f065115d251a1",
               "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
+        "vossaspot-11185": {
+          "name": "Vossaspot",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f27e140c830173e0fd1b181890e937ce02fbb7250df1f1aef1ec13878337917d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "vossaspot-fornybar-11865": {
+          "name": "Vossaspot fornybar",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ab1122d440d069c38219bcf5189ca7ea51082468685a6286e594d4ec0cda029d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "wattn-as": {
+      "name": "Wattn AS",
+      "tariffs": {
+        "spot-fritid-hemsedal-12344": {
+          "name": "Spot fritid Hemsedal",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b14b87e1331830ff67fa6e98ead8dc78305f59c054dc4f824d8463b8198dd165",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-hemsedal-12345": {
+          "name": "Spot Hemsedal",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a1ecd9afb6666a3a9ade463e1db9e040fc0626d379c2794908fa9c2d0c5204e3",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-11669": {
+          "name": "Spotpris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:693f8259b1bc6d78326ef451c978d1a1f825cc6e3e5fd1dbe65d7ba2430f151c",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-inngatt-for-29-09-2026-12744": {
+          "name": "Spotpris - inngått før 29.09.2026",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5c06e30ac6ae57b49a21ea539ad11a956a79f4e2c9ffa77be8fd20aa39febcbd",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "webspot-inngatt-for-16-12-2021-12643": {
+          "name": "Webspot - inngått før 16.12.2021",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:597eea066ca0242ed99d9497d07bd7727cb1570786ee4e1cc109d9ddfdd800bf",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "Ranheim strøm",
+  "provider": "Svorka AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-forbrukerradet",
+    "url": "https://strom-api.forbrukerradet.no/products/grid/249"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "adder": "0.0236",
+            "kind": "series_energy",
+            "series": "hvakosterstrommen"
+          },
+          "monthly_fee": {
+            "amount": "15.2",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "no3": {
+      "label": "NO3 Midt",
+      "rates": {
+        "All day": "0"
+      },
+      "region": "NO3",
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "Spotpris privat n",
+  "provider": "Ishavskraft AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-forbrukerradet",
+    "url": "https://strom-api.forbrukerradet.no/products/grid/339"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "adder": "0.04496",
+            "kind": "series_energy",
+            "series": "hvakosterstrommen"
+          },
+          "monthly_fee": {
+            "amount": "49",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "no4": {
+      "label": "NO4 Nord",
+      "rates": {
+        "All day": "0"
+      },
+      "region": "NO4",
+      "standing": "0"
+    }
+  }
+}
