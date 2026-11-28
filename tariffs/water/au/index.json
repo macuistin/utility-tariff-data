@@ -64,6 +64,63 @@
     }
   },
   "providers": {
+    "south-east-water": {
+      "name": "South East Water",
+      "tariffs": {
+        "owner-sewerage": {
+          "name": "Residential water and sewerage, owner",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ee1ff527c127eb51056021d681ebedd342dccb35c1e57dabeb905a950cfe16e4",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "owner-water-only": {
+          "name": "Residential water only, owner",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:268c60aab6f2d7434892203d545077a7b153db9d27b6e3f8f406dee5209b0fb0",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "renter-sewerage": {
+          "name": "Residential water and sewerage, renter",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1723c23d6ca020b6c755505bf952613d953d0043bbc2af9c49fed0120e9db707",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "renter-water-only": {
+          "name": "Residential water only, renter",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:02c31309138974997155881faa0c2c5d636e0bc59eea7f6187dc05946d78dd0a",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "sydney-water": {
       "name": "Sydney Water",
       "tariffs": {
@@ -75,6 +132,63 @@
           "revisions": {
             "1": {
               "checksum": "sha256:d2a20910c5087120b2ca6db514e4bc1b1207403f71ce7be77f5d694a1b04f467",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "yarra-valley-water": {
+      "name": "Yarra Valley Water",
+      "tariffs": {
+        "owner-sewerage": {
+          "name": "Residential water and sewerage, owner",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7ae7a7ba3b9aa9468f11975cf45ba43d5985cab63341457d7088c193e652c787",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "owner-water-only": {
+          "name": "Residential water only, owner",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d783ce9d65c23c82d7ab48a9d2d0635419c742ab8c125623f9c0b5fc677f57d8",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "renter-sewerage": {
+          "name": "Residential water and sewerage, renter",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d359450f2048aa2cd4512aa0572bfa88cfb7fe8327d77c085ad55e4ea04e42a2",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "renter-water-only": {
+          "name": "Residential water only, renter",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:30dd415623d1880cc6f4c7c846a750703af149480c38f7fa8a7c68fe71e458ac",
               "effective_from": "2026-07-01",
               "effective_to": null
             }
