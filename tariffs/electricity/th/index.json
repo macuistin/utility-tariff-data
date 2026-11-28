@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "country": "TH",
+  "currency": "THB",
+  "timezone": "Asia/Bangkok",
+  "vat_percent": "7",
+  "availability": "partial",
+  "reason": "Only the normal residential rate (types 1.1 and 1.2) of the Metropolitan Electricity Authority, which serves Bangkok, Nonthaburi and Samut Prakan, from its tariff and Ft pages. A month of 150 kWh or less is priced by type 1.1 and a larger month by type 1.2. The automatic tariff adjustment (Ft) is read for the month of each run, and VAT of 7% is added. The time-of-use rate, the free-electricity entitlement, and the Provincial Electricity Authority area (the rest of Thailand) are not held.",
+  "reason_local": {
+    "language": "th",
+    "text": "มีเฉพาะอัตราปกติบ้านอยู่อาศัย (ประเภท 1.1 และ 1.2) ของการไฟฟ้านครหลวง ซึ่งให้บริการกรุงเทพมหานคร นนทบุรี และสมุทรปราการ จากหน้าอัตราค่าไฟฟ้าและค่า Ft ของ กฟน. เดือนที่ใช้ไม่เกิน 150 หน่วยคิดตามประเภท 1.1 และเดือนที่ใช้มากกว่านั้นคิดตามประเภท 1.2 ค่า Ft อ่านตามเดือนของการอัปเดตแต่ละครั้ง และบวกภาษีมูลค่าเพิ่ม 7% ยังไม่มีอัตราตามช่วงเวลา (TOU) สิทธิ์ใช้ไฟฟ้าฟรี และพื้นที่ของการไฟฟ้าส่วนภูมิภาค (ส่วนอื่นของประเทศ)"
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": true
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "country": "CZ",
+  "currency": "CZK",
+  "timezone": "Europe/Prague",
+  "vat_percent": "21",
+  "availability": "partial",
+  "reason": "Only the regulated charges of the three regional distributors (ČEZ Distribuce, EG.D and PREdistribuce) for the household single-tariff rates D01d and D02d, from ERÚ's price decisions for 2026: the distribution price per kWh plus the system services price, and a standing charge of the main circuit breaker price (eight sizes up to 3x63 A, an area for each) and the monthly supply point prices. The renewable support charge is zero for 2026. The supplier's energy price, the electricity tax and the ERÚ fee are not in the decisions and are not held, so a plan is a bill without the energy price and is for comparing distributors, not a bill. The two-tariff rates are not held.",
+  "reason_local": {
+    "language": "cs",
+    "text": "Pouze regulované ceny tří regionálních distributorů (ČEZ Distribuce, EG.D a PREdistribuce) pro domácnostní jednotarifové sazby D01d a D02d z cenových výměrů ERÚ pro rok 2026: cena za distribuci za kWh plus cena za systémové služby a stálá platba za hlavní jistič (osm velikostí do 3x63 A, každá jako oblast) a měsíční ceny za odběrné místo. Složka na podporu elektřiny je pro rok 2026 nulová. Cena dodavatele za elektřinu, daň z elektřiny a poplatek ERÚ v cenových výměrech nejsou a nejsou zahrnuty, takže plán je účet bez ceny elektřiny a slouží k porovnání distributorů, ne jako účet. Dvoutarifní sazby nejsou zahrnuty."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {}
+}

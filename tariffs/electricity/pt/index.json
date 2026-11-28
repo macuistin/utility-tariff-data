@@ -3,12 +3,12 @@
   "country": "PT",
   "currency": "EUR",
   "timezone": "Europe/Lisbon",
-  "vat_percent": "0",
+  "vat_percent": "23",
   "availability": "partial",
-  "reason": "The regulated simple tariff of the last resort supplier for mainland supplies up to 20.7 kVA, from the regulator's workbook, and the household offers of every supplier from the regulator's price simulator, simple and two-rate on the daily cycle. Offers indexed to the wholesale price, offers with a paid service, dual fuel bundles, three-rate options and prices the simulator lists to more than six decimal places are not held. VAT and the electricity duty are not in the prices and the VAT rate depends on the supply, so a bill carries no tax line.",
+  "reason": "The regulated simple tariff of the last resort supplier for mainland supplies up to 20.7 kVA, from the regulator's workbook, and the household offers of every supplier from the regulator's price simulator, simple and two-rate on the daily cycle. Offers indexed to the wholesale price, offers with a paid service, dual fuel bundles, three-rate options and prices the simulator lists to more than six decimal places are not held. VAT is added at the standard 23%, with the first 200 kWh of every 30 days at 6% (Lei 38/2024, for a contracted power up to 6.9 kVA, which is assumed). A supply above 6.9 kVA pays 23% on all of it, and a supply up to 3.45 kVA also pays 6% on the fixed access charge, which is not split out here. The electricity duty, the audiovisual contribution and the DGEG fee are not held, so a bill is a little low.",
   "reason_local": {
     "language": "pt",
-    "text": "A tarifa simples regulada do comercializador de último recurso, para o continente e potências até 20,7 kVA, lida do ficheiro da entidade reguladora, e as ofertas para clientes domésticos de todos os comercializadores, lidas do simulador de preços da entidade reguladora, nas opções simples e bi-horária em ciclo diário. Não estão incluídas as ofertas indexadas ao mercado grossista, as ofertas com um serviço pago, as ofertas duais, a opção tri-horária nem os preços que o simulador indica com mais de seis casas decimais. O IVA e o imposto especial sobre o consumo de eletricidade não estão nos preços e a taxa de IVA depende do fornecimento, por isso uma fatura não tem linha de imposto."
+    "text": "A tarifa simples regulada do comercializador de último recurso, para o continente e potências até 20,7 kVA, lida do ficheiro da entidade reguladora, e as ofertas para clientes domésticos de todos os comercializadores, lidas do simulador de preços da entidade reguladora, nas opções simples e bi-horária em ciclo diário. Não estão incluídas as ofertas indexadas ao mercado grossista, as ofertas com um serviço pago, as ofertas duais, a opção tri-horária nem os preços que o simulador indica com mais de seis casas decimais. O IVA é somado à taxa normal de 23%, com os primeiros 200 kWh de cada período de 30 dias a 6% (Lei n.º 38/2024, para uma potência contratada até 6,9 kVA, que se assume). Uma potência acima de 6,9 kVA paga 23% sobre tudo, e até 3,45 kVA a componente fixa do acesso às redes também paga 6%, o que aqui não se separa. O imposto especial de consumo, a contribuição para o audiovisual e a taxa da DGEG não estão incluídos, por isso uma fatura fica ligeiramente abaixo da real."
   },
   "inputs": {
     "bill_start_day": {
@@ -27,11 +27,26 @@
       "kind": "sum",
       "of": {
         "energy": {
-          "kind": "energy_by_band",
-          "round_bands": true
+          "first_kwh": "6.666667",
+          "first_percent": "6",
+          "kind": "tax",
+          "limits": "day",
+          "mode": "added",
+          "name": "VAT",
+          "of": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "percent": "$country.vat_percent"
         },
         "standing": {
-          "kind": "per_day"
+          "kind": "tax",
+          "mode": "added",
+          "name": "VAT",
+          "of": {
+            "kind": "per_day"
+          },
+          "percent": "$country.vat_percent"
         }
       }
     }

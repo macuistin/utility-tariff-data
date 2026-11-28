@@ -1,10 +1,10 @@
-Last updated: 2026-11-24
+Last updated: 2026-11-28
 
 # Norway: electricity tariff status
 
 [All countries](../STATUS.md)
 
-- Coverage: partial. Only the supplier's energy price and monthly fee are held, for fixed and variable price contracts, from Forbrukerrådet's price comparison. The grid tariff and the electricity tax, which the grid company bills, are not included, so a bill priced from these plans is below a real bill. Spot price contracts, Norgespris and surplus buy-back are not held. Prices include 25% VAT; the VAT-free prices of Nordland, Troms and Finnmark are not held.
+- Coverage: partial. Two kinds of plan are held, and a bill needs one of each. The suppliers' plans hold the energy price and monthly fee of fixed, variable and hourly spot price contracts, from Forbrukerrådet's price comparison. The grid companies' plans (NVE) hold the grid charge for households: energy by hour on a weekday and at the weekend, a monthly fixed part by the household's own peak in kW (the bill needs the peaks of the month), the electricity tax and VAT, but not another season's price or public holidays. An hourly spot contract is priced on the hourly spot price of its price area plus the supplier's markup. A supplier's plan alone leaves out the grid tariff and the electricity tax, so a bill priced from it is below a real bill. Monthly spot price contracts, Norgespris and surplus buy-back are not held. Prices include 25% VAT; the VAT-free prices of Nordland, Troms and Finnmark are not held.
 - Held: 29 providers and 66 tariffs. 66 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |

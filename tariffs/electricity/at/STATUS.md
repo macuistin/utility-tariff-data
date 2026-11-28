@@ -1,10 +1,10 @@
-Last updated: 2026-11-25
+Last updated: 2026-11-28
 
 # Austria: electricity tariff status
 
 [All countries](../STATUS.md)
 
-- Coverage: partial. Only the supplier's energy price and base charge are held. A bill also has grid charges, levies, the municipal tax and any discounts, none of which are in these plans, so a bill priced from them is below a real bill.
+- Coverage: partial. The electricity products of E-Control's tariff calculator. The area all holds the supplier's energy price and base charge alone. For 16 grid operators (Vienna, Lower and Upper Austria, Linz, Styria, Graz, Carinthia, Burgenland, Salzburg, Tyrol, Innsbruck, Vorarlberg, Klagenfurt, Ried and Reutte) an area of the operator's name adds the grid charges, the levies and the municipal tax on the grid, so a bill is complete apart from VAT and any discounts. The 94 smaller grid operators and discounts are not held.
 - Held: 27 providers and 47 tariffs. 47 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |

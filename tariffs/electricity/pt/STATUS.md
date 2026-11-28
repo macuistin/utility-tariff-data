@@ -1,10 +1,10 @@
-Last updated: 2026-11-25
+Last updated: 2026-11-28
 
 # Portugal: electricity tariff status
 
 [All countries](../STATUS.md)
 
-- Coverage: partial. The regulated simple tariff of the last resort supplier for mainland supplies up to 20.7 kVA, from the regulator's workbook, and the household offers of every supplier from the regulator's price simulator, simple and two-rate on the daily cycle. Offers indexed to the wholesale price, offers with a paid service, dual fuel bundles, three-rate options and prices the simulator lists to more than six decimal places are not held. VAT and the electricity duty are not in the prices and the VAT rate depends on the supply, so a bill carries no tax line.
+- Coverage: partial. The regulated simple tariff of the last resort supplier for mainland supplies up to 20.7 kVA, from the regulator's workbook, and the household offers of every supplier from the regulator's price simulator, simple and two-rate on the daily cycle. Offers indexed to the wholesale price, offers with a paid service, dual fuel bundles, three-rate options and prices the simulator lists to more than six decimal places are not held. VAT is added at the standard 23%, with the first 200 kWh of every 30 days at 6% (Lei 38/2024, for a contracted power up to 6.9 kVA, which is assumed). A supply above 6.9 kVA pays 23% on all of it, and a supply up to 3.45 kVA also pays 6% on the fixed access charge, which is not split out here. The electricity duty, the audiovisual contribution and the DGEG fee are not held, so a bill is a little low.
 - Held: 15 providers and 142 tariffs. 142 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |

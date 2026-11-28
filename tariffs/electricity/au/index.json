@@ -5,7 +5,7 @@
   "timezone": "Australia/Sydney",
   "vat_percent": "10",
   "availability": "partial",
-  "reason": "Retailer plans, about 8 per retailer for 17 of 20 retailers. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped. Only New South Wales, Victoria, ACT and Tasmania are held, because the country block has one timezone and Queensland, South Australia, Western Australia and the Northern Territory use others.",
+  "reason": "Retailer plans, about 8 per retailer for 17 of 20 retailers. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped. Retailer plans are held for New South Wales, Victoria, ACT and Tasmania, and none yet for Queensland and South Australia. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.",
   "inputs": {
     "bill_start_day": {
       "default": 1,
@@ -41,6 +41,32 @@
           "percent": "$country.vat_percent"
         }
       }
+    }
+  },
+  "regions": {
+    "AU-ACT": {
+      "name": "Australian Capital Territory"
+    },
+    "AU-NSW": {
+      "name": "New South Wales"
+    },
+    "AU-NT": {
+      "name": "Northern Territory"
+    },
+    "AU-QLD": {
+      "name": "Queensland"
+    },
+    "AU-SA": {
+      "name": "South Australia"
+    },
+    "AU-TAS": {
+      "name": "Tasmania"
+    },
+    "AU-VIC": {
+      "name": "Victoria"
+    },
+    "AU-WA": {
+      "name": "Western Australia"
     }
   },
   "providers": {

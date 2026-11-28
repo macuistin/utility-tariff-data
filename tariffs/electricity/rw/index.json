@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "country": "RW",
+  "currency": "RWF",
+  "timezone": "Africa/Kigali",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "Only the residential and non-residential end-user tariffs of RURA, from its public notice effective 1 October 2025: francs per kWh by block of monthly use (residential 0-20, 21-50, above 50 kWh; non-residential 0-100 and above 100 kWh). The notice does not say whether a block price is marginal, so it is read as marginal. It says its prices exclude VAT and gives no rate, so a bill carries no tax line and is below a real bill. Telecom, hotel, health, school, broadcaster and industrial categories are not held.",
+  "reason_local": {
+    "language": "fr",
+    "text": "Uniquement les tarifs résidentiel et non résidentiel de RURA, d'après son avis public en vigueur au 1er octobre 2025: francs rwandais par kWh selon la tranche de consommation mensuelle (résidentiel 0-20, 21-50, plus de 50 kWh; non résidentiel 0-100 et plus de 100 kWh). L'avis ne dit pas si le prix d'une tranche est marginal, il est lu comme marginal. Il indique que ses prix sont hors TVA sans donner le taux, donc la facture n'a pas de ligne de taxe et reste inférieure à une facture réelle. Les autres catégories ne sont pas incluses."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

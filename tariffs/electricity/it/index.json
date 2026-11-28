@@ -5,10 +5,10 @@
   "timezone": "Europe/Rome",
   "vat_percent": "0",
   "availability": "partial",
-  "reason": "The fixed-price household electricity offers of Octopus Energy Italia, from its tariff page. The prices are the supplier's part only: the energy price and the fixed fee, before VAT and excise, with network losses. Transport and meter charges, system charges and taxes are not in them, so a bill is lower than a real one. Offers indexed to the wholesale price, offers with separate F1 and F23 prices, offers that can only be taken by phone and gas offers are not held. The ARERA Portale Offerte, which lists every offer, refuses automated requests.",
+  "reason": "The regulated household service (tutele graduali) from ARERA, single-rate and time-of-use (F1, F2, F3) prices, with excise and VAT and a bill that needs the contracted power. It does not hold the TV licence. The fixed-price household electricity offers of Octopus Energy Italia, from its tariff page. The prices are the supplier's part only: the energy price and the fixed fee, before VAT and excise, with network losses. Transport and meter charges, system charges and taxes are not in them, so a bill is lower than a real one. Offers indexed to the wholesale price, offers with separate F1 and F23 prices, offers that can only be taken by phone and gas offers are not held. The ARERA Portale Offerte, which lists every offer, refuses automated requests.",
   "reason_local": {
     "language": "it",
-    "text": "Le offerte di energia elettrica a prezzo fisso per le famiglie di Octopus Energy Italia, lette dalla sua pagina delle tariffe. I prezzi comprendono solo la parte del fornitore: il prezzo dell'energia e la quota fissa, prima di IVA e accise, con le perdite di rete. Trasporto e gestione del contatore, oneri di sistema e imposte non sono inclusi, quindi una bolletta reale è più alta. Non sono incluse le offerte indicizzate al prezzo all'ingrosso, quelle con prezzi separati F1 e F23, quelle attivabili solo per telefono e le offerte gas. Il Portale Offerte di ARERA, che elenca tutte le offerte, rifiuta le richieste automatiche."
+    "text": "Il servizio regolato per le famiglie (tutele graduali) di ARERA, prezzi monorari e a fasce orarie (F1, F2, F3), con accise e IVA; la bolletta richiede la potenza impegnata. Non include il canone Rai. Le offerte di energia elettrica a prezzo fisso per le famiglie di Octopus Energy Italia, lette dalla sua pagina delle tariffe. I prezzi comprendono solo la parte del fornitore: il prezzo dell'energia e la quota fissa, prima di IVA e accise, con le perdite di rete. Trasporto e gestione del contatore, oneri di sistema e imposte non sono inclusi, quindi una bolletta reale è più alta. Non sono incluse le offerte indicizzate al prezzo all'ingrosso, quelle con prezzi separati F1 e F23, quelle attivabili solo per telefono e le offerte gas. Il Portale Offerte di ARERA, che elenca tutte le offerte, rifiuta le richieste automatiche."
   },
   "inputs": {
     "bill_start_day": {
@@ -34,6 +34,63 @@
           "kind": "per_day"
         }
       }
+    }
+  },
+  "holidays": {
+    "source": "https://www.arera.it/en/bolletta/glossario-dei-termini/dettaglio/fasce-orarie",
+    "years": {
+      "2026": [
+        "2026-01-01",
+        "2026-01-06",
+        "2026-04-06",
+        "2026-04-25",
+        "2026-05-01",
+        "2026-06-02",
+        "2026-08-15",
+        "2026-11-01",
+        "2026-12-08",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "2027": [
+        "2027-01-01",
+        "2027-01-06",
+        "2027-03-29",
+        "2027-04-25",
+        "2027-05-01",
+        "2027-06-02",
+        "2027-08-15",
+        "2027-11-01",
+        "2027-12-08",
+        "2027-12-25",
+        "2027-12-26"
+      ],
+      "2028": [
+        "2028-01-01",
+        "2028-01-06",
+        "2028-04-17",
+        "2028-04-25",
+        "2028-05-01",
+        "2028-06-02",
+        "2028-08-15",
+        "2028-11-01",
+        "2028-12-08",
+        "2028-12-25",
+        "2028-12-26"
+      ],
+      "2029": [
+        "2029-01-01",
+        "2029-01-06",
+        "2029-04-02",
+        "2029-04-25",
+        "2029-05-01",
+        "2029-06-02",
+        "2029-08-15",
+        "2029-11-01",
+        "2029-12-08",
+        "2029-12-25",
+        "2029-12-26"
+      ]
     }
   },
   "providers": {

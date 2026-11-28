@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "country": "MY",
+  "currency": "MYR",
+  "timezone": "Asia/Kuala_Lumpur",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "Only the general domestic tariff of Tenaga Nasional in Peninsular Malaysia, from the Energy Commission schedule. The energy price steps up for every unit once a month passes 1,500 kWh, and the 10 ringgit retail charge is waived at 600 kWh or less. The monthly fuel adjustment is added above the household exemption, read from the Single Buyer page. The bill adds the renewable energy fund surcharge (1.6% above 300 kWh a month) and the 8% service tax on use above the protection threshold (800 kWh while the government measure lasts, otherwise 600), so a bill can still differ. The domestic time-of-use tariff, Sabah and Sarawak, and non-domestic tariffs are not held.",
+  "reason_local": {
+    "language": "ms",
+    "text": "Hanya tarif domestik am Tenaga Nasional di Semenanjung Malaysia, daripada jadual Suruhanjaya Tenaga. Caj tenaga naik bagi semua unit apabila penggunaan sebulan melebihi 1,500 kWj, dan caj peruncitan RM10 sebulan dikecualikan bagi penggunaan 600 kWj dan ke bawah. Pelarasan bahan api automatik bulanan ditambah bagi penggunaan melebihi pengecualian isi rumah, dibaca daripada laman Single Buyer. Bil termasuk Kumpulan Wang Tenaga Boleh Baharu (1.6% melebihi 300 kWj sebulan) dan cukai perkhidmatan 8% atas penggunaan melebihi ambang perlindungan (800 kWj sementara langkah kerajaan berlaku, jika tidak 600), jadi bil sebenar masih boleh berbeza. Tarif domestik ToU, Sabah dan Sarawak serta tarif bukan domestik tidak disimpan."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": true
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "country": "TR",
+  "currency": "TRY",
+  "timezone": "Europe/Istanbul",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "Only the regulated low voltage residential tariffs of the supplier of last resort, from EPDK's tariff tables: single-time with a lower price up to a daily average of 8 kWh, and multi-time with day, peak and night prices (hours for a meter set to continuous summer time). The tables state their prices exclude taxes and give no rates, so a bill carries no tax line and is below a real bill. Other customer classes, medium voltage, the green tariff and suppliers' own offers are not held.",
+  "reason_local": {
+    "language": "tr",
+    "text": "Yalnızca son kaynak tedarikçinin düzenlenmiş alçak gerilim mesken tarifeleri, EPDK tarife tablolarından: günlük ortalama 8 kWh'a kadar daha düşük fiyatlı tek zamanlı tarife ve gündüz, puant ve gece fiyatlı çok zamanlı tarife (sürekli yaz saati uygulamasına ayarlı bir sayaç için saatler). Tablolar fiyatların vergiler hariç olduğunu belirtir ve oran vermez, bu nedenle faturada vergi satırı yoktur ve gerçek faturanın altındadır. Diğer abone grupları, orta gerilim, yeşil tarife ve tedarikçilerin kendi teklifleri yoktur."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": true
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

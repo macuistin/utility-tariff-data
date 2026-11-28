@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "country": "VN",
+  "currency": "VND",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "vat_percent": "10",
+  "availability": "partial",
+  "reason": "Only the national residential tariff of EVN, five blocks of monthly kWh, from its English tariff pages. Prices exclude VAT, which is added at the general rate of 10%, so a bill can differ if a temporary reduced rate applies. Business, public and time-of-use tariffs are not held.",
+  "reason_local": {
+    "language": "vi",
+    "text": "Chỉ có biểu giá điện sinh hoạt toàn quốc của EVN, gồm năm bậc theo kWh mỗi tháng, lấy từ trang biểu giá tiếng Anh của EVN. Giá chưa gồm thuế GTGT, được cộng thêm theo thuế suất chung 10%, nên hóa đơn có thể khác nếu đang áp dụng mức giảm tạm thời. Giá điện kinh doanh, cơ quan công và theo giờ chưa được đưa vào."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {}
+}

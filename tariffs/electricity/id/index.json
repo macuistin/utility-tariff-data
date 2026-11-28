@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "country": "ID",
+  "currency": "IDR",
+  "timezone": "Asia/Jakarta",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "Only the residential tariffs PLN publishes each quarter in its tariff adjustment notice (R-1 at 900 VA-RTM, 1,300 VA and 2,200 VA, R-2 at 3,500 to 5,500 VA and R-3 from 6,600 VA): one price per kWh, with the minimum bill of 40 hours at the connected power for the three classes of fixed power. The notice is an image, so the figures are a transcription held in the repository and a person is asked to read the next quarter's notice when the quarter ends. The notice states no tax, so a bill carries no tax line (a street lighting tax and VAT are charged by region and class). Business, industrial, social and government classes are not held.",
+  "reason_local": {
+    "language": "id",
+    "text": "Hanya tarif rumah tangga yang diumumkan PLN setiap triwulan dalam penetapan penyesuaian tarif tenaga listrik (R-1 900 VA-RTM, 1.300 VA dan 2.200 VA, R-2 3.500 sampai 5.500 VA, R-3 mulai 6.600 VA): satu harga per kWh, dengan rekening minimum 40 jam nyala untuk tiga golongan berdaya tetap. Pengumuman berupa gambar, sehingga angka disalin manual dan petugas diminta membaca pengumuman triwulan berikutnya. Pengumuman tidak menyebut pajak (pajak penerangan jalan dan PPN berbeda menurut daerah dan golongan). Golongan bisnis, industri, sosial dan pemerintah tidak termasuk."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

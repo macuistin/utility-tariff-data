@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "name": "Homes heated by electricity",
+  "provider": "Fixed price for households",
+  "effective_from": "2024-06-01",
+  "effective_to": "2027-04-30",
+  "source": {
+    "id": "ua-nekrekp",
+    "url": "https://www.nerc.gov.ua/sferi-diyalnosti/elektroenergiya/naselennya/cini-ta-tarifi-na-elektroenergiyu-dlya-pobutovih-spozhivachiv-naselennya-v-ukrayini/fiksovani-cini-na-elektrichnu-energiyu-dlya-pobutovih-spozhivachiv-z-01062024"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "cases": {
+          "above_limit": {
+            "of": {
+              "amount": "3.6",
+              "kind": "per_kwh",
+              "on": "import"
+            }
+          },
+          "to_limit": {
+            "of": {
+              "kind": "energy_by_band",
+              "round_bands": true
+            },
+            "upto_kwh": "2000"
+          }
+        },
+        "kind": "by_total",
+        "limits": "month"
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Outside the heating season"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "Heating season"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Heating season": "2.2",
+        "Outside the heating season": "3.6"
+      },
+      "standing": "0"
+    }
+  }
+}

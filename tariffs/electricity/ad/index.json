@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "country": "AD",
+  "currency": "EUR",
+  "timezone": "Europe/Andorra",
+  "vat_percent": "4.5",
+  "availability": "partial",
+  "reason": "Only the flat household tariff (BDP) of FEDA, the one retail supplier, is held, from the government tariff decree. Prices exclude the general indirect tax (IGI), which is added at 4.5%. The bill needs the contracted power in kW. The day and night option, the social tariff, the minimum consumption charge and the meter rental are not held, so a bill can be short of those.",
+  "reason_local": {
+    "language": "ca",
+    "text": "Només es guarda la tarifa plana domèstica (BDP) de FEDA, l'únic subministrador, segons el decret de tarifes del Govern. Els preus no inclouen l'impost general indirecte (IGI), que s'afegeix al 4,5%. La factura necessita la potència contractada en kW. No es guarden l'opció de discriminació horària, la tarifa bonificada, el consum mínim ni el lloguer del comptador, de manera que la factura pot quedar per sota de la real."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "IGI",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {}
+}

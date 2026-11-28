@@ -1,0 +1,11 @@
+Last updated: 2026-11-28
+
+# Malaysia: electricity tariff status
+
+[All countries](../STATUS.md)
+
+- Coverage: partial. Only the general domestic tariff of Tenaga Nasional in Peninsular Malaysia, from the Energy Commission schedule. The energy price steps up for every unit once a month passes 1,500 kWh, and the 10 ringgit retail charge is waived at 600 kWh or less. The monthly fuel adjustment is added above the household exemption, read from the Single Buyer page. The bill adds the renewable energy fund surcharge (1.6% above 300 kWh a month) and the 8% service tax on use above the protection threshold (800 kWh while the government measure lasts, otherwise 600), so a bill can still differ. The domestic time-of-use tariff, Sabah and Sarawak, and non-domestic tariffs are not held.
+- Held: 0 providers and 0 tariffs. 0 current, 0 upcoming, 0 ended, as of the date above.
+
+| Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "country": "SE",
+  "currency": "SEK",
+  "timezone": "Europe/Stockholm",
+  "vat_percent": "25",
+  "availability": "partial",
+  "reason": "Only the grid charge of eight grid companies (Göteborg Energi Nät, Tekniska verken, Kraftringen, Skånska Energi, Falu Elnät, Nätkraft Borås, Norrtälje Energi, Halmstads Energi och Miljö), read from their Eltariff APIs (RISE's common format): fixed fees, a transfer fee per kWh, the electricity tax and, where there is one, a monthly power charge. Tariffs with a power price by hour or season, a day and night price or a spot price are not held, and no supplier price: many Swedish contracts are spot price plus a markup, which the format cannot express. A plan is a bill without the energy price. More grid companies are added as they publish.",
+  "reason_local": {
+    "language": "sv",
+    "text": "Endast elnätsavgiften för åtta nätbolag (Göteborg Energi Nät, Tekniska verken, Kraftringen, Skånska Energi, Falu Elnät, Nätkraft Borås, Norrtälje Energi, Halmstads Energi och Miljö), läst från deras Eltariff-API (RISE:s gemensamma format): fasta avgifter, överföringsavgift per kWh, energiskatt och, där det finns, en månatlig effektavgift. Tariffer med effektpris per timme eller säsong, dag- och nattpris eller spotpris ingår inte, inte heller elhandelspriset: många svenska avtal är spotpris plus påslag, vilket formatet inte kan uttrycka. Fler nätbolag läggs till när de publicerar."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {}
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "country": "KR",
+  "currency": "KRW",
+  "timezone": "Asia/Seoul",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "Only the residential low-voltage tariff of KEPCO: three steps by the month's kWh, the wider limits of July and August, and the super user rate above 1,000 kWh in summer and winter. The steps match KEPCO's page. The climate charge, VAT and the power industry fund come from a blog and are not confirmed. The fuel cost adjustment, other tariffs and discounts are not held.",
+  "reason_local": {
+    "language": "ko",
+    "text": "한국전력의 주택용 저압 요금만 있습니다. 월 사용량에 따른 3단계, 7~8월의 넓은 구간, 여름과 겨울의 1,000kWh 초과 슈퍼유저요금을 포함합니다. 단계별 요금은 한국전력 페이지와 일치합니다. 기후환경요금, 부가가치세, 전력산업기반기금은 블로그에서 옮긴 값으로 확인되지 않았습니다. 연료비조정요금, 다른 요금제와 할인은 포함하지 않습니다."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": true
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}
