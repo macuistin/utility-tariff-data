@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "iea-pvps-nsr",
+  "period": "2024",
+  "fetched": "2026-11-28",
+  "source_url": "https://iea-pvps.org/",
+  "credit": "Source: IEA PVPS, National Survey Reports of PV Power Applications.",
+  "rows": [
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "AU"
+      },
+      "currency": "AUD",
+      "basis": "typical",
+      "vat": "unknown",
+      "size": "residential rooftop, about 5 to 10 kW",
+      "note": "Typical residential rooftop system price in the 2024 national survey report for 2024, per kW from the report's per watt figure.",
+      "typical": "1200"
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "CA"
+      },
+      "currency": "CAD",
+      "basis": "typical",
+      "vat": "unknown",
+      "size": "residential rooftop, about 5 to 10 kW",
+      "note": "Typical residential rooftop system price in the 2024 national survey report for 2024, per kW from the report's per watt figure.",
+      "low": "2300",
+      "high": "3900"
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "CH"
+      },
+      "currency": "CHF",
+      "basis": "typical",
+      "vat": "unknown",
+      "size": "residential rooftop, about 5 to 10 kW",
+      "note": "Typical residential rooftop system price in the 2024 national survey report for 2024, per kW from the report's per watt figure.",
+      "low": "2100",
+      "high": "2900"
+    }
+  ]
+}

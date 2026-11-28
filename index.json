@@ -32,6 +32,27 @@
         }
       }
     },
+    "iea-pvps-nsr": {
+      "latest": "2025",
+      "periods": {
+        "2022": {
+          "path": "iea-pvps-nsr/2022.json",
+          "checksum": "sha256:ff4b978b0162ae56e97762df7779530988848e0783a5ec07713825042280df26"
+        },
+        "2023": {
+          "path": "iea-pvps-nsr/2023.json",
+          "checksum": "sha256:ec5f28e55cd6f8d5b1fe118b26c96fb69251526fafeb7defad30d6ebc07ca522"
+        },
+        "2024": {
+          "path": "iea-pvps-nsr/2024.json",
+          "checksum": "sha256:3007786d2b993a8bdad0e646628049d4f70db7777f608892695c9312f691f46b"
+        },
+        "2025": {
+          "path": "iea-pvps-nsr/2025.json",
+          "checksum": "sha256:2a9e59814ee4433f4574214b1354aa5eaec3b6ea0fe49e9e85495754e743bee0"
+        }
+      }
+    },
     "nrel-atb": {
       "latest": "2025",
       "periods": {
