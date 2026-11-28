@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Standard Residential (Jacana Energy, Northern Territory)",
+  "provider": "Jacana Energy",
+  "timezone": "Australia/Darwin",
+  "regions": [
+    "AU-NT"
+  ],
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "au-jacana",
+    "url": "https://www.jacanaenergy.com.au/residential/pricing"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.287989"
+      },
+      "standing": "0.567727"
+    }
+  }
+}

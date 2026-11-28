@@ -5,7 +5,7 @@ Last updated: 2026-11-28
 [All countries](../STATUS.md)
 
 - Coverage: partial. Retailer plans, about 8 per retailer for 17 of 20 retailers. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped. Retailer plans are held for New South Wales, Victoria, ACT and Tasmania, and none yet for Queensland and South Australia. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.
-- Held: 16 providers and 126 tariffs. 122 current, 0 upcoming, 4 ended, as of the date above.
+- Held: 17 providers and 128 tariffs. 124 current, 0 upcoming, 4 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -74,6 +74,8 @@ Last updated: 2026-11-28
 | Flipped Energy | Freedom Switched On! Midday Power Controlled Load (Powercor) | import | Current | 2026-05-31 | 2027-06-29 | 1 | 2026-05-31 | au-cdr-energy |
 | Flipped Energy | Freedom Switched On! Midday Power (Citipower) | import | Current | 2026-05-31 | 2027-06-29 | 1 | 2026-05-31 | au-cdr-energy |
 | Flipped Energy | Freedom Switched On! Midday Power (United Energy) | import | Current | 2026-05-31 | 2027-06-29 | 1 | 2026-05-31 | au-cdr-energy |
+| Jacana Energy | Standard Residential (Jacana Energy, Northern Territory) | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-jacana |
+| Jacana Energy | Time of Use (Jacana Energy, Northern Territory) | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-jacana |
 | Kogan Energy | Kogan Solar Sharer (Ausgrid) | import | Current | 2026-10-01 | open | 2 | 2026-11-13 | au-cdr-energy |
 | Kogan Energy | Kogan Solar Sharer (Ausgrid) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | au-cdr-energy |
 | Kogan Energy | Kogan Shift (AusNet Services (electricity)) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | au-cdr-energy |

@@ -885,6 +885,37 @@
         }
       }
     },
+    "jacana": {
+      "name": "Jacana Energy",
+      "tariffs": {
+        "residential-standard": {
+          "name": "Standard Residential (Jacana Energy, Northern Territory)",
+          "regions": [
+            "AU-NT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a585f3996ac147ea943914edd9e09c34122d8613b32d848be1983cb3dc8c054d",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residential-time-of-use": {
+          "name": "Time of Use (Jacana Energy, Northern Territory)",
+          "regions": [
+            "AU-NT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8a75c2ddc263169514307a2e2fee1975978367ebc40fc7c6158e70cf7c56ce01",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "kogan": {
       "name": "Kogan Energy",
       "tariffs": {

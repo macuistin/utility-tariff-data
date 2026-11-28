@@ -42,5 +42,21 @@
       "percent": "$country.vat_percent"
     }
   },
-  "providers": {}
+  "providers": {
+    "evn": {
+      "name": "Vietnam Electricity (EVN)",
+      "tariffs": {
+        "residential": {
+          "name": "Residential tariff, Decision 2892/QD-BCT",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:413d9630336565235d3dbdf1b7b4955a313969be70aafe6c71457efcc90cc394",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

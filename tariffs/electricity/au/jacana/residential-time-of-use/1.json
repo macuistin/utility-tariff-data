@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "name": "Time of Use (Jacana Energy, Northern Territory)",
+  "provider": "Jacana Energy",
+  "timezone": "Australia/Darwin",
+  "regions": [
+    "AU-NT"
+  ],
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "au-jacana",
+    "url": "https://www.jacanaenergy.com.au/residential/pricing"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Other times"
+    },
+    {
+      "hours": "09:00-15:00",
+      "name": "9am to 3pm"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "9am to 3pm": "0.234813",
+        "Other times": "0.301968"
+      },
+      "standing": "0.567727"
+    }
+  }
+}
