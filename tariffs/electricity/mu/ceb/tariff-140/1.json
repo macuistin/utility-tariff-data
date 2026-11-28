@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "name": "Residential tariff 140, load above 5000 W, by block of monthly use",
+  "provider": "Central Electricity Board (CEB)",
+  "effective_from": "2026-05-01",
+  "source": {
+    "id": "mu-ceb-tariff-notice",
+    "url": "https://ceb.mu/files/files/publications/regulations/electricity_tariff_2026.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "amount": "424.35",
+      "kind": "minimum",
+      "of": {
+        "blocks": {
+          "block_1": {
+            "from_kwh": "0",
+            "price": "3.63",
+            "upto_kwh": "25"
+          },
+          "block_10": {
+            "from_kwh": "1000",
+            "price": "12.55",
+            "upto_kwh": "1500"
+          },
+          "block_11": {
+            "from_kwh": "1500",
+            "price": "12.8",
+            "upto_kwh": "2000"
+          },
+          "block_12": {
+            "from_kwh": "2000",
+            "price": "13.06"
+          },
+          "block_2": {
+            "from_kwh": "25",
+            "price": "5.04",
+            "upto_kwh": "50"
+          },
+          "block_3": {
+            "from_kwh": "50",
+            "price": "5.45",
+            "upto_kwh": "75"
+          },
+          "block_4": {
+            "from_kwh": "75",
+            "price": "6.27",
+            "upto_kwh": "100"
+          },
+          "block_5": {
+            "from_kwh": "100",
+            "price": "7.07",
+            "upto_kwh": "200"
+          },
+          "block_6": {
+            "from_kwh": "200",
+            "price": "8.07",
+            "upto_kwh": "250"
+          },
+          "block_7": {
+            "from_kwh": "250",
+            "price": "9.09",
+            "upto_kwh": "300"
+          },
+          "block_8": {
+            "from_kwh": "300",
+            "price": "12.03",
+            "upto_kwh": "500"
+          },
+          "block_9": {
+            "from_kwh": "500",
+            "price": "12.28",
+            "upto_kwh": "1000"
+          }
+        },
+        "kind": "tiered_energy",
+        "limits": "month",
+        "pricing": "marginal"
+      },
+      "per": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "3.63"
+      },
+      "standing": "0"
+    }
+  }
+}

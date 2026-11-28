@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "Residential tariff 150C, time of use",
+  "provider": "Central Electricity Board (CEB)",
+  "effective_from": "2026-05-01",
+  "source": {
+    "id": "mu-ceb-tariff-notice",
+    "url": "https://ceb.mu/files/files/publications/regulations/electricity_tariff_2026.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "amount": "424.35",
+      "kind": "minimum",
+      "of": {
+        "kind": "energy_by_band",
+        "round_bands": false
+      },
+      "per": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "Night"
+    },
+    {
+      "hours": "04:00-18:00",
+      "name": "Day"
+    },
+    {
+      "hours": "18:00-21:00",
+      "name": "Evening"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "7.53",
+        "Evening": "11.5",
+        "Night": "4.6"
+      },
+      "standing": "0"
+    }
+  }
+}
