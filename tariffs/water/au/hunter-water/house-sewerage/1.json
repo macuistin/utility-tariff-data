@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Residential house, water and sewerage",
+  "provider": "Hunter Water",
+  "service": "water",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "au-hunter-water",
+    "url": "https://www.hunterwater.com.au/accounts-and-billing/pay-your-bill/residential-fees-and-charges"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "3.72"
+      },
+      "standing": "2.439945"
+    }
+  }
+}

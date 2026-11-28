@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "name": "Residential water supply (SA Water, state-wide)",
+  "provider": "SA Water",
+  "service": "water",
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "au-sa-water",
+    "url": "https://www.sawater.com.au/my-account/water-and-sewerage-prices/water-prices/residential-water-prices"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "standing": {
+          "kind": "per_day"
+        },
+        "usage": {
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "2.52",
+              "upto_kwh": "0.3836"
+            },
+            "block2": {
+              "from_kwh": "0.3836",
+              "price": "3.597",
+              "upto_kwh": "1.4247"
+            },
+            "block3": {
+              "from_kwh": "1.4247",
+              "price": "3.898"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "day"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "2.52"
+      },
+      "standing": "0.964384"
+    }
+  }
+}

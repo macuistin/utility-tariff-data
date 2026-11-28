@@ -64,6 +64,52 @@
     }
   },
   "providers": {
+    "hunter-water": {
+      "name": "Hunter Water",
+      "tariffs": {
+        "house-sewerage": {
+          "name": "Residential house, water and sewerage",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:631af3b39bcfdd9ecb8fae777d3624a9fce4291483cc24ff3341b04ec345a019",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "house-water-only": {
+          "name": "Residential house, water only",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:175d52456808edfab52f63e402201573b5fe4b6e2355d9d76f1531d996aafcba",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "sa-water": {
+      "name": "SA Water",
+      "tariffs": {
+        "residential-water": {
+          "name": "Residential water supply (SA Water, state-wide)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:be0b3fa6778fe9e31c9a83e1d5b91f340edfe4104dc75600025a43438044d16d",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "south-east-water": {
       "name": "South East Water",
       "tariffs": {
