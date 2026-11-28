@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "Domestic, time of use",
+  "provider": "PUCSL approved tariff (CEB and LECO)",
+  "effective_from": "2026-05-11",
+  "source": {
+    "id": "lk-pucsl-tariff-decision",
+    "url": "https://pucsl.gov.lk/wp-content/uploads/2026/05/Full-Final_Decision-on-Electricity-Tariffs-May-2026.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "fixed": {
+          "amount": "2500.00",
+          "kind": "per_period",
+          "per": "month"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Day"
+    },
+    {
+      "hours": "18:30-22:30",
+      "name": "Peak"
+    },
+    {
+      "hours": "22:30-05:30",
+      "name": "Off-peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "47",
+        "Off-peak": "33",
+        "Peak": "106"
+      },
+      "standing": "0"
+    }
+  }
+}

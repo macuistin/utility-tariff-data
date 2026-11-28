@@ -36,5 +36,31 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "pucsl": {
+      "name": "PUCSL approved tariff (CEB and LECO)",
+      "tariffs": {
+        "domestic": {
+          "name": "Domestic, by block of monthly use",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c44cb06b1519d04b80404c11da99d635849aa30ac0c9dce338433c3ea849377e",
+              "effective_from": "2026-05-11",
+              "effective_to": null
+            }
+          }
+        },
+        "domestic-time-of-use": {
+          "name": "Domestic, time of use",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a2207cecc103e28bdd177b8e413daa08ad199ffd3b7a8f52658f8085840a584f",
+              "effective_from": "2026-05-11",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

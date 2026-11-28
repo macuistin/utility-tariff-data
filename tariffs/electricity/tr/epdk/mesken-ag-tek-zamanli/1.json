@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "Residential, low voltage, single-time (with the 8 kWh a day step)",
+  "provider": "EPDK regulated tariff (supplier of last resort)",
+  "effective_from": "2026-04-04",
+  "source": {
+    "id": "tr-epdk-tariff-tables",
+    "url": "https://www.epdk.gov.tr/PortalAdmin/Uploads/Content/FastAccess/0bd2da5220923.xlsx"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "blocks": {
+        "above_8_a_day": {
+          "from_kwh": "8",
+          "price": "4.320708"
+        },
+        "up_to_8_a_day": {
+          "from_kwh": "0",
+          "price": "2.918965",
+          "upto_kwh": "8"
+        }
+      },
+      "kind": "tiered_energy",
+      "limits": "day",
+      "pricing": "marginal"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "2.918965"
+      },
+      "standing": "0"
+    }
+  }
+}

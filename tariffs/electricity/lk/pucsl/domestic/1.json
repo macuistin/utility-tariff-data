@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "name": "Domestic, by block of monthly use",
+  "provider": "PUCSL approved tariff (CEB and LECO)",
+  "effective_from": "2026-05-11",
+  "source": {
+    "id": "lk-pucsl-tariff-decision",
+    "url": "https://pucsl.gov.lk/wp-content/uploads/2026/05/Full-Final_Decision-on-Electricity-Tariffs-May-2026.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "cases": {
+        "above_180": {
+          "of": {
+            "blocks": {
+              "block_1": {
+                "from_kwh": "0",
+                "price": "32.50",
+                "upto_kwh": "180"
+              },
+              "block_2": {
+                "fixed": "2500.00",
+                "from_kwh": "180",
+                "price": "100.00"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month",
+            "pricing": "marginal"
+          }
+        },
+        "up_to_180": {
+          "of": {
+            "blocks": {
+              "block_1": {
+                "from_kwh": "0",
+                "price": "14.00",
+                "upto_kwh": "60"
+              },
+              "block_2": {
+                "fixed": "400.00",
+                "from_kwh": "60",
+                "price": "20.00",
+                "upto_kwh": "90"
+              },
+              "block_3": {
+                "fixed": "1000.00",
+                "from_kwh": "90",
+                "price": "28.00",
+                "upto_kwh": "120"
+              },
+              "block_4": {
+                "fixed": "1500.00",
+                "from_kwh": "120",
+                "price": "44.00"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month",
+            "pricing": "marginal"
+          },
+          "upto_kwh": "180"
+        },
+        "up_to_60": {
+          "of": {
+            "blocks": {
+              "block_1": {
+                "fixed": "80.00",
+                "from_kwh": "0",
+                "price": "5.00",
+                "upto_kwh": "30"
+              },
+              "block_2": {
+                "fixed": "210.00",
+                "from_kwh": "30",
+                "price": "9.00"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month",
+            "pricing": "marginal"
+          },
+          "upto_kwh": "60"
+        }
+      },
+      "kind": "by_total",
+      "limits": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "5"
+      },
+      "standing": "0"
+    }
+  }
+}
