@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "name": "Residential, prepaid meter",
+  "provider": "Ethiopian Electric Utility",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "et-eeu",
+    "url": "https://www.eeu.gov.et/en/tariffs"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "cases": {
+        "to_licence_limit": {
+          "of": {
+            "kind": "adjust",
+            "name": "Regulator's fee",
+            "of": {
+              "blocks": {
+                "block_1": {
+                  "fixed": "5.21",
+                  "from_kwh": "0",
+                  "price": "1.08",
+                  "upto_kwh": "50"
+                },
+                "block_2": {
+                  "fixed": "17.87",
+                  "from_kwh": "50",
+                  "price": "2.57",
+                  "upto_kwh": "100"
+                },
+                "block_3": {
+                  "fixed": "17.87",
+                  "from_kwh": "100",
+                  "price": "4.24",
+                  "upto_kwh": "200"
+                },
+                "block_4": {
+                  "fixed": "17.87",
+                  "from_kwh": "200",
+                  "price": "6.60",
+                  "upto_kwh": "300"
+                },
+                "block_5": {
+                  "fixed": "17.87",
+                  "from_kwh": "300",
+                  "price": "6.78",
+                  "upto_kwh": "400"
+                },
+                "block_6": {
+                  "fixed": "17.87",
+                  "from_kwh": "400",
+                  "price": "6.83",
+                  "upto_kwh": "500"
+                },
+                "block_7": {
+                  "fixed": "17.87",
+                  "from_kwh": "500",
+                  "price": "6.84"
+                }
+              },
+              "kind": "tiered_energy",
+              "limits": "month",
+              "pricing": "whole"
+            },
+            "percent": "0.5"
+          },
+          "upto_kwh": "50"
+        },
+        "vat": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "tax",
+                "mode": "added",
+                "name": "VAT",
+                "of": {
+                  "kind": "adjust",
+                  "name": "Regulator's fee",
+                  "of": {
+                    "blocks": {
+                      "block_1": {
+                        "fixed": "5.21",
+                        "from_kwh": "0",
+                        "price": "1.08",
+                        "upto_kwh": "50"
+                      },
+                      "block_2": {
+                        "fixed": "17.87",
+                        "from_kwh": "50",
+                        "price": "2.57",
+                        "upto_kwh": "100"
+                      },
+                      "block_3": {
+                        "fixed": "17.87",
+                        "from_kwh": "100",
+                        "price": "4.24",
+                        "upto_kwh": "200"
+                      },
+                      "block_4": {
+                        "fixed": "17.87",
+                        "from_kwh": "200",
+                        "price": "6.60",
+                        "upto_kwh": "300"
+                      },
+                      "block_5": {
+                        "fixed": "17.87",
+                        "from_kwh": "300",
+                        "price": "6.78",
+                        "upto_kwh": "400"
+                      },
+                      "block_6": {
+                        "fixed": "17.87",
+                        "from_kwh": "400",
+                        "price": "6.83",
+                        "upto_kwh": "500"
+                      },
+                      "block_7": {
+                        "fixed": "17.87",
+                        "from_kwh": "500",
+                        "price": "6.84"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "month",
+                    "pricing": "whole"
+                  },
+                  "percent": "0.5"
+                },
+                "percent": "15"
+              },
+              "tv_licence": {
+                "amount": "10",
+                "kind": "per_period",
+                "per": "month",
+                "share": "whole"
+              }
+            }
+          }
+        },
+        "vat_exempt": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "adjust",
+                "name": "Regulator's fee",
+                "of": {
+                  "blocks": {
+                    "block_1": {
+                      "fixed": "5.21",
+                      "from_kwh": "0",
+                      "price": "1.08",
+                      "upto_kwh": "50"
+                    },
+                    "block_2": {
+                      "fixed": "17.87",
+                      "from_kwh": "50",
+                      "price": "2.57",
+                      "upto_kwh": "100"
+                    },
+                    "block_3": {
+                      "fixed": "17.87",
+                      "from_kwh": "100",
+                      "price": "4.24",
+                      "upto_kwh": "200"
+                    },
+                    "block_4": {
+                      "fixed": "17.87",
+                      "from_kwh": "200",
+                      "price": "6.60",
+                      "upto_kwh": "300"
+                    },
+                    "block_5": {
+                      "fixed": "17.87",
+                      "from_kwh": "300",
+                      "price": "6.78",
+                      "upto_kwh": "400"
+                    },
+                    "block_6": {
+                      "fixed": "17.87",
+                      "from_kwh": "400",
+                      "price": "6.83",
+                      "upto_kwh": "500"
+                    },
+                    "block_7": {
+                      "fixed": "17.87",
+                      "from_kwh": "500",
+                      "price": "6.84"
+                    }
+                  },
+                  "kind": "tiered_energy",
+                  "limits": "month",
+                  "pricing": "whole"
+                },
+                "percent": "0.5"
+              },
+              "tv_licence": {
+                "amount": "10",
+                "kind": "per_period",
+                "per": "month",
+                "share": "whole"
+              }
+            }
+          },
+          "upto_kwh": "199.99"
+        }
+      },
+      "kind": "by_total",
+      "limits": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.08"
+      },
+      "standing": "0"
+    }
+  }
+}
