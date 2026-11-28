@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "Distributienettarief, analoge meter",
+  "provider": "Fluvius Limburg (network operator)",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "be-vreg-distribution",
+    "url": "https://assets.vlaamsenutsregulator.be/2025-11/Distributienettarieven%20elektriciteit%202026.xlsx"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0871194"
+      },
+      "standing": "0.384849"
+    }
+  }
+}

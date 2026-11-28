@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "Distributienettarief, digitale meter",
+  "provider": "Fluvius Imewo (network operator)",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "be-vreg-distribution",
+    "url": "https://assets.vlaamsenutsregulator.be/2025-11/Distributienettarieven%20elektriciteit%202026.xlsx"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "amount": "11.291871",
+            "kind": "minimum",
+            "of": {
+              "kind": "demand",
+              "per": "month",
+              "price": "4.516748",
+              "window": "peak"
+            },
+            "per": "month"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0522864"
+      },
+      "standing": "0.048904"
+    }
+  }
+}
