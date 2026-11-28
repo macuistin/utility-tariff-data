@@ -152,11 +152,16 @@
       "name": "Cerius A/S",
       "tariffs": {
         "cerius-a-s-30tr-c-et": {
-          "name": "Nettarif C (30TR_C_ET), grid charge only",
+          "name": "Nettarif C (30TR_C_ET), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:4105dc38a90c4ac22cc8ffe99e42dbceba3cf7942b51df787ec69296f79ecf42",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:ad3ba6b06d181a15b62f8d52bf81a5782b7969840d206fbb5eee5159a6f0c751",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -182,11 +187,16 @@
       "name": "Dinel A/S",
       "tariffs": {
         "dinel-a-s-tcl-100-02": {
-          "name": "Nettarif C (TCL>100_02), grid charge only",
+          "name": "Nettarif C (TCL>100_02), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:2204bed93d269b0aa7d4c46705833395f4e0a3e48780b660d0660fbef242b610",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:96697ebcfdb416e620d50f46938225bc5b669e11e404dfef145699a6e8ee1f0e",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -197,11 +207,16 @@
       "name": "Elektrus A/S",
       "tariffs": {
         "elektrus-a-s-6000091": {
-          "name": "Nettarif C (6000091), grid charge only",
+          "name": "Nettarif C (6000091), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:46f8dac5be160320f994ef939dc76ed235c09f69270be15b410fefc40e0d430c",
               "effective_from": "2026-11-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:f16c296db3a2aff285ed56e4d40ff87284e77cf9c83c645da912971c3224843f",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -212,21 +227,31 @@
       "name": "Elnet Midt A/S",
       "tariffs": {
         "elnet-midt-a-s-t3001": {
-          "name": "Nettarif C (T3001), grid charge only",
+          "name": "Nettarif C (T3001), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:768c23a2d906a616e160c3fc78ad6161554b9ce4b63c30353237b722d9c9918c",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:b3fc5c8757f1b9d066c74b6aa2c76f14bc737e8758c24a098d001822f43bf681",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
         },
         "elnet-midt-a-s-t3002": {
-          "name": "Nettarif C (T3002), grid charge only",
+          "name": "Nettarif C (T3002), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:84b5995129656bb230d6e724361877794387fdfae683e0ed22db02fcc62de670",
               "effective_from": "2023-07-01",
+              "effective_to": "2026-05-01"
+            },
+            "2": {
+              "checksum": "sha256:763d17f3ea9d38e072c91aaba3435dcdf49050c1cd61ea67bee331ffd50e6e85",
+              "effective_from": "2026-05-01",
               "effective_to": null
             }
           }
@@ -382,11 +407,16 @@
       "name": "FLOW Elnet A/S",
       "tariffs": {
         "flow-elnet-a-s-fe1-nt-01": {
-          "name": "Nettarif C (FE1 NT-01), grid charge only",
+          "name": "Nettarif C (FE1 NT-01), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:e03cd9ed9ecbc38cc6220690e37a0c990a50133e991ce5cc0adf0b70d553f32d",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:3a76018bc6e7df2136e08ed6253147874e4ccbcf2cb4b7770f8108d09fc260fb",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -447,11 +477,16 @@
       "name": "Konstant Net A/S - 151",
       "tariffs": {
         "konstant-net-a-s-151-c-fbtntr-b": {
-          "name": "Nettarif C (C_FBTNTR_B), grid charge only",
+          "name": "Nettarif C (C_FBTNTR_B), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:89894e2e3c3a124cf1d14dfdcb953e1c703d26e49cbb3a6e5d704cfcaea80d71",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:1e4001ece55dbe4d9535bb7e5f11164bd1583cf42809a9744a142e7f77dbb799",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -462,11 +497,16 @@
       "name": "Konstant Net A/S - 245",
       "tariffs": {
         "konstant-net-a-s-245-c-fbtntr-b": {
-          "name": "Nettarif C (C_FBTNTR_B), grid charge only",
+          "name": "Nettarif C (C_FBTNTR_B), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:5f798d2a06925294c38708da96050bee6439427119cc43a4e1f74be6e442713e",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:2e3fdac5bd968e89438eec34161d6a0813ceb83641ae1d88c979b8facee0cb0a",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -477,11 +517,16 @@
       "name": "L-Net A/S",
       "tariffs": {
         "l-net-a-s-3000": {
-          "name": "Nettarif C (3000), grid charge only",
+          "name": "Nettarif C (3000), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:248359188c8e0190fc74bac1ac51bf858920f44f6c0b002784910d420ab6e659",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:80eb00d25d97db483c1cad930c0dd91a05e1af947a6edf0ca11d525a02304791",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -492,21 +537,31 @@
       "name": "Midtfyns Elforsyning  A.m.b.A",
       "tariffs": {
         "midtfyns-elforsyning-a-m-b-a-tnt15000": {
-          "name": "Nettarif C (TNT15000), grid charge only",
+          "name": "Nettarif C (TNT15000), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:30ab801b6f7f0097f5764516b324dd32a3bd82eb8a11318813596ddaabace524",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:b9efefb8e6fe717c005134ffad01b9080899450f8219bce8b30467dcd5ac71f8",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
         },
         "midtfyns-elforsyning-a-m-b-a-tnt15001": {
-          "name": "Nettarif C (TNT15001), grid charge only",
+          "name": "Nettarif C (TNT15001), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:867fa6e10d60d67f81b310e494ec605f91d85224e98173fc96cedbeae262815c",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:14bda713b82196b500a278fdbf7303df771178695c625acdb3e29dd3518b19ef",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -532,11 +587,16 @@
       "name": "N1 A/S - 131",
       "tariffs": {
         "n1-a-s-131-cd": {
-          "name": "Nettarif C (CD), grid charge only",
+          "name": "Nettarif C (CD), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:c18a48ecfbff2b95a35b32659249d0fa11c5f7f3419d715677c0146aad608dff",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:a6265ffe8465bdde1850511e68aedee4e7e56adb5d96aaa65075e54cd12eb818",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -547,21 +607,31 @@
       "name": "N1 A/S - 344",
       "tariffs": {
         "n1-a-s-344-t-c-f-f-td": {
-          "name": "Nettarif C (T-C-F-F-TD), grid charge only",
+          "name": "Nettarif C (T-C-F-F-TD), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:99afaa48cb061e26d612ecc4b3734bcdf6480c02f7bca5de5647cf850f94ed9f",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:b8c0dd1af979962b5347c3885c263a5b253f13cde87b6edf170112e5996a8a39",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
         },
         "n1-a-s-344-t-c-f-t-td": {
-          "name": "Nettarif C (T-C-F-T-TD), grid charge only",
+          "name": "Nettarif C (T-C-F-T-TD), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:2ab078455cccca73eeda426afa02390deb9dba38c7e8d429a813258313ed03a2",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:533cb6cfdf58c19be1b106b5df74244d5288ec32a0ef58b41f74ab2d420f1026",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -587,11 +657,16 @@
       "name": "NOE Net A/S",
       "tariffs": {
         "noe-net-a-s-30030": {
-          "name": "Nettarif C (30030), grid charge only",
+          "name": "Nettarif C (30030), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:cfd6309bdb8faedbae85a5e736e8b5768e7fa53cdec14306c7c6fc9c09db872e",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:bee5bb48f56fc6f51683befdcdd521228f71220fac2f6aa92281f5446ef659a9",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -602,11 +677,16 @@
       "name": "Nord Energi Net A/S",
       "tariffs": {
         "nord-energi-net-a-s-tac": {
-          "name": "Nettarif C (TAC), grid charge only",
+          "name": "Nettarif C (TAC), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:b564b42148ff97c6a2a800185ffa4350bf84f08aedaec86bc62b783c89836848",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:cbcbdb0de9631c64c99b2537e7628d1fe5eecb62b40d08d5f1b0201976ca6e3c",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -717,11 +797,16 @@
       "name": "Radius Elnet A/S",
       "tariffs": {
         "radius-elnet-a-s-dt-c-01": {
-          "name": "Nettarif C (DT_C_01), grid charge only",
+          "name": "Nettarif C (DT_C_01), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:ea71e298d90780c562922fc995b468f8e28c99ac493a34f317e343d04cc1d9ef",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:4f358c0dc8da4e2a47ae54ee20320ce6cc0913e49312f63d8cc5427d12f9ff6e",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -732,11 +817,16 @@
       "name": "RAH Net A/S",
       "tariffs": {
         "rah-net-a-s-rah-c": {
-          "name": "Nettarif C (RAH-C), grid charge only",
+          "name": "Nettarif C (RAH-C), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:493f3a83ed4828c469a40b300369a0e54ae674a2bdc326e46525d457d560244c",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:0b6f5dc8283c2143576e4882ca48e32813c684dc4c1e80ffc7f1c392a1009d65",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -787,11 +877,16 @@
       "name": "Sunds Net A.m.b.a",
       "tariffs": {
         "sunds-net-a-m-b-a-sef-nt-05": {
-          "name": "Nettarif C (SEF-NT-05), grid charge only",
+          "name": "Nettarif C (SEF-NT-05), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:322199bda4defe6ba5f843aeb22c855a61caf7da7fd1bc578926160862229aaf",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:169bdef49c1f33349284bb837a803478e6ff1f65ebf0c81b070b07e4d637f93a",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -802,11 +897,16 @@
       "name": "Tarm Elværk Net A/S",
       "tariffs": {
         "tarm-elvaerk-net-a-s-tev-nt-01t": {
-          "name": "Nettarif C (TEV-NT-01T), grid charge only",
+          "name": "Nettarif C (TEV-NT-01T), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:1077cb82cf51d4f344949ff79b1798d8b5879c6a29c11c890dcf0701f5ccac2f",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:c9f9a9cc48d9cfd39864e1b500773c5f40d54813601d0f780838a83a8388bbe5",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -817,11 +917,16 @@
       "name": "TREFOR El-net A/S",
       "tariffs": {
         "trefor-el-net-a-s-c": {
-          "name": "Nettarif C (C), grid charge only",
+          "name": "Nettarif C (C), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:da7411e2a7e2fc39ed64d6fc98b6f84efd77310a68ed3a3ff395b7a41c4f3cfe",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:a9bb51bb747f72ac92b763af8b87e2873d8a8253bfed97af27cad12308667178",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -872,21 +977,31 @@
       "name": "Veksel A/S",
       "tariffs": {
         "veksel-a-s-nt-01": {
-          "name": "Nettarif C (NT-01), grid charge only",
+          "name": "Nettarif C (NT-01), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:a9f2e822ac000af86c89d1bdcfb7df5597b588d5d0875401d2613435be5561e9",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:6d9c1ee5029ba6d26eea63e7889d4d342019e4a346c51490aa6885938e6924ab",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
         },
         "veksel-a-s-nt-10": {
-          "name": "Nettarif C (NT-10), grid charge only",
+          "name": "Nettarif C (NT-10), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:5a6696b321fa742d8ba8f9b556a80d0725f93beb0cba07c98b66ccb1f8bc2653",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-11-28"
+            },
+            "2": {
+              "checksum": "sha256:5245b9595341a035411ac164f533d0cc4f234eb8694a0a609a41e5a549f2c277",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "name": "Nettarif C (FE1 NT-01), with Energinet charges, tax and subscriptions",
+  "provider": "FLOW Elnet A/S",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "dk-energinet-datahub-pricelist",
+    "url": "https://www.energidataservice.dk/tso-electricity/DatahubPricelist"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "hours": "17:00-21:00",
+      "name": "17:00-21:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "17:00-21:00": "0.7177",
+        "Base": "0.3212"
+      },
+      "standing": "2.156164"
+    }
+  }
+}
