@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "Metered water supply (Severn Trent Water)",
+  "provider": "Severn Trent Water",
+  "service": "water",
+  "effective_from": "2026-04-01",
+  "source": {
+    "id": "gb-water-charges",
+    "url": "https://www.stwater.co.uk/content/dam/stw/my-account/our-charges/2026/st-end-user-charges-scheme-2026-27-hh.pdf"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "zone-10": {
+      "label": "Zone 10",
+      "rates": {
+        "Single rate": "2.4611"
+      },
+      "standing": "0.142"
+    },
+    "zone-9": {
+      "label": "Zone 9",
+      "rates": {
+        "Single rate": "2.3952"
+      },
+      "standing": "0.142"
+    },
+    "zones-1-8": {
+      "label": "Zones 1 to 8",
+      "rates": {
+        "Single rate": "2.5503"
+      },
+      "standing": "0.142"
+    }
+  }
+}

@@ -37,5 +37,176 @@
       "display": "m3"
     }
   },
-  "providers": {}
+  "providers": {
+    "affinity-water": {
+      "name": "Affinity Water",
+      "tariffs": {
+        "metered-water": {
+          "name": "Metered water supply (Affinity Water)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b6c15c60e0f442382a3b2b82fd8897fd55961ed30c4e46fe3ea2e10ce3429ff6",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "bournemouth-water": {
+      "name": "Bournemouth Water",
+      "tariffs": {
+        "metered-water": {
+          "name": "Metered water supply (Bournemouth Water)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:751b5797f176ec8216744d8a34d9acab62fd3c6919d72657e775aa43b1107612",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "bristol-water": {
+      "name": "Bristol Water",
+      "tariffs": {
+        "metered-water": {
+          "name": "Metered water supply (Bristol Water)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e8c80a27b216001f928e531d4623c842d6901d4cfc6816730fe56d92cd27e671",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "hafren-dyfrdwy": {
+      "name": "Hafren Dyfrdwy",
+      "tariffs": {
+        "metered-water": {
+          "name": "Metered water supply (Hafren Dyfrdwy)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b93d42caa79b7a120665918a30b8e864af129e98dd22494f08371b2161693d31",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        },
+        "metered-water-and-sewerage": {
+          "name": "Metered water supply and sewerage (Hafren Dyfrdwy)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cb3826d792a62f5f98a3fbd325515b38b5fe43efda4a16bdf5919d74283541e5",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "northumbrian-water": {
+      "name": "Northumbrian Water",
+      "tariffs": {
+        "metered-water": {
+          "name": "Metered water supply (Northumbrian Water)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:af476730da6756ec87012f6aef45e4ea5dfad9353eded93cd0e79c5b88007329",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        },
+        "metered-water-and-sewerage": {
+          "name": "Metered water supply and sewerage (Northumbrian Water)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8a5111504cb3a4a2f125fb6e6bc5fc8f7381a1e3282162da42a1407937cbf0cc",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "severn-trent": {
+      "name": "Severn Trent Water",
+      "tariffs": {
+        "metered-water": {
+          "name": "Metered water supply (Severn Trent Water)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7d4f2ddadba7c0b26c7e93992cc6477d3b1d05158a4e8886d5dcf314e0416701",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        },
+        "metered-water-and-sewerage": {
+          "name": "Metered water supply and sewerage (Severn Trent Water)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a509dfe567a3ef3f1971fb5fa079a43a89da6b08062408490c7ebf2734e6d3c3",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "south-west-water": {
+      "name": "South West Water",
+      "tariffs": {
+        "metered-water": {
+          "name": "Metered water supply (South West Water)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a180953cd7db24bb4c3aeba39cdfebe670d3f3ed2da5b68398fb102c4c6b67bf",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        },
+        "metered-water-and-sewerage": {
+          "name": "Metered water supply and sewerage (South West Water)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:775932db5786c39e71b547d6789ed71fca58c73ecfbe40e39a2defb4f77195f2",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "yorkshire-water": {
+      "name": "Yorkshire Water",
+      "tariffs": {
+        "metered-water": {
+          "name": "Metered water supply (Yorkshire Water)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:02362d83da85affdb2d8d5f592950e83b1cadde67f0a76a14f9617ede1c068fa",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        },
+        "metered-water-and-sewerage": {
+          "name": "Metered water supply and sewerage (Yorkshire Water)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:97a41159d1558158ac1a2c80e9a43d8ad6b20eccb6d726ee3d18ce8e9cdc0bfc",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

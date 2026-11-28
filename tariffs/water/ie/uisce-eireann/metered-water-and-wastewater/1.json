@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "Metered water and wastewater, non-domestic",
+  "provider": "Uisce Éireann",
+  "service": "water",
+  "customer_class": "commercial",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "ie-uisce-eireann",
+    "url": "https://www.water.ie/business/billing/charges"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "band-1": {
+      "label": "Band 1, <1,000m³",
+      "rates": {
+        "Single rate": "4.8"
+      },
+      "standing": "0.538712"
+    },
+    "band-2": {
+      "label": "Band 2, 1,000m³ - 19,999m³",
+      "rates": {
+        "Single rate": "4.25"
+      },
+      "standing": "1.622082"
+    },
+    "band-3": {
+      "label": "Band 3, 20,000m³ - 249,999m³ ",
+      "rates": {
+        "Single rate": "4.04"
+      },
+      "standing": "23.047644"
+    },
+    "band-4": {
+      "label": "Band 4, 250,000m³-2,299,999m³",
+      "rates": {
+        "Single rate": "3.84"
+      },
+      "standing": "402.951507"
+    }
+  }
+}

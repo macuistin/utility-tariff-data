@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Metered water supply (Yorkshire Water)",
+  "provider": "Yorkshire Water",
+  "service": "water",
+  "effective_from": "2026-04-01",
+  "source": {
+    "id": "gb-water-charges",
+    "url": "https://www.yorkshirewater.com/media/bjcdy5ih/48694_yw_charges-scheme-book_26-27_accessible_aw.pdf"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Yorkshire Water area",
+      "rates": {
+        "Single rate": "2.1838"
+      },
+      "standing": "0.148219"
+    }
+  }
+}

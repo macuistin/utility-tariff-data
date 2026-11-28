@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Metered water supply (Bournemouth Water)",
+  "provider": "Bournemouth Water",
+  "service": "water",
+  "effective_from": "2026-04-01",
+  "source": {
+    "id": "gb-water-charges",
+    "url": "https://www.bournemouthwater.co.uk/siteassets/documents/charges/household-charges/202627/bw-household-charges-scheme-2026-27-v1.1.pdf"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Bournemouth Water area",
+      "rates": {
+        "Single rate": "1.5511"
+      },
+      "standing": "0.09589"
+    }
+  }
+}

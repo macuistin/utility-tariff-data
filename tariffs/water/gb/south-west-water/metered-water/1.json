@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Metered water supply (South West Water)",
+  "provider": "South West Water",
+  "service": "water",
+  "effective_from": "2026-04-01",
+  "source": {
+    "id": "gb-water-charges",
+    "url": "https://www.southwestwater.co.uk/siteassets/documents/charges/household-charges/202627/sww-household-charges-scheme-2026-27.pdf"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "South West Water area",
+      "rates": {
+        "Single rate": "3.0158"
+      },
+      "standing": "0.249123"
+    }
+  }
+}

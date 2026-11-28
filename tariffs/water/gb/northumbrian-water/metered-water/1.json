@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Metered water supply (Northumbrian Water)",
+  "provider": "Northumbrian Water",
+  "service": "water",
+  "effective_from": "2026-04-01",
+  "source": {
+    "id": "gb-water-charges",
+    "url": "https://www.nwl.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-nw.pdf"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Northumbrian Water area",
+      "rates": {
+        "Single rate": "1.6169"
+      },
+      "standing": "0.167562"
+    }
+  }
+}

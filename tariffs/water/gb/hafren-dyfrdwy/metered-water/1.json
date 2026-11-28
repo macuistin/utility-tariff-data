@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "Metered water supply (Hafren Dyfrdwy)",
+  "provider": "Hafren Dyfrdwy",
+  "service": "water",
+  "effective_from": "2026-04-01",
+  "source": {
+    "id": "gb-water-charges",
+    "url": "https://www.hdcymru.co.uk/content/dam/stw/my-account/our-charges/2026/hd-end-user-charges-scheme-hh-2026-27.pdf"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "zone-b": {
+      "label": "Zone B",
+      "rates": {
+        "Single rate": "2.3663"
+      },
+      "standing": "0.147973"
+    },
+    "zone-c": {
+      "label": "Zone C",
+      "rates": {
+        "Single rate": "2.3274"
+      },
+      "standing": "0.147973"
+    },
+    "zones-a-d": {
+      "label": "Zones A and D",
+      "rates": {
+        "Single rate": "2.4247"
+      },
+      "standing": "0.147973"
+    }
+  }
+}

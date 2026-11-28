@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Metered water supply (Bristol Water)",
+  "provider": "Bristol Water",
+  "service": "water",
+  "effective_from": "2026-04-01",
+  "source": {
+    "id": "gb-water-charges",
+    "url": "https://www.bristolwater.co.uk/hubfs/BRL%20Household%20Charges%20Scheme%202026-27.pdf"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Bristol Water area",
+      "rates": {
+        "Single rate": "1.8795"
+      },
+      "standing": "0.189671"
+    }
+  }
+}

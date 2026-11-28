@@ -37,5 +37,31 @@
       "display": "m3"
     }
   },
-  "providers": {}
+  "providers": {
+    "uisce-eireann": {
+      "name": "Uisce Éireann",
+      "tariffs": {
+        "metered-water": {
+          "name": "Metered water, non-domestic",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f1e64f1917d1aa4b5be1ab67a7dd966174170ec78b62ceca85ebd66f97dd97ff",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "metered-water-and-wastewater": {
+          "name": "Metered water and wastewater, non-domestic",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8769c474fee6a3a89941f4a3b0fe4fda8050822ca9efd8db4fc2a84c7f75db0f",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

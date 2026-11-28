@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Metered water supply and sewerage (South West Water)",
+  "provider": "South West Water",
+  "service": "water",
+  "effective_from": "2026-04-01",
+  "source": {
+    "id": "gb-water-charges",
+    "url": "https://www.southwestwater.co.uk/siteassets/documents/charges/household-charges/202627/sww-household-charges-scheme-2026-27.pdf"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "no-surface-water": {
+      "label": "Without surface water drainage",
+      "rates": {
+        "Single rate": "7.1417"
+      },
+      "standing": "0.334411"
+    },
+    "surface-water": {
+      "label": "With surface water drainage",
+      "rates": {
+        "Single rate": "7.7016"
+      },
+      "standing": "0.425562"
+    }
+  }
+}
