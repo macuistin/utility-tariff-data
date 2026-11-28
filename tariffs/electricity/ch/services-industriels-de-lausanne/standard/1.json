@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "name": "Duo",
+  "provider": "Services Industriels de Lausanne",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "ch-elcom",
+    "url": "https://www.strompreis.elcom.admin.ch/operator/675"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Low"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "08:00-22:00",
+      "name": "High"
+    }
+  ],
+  "areas": {
+    "bfs-5584": {
+      "label": "Epalinges, Le Mont-sur-Lausanne",
+      "rates": {
+        "High": "0.29404",
+        "Low": "0.22844"
+      },
+      "standing": "0.246575"
+    },
+    "bfs-5585": {
+      "label": "Jouxtens-Mézery",
+      "rates": {
+        "High": "0.27504",
+        "Low": "0.20944"
+      },
+      "standing": "0.246575"
+    },
+    "bfs-5586": {
+      "label": "Lausanne",
+      "rates": {
+        "High": "0.31804",
+        "Low": "0.25244"
+      },
+      "standing": "0.246575"
+    },
+    "bfs-5589": {
+      "label": "Prilly",
+      "rates": {
+        "High": "0.29004",
+        "Low": "0.22444"
+      },
+      "standing": "0.246575"
+    },
+    "bfs-5648": {
+      "label": "Saint-Sulpice (VD)",
+      "rates": {
+        "High": "0.29204",
+        "Low": "0.22644"
+      },
+      "standing": "0.246575"
+    },
+    "bfs-6211": {
+      "label": "Collonges",
+      "rates": {
+        "High": "0.2758",
+        "Low": "0.2102"
+      },
+      "standing": "0.246575"
+    }
+  }
+}

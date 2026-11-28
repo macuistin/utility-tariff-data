@@ -103,6 +103,21 @@
         }
       }
     },
+    "azienda-energia-comunale": {
+      "name": "Azienda energia comunale",
+      "tariffs": {
+        "standard": {
+          "name": "Tariffa per consumo permanente",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:45cb625aa39b8dd9bd22490f81a82276924fa75f9098c66805a878b2cd7deb8a",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "bkw": {
       "name": "BKW Energie AG",
       "tariffs": {
@@ -546,6 +561,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:8a6d28cffd0d06949f0e18b7a11524e177a6814f8427d2f129088f8008da65f0",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "einwohnergemeinde-villigen-elektrizitaetsversorgung": {
+      "name": "Einwohnergemeinde Villigen, Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "Haushalt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c8cce2e08751e776325085e2b479cbd33b454c1c5cb81167c1207f3fb0a4c4f3",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -1513,6 +1543,21 @@
         }
       }
     },
+    "energie-thun-ag": {
+      "name": "Energie Thun AG",
+      "tariffs": {
+        "standard": {
+          "name": "Grundpfuus + Haushalt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2683f70c0a1c45504df96df0bf62040e57fa82b3dbeb8bd508f2b3202f004a8a",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "energie-versorgung-riggisberg-evr-ag": {
       "name": "Energie Versorgung Riggisberg (EVR) AG",
       "tariffs": {
@@ -2128,6 +2173,21 @@
         }
       }
     },
+    "gemeinde-wangen-sz-elektrizitaetswerk": {
+      "name": "Gemeinde Wangen SZ, Elektrizitätswerk",
+      "tariffs": {
+        "standard": {
+          "name": "EMN 050",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:703e6b58d3e8a2f6b7240e42a042423fafa0ed251f0202d1e2ba43054e938ba7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "gemeinde-warth-weiningen-elektrizitaetsversorgung": {
       "name": "Gemeinde Warth-Weiningen, Elektrizitätsversorgung",
       "tariffs": {
@@ -2241,6 +2301,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:f911bef44f3bcea1264edad96f93900824e40b4007cd3949712f9c121d7175df",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "genossenschaft-elektra-neukirch-egnach": {
+      "name": "Genossenschaft Elektra Neukirch-Egnach",
+      "tariffs": {
+        "standard": {
+          "name": "Basistarif EE 01 Haushalt / Kleingewerbe",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5ed0e8a01acead08a19af33cb3916ee863d00bf0d3cfdd5e9bf83503d1a7f05b",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -3043,6 +3118,21 @@
         }
       }
     },
+    "services-industriels-de-lausanne": {
+      "name": "Services Industriels de Lausanne",
+      "tariffs": {
+        "standard": {
+          "name": "Duo",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:193b0c2142b4d78af321c8e95d7b623e81b44520c3bde70b9368dbde589285ab",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "sinergy-infrastructure-sa": {
       "name": "Sinergy Infrastructure SA",
       "tariffs": {
@@ -3148,6 +3238,21 @@
         }
       }
     },
+    "technische-betriebe-glarus-nord-tbgn": {
+      "name": "Technische Betriebe Glarus Nord (TBGN)",
+      "tariffs": {
+        "standard": {
+          "name": "Der Blaue + NE 7 Basis",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2f72735c7acf25def7ea41d6dc70a057248a89c7a90692d2ccee03b47b5e8a54",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "technische-betriebe-kemmental-stromverkauf": {
       "name": "Technische Betriebe Kemmental, Stromverkauf",
       "tariffs": {
@@ -3231,6 +3336,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:766a8d0c8475a6843a83af8af53f8ae6b00a94365a9d396eb8746be955e0f425",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "werke-wangen-bruettisellen-elektrizitaetswerk": {
+      "name": "Werke Wangen-Brüttisellen, Elektrizitätswerk",
+      "tariffs": {
+        "standard": {
+          "name": "Acqua-Energie + Netz 400",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0ddca8e4f30aee07acb173799eb6ea48e94e4263a57f0c52b83674abdd54f5b6",
               "effective_from": "2026-01-01",
               "effective_to": null
             }

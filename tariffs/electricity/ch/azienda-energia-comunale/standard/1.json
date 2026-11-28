@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Tariffa per consumo permanente",
+  "provider": "Azienda energia comunale",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "ch-elcom",
+    "url": "https://www.strompreis.elcom.admin.ch/operator/16"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Low"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "name": "High"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Airolo",
+      "rates": {
+        "High": "0.2445",
+        "Low": "0.2105"
+      },
+      "standing": "0.328767"
+    }
+  }
+}

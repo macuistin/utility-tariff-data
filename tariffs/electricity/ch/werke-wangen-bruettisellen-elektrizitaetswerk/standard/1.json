@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "name": "Acqua-Energie + Netz 400",
+  "provider": "Werke Wangen-Brüttisellen, Elektrizitätswerk",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "ch-elcom",
+    "url": "https://www.strompreis.elcom.admin.ch/operator/586"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "High"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Low"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Wangen-Brüttisellen",
+      "rates": {
+        "High": "0.2774",
+        "Low": "0.2389"
+      },
+      "standing": "0.378082"
+    }
+  }
+}

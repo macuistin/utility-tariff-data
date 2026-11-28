@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "EMN 050",
+  "provider": "Gemeinde Wangen SZ, Elektrizitätswerk",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "ch-elcom",
+    "url": "https://www.strompreis.elcom.admin.ch/operator/420"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Low"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "name": "High"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Wangen (SZ)",
+      "rates": {
+        "High": "0.3394",
+        "Low": "0.2433"
+      },
+      "standing": "0.493151"
+    }
+  }
+}

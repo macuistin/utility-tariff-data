@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "name": "Der Blaue + NE 7 Basis",
+  "provider": "Technische Betriebe Glarus Nord (TBGN)",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "ch-elcom",
+    "url": "https://www.strompreis.elcom.admin.ch/operator/825"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Rate 4"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "07:00-20:00",
+      "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "name": "Rate 1"
+    },
+    {
+      "days": [
+        "sat"
+      ],
+      "hours": "07:00-13:00",
+      "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "name": "Rate 1 2"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "07:00-12:00",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Rate 2"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "17:00-20:00",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Rate 2 2"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "00:00-07:00",
+      "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "name": "Rate 3"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "20:00-00:00",
+      "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "name": "Rate 3 2"
+    },
+    {
+      "days": [
+        "sat"
+      ],
+      "hours": "00:00-07:00",
+      "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "name": "Rate 3 3"
+    },
+    {
+      "days": [
+        "sat"
+      ],
+      "hours": "13:00-00:00",
+      "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "name": "Rate 3 4"
+    },
+    {
+      "days": [
+        "sun"
+      ],
+      "hours": "00:00-23:59",
+      "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "name": "Rate 3 5"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Glarus Nord",
+      "rates": {
+        "Rate 1": "0.3248",
+        "Rate 1 2": "0.3248",
+        "Rate 2": "0.3218",
+        "Rate 2 2": "0.3218",
+        "Rate 3": "0.2728",
+        "Rate 3 2": "0.2728",
+        "Rate 3 3": "0.2728",
+        "Rate 3 4": "0.2728",
+        "Rate 3 5": "0.2728",
+        "Rate 4": "0.2558"
+      },
+      "standing": "0.532603"
+    }
+  }
+}

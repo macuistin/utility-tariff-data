@@ -1,11 +1,11 @@
-Last updated: 2026-11-26
+Last updated: 2026-11-28
 
 # Switzerland: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Grid operators' standard household tariffs are held where the regulator's figures show one rate for all hours, with energy, grid, metering, the federal levy and the municipal charge included. Where an operator prices day and night apart or by season, the tariff is held only when the operator's own tariff file gives the hours and the regulator's figures confirm it. The others are not held. Two utilities are held from their own tariff files without metering and municipal charges, so a bill priced from them is below a real bill.
-- Held: 214 providers and 214 tariffs. 214 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 222 providers and 222 tariffs. 222 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@ Last updated: 2026-11-26
 | Alpen Energie Dorfgemeinde Meiringen | Easy | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Arni Energie AG | Standard Energie (GV) + Standard (Haushalt) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Azienda Elettrica Grevasalvas | Tarif 1, NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
+| Azienda energia comunale | Tariffa per consumo permanente | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | BKW Energie AG | Energy Blue + Einheitstarif // Tarif unique | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-strompreise-schweiz |
 | Burgergemeinde Eischoll, Elektrizitätswerk | Niederspannung (NS) kleiner 40 A (Haushaltungen) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Comune di Bregaglia, Azienda Elettrica | Tariffa 1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
@@ -43,6 +44,7 @@ Last updated: 2026-11-26
 | Einwohnergemeinde Schafisheim, Elektrizitätsversorgung | KN.basic (E) + KN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Einwohnergemeinde Siselen, Elektrizitätsversorgung | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Einwohnergemeinde Unterlunkhofen, Elektrizitätsversorgung | E (E) + E (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
+| Einwohnergemeinde Villigen, Elektrizitätsversorgung | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Einwohnergemeinde Wilderswil, Elektrizitätsversorgung | Kleinbezüger + NS Kleinbezüger | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Einwohnergemeinde Windisch, Elektrizitätsversorgung | KN J | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Einwohnergemeinde Wohlenschwil, Elektrizitätsversorgung | Energiepreis + Netznutzungspreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
@@ -107,6 +109,7 @@ Last updated: 2026-11-26
 | Energie Kestenholz | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Energie Münchenbuchsee AG | S EMAG Wasser + S EMAG NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Energie Service Biel/Bienne (ESB) | Classique Seeland + Classique | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
+| Energie Thun AG | Grundpfuus + Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Energie Versorgung Riggisberg (EVR) AG | Haushalt erneuerbar + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Energie Wasser Bern | ewb.Natur.STROM Einfachtarif + Home | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Energie Wettingen AG | WASSERSTROM + BASIC | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
@@ -148,6 +151,7 @@ Last updated: 2026-11-26
 | Gemeinde Thusis, Energieversorgung | Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Gemeinde Ueken, Elektrizitätsversorgung | KN (E) + KN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Gemeinde Wagenhausen, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
+| Gemeinde Wangen SZ, Elektrizitätswerk | EMN 050 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Gemeinde Warth-Weiningen, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Gemeindebetriebe Lotzwil, Elektrizitätsversorgung | Energie ET + Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Gemeindewerke Rüti (ZH) | GWR Wasserenergie HGL | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
@@ -156,6 +160,7 @@ Last updated: 2026-11-26
 | Genossenschaft ELEKTRA Fislisbach | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Genossenschaft Elektra, Jegenstorf | elektraaqua+ + elektra b | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Genossenschaft Elektra Koppigen-Willadingen | easy + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
+| Genossenschaft Elektra Neukirch-Egnach | Basistarif EE 01 Haushalt / Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Genossenschaft ELEKTRA Oberrohrdorf | PK (E) + PK (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Genossenschaft Elektra Roggwil-Freidorf | ST - Haushalt < 50'000 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Genossenschaft Elektra Thal | ET Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
@@ -209,6 +214,7 @@ Last updated: 2026-11-26
 | Politische Gemeinde Wilen b. Wil, Elektrizitätsversorgung | Haushalt & Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Regio Energie Amriswil (REA) | Strom Small Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Regionalwerke AG Baden | primastrom + Netz - OL7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
+| Services Industriels de Lausanne | Duo | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Sinergy Infrastructure SA | Catégorie 1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Société des Forces Électriques de La Goule SA | La Goule Energy Blue, Tarif unique + BT TU | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Società Semplice Tra I Comuni, Concedenti Elin, Prestazioni di Servizio | Categoria A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
@@ -216,10 +222,12 @@ Last updated: 2026-11-26
 | tba energie ag | energie small + tba private | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Technische Betriebe Altstätten | Energie Basis + Einfachtarif 01 Netz | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Technische Betriebe Glarus | tb.grid mix | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
+| Technische Betriebe Glarus Nord (TBGN) | Der Blaue + NE 7 Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Technische Betriebe Kemmental, Stromverkauf | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Technische Gemeindebetriebe Hauptwil-Gottshaus, Elektrizitätsversorgung | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Thurplus | Tarif 1 Basistarif + Tarif 1 Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Werkbetrieb der Dorfgemeinde Matzingen | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Werkbetriebe Wynau (WBW) | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | Werke Rheineck, Elektrizitätsversorgung | Haushalt und Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
+| Werke Wangen-Brüttisellen, Elektrizitätswerk | Acqua-Energie + Netz 400 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
 | WWZ Energie AG | GV-Basis NaturStrom (Standard) + Basis NE 7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |

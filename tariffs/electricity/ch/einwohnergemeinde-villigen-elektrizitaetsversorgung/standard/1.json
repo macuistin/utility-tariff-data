@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "Haushalt",
+  "provider": "Einwohnergemeinde Villigen, Elektrizitätsversorgung",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "ch-elcom",
+    "url": "https://www.strompreis.elcom.admin.ch/operator/358"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Low"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "07:00-20:00",
+      "name": "High"
+    },
+    {
+      "days": [
+        "sat"
+      ],
+      "hours": "07:00-13:00",
+      "name": "High 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Villigen",
+      "rates": {
+        "High": "0.2693",
+        "High 2": "0.2693",
+        "Low": "0.2463"
+      },
+      "standing": "0.361644"
+    }
+  }
+}
