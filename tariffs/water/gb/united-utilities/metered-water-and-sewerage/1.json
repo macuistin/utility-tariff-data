@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Metered water supply and sewerage (United Utilities)",
+  "provider": "United Utilities",
+  "service": "water",
+  "effective_from": "2026-04-01",
+  "source": {
+    "id": "gb-united-utilities-water",
+    "url": "https://www.unitedutilities.com/my-account/your-bill/our-household-charges-20262027/how-bills-for-households-with-a-meter-are-changing-for-20262027/"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "no-surface-water": {
+      "label": "Without surface water drainage",
+      "rates": {
+        "Single rate": "5.51"
+      },
+      "standing": "0.197918"
+    },
+    "surface-water": {
+      "label": "With surface water drainage",
+      "rates": {
+        "Single rate": "5.51"
+      },
+      "standing": "0.486548"
+    }
+  }
+}

@@ -183,6 +183,31 @@
         }
       }
     },
+    "united-utilities": {
+      "name": "United Utilities",
+      "tariffs": {
+        "metered-water": {
+          "name": "Metered water supply (United Utilities)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:45f12b29d5cb8a706dea7fb98ad896f641d1e7e5ce8f47e3e3b1a29719a6bd20",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        },
+        "metered-water-and-sewerage": {
+          "name": "Metered water supply and sewerage (United Utilities)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e71c0b02e077aad9f3a9601dbf1913706bec3730f125a84d56135f711d7576c5",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "yorkshire-water": {
       "name": "Yorkshire Water",
       "tariffs": {
