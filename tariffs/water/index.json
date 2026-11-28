@@ -1,4 +1,37 @@
 {
   "schema": 1,
-  "countries": {}
+  "countries": {
+    "AU": {
+      "availability": "partial",
+      "checksum": "sha256:6b492a10c1534c1bb226902c06a8d6f33835966a86dfc9530369aa3d2d0cc507",
+      "path": "au/index.json",
+      "providers": 1,
+      "reason": "The residential water and wastewater prices of Sydney Water, Yarra Valley Water, South East Water and Hunter Water, and SA Water's water supply prices. The stormwater service charge, other water businesses and non-residential prices are not held.",
+      "tariffs": 1
+    },
+    "GB": {
+      "availability": "partial",
+      "checksum": "sha256:e6e2cdce18aabf974fd1cb2a99f6304e46b1f027c8747e9a73863eb51f52de21",
+      "path": "gb/index.json",
+      "providers": 0,
+      "reason": "The metered household tariffs of Severn Trent, Yorkshire Water, Bristol Water, Bournemouth Water, South West Water, Northumbrian Water, Affinity Water, Hafren Dyfrdwy and United Utilities. Other companies, surface water drainage, unmeasured and assessed charges and the social tariffs are not held.",
+      "tariffs": 0
+    },
+    "IE": {
+      "availability": "partial",
+      "checksum": "sha256:32c8e6b1126e15ac16ba3d9b16c3fc30c3694c7ebe60225e21b86bef06082a5c",
+      "path": "ie/index.json",
+      "providers": 0,
+      "reason": "The metered non-domestic water and wastewater charges of Uisce Éireann. Households pay no metered charge. Unmetered charges and trade effluent charges are not held.",
+      "tariffs": 0
+    },
+    "SG": {
+      "availability": "partial",
+      "checksum": "sha256:8703643acdbe2cd87dc33eff3a45495c7591b8e7cf2c02b7fb3a81cf455c3369",
+      "path": "sg/index.json",
+      "providers": 0,
+      "reason": "The domestic potable water price of PUB, typed by hand from its published water price page because its site refuses a script. The sanitary appliance fee and the support for households are not held.",
+      "tariffs": 0
+    }
+  }
 }

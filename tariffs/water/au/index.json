@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "country": "AU",
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "The residential water and wastewater prices of Sydney Water, Yarra Valley Water, South East Water and Hunter Water, and SA Water's water supply prices. The stormwater service charge, other water businesses and non-residential prices are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": true
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "regions": {
+    "AU-ACT": {
+      "name": "Australian Capital Territory"
+    },
+    "AU-NSW": {
+      "name": "New South Wales"
+    },
+    "AU-NT": {
+      "name": "Northern Territory"
+    },
+    "AU-QLD": {
+      "name": "Queensland"
+    },
+    "AU-SA": {
+      "name": "South Australia"
+    },
+    "AU-TAS": {
+      "name": "Tasmania"
+    },
+    "AU-VIC": {
+      "name": "Victoria"
+    },
+    "AU-WA": {
+      "name": "Western Australia"
+    }
+  },
+  "units": {
+    "water": {
+      "display": "m3"
+    }
+  },
+  "providers": {
+    "sydney-water": {
+      "name": "Sydney Water",
+      "tariffs": {
+        "residential": {
+          "name": "Residential water and wastewater",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d2a20910c5087120b2ca6db514e4bc1b1207403f71ce7be77f5d694a1b04f467",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

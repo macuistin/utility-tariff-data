@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "country": "IE",
+  "currency": "EUR",
+  "timezone": "Europe/Dublin",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "The metered non-domestic water and wastewater charges of Uisce Éireann. Households pay no metered charge. Unmetered charges and trade effluent charges are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": true
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "units": {
+    "water": {
+      "display": "m3"
+    }
+  },
+  "providers": {}
+}

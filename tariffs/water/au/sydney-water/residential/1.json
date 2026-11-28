@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Residential water and wastewater",
+  "provider": "Sydney Water",
+  "service": "water",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "au-sydney-water",
+    "url": "https://sydneywater.com.au/accounts-billing/paying-your-bill/our-prices/prices-your-home.html"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "3.41"
+      },
+      "standing": "2.353587"
+    }
+  }
+}
