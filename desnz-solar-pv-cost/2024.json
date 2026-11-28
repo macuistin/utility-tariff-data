@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "desnz-solar-pv-cost",
+  "period": "2024",
+  "fetched": "2026-11-28",
+  "source_url": "https://www.gov.uk/government/statistics/solar-pv-cost-data",
+  "credit": "Contains public sector information licensed under the Open Government Licence v3.0. Source: DESNZ, Solar PV cost data (MCS).",
+  "rows": [
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "GB"
+      },
+      "currency": "GBP",
+      "typical": "1910.11",
+      "basis": "median",
+      "vat": "incl",
+      "size": "0-4 kW",
+      "note": "Median cost per kW of total installed capacity in the financial year 2023/24, April to March, as paid."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "GB"
+      },
+      "currency": "GBP",
+      "typical": "1343.61",
+      "basis": "median",
+      "vat": "incl",
+      "size": "10-50 kW",
+      "note": "Median cost per kW of total installed capacity in the financial year 2023/24, April to March, as paid."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "GB"
+      },
+      "currency": "GBP",
+      "typical": "2066.73",
+      "basis": "median",
+      "vat": "incl",
+      "size": "4-10 kW",
+      "note": "Median cost per kW of total installed capacity in the financial year 2023/24, April to March, as paid."
+    }
+  ]
+}

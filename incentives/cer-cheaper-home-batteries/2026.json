@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "cer-cheaper-home-batteries",
+  "period": "2026",
+  "fetched": "2026-11-28",
+  "source_url": "https://cer.gov.au/news-and-media/media/2026/march/battery-rebates-are-changing-1-may-2026",
+  "credit": "Source: Clean Energy Regulator, Australian Government.",
+  "rows": [
+    {
+      "kind": "listed-only",
+      "item": "battery-installed",
+      "scope": {
+        "country": "AU"
+      },
+      "valid_from": "2026-05-01",
+      "means_tested": false,
+      "eligibility": "the first 14 kWh at 100% of the certificate factor; each kWh above 14 up to 28 at 60% of the certificate factor; each kWh above 28 up to 50 at 15% of the certificate factor",
+      "note": "Paid as certificates, so the dollar value depends on battery size and the certificate price."
+    }
+  ]
+}

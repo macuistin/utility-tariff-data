@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "hmrc-vat-energy-saving-materials",
+  "period": "2026",
+  "fetched": "2026-11-28",
+  "source_url": "https://www.gov.uk/guidance/vat-on-energy-saving-materials-and-heating-equipment-notice-7086",
+  "credit": "Contains public sector information licensed under the Open Government Licence v3.0. Source: HMRC VAT notice 708/6.",
+  "rows": [
+    {
+      "kind": "vat-relief",
+      "item": "battery-installed",
+      "scope": {
+        "country": "GB"
+      },
+      "percent": "0",
+      "valid_from": "2024-02-01",
+      "means_tested": false,
+      "note": "Installation in a home in the United Kingdom, as stated in HMRC VAT notice 708/6.",
+      "valid_to": "2027-03-31"
+    },
+    {
+      "kind": "vat-relief",
+      "item": "battery-installed",
+      "scope": {
+        "country": "GB"
+      },
+      "percent": "5",
+      "valid_from": "2027-04-01",
+      "means_tested": false,
+      "note": "Installation in a home in the United Kingdom, as stated in HMRC VAT notice 708/6."
+    },
+    {
+      "kind": "vat-relief",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "GB"
+      },
+      "percent": "0",
+      "valid_from": "2023-05-01",
+      "means_tested": false,
+      "note": "Installation in a home in the United Kingdom, as stated in HMRC VAT notice 708/6.",
+      "valid_to": "2027-03-31"
+    },
+    {
+      "kind": "vat-relief",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "GB"
+      },
+      "percent": "5",
+      "valid_from": "2027-04-01",
+      "means_tested": false,
+      "note": "Installation in a home in the United Kingdom, as stated in HMRC VAT notice 708/6."
+    },
+    {
+      "kind": "vat-relief",
+      "item": "solar-installed",
+      "scope": {
+        "country": "GB"
+      },
+      "percent": "0",
+      "valid_from": "2023-05-01",
+      "means_tested": false,
+      "note": "Installation in a home in the United Kingdom, as stated in HMRC VAT notice 708/6.",
+      "valid_to": "2027-03-31"
+    },
+    {
+      "kind": "vat-relief",
+      "item": "solar-installed",
+      "scope": {
+        "country": "GB"
+      },
+      "percent": "5",
+      "valid_from": "2027-04-01",
+      "means_tested": false,
+      "note": "Installation in a home in the United Kingdom, as stated in HMRC VAT notice 708/6."
+    }
+  ]
+}

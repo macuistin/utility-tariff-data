@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "kinds": {
+    "grant-fixed": "a fixed sum paid towards the item",
+    "grant-per-unit": "a sum for each kW or kWh, up to a size and often a cap",
+    "grant-percent": "a share of the cost paid as a grant",
+    "tax-credit-percent": "a share of the cost taken off a tax bill",
+    "vat-relief": "the sales tax rate that applies instead of the normal one, as a percentage",
+    "listed-only": "a scheme with no stated amount, listed so a reader can point to it"
+  },
+  "items": {
+    "solar-installed": "rooftop solar panels with inverter, installed",
+    "battery-installed": "home battery, installed",
+    "heat-pump-installed": "heat pump for a home, installed",
+    "ev-charger-installed": "home electric vehicle charger, installed"
+  },
+  "sources": {
+    "cer-cheaper-home-batteries": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "cer-cheaper-home-batteries/2026.json",
+          "checksum": "sha256:0dd3e0845b8d28673d2cb39857816aadad01bc4f2f2aa7e4f37d449f92d83bc8"
+        }
+      }
+    },
+    "gov-uk-boiler-upgrade-scheme": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "gov-uk-boiler-upgrade-scheme/2026.json",
+          "checksum": "sha256:252e0d7f1ac9d2f3ed8c05af614649fb6d9d8ff20eb9b0bc02cdbeb4f9913291"
+        }
+      }
+    },
+    "hmrc-vat-energy-saving-materials": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "hmrc-vat-energy-saving-materials/2026.json",
+          "checksum": "sha256:cb87459e0f20ced76bf937eec684109aeaef97b53835cf773e9b37473ade0137"
+        }
+      }
+    }
+  }
+}

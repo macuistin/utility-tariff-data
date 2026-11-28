@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "gov-uk-boiler-upgrade-scheme",
+  "period": "2026",
+  "fetched": "2026-11-28",
+  "source_url": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get",
+  "credit": "Contains public sector information licensed under the Open Government Licence v3.0. Source: GOV.UK.",
+  "rows": [
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "GB",
+        "region": "England and Wales"
+      },
+      "currency": "GBP",
+      "amount": "1500",
+      "size": "air source",
+      "means_tested": false,
+      "valid_to": "2027-03-31",
+      "eligibility": "heated by oil or LPG with no mains gas connection",
+      "note": "One grant for each property. Stated on the scheme's page, read each month."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "GB",
+        "region": "England and Wales"
+      },
+      "currency": "GBP",
+      "amount": "7500",
+      "size": "air source",
+      "means_tested": false,
+      "note": "One grant for each property. Stated on the scheme's page, read each month."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "GB",
+        "region": "England and Wales"
+      },
+      "currency": "GBP",
+      "amount": "2500",
+      "size": "air-to-air",
+      "means_tested": false,
+      "note": "One grant for each property. Stated on the scheme's page, read each month."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "GB",
+        "region": "England and Wales"
+      },
+      "currency": "GBP",
+      "amount": "1500",
+      "size": "ground source",
+      "means_tested": false,
+      "valid_to": "2027-03-31",
+      "eligibility": "heated by oil or LPG with no mains gas connection",
+      "note": "One grant for each property. Stated on the scheme's page, read each month."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "GB",
+        "region": "England and Wales"
+      },
+      "currency": "GBP",
+      "amount": "7500",
+      "size": "ground source",
+      "means_tested": false,
+      "note": "One grant for each property. Stated on the scheme's page, read each month."
+    }
+  ]
+}

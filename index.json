@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "items": {
+    "solar-installed": "rooftop solar panels with inverter, installed",
+    "battery-installed": "home battery, installed",
+    "heat-pump-installed": "heat pump for a home, installed",
+    "ev-charger-installed": "home electric vehicle charger, installed"
+  },
+  "bases": {
+    "median": "the middle price of the installations the source counted",
+    "mean": "the average price of the installations the source counted",
+    "typical": "the typical price the source states, with a range where it gives one",
+    "benchmark": "a modelled benchmark cost, not a count of installations",
+    "cost-ceiling": "the most a grant scheme counts as cost, not a price paid"
+  },
+  "sources": {
+    "desnz-solar-pv-cost": {
+      "latest": "2026",
+      "periods": {
+        "2024": {
+          "path": "desnz-solar-pv-cost/2024.json",
+          "checksum": "sha256:7b36a322b25c6b072856ea2d1332afeb9cec0cd86f39accb09f784f927674bbf"
+        },
+        "2025": {
+          "path": "desnz-solar-pv-cost/2025.json",
+          "checksum": "sha256:81034b8f2a80bf8d6f14c2d423d34b780d196c8ad962a82c7014c1c3ae62cb7a"
+        },
+        "2026": {
+          "path": "desnz-solar-pv-cost/2026.json",
+          "checksum": "sha256:ad8992f68ae640a0df9fb9bf06084c5d75f9ceb5a3ef07f7dd9ebef0297cc02e"
+        }
+      }
+    }
+  }
+}
