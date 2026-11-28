@@ -308,6 +308,31 @@
         }
       }
     },
+    "energyasset": {
+      "name": "energyasset.es",
+      "tariffs": {
+        "tarifa-plana-lanzamiento": {
+          "name": "Tarifa Plana Lanzamiento",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3d517b47653e511cd87adf9c90e592b32935cb50b7d96a69bbfbcc080542b95b",
+              "effective_from": "2026-10-11",
+              "effective_to": null
+            }
+          }
+        },
+        "tarifa-precio-por-periodo": {
+          "name": "Tarifa Precio por Periodo",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:86d0fd2d2204b159192a0f60d908da7d5bcc37bc8d1dc948ac7bc90f4279ae07",
+              "effective_from": "2026-11-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "energyavm": {
       "name": "energyavm.es",
       "tariffs": {
@@ -382,6 +407,31 @@
             "1": {
               "checksum": "sha256:026aeca60c32992d4848a8eca7f49a79d3181ca2258137cf331319476721722b",
               "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "fenieenergia": {
+      "name": "fenieenergia.es",
+      "tariffs": {
+        "fijo-3-periodos-2-0td": {
+          "name": "Fijo 3 Periodos 2.0TD",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4f5e10f2d5d03ef73d00038a3ccba416d0134d3869495a1a98931d01626ccd1e",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "fijo-energetico-3p-2-0td": {
+          "name": "Fijo Energético 3P 2.0TD",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a1fb7c86d582da5ee4a24142655f4e7c18abf0cf40caedb875c60a91dc4434bc",
+              "effective_from": "2026-11-16",
               "effective_to": null
             }
           }
@@ -682,6 +732,21 @@
             "1": {
               "checksum": "sha256:fdea6558649f546a498ad2e3b1eb9b80843058e2f916949ca12e3e6356664de1",
               "effective_from": "2026-09-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "qener": {
+      "name": "qener.es",
+      "tariffs": {
+        "2-0-td-fija": {
+          "name": "2.0 TD Fija",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:144f294aae8dd87de3bdb02bfb7f52a7f81c99e3f77837f978bc0880dc11b548",
+              "effective_from": "2026-11-01",
               "effective_to": null
             }
           }

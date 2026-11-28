@@ -1,11 +1,11 @@
-Last updated: 2026-11-25
+Last updated: 2026-11-28
 
 # Spain: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Only the energy prices by period are held, with VAT and the electricity tax on them. The power term, priced per kW of contracted power per year and billed by the day, is not held, nor are the meter rental, the social bonus financing and promotions, so a bill is short of those. Indexed offers (PVPC), offers with the supplier's own hours, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.
-- Held: 25 providers and 55 tariffs. 55 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 28 providers and 60 tariffs. 60 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -26,6 +26,8 @@ Last updated: 2026-11-25
 | energianufri.com | ENERGIA NUFRI - SOLAR | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | es-cnmc |
 | energianufri.com | ENERGIA NUFRI - UNIVERSAL CON HORARIOS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | es-cnmc |
 | energianufri.com | ENERGIA NUFRI - UNIVERSAL SIN HORARIOS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | es-cnmc |
+| energyasset.es | Tarifa Plana Lanzamiento | import | Current | 2026-10-11 | open | 1 | 2026-10-11 | es-cnmc |
+| energyasset.es | Tarifa Precio por Periodo | import | Current | 2026-11-10 | open | 1 | 2026-11-10 | es-cnmc |
 | energyavm.es | Fórmula fija 3 PERIODOS | import | Current | 2026-10-07 | open | 1 | 2026-10-07 | es-cnmc |
 | energyavm.es | Fórmula Fija Única 24HORAS | import | Current | 2026-10-07 | open | 1 | 2026-10-07 | es-cnmc |
 | energyavm.es | TELEFÓNICO. FLEXIBLE 3 PERIODOS | import | Current | 2026-10-07 | open | 1 | 2026-10-07 | es-cnmc |
@@ -33,6 +35,8 @@ Last updated: 2026-11-25
 | energyavm.es | TELEFÓNICO. PRECIO ÚNICO | import | Current | 2026-10-07 | open | 1 | 2026-10-07 | es-cnmc |
 | estabanell.com | Tarifa con discriminación horaria | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | es-cnmc |
 | estabanell.com | Tarifa de luz 24 horas | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | es-cnmc |
+| fenieenergia.es | Fijo 3 Periodos 2.0TD | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | es-cnmc |
+| fenieenergia.es | Fijo Energético 3P 2.0TD | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | es-cnmc |
 | iberdrola.es | 2.0TD Plan Online 3 Precios (0-10kW) | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | es-cnmc |
 | imaginaenergia.com | PLAN BASE NOCHE Y FINDES | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | es-cnmc |
 | imaginaenergia.com | PLAN BASE NOCHE Y FINDES 4-8 MWh | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | es-cnmc |
@@ -57,6 +61,7 @@ Last updated: 2026-11-25
 | octopusenergy.es | Octopus Relax Dúo | import | Current | 2026-11-22 | open | 1 | 2026-11-22 | es-cnmc |
 | octopusenergy.es | OCTOPUS SOLAR | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | es-cnmc |
 | papernest.es | Tarifa 24h | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | es-cnmc |
+| qener.es | 2.0 TD Fija | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | es-cnmc |
 | urusenergy.com | URUS 3P | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | es-cnmc |
 | visalia.es | Fijo 24 h | import | Current | 2026-03-08 | open | 1 | 2026-03-08 | es-cnmc |
 | visalia.es | Visalia 3 Precios | import | Current | 2026-03-08 | open | 1 | 2026-03-08 | es-cnmc |
