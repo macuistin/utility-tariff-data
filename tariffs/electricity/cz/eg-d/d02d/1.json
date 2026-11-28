@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "name": "Regulated charges, D02d, single tariff, medium use",
+  "provider": "EG.D (distributor)",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "cz-eru-regulated-charges",
+    "url": "https://www.eru.gov.cz/sites/default/files/obsah/prilohy/erv182025.pdf"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "1x25-3x10": {
+      "label": "D02d, single tariff, medium use, breaker 1x25 or 3x10 A",
+      "rates": {
+        "All day": "2.45958"
+      },
+      "standing": "3.579288"
+    },
+    "3x16": {
+      "label": "D02d, single tariff, medium use, breaker 3x16 A",
+      "rates": {
+        "All day": "2.45958"
+      },
+      "standing": "5.55189"
+    },
+    "3x20": {
+      "label": "D02d, single tariff, medium use, breaker 3x20 A",
+      "rates": {
+        "All day": "2.45958"
+      },
+      "standing": "6.866959"
+    },
+    "3x25": {
+      "label": "D02d, single tariff, medium use, breaker 3x25 A",
+      "rates": {
+        "All day": "2.45958"
+      },
+      "standing": "8.510795"
+    },
+    "3x32": {
+      "label": "D02d, single tariff, medium use, breaker 3x32 A",
+      "rates": {
+        "All day": "2.45958"
+      },
+      "standing": "10.812164"
+    },
+    "3x40": {
+      "label": "D02d, single tariff, medium use, breaker 3x40 A",
+      "rates": {
+        "All day": "2.45958"
+      },
+      "standing": "13.442301"
+    },
+    "3x50": {
+      "label": "D02d, single tariff, medium use, breaker 3x50 A",
+      "rates": {
+        "All day": "2.45958"
+      },
+      "standing": "16.729973"
+    },
+    "3x63": {
+      "label": "D02d, single tariff, medium use, breaker 3x63 A",
+      "rates": {
+        "All day": "2.45958"
+      },
+      "standing": "20.971068"
+    }
+  }
+}

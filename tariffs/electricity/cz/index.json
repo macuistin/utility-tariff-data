@@ -42,5 +42,81 @@
       "percent": "$country.vat_percent"
     }
   },
-  "providers": {}
+  "providers": {
+    "cez-distribuce": {
+      "name": "ČEZ Distribuce (distributor)",
+      "tariffs": {
+        "d01d": {
+          "name": "Regulated charges, D01d, single tariff, small use",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f2b77a0b8529c0fcf6bc6c9bbf376c62ed24967b1c29e243920954ffa3226ba4",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "d02d": {
+          "name": "Regulated charges, D02d, single tariff, medium use",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bf1b83b3e3f0b178cd72d9e0bb707b0d27b7801c83d588a436222e88fdb20ebc",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
+    "eg-d": {
+      "name": "EG.D (distributor)",
+      "tariffs": {
+        "d01d": {
+          "name": "Regulated charges, D01d, single tariff, small use",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:36b8cf4083bb0d5dff77fe52c4d6426056762531eeccc8c0cc9edb41477313b1",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "d02d": {
+          "name": "Regulated charges, D02d, single tariff, medium use",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4e104f3ef71d7b9b0c72e684c073af248214f501ace3a54f6599957b47961864",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
+    "predistribuce": {
+      "name": "PREdistribuce (distributor)",
+      "tariffs": {
+        "d01d": {
+          "name": "Regulated charges, D01d, single tariff, small use",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:da18ed0b008b7927979cbc846ed1a41fc69eb0dc8c65dd9f461162ad074973d6",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "d02d": {
+          "name": "Regulated charges, D02d, single tariff, medium use",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c41786ad08dbfaf89a4df255022ef1deeb2af3077ad7453ed41c3fd012756497",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    }
+  }
 }
