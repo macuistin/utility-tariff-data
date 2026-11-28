@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Nordland",
+  "provider": "NORANETT AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "capacity": {
+          "kind": "capacity_steps",
+          "steps": {
+            "step_1": {
+              "price": "310",
+              "upto_kw": "2"
+            },
+            "step_10": {
+              "price": "1700",
+              "upto_kw": "35"
+            },
+            "step_11": {
+              "price": "1900",
+              "upto_kw": "40"
+            },
+            "step_12": {
+              "price": "2100",
+              "upto_kw": "45"
+            },
+            "step_13": {
+              "price": "2400",
+              "upto_kw": "50"
+            },
+            "step_14": {
+              "price": "3600",
+              "upto_kw": "75"
+            },
+            "step_15": {
+              "price": "5300",
+              "upto_kw": "100"
+            },
+            "step_16": {
+              "price": "7100",
+              "upto_kw": "125"
+            },
+            "step_17": {
+              "price": "8900",
+              "upto_kw": "150"
+            },
+            "step_18": {
+              "price": "10700",
+              "upto_kw": "175"
+            },
+            "step_19": {
+              "price": "12500",
+              "upto_kw": "200"
+            },
+            "step_2": {
+              "price": "440",
+              "upto_kw": "4"
+            },
+            "step_20": {
+              "price": "17800"
+            },
+            "step_3": {
+              "price": "530",
+              "upto_kw": "6"
+            },
+            "step_4": {
+              "price": "610",
+              "upto_kw": "8"
+            },
+            "step_5": {
+              "price": "680",
+              "upto_kw": "10"
+            },
+            "step_6": {
+              "price": "750",
+              "upto_kw": "15"
+            },
+            "step_7": {
+              "price": "890",
+              "upto_kw": "20"
+            },
+            "step_8": {
+              "price": "1200",
+              "upto_kw": "25"
+            },
+            "step_9": {
+              "price": "1400",
+              "upto_kw": "30"
+            }
+          },
+          "window": "peak"
+        },
+        "electricity_tax": {
+          "amount": "0.0713",
+          "kind": "per_kwh"
+        },
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.018"
+      },
+      "standing": "0"
+    }
+  }
+}

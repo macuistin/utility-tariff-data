@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Rogaland",
+  "provider": "KE NETT AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "capacity_steps",
+            "steps": {
+              "step_1": {
+                "price": "200",
+                "upto_kw": "5"
+              },
+              "step_2": {
+                "price": "300",
+                "upto_kw": "10"
+              },
+              "step_3": {
+                "price": "450",
+                "upto_kw": "15"
+              },
+              "step_4": {
+                "price": "670",
+                "upto_kw": "20"
+              },
+              "step_5": {
+                "price": "810",
+                "upto_kw": "25"
+              },
+              "step_6": {
+                "price": "1650",
+                "upto_kw": "50"
+              },
+              "step_7": {
+                "price": "2100",
+                "upto_kw": "75"
+              },
+              "step_8": {
+                "price": "2800",
+                "upto_kw": "100"
+              },
+              "step_9": {
+                "price": "5390"
+              }
+            },
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.0713",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekday 22:00-06:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "00:00-12:00",
+      "name": "Weekend 00:00-12:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "12:00-00:00",
+      "name": "Weekend 12:00-00:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.19",
+        "Weekday 22:00-06:00": "0.09",
+        "Weekend 00:00-12:00": "0.09",
+        "Weekend 12:00-00:00": "0.09"
+      },
+      "standing": "0"
+    }
+  }
+}

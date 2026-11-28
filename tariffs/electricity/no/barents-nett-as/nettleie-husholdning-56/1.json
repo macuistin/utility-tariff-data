@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Finnmark",
+  "provider": "BARENTS NETT AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "capacity": {
+          "kind": "capacity_steps",
+          "steps": {
+            "step_1": {
+              "price": "517",
+              "upto_kw": "2"
+            },
+            "step_2": {
+              "price": "569",
+              "upto_kw": "5"
+            },
+            "step_3": {
+              "price": "620",
+              "upto_kw": "10"
+            },
+            "step_4": {
+              "price": "673",
+              "upto_kw": "15"
+            },
+            "step_5": {
+              "price": "776",
+              "upto_kw": "20"
+            },
+            "step_6": {
+              "price": "931"
+            }
+          },
+          "window": "peak"
+        },
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.1232"
+      },
+      "standing": "0"
+    }
+  }
+}

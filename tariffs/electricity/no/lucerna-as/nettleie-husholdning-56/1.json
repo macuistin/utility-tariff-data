@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Finnmark",
+  "provider": "LUCERNA AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "capacity": {
+          "kind": "capacity_steps",
+          "steps": {
+            "step_1": {
+              "price": "259",
+              "upto_kw": "2"
+            },
+            "step_2": {
+              "price": "311",
+              "upto_kw": "5"
+            },
+            "step_3": {
+              "price": "376",
+              "upto_kw": "10"
+            },
+            "step_4": {
+              "price": "415",
+              "upto_kw": "15"
+            },
+            "step_5": {
+              "price": "519",
+              "upto_kw": "20"
+            },
+            "step_6": {
+              "price": "584",
+              "upto_kw": "25"
+            },
+            "step_7": {
+              "price": "649",
+              "upto_kw": "50"
+            },
+            "step_8": {
+              "price": "713",
+              "upto_kw": "75"
+            },
+            "step_9": {
+              "price": "778"
+            }
+          },
+          "window": "peak"
+        },
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekday 22:00-06:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekend 22:00-06:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2032",
+        "Weekday 22:00-06:00": "0.1432",
+        "Weekend 22:00-06:00": "0.1432"
+      },
+      "standing": "0"
+    }
+  }
+}

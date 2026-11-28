@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Østfold",
+  "provider": "GLITRE NETT AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "capacity_steps",
+            "steps": {
+              "step_1": {
+                "price": "132",
+                "upto_kw": "2"
+              },
+              "step_10": {
+                "price": "5752"
+              },
+              "step_2": {
+                "price": "216",
+                "upto_kw": "5"
+              },
+              "step_3": {
+                "price": "364",
+                "upto_kw": "10"
+              },
+              "step_4": {
+                "price": "612",
+                "upto_kw": "15"
+              },
+              "step_5": {
+                "price": "820",
+                "upto_kw": "20"
+              },
+              "step_6": {
+                "price": "1020",
+                "upto_kw": "25"
+              },
+              "step_7": {
+                "price": "1650",
+                "upto_kw": "50"
+              },
+              "step_8": {
+                "price": "2460",
+                "upto_kw": "75"
+              },
+              "step_9": {
+                "price": "3284",
+                "upto_kw": "100"
+              }
+            },
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.0713",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekday 22:00-06:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekend 22:00-06:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2887",
+        "Weekday 22:00-06:00": "0.1687",
+        "Weekend 22:00-06:00": "0.1687"
+      },
+      "standing": "0"
+    }
+  }
+}

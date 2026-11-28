@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Nordland",
+  "provider": "MELØY ENERGI AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "capacity": {
+          "kind": "capacity_steps",
+          "steps": {
+            "step_1": {
+              "price": "305",
+              "upto_kw": "2"
+            },
+            "step_10": {
+              "price": "762"
+            },
+            "step_2": {
+              "price": "366",
+              "upto_kw": "5"
+            },
+            "step_3": {
+              "price": "396",
+              "upto_kw": "10"
+            },
+            "step_4": {
+              "price": "427",
+              "upto_kw": "15"
+            },
+            "step_5": {
+              "price": "457",
+              "upto_kw": "20"
+            },
+            "step_6": {
+              "price": "533",
+              "upto_kw": "25"
+            },
+            "step_7": {
+              "price": "579",
+              "upto_kw": "50"
+            },
+            "step_8": {
+              "price": "640",
+              "upto_kw": "75"
+            },
+            "step_9": {
+              "price": "701",
+              "upto_kw": "100"
+            }
+          },
+          "window": "peak"
+        },
+        "electricity_tax": {
+          "amount": "0.0713",
+          "kind": "per_kwh"
+        },
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekday 22:00-06:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekend 22:00-06:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.284",
+        "Weekday 22:00-06:00": "0.184",
+        "Weekend 22:00-06:00": "0.184"
+      },
+      "standing": "0"
+    }
+  }
+}

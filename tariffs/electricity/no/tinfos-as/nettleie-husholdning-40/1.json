@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Telemark",
+  "provider": "TINFOS AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "capacity_steps",
+            "steps": {
+              "step_1": {
+                "price": "339",
+                "upto_kw": "5"
+              },
+              "step_2": {
+                "price": "534",
+                "upto_kw": "10"
+              },
+              "step_3": {
+                "price": "728",
+                "upto_kw": "15"
+              },
+              "step_4": {
+                "price": "922",
+                "upto_kw": "20"
+              },
+              "step_5": {
+                "price": "1117",
+                "upto_kw": "25"
+              },
+              "step_6": {
+                "price": "1700",
+                "upto_kw": "50"
+              },
+              "step_7": {
+                "price": "4856"
+              }
+            },
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.0713",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.19"
+      },
+      "standing": "0"
+    }
+  }
+}

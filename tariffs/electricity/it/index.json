@@ -94,6 +94,51 @@
     }
   },
   "providers": {
+    "arera": {
+      "name": "ARERA, regulated service (tutele graduali)",
+      "tariffs": {
+        "tutele-graduali-fasce-non-residente": {
+          "name": "Tutele graduali, time-of-use F1 F2 F3, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:113f8161bd0654f9916f191344d94a211b42ddd0f1a9d1e588b118c4e7e0e5a0",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tutele-graduali-fasce-residente": {
+          "name": "Tutele graduali, time-of-use F1 F2 F3, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e07d3ff53abc5a475ac12d03b5f80386d9a194d200e59f29effd54701636d3c3",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tutele-graduali-non-residente": {
+          "name": "Tutele graduali, single rate, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1e2487304360e5e28a0e57b2cd7f92ae34695ff9c3f63f3d2bac4ceef8ad110e",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tutele-graduali-residente": {
+          "name": "Tutele graduali, single rate, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5150fde7910c3f9a76c81e5210953c197b6ca55274a552f5dd5e1619cab1454b",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "octopus-energy-italia": {
       "name": "Octopus Energy Italia",
       "tariffs": {

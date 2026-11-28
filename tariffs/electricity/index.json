@@ -281,15 +281,15 @@
     },
     "IT": {
       "availability": "partial",
-      "checksum": "sha256:23eb3916886eb2668fba40e8778cf82e4acfa95b8d4f296642c767f0333bd857",
+      "checksum": "sha256:882b136d0f98e2189abdceda61428c3707fe83d3a5dc9a678d80dadc94ffae24",
       "path": "it/index.json",
-      "providers": 1,
+      "providers": 2,
       "reason": "The regulated household service (tutele graduali) from ARERA, single-rate and time-of-use (F1, F2, F3) prices, with excise and VAT and a bill that needs the contracted power. It does not hold the TV licence. The fixed-price household electricity offers of Octopus Energy Italia, from its tariff page. The prices are the supplier's part only: the energy price and the fixed fee, before VAT and excise, with network losses. Transport and meter charges, system charges and taxes are not in them, so a bill is lower than a real one. Offers indexed to the wholesale price, offers with separate F1 and F23 prices, offers that can only be taken by phone and gas offers are not held. The ARERA Portale Offerte, which lists every offer, refuses automated requests.",
       "reason_local": {
         "language": "it",
         "text": "Il servizio regolato per le famiglie (tutele graduali) di ARERA, prezzi monorari e a fasce orarie (F1, F2, F3), con accise e IVA; la bolletta richiede la potenza impegnata. Non include il canone Rai. Le offerte di energia elettrica a prezzo fisso per le famiglie di Octopus Energy Italia, lette dalla sua pagina delle tariffe. I prezzi comprendono solo la parte del fornitore: il prezzo dell'energia e la quota fissa, prima di IVA e accise, con le perdite di rete. Trasporto e gestione del contatore, oneri di sistema e imposte non sono inclusi, quindi una bolletta reale è più alta. Non sono incluse le offerte indicizzate al prezzo all'ingrosso, quelle con prezzi separati F1 e F23, quelle attivabili solo per telefono e le offerte gas. Il Portale Offerte di ARERA, che elenca tutte le offerte, rifiuta le richieste automatiche."
       },
-      "tariffs": 3
+      "tariffs": 7
     },
     "JP": {
       "availability": "partial",
@@ -406,15 +406,15 @@
     },
     "NO": {
       "availability": "partial",
-      "checksum": "sha256:e0732ca20afdffd023d4cacb584c15af7c967dd3e0c1a3743fa9a994e7768584",
+      "checksum": "sha256:7afc821b8dab1ee84e61348f7342a6980ce5391aa4de317ad1f219db58a5b1de",
       "path": "no/index.json",
-      "providers": 61,
+      "providers": 129,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The suppliers' plans hold the energy price and monthly fee of fixed, variable and hourly spot price contracts, from Forbrukerrådet's price comparison. The grid companies' plans (NVE) hold the grid charge for households: energy by hour on a weekday and at the weekend, a monthly fixed part by the household's own peak in kW (the bill needs the peaks of the month), the electricity tax and VAT, but not another season's price or public holidays. An hourly spot contract is priced on the hourly spot price of its price area plus the supplier's markup. A supplier's plan alone leaves out the grid tariff and the electricity tax, so a bill priced from it is below a real bill. Monthly spot price contracts, Norgespris and surplus buy-back are not held. Prices include 25% VAT; the VAT-free prices of Nordland, Troms and Finnmark are not held.",
       "reason_local": {
         "language": "nb",
         "text": "Det er to slags tariffer, og en regning kræver én av hver. Leverandørenes tariffer har energipris og fast månedsbeløp for fastpris-, variabelpris- og timespotavtaler, fra Forbrukerrådets strømprisoversikt. Nettselskapenes tariffer (NVE) har nettleien for husholdninger: energiledd per time på hverdager og i helgen, fastledd per måned etter kundens egen effekt i kW (regningen trenger månedens topper), forbruksavgift og mva, men ikke en annen sesongs pris eller helligdager. Leverandørens tariff alene mangler nettleie og forbruksavgift, så en regning beregnet fra den blir lavere enn en ekte regning. En timespotavtale prises på timesprisen i prisområdet pluss leverandørens påslag. Avtaler med månedlig spotpris, Norgespris og plusskundeavtaler er ikke lagt inn. Prisene er med 25 % merverdiavgift; de mva-frie prisene i Nordland, Troms og Finnmark er ikke lagt inn."
       },
-      "tariffs": 291
+      "tariffs": 388
     },
     "PE": {
       "availability": "partial",

@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Buskerud",
+  "provider": "UVDAL KRAFTFORSYNING SA",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "capacity_steps",
+            "steps": {
+              "step_1": {
+                "price": "277.59",
+                "upto_kw": "5"
+              },
+              "step_2": {
+                "price": "416.8",
+                "upto_kw": "10"
+              },
+              "step_3": {
+                "price": "611.2",
+                "upto_kw": "15"
+              },
+              "step_4": {
+                "price": "1166.4",
+                "upto_kw": "20"
+              },
+              "step_5": {
+                "price": "1722.4",
+                "upto_kw": "25"
+              },
+              "step_6": {
+                "price": "2555.2",
+                "upto_kw": "50"
+              },
+              "step_7": {
+                "price": "3944",
+                "upto_kw": "75"
+              },
+              "step_8": {
+                "price": "5611.2",
+                "upto_kw": "100"
+              },
+              "step_9": {
+                "price": "7832.8"
+              }
+            },
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.0713",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekday 22:00-06:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekend 22:00-06:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2312",
+        "Weekday 22:00-06:00": "0.1512",
+        "Weekend 22:00-06:00": "0.1512"
+      },
+      "standing": "0"
+    }
+  }
+}

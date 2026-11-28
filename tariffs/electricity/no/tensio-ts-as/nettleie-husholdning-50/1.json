@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Trøndelag",
+  "provider": "TENSIO TS AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "capacity_steps",
+            "steps": {
+              "step_1": {
+                "price": "104.8",
+                "upto_kw": "2"
+              },
+              "step_10": {
+                "price": "4093.6",
+                "upto_kw": "150"
+              },
+              "step_11": {
+                "price": "5602.4",
+                "upto_kw": "200"
+              },
+              "step_12": {
+                "price": "8117.6",
+                "upto_kw": "300"
+              },
+              "step_13": {
+                "price": "11140",
+                "upto_kw": "400"
+              },
+              "step_14": {
+                "price": "14157.6",
+                "upto_kw": "500"
+              },
+              "step_15": {
+                "price": "17011.73"
+              },
+              "step_2": {
+                "price": "186.4",
+                "upto_kw": "5"
+              },
+              "step_3": {
+                "price": "317.6",
+                "upto_kw": "10"
+              },
+              "step_4": {
+                "price": "468",
+                "upto_kw": "15"
+              },
+              "step_5": {
+                "price": "620",
+                "upto_kw": "20"
+              },
+              "step_6": {
+                "price": "771.2",
+                "upto_kw": "25"
+              },
+              "step_7": {
+                "price": "1324",
+                "upto_kw": "50"
+              },
+              "step_8": {
+                "price": "2079.2",
+                "upto_kw": "75"
+              },
+              "step_9": {
+                "price": "2835.2",
+                "upto_kw": "100"
+              }
+            },
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.0713",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekday 22:00-06:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekend 22:00-06:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.231",
+        "Weekday 22:00-06:00": "0.119",
+        "Weekend 22:00-06:00": "0.119"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Vestland",
+  "provider": "SYGNIR AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "capacity_steps",
+            "steps": {
+              "step_1": {
+                "price": "192",
+                "upto_kw": "1"
+              },
+              "step_10": {
+                "price": "633",
+                "upto_kw": "10"
+              },
+              "step_11": {
+                "price": "750",
+                "upto_kw": "12"
+              },
+              "step_12": {
+                "price": "865",
+                "upto_kw": "14"
+              },
+              "step_13": {
+                "price": "980",
+                "upto_kw": "16"
+              },
+              "step_14": {
+                "price": "1095",
+                "upto_kw": "18"
+              },
+              "step_15": {
+                "price": "1215",
+                "upto_kw": "20"
+              },
+              "step_16": {
+                "price": "2170",
+                "upto_kw": "40"
+              },
+              "step_17": {
+                "price": "3130",
+                "upto_kw": "60"
+              },
+              "step_18": {
+                "price": "4090",
+                "upto_kw": "80"
+              },
+              "step_19": {
+                "price": "5050",
+                "upto_kw": "100"
+              },
+              "step_2": {
+                "price": "230",
+                "upto_kw": "2"
+              },
+              "step_20": {
+                "price": "1390",
+                "upto_kw": "200"
+              },
+              "step_21": {
+                "price": "12715",
+                "upto_kw": "300"
+              },
+              "step_22": {
+                "price": "16550",
+                "upto_kw": "400"
+              },
+              "step_23": {
+                "price": "20385",
+                "upto_kw": "500"
+              },
+              "step_24": {
+                "price": "24220",
+                "upto_kw": "600"
+              },
+              "step_25": {
+                "price": "28055",
+                "upto_kw": "700"
+              },
+              "step_26": {
+                "price": "31890",
+                "upto_kw": "800"
+              },
+              "step_27": {
+                "price": "35725",
+                "upto_kw": "900"
+              },
+              "step_28": {
+                "price": "39560",
+                "upto_kw": "1000"
+              },
+              "step_29": {
+                "price": "43400",
+                "upto_kw": "1100"
+              },
+              "step_3": {
+                "price": "270",
+                "upto_kw": "3"
+              },
+              "step_30": {
+                "price": "46396.67",
+                "upto_kw": "1200"
+              },
+              "step_31": {
+                "price": "51070",
+                "upto_kw": "1300"
+              },
+              "step_32": {
+                "price": "54900",
+                "upto_kw": "1400"
+              },
+              "step_33": {
+                "price": "58740",
+                "upto_kw": "1500"
+              },
+              "step_34": {
+                "price": "62570",
+                "upto_kw": "1600"
+              },
+              "step_35": {
+                "price": "66410",
+                "upto_kw": "1700"
+              },
+              "step_36": {
+                "price": "70240",
+                "upto_kw": "1800"
+              },
+              "step_37": {
+                "price": "74080",
+                "upto_kw": "1900"
+              },
+              "step_38": {
+                "price": "77910"
+              },
+              "step_4": {
+                "price": "307",
+                "upto_kw": "4"
+              },
+              "step_5": {
+                "price": "345",
+                "upto_kw": "5"
+              },
+              "step_6": {
+                "price": "403",
+                "upto_kw": "6"
+              },
+              "step_7": {
+                "price": "460",
+                "upto_kw": "7"
+              },
+              "step_8": {
+                "price": "518",
+                "upto_kw": "8"
+              },
+              "step_9": {
+                "price": "576",
+                "upto_kw": "9"
+              }
+            },
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.0713",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2305"
+      },
+      "standing": "0"
+    }
+  }
+}

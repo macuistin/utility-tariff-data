@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Innlandet",
+  "provider": "FJELLNETT AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "capacity_steps",
+            "steps": {
+              "step_1": {
+                "price": "211.17",
+                "upto_kw": "1"
+              },
+              "step_10": {
+                "price": "611.67",
+                "upto_kw": "10"
+              },
+              "step_11": {
+                "price": "656.17",
+                "upto_kw": "11"
+              },
+              "step_12": {
+                "price": "700.67"
+              },
+              "step_2": {
+                "price": "255.67",
+                "upto_kw": "2"
+              },
+              "step_3": {
+                "price": "300.17",
+                "upto_kw": "3"
+              },
+              "step_4": {
+                "price": "344.67",
+                "upto_kw": "4"
+              },
+              "step_5": {
+                "price": "389.17",
+                "upto_kw": "5"
+              },
+              "step_6": {
+                "price": "433.67",
+                "upto_kw": "6"
+              },
+              "step_7": {
+                "price": "478.17",
+                "upto_kw": "7"
+              },
+              "step_8": {
+                "price": "522.67",
+                "upto_kw": "8"
+              },
+              "step_9": {
+                "price": "567.17",
+                "upto_kw": "9"
+              }
+            },
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.0713",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.129"
+      },
+      "standing": "0"
+    }
+  }
+}

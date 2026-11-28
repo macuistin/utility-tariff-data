@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "name": "Tutele graduali, time-of-use F1 F2 F3, Other homes",
+  "provider": "ARERA, regulated service (tutele graduali)",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "it-arera",
+    "url": "https://www.arera.it/fileadmin/area_operatori/prezzi_e_tariffe/E2026_stg_domesticiNonVulnerabili.xlsx"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "excise": {
+            "amount": "0.0227",
+            "kind": "per_kwh"
+          },
+          "fixed": {
+            "amount": "44.5579",
+            "kind": "per_period",
+            "per": "year",
+            "share": "days_in_period"
+          },
+          "power": {
+            "bands": {
+              "all": {
+                "price": "23.7188"
+              }
+            },
+            "kind": "connected_load",
+            "load": "contracted_power",
+            "per": "year"
+          }
+        }
+      },
+      "percent": "10"
+    }
+  },
+  "bands": [
+    {
+      "name": "F3"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "holidays": "sunday",
+      "hours": "07:00-23:00",
+      "name": "F2"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "sunday",
+      "hours": "08:00-19:00",
+      "name": "F1"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "F1": "0.322708",
+        "F2": "0.343324",
+        "F3": "0.303447"
+      },
+      "standing": "0"
+    }
+  }
+}

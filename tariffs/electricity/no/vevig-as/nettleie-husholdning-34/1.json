@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Innlandet",
+  "provider": "VEVIG AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "capacity_steps",
+            "steps": {
+              "step_1": {
+                "price": "201",
+                "upto_kw": "2"
+              },
+              "step_10": {
+                "price": "1683",
+                "upto_kw": "75"
+              },
+              "step_11": {
+                "price": "2191",
+                "upto_kw": "100"
+              },
+              "step_12": {
+                "price": "2697",
+                "upto_kw": "125"
+              },
+              "step_13": {
+                "price": "3206",
+                "upto_kw": "150"
+              },
+              "step_14": {
+                "price": "4220",
+                "upto_kw": "200"
+              },
+              "step_15": {
+                "price": "5841",
+                "upto_kw": "300"
+              },
+              "step_16": {
+                "price": "8165",
+                "upto_kw": "400"
+              },
+              "step_17": {
+                "price": "16390"
+              },
+              "step_2": {
+                "price": "261",
+                "upto_kw": "5"
+              },
+              "step_3": {
+                "price": "363",
+                "upto_kw": "10"
+              },
+              "step_4": {
+                "price": "465",
+                "upto_kw": "15"
+              },
+              "step_5": {
+                "price": "568",
+                "upto_kw": "20"
+              },
+              "step_6": {
+                "price": "668",
+                "upto_kw": "25"
+              },
+              "step_7": {
+                "price": "770",
+                "upto_kw": "30"
+              },
+              "step_8": {
+                "price": "974",
+                "upto_kw": "40"
+              },
+              "step_9": {
+                "price": "1245",
+                "upto_kw": "50"
+              }
+            },
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.0713",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekday 22:00-06:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekend 22:00-06:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.262",
+        "Weekday 22:00-06:00": "0.168",
+        "Weekend 22:00-06:00": "0.168"
+      },
+      "standing": "0"
+    }
+  }
+}

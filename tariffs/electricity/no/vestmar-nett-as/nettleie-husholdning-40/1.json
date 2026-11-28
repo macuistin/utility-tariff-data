@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Telemark",
+  "provider": "VESTMAR NETT AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "capacity_steps",
+            "steps": {
+              "step_1": {
+                "price": "290.9",
+                "upto_kw": "5"
+              },
+              "step_10": {
+                "price": "8050",
+                "upto_kw": "200"
+              },
+              "step_11": {
+                "price": "11400"
+              },
+              "step_2": {
+                "price": "514.6",
+                "upto_kw": "10"
+              },
+              "step_3": {
+                "price": "745",
+                "upto_kw": "15"
+              },
+              "step_4": {
+                "price": "970",
+                "upto_kw": "20"
+              },
+              "step_5": {
+                "price": "1195",
+                "upto_kw": "25"
+              },
+              "step_6": {
+                "price": "1870",
+                "upto_kw": "50"
+              },
+              "step_7": {
+                "price": "3000",
+                "upto_kw": "75"
+              },
+              "step_8": {
+                "price": "4100",
+                "upto_kw": "100"
+              },
+              "step_9": {
+                "price": "5800",
+                "upto_kw": "150"
+              }
+            },
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.0713",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.171"
+      },
+      "standing": "0"
+    }
+  }
+}

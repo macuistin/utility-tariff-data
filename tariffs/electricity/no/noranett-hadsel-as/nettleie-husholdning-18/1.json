@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Nordland",
+  "provider": "NORANETT HADSEL AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "capacity": {
+          "kind": "capacity_steps",
+          "steps": {
+            "step_1": {
+              "price": "270",
+              "upto_kw": "2"
+            },
+            "step_10": {
+              "price": "1330",
+              "upto_kw": "35"
+            },
+            "step_11": {
+              "price": "1490",
+              "upto_kw": "40"
+            },
+            "step_12": {
+              "price": "1650",
+              "upto_kw": "45"
+            },
+            "step_13": {
+              "price": "1820",
+              "upto_kw": "50"
+            },
+            "step_14": {
+              "price": "2280",
+              "upto_kw": "75"
+            },
+            "step_15": {
+              "price": "3090",
+              "upto_kw": "100"
+            },
+            "step_16": {
+              "price": "3940",
+              "upto_kw": "125"
+            },
+            "step_17": {
+              "price": "4810",
+              "upto_kw": "150"
+            },
+            "step_18": {
+              "price": "5690",
+              "upto_kw": "175"
+            },
+            "step_19": {
+              "price": "6560",
+              "upto_kw": "200"
+            },
+            "step_2": {
+              "price": "350",
+              "upto_kw": "4"
+            },
+            "step_20": {
+              "price": "7430"
+            },
+            "step_3": {
+              "price": "420",
+              "upto_kw": "6"
+            },
+            "step_4": {
+              "price": "490",
+              "upto_kw": "8"
+            },
+            "step_5": {
+              "price": "560",
+              "upto_kw": "10"
+            },
+            "step_6": {
+              "price": "650",
+              "upto_kw": "15"
+            },
+            "step_7": {
+              "price": "820",
+              "upto_kw": "20"
+            },
+            "step_8": {
+              "price": "980",
+              "upto_kw": "25"
+            },
+            "step_9": {
+              "price": "1170",
+              "upto_kw": "30"
+            }
+          },
+          "window": "peak"
+        },
+        "electricity_tax": {
+          "amount": "0.0713",
+          "kind": "per_kwh"
+        },
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekday 22:00-06:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekend 22:00-06:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.15",
+        "Weekday 22:00-06:00": "0.09",
+        "Weekend 22:00-06:00": "0.09"
+      },
+      "standing": "0"
+    }
+  }
+}

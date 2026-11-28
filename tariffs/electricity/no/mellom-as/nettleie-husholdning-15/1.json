@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Møre og Romsdal",
+  "provider": "MELLOM AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "capacity_steps",
+            "steps": {
+              "step_1": {
+                "price": "224.42",
+                "upto_kw": "2"
+              },
+              "step_10": {
+                "price": "3497.25",
+                "upto_kw": "150"
+              },
+              "step_11": {
+                "price": "4672.67",
+                "upto_kw": "200"
+              },
+              "step_12": {
+                "price": "6243.17"
+              },
+              "step_2": {
+                "price": "334.42",
+                "upto_kw": "5"
+              },
+              "step_3": {
+                "price": "555.5",
+                "upto_kw": "10"
+              },
+              "step_4": {
+                "price": "734.83",
+                "upto_kw": "15"
+              },
+              "step_5": {
+                "price": "929.5",
+                "upto_kw": "20"
+              },
+              "step_6": {
+                "price": "1163.83",
+                "upto_kw": "25"
+              },
+              "step_7": {
+                "price": "1466.33",
+                "upto_kw": "50"
+              },
+              "step_8": {
+                "price": "1959.08",
+                "upto_kw": "75"
+              },
+              "step_9": {
+                "price": "2617.5",
+                "upto_kw": "100"
+              }
+            },
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.0713",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekday 22:00-06:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekend 22:00-06:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.3077",
+        "Weekday 22:00-06:00": "0.2447",
+        "Weekend 22:00-06:00": "0.2447"
+      },
+      "standing": "0"
+    }
+  }
+}

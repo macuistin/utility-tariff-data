@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Telemark",
+  "provider": "FØRE AS",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "capacity_steps",
+            "steps": {
+              "step_1": {
+                "price": "263",
+                "upto_kw": "1.99"
+              },
+              "step_10": {
+                "price": "3209",
+                "upto_kw": "149.99"
+              },
+              "step_11": {
+                "price": "3735",
+                "upto_kw": "199.99"
+              },
+              "step_12": {
+                "price": "4261"
+              },
+              "step_2": {
+                "price": "323.33",
+                "upto_kw": "4.99"
+              },
+              "step_3": {
+                "price": "421",
+                "upto_kw": "9.99"
+              },
+              "step_4": {
+                "price": "500",
+                "upto_kw": "14.99"
+              },
+              "step_5": {
+                "price": "579",
+                "upto_kw": "19.99"
+              },
+              "step_6": {
+                "price": "1105",
+                "upto_kw": "24.99"
+              },
+              "step_7": {
+                "price": "1631",
+                "upto_kw": "49.99"
+              },
+              "step_8": {
+                "price": "2157",
+                "upto_kw": "74.99"
+              },
+              "step_9": {
+                "price": "2683",
+                "upto_kw": "99.99"
+              }
+            },
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.0713",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2029"
+      },
+      "standing": "0"
+    }
+  }
+}

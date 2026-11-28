@@ -188,6 +188,61 @@
         }
       }
     },
+    "area-nett-as": {
+      "name": "AREA NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-56": {
+          "name": "Nettleie husholdning, Finnmark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:61b580a371f083c0a64dc2e3f048c1095412e786f6ae228c17da8c5133e05041",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "arva-as": {
+      "name": "ARVA AS",
+      "tariffs": {
+        "nettleie-husholdning-18": {
+          "name": "Nettleie husholdning, Nordland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ddb78fb0372ea898ba5eb1eec7dd5d8b9478fc48c7458a86018ee24e58e70cbc",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-55": {
+          "name": "Nettleie husholdning, Troms",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ec171fa42e8b5065ecd44fa417f8fd87b1e6db5cb205dbf4e33f12b85eb04658",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "asker-nett-as": {
+      "name": "ASKER NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-32": {
+          "name": "Nettleie husholdning, Akershus",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:83367b857962ff6ede1b7ccdba56253a5738f325347d6369990bf7c03af43056",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "austevoll-kraftlag-sa": {
       "name": "Austevoll Kraftlag SA",
       "tariffs": {
@@ -333,6 +388,51 @@
         }
       }
     },
+    "barents-nett-as": {
+      "name": "BARENTS NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-56": {
+          "name": "Nettleie husholdning, Finnmark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:92d8a723b7090e7ca9017a4bf60f9e76ce4cefdfef4bca69da425f7bd8ce5bd0",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "bindal-kraftlag-sa": {
+      "name": "BINDAL KRAFTLAG SA",
+      "tariffs": {
+        "nettleie-husholdning-18": {
+          "name": "Nettleie husholdning, Nordland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:500d1c31010e3c277a10329c677ed9ac41c076f5270c6b493cd05f2edacf7501",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "bkk-as": {
+      "name": "BKK AS",
+      "tariffs": {
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1ac1a6b338a6a46348d295370b2fc36cddb2cc615abb08f940fb5631a7aee7a6",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "bodo-energi-kraftsalg-as": {
       "name": "Bodø Energi Kraftsalg AS",
       "tariffs": {
@@ -361,6 +461,36 @@
           "revisions": {
             "1": {
               "checksum": "sha256:2aaf3ba0ca4a31f0e75c04ff4242b0969e17c9709e1587ff518fd7e18a857b86",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "boemlo-kraftnett-as": {
+      "name": "BØMLO KRAFTNETT AS",
+      "tariffs": {
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:72fc4c2da41b80c36d56cb5ed633a8018673748165f6c8e73d281592bbfde026",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "breheim-nett-as": {
+      "name": "BREHEIM NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:162e4a0f7abc7c1c573e8fb4c398734091ce49f990b3fc0bb7170a7962fbc61e",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -482,6 +612,21 @@
             "1": {
               "checksum": "sha256:ce4c4d59eaf2260ec0cb27226161f4fd03ce8ed252fa9899b7b8f66d5f12ac9e",
               "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "de-nett-as": {
+      "name": "DE NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-40": {
+          "name": "Nettleie husholdning, Telemark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a3f69fc4b7b7a9466f98cf3e63ba747fed873a2d1acb56819ad1106f6016b9b9",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -663,6 +808,106 @@
         }
       }
     },
+    "elinett-as": {
+      "name": "ELINETT AS",
+      "tariffs": {
+        "nettleie-husholdning-15": {
+          "name": "Nettleie husholdning, Møre og Romsdal",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c633324f85833b9cc0fca707cada4f7688b7965b730abcd6dae3ce77ab0e24f0",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elmea-as": {
+      "name": "ELMEA AS",
+      "tariffs": {
+        "nettleie-husholdning-18": {
+          "name": "Nettleie husholdning, Nordland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8f3df274fd490c0e310855e6bc6f576bfa2d9cf0d0a8893386de1e5fba39ff1c",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elvenett-as": {
+      "name": "ELVENETT AS",
+      "tariffs": {
+        "nettleie-husholdning-33": {
+          "name": "Nettleie husholdning, Buskerud",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:97f6d01d3d2335d89c882fe466169d623eeaac7d894717c7781687ae94b7b56d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elvia-as": {
+      "name": "ELVIA AS",
+      "tariffs": {
+        "nettleie-husholdning-03": {
+          "name": "Nettleie husholdning, Oslo",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3089c468dbebc025592fb6b674bf78bca133e5a41397cef196864dff30d67077",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-31": {
+          "name": "Nettleie husholdning, Østfold",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:087c710dc6dcaf55fd0b94ad88da5c7241594851abc723b642748da709c6b82e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-32": {
+          "name": "Nettleie husholdning, Akershus",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4d3bdedd624c654e482d5c5482cade10a8bac5109fad307663b978ebcf90f55f",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-33": {
+          "name": "Nettleie husholdning, Buskerud",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2671c81c23d2c5143b1d35d15e05839999278086c38ff79eb7612c64dc67c56a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-34": {
+          "name": "Nettleie husholdning, Innlandet",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4f175968aee426f35a7a0a93b2cb7295a08d211203d2be21f1decc1fafa84fc3",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "energihuset-marked-as": {
       "name": "Energihuset Marked AS",
       "tariffs": {
@@ -678,6 +923,86 @@
         }
       }
     },
+    "enida-as": {
+      "name": "ENIDA AS",
+      "tariffs": {
+        "nettleie-husholdning-11": {
+          "name": "Nettleie husholdning, Rogaland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8867df5fa59384ca8bc28283800ce970a96e4cef410480d241d18eb12061d189",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-42": {
+          "name": "Nettleie husholdning, Agder",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:85319463bcb17dcd99b8e3e508f4306ab3895bc06145eda2aebee95f488b8ab3",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "etna-nett-as": {
+      "name": "ETNA NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-34": {
+          "name": "Nettleie husholdning, Innlandet",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7f9346ea0d6f72d156885b50cf8d1ffde77e7a0e0db59a22a941bbef9d72ba1f",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "everket-as": {
+      "name": "EVERKET AS",
+      "tariffs": {
+        "nettleie-husholdning-40": {
+          "name": "Nettleie husholdning, Telemark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:45c43cfe40fdf8baf05e295b1810298a3004e6c9c80050eea8017a2fa41eee73",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "fagne-as": {
+      "name": "FAGNE AS",
+      "tariffs": {
+        "nettleie-husholdning-11": {
+          "name": "Nettleie husholdning, Rogaland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bc434a6dcca55cba86b4e5d9e2eb0bae7a49dc39345d4d680e978e3b5dc94a7b",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8e6179d88f4f5dafcfe42050ac3cc79de0b10eef73cc57313303c4e0328eac12",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "fitjar-kraftlag-sa": {
       "name": "Fitjar Kraftlag SA",
       "tariffs": {
@@ -686,6 +1011,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:c2ea2b750c4295b093b8f983c51b3257b4f77d78e1eafa75a5d7ebf840da8386",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "fjellnett-as": {
+      "name": "FJELLNETT AS",
+      "tariffs": {
+        "nettleie-husholdning-34": {
+          "name": "Nettleie husholdning, Innlandet",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b51c9c750a5daa65f7c48992ee92b256e2a3dc248d0a4de56d62129af9e85dde",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -772,6 +1112,46 @@
             "1": {
               "checksum": "sha256:f1443235591fb2768b2c29b6bb33492341febc4f13046defd29071636e9172d7",
               "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "foeie-as": {
+      "name": "FØIE AS",
+      "tariffs": {
+        "nettleie-husholdning-32": {
+          "name": "Nettleie husholdning, Akershus",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b028acb35abe0a80b140e8b5b9aae63ec10b314427ac5ce1efc28dc875f96c04",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-33": {
+          "name": "Nettleie husholdning, Buskerud",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3c8319e7638aedfd1cf029288275fdc25ca11898ce9c608c65bbd23ae22ba821",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "foere-as": {
+      "name": "FØRE AS",
+      "tariffs": {
+        "nettleie-husholdning-40": {
+          "name": "Nettleie husholdning, Telemark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:268655aa14262701ebb06caf337c7be95a480659b80130753935d62e07d60987",
+              "effective_from": "2026-11-28",
               "effective_to": null
             }
           }
@@ -1073,6 +1453,101 @@
         }
       }
     },
+    "glitre-nett-as": {
+      "name": "GLITRE NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-03": {
+          "name": "Nettleie husholdning, Oslo",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bd9e62d804e29b90cce2897b895e5c71f26793981ea4fa9acdf21cc17a4add5f",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-11": {
+          "name": "Nettleie husholdning, Rogaland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:59638bdff9f9ba3a5e9a1ca00d65d7e6ee8409ff2ac0f059f508f0577221895e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-31": {
+          "name": "Nettleie husholdning, Østfold",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:37f7398c8c5f752da4934554962acb494b5a3ed74d819ebe2116216948957e70",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-32": {
+          "name": "Nettleie husholdning, Akershus",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:36880a5f32e8d9b41b1032d1fc5b1de9476eb4565bfb44c44516aa35483c149a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-33": {
+          "name": "Nettleie husholdning, Buskerud",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fc0e11a88e7efbdfb66aea1fb6c84529145dd182e562414720133d1adfa13876",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-34": {
+          "name": "Nettleie husholdning, Innlandet",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3ade6b591f969255a4d93eef526cdc798a4bfe8268fb12e62945a0e93f6a1f14",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-40": {
+          "name": "Nettleie husholdning, Telemark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6fb36c891a687bcbd3c82097f0088409c70a5ba8caaf225a7104bd0ebcadb3f4",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-42": {
+          "name": "Nettleie husholdning, Agder",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:533112bcbc6f18c5caf2ba48c03b83e87d87009754b5ea1995449a215c943aa2",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:27806708d8f6f351ce0cc559b79b055bb98ca9cbdc61ace041d5f378d7a85ece",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "grasrot-energi": {
       "name": "GrasrotEnergi AS",
       "tariffs": {
@@ -1081,6 +1556,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:09d9177a07fb1b25e46133d9f914ed4d380d0ea1e8615b1e162e82377cdd271a",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "griug-as": {
+      "name": "GRIUG AS",
+      "tariffs": {
+        "nettleie-husholdning-34": {
+          "name": "Nettleie husholdning, Innlandet",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:19acf31879e7bd5965f202d419d39047d5f72d1338228ccb0f401df4721f4b0b",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -1173,6 +1663,21 @@
         }
       }
     },
+    "haringnett-as": {
+      "name": "HARINGNETT AS",
+      "tariffs": {
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:06bd6a5e55de8c9d47b2355701b5c33cc9f1082ff3815827452152336c50fec2",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "haugaland-kraft-energi-as": {
       "name": "Haugaland Kraft Energi AS",
       "tariffs": {
@@ -1221,6 +1726,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:52038bbbc5cbe9bb346d6e71c36a8fe9bca33180d942e182f2b1f3be53fbc4e6",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "havnett-as": {
+      "name": "HAVNETT AS",
+      "tariffs": {
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:645d21c5d1477f085caf7d3cfcec97adc6df2ded19f08a9a4e188ae75b932986",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -1363,6 +1883,21 @@
         }
       }
     },
+    "hoeland-og-setskog-elverk-as": {
+      "name": "HØLAND OG SETSKOG ELVERK AS",
+      "tariffs": {
+        "nettleie-husholdning-32": {
+          "name": "Nettleie husholdning, Akershus",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9ddbf596223622717925e71970bc7a03027d23aa03017953497006e0dc3d72c7",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "hurum-kraft-as": {
       "name": "Hurum Kraft AS",
       "tariffs": {
@@ -1431,6 +1966,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:a485a148fbb11f6708d11233b867e33c81ccb90fac7bca8b26b9943c022ab67d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "indre-hordaland-kraftnett-as": {
+      "name": "INDRE HORDALAND KRAFTNETT AS",
+      "tariffs": {
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8e4cf85c39c345c39ce3a1b0b44f8b125e47cb128216f3d55a83f032715121c0",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -1648,6 +2198,21 @@
         }
       }
     },
+    "jaeren-everk-as": {
+      "name": "JÆREN EVERK AS",
+      "tariffs": {
+        "nettleie-husholdning-11": {
+          "name": "Nettleie husholdning, Rogaland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:21789092685113099015f857b23fb7b47d0f95bb316364773203c98a16e38048",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "jaerkraft-as": {
       "name": "Jærkraft AS",
       "tariffs": {
@@ -1666,6 +2231,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:cc7d544850a787f87d873b88129cce5d55c257ac8f7543de0191a60de3a3d361",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ke-nett-as": {
+      "name": "KE NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-11": {
+          "name": "Nettleie husholdning, Rogaland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9fb263ab586f22cae9989225bc42db206a999f2f15feede5a9f80da69b05404d",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -1828,6 +2408,21 @@
         }
       }
     },
+    "klive-as": {
+      "name": "KLIVE AS",
+      "tariffs": {
+        "nettleie-husholdning-34": {
+          "name": "Nettleie husholdning, Innlandet",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fd618dd795b6f037ca841eac1ecfa975b2acb80cb310c28daccf56db6d4d483b",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "kraftriket-as": {
       "name": "Kraftriket AS",
       "tariffs": {
@@ -1948,6 +2543,116 @@
         }
       }
     },
+    "kystnett-as": {
+      "name": "KYSTNETT AS",
+      "tariffs": {
+        "nettleie-husholdning-18": {
+          "name": "Nettleie husholdning, Nordland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:efacc1a8d85a8106151db126af10775aa9a1c88664c66579b5a7cec1a76d65ba",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lede-as": {
+      "name": "LEDE AS",
+      "tariffs": {
+        "nettleie-husholdning-33": {
+          "name": "Nettleie husholdning, Buskerud",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:76d95c87f8b85579cec4c4fa7d2d2c720d6ac48d80e55e05d69b484e5916ff7b",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-39": {
+          "name": "Nettleie husholdning, Vestfold",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:77750b554f874cac4e4c42d6cf498556eb47b3101e438dec1980caa06a39ca56",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-40": {
+          "name": "Nettleie husholdning, Telemark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c01e1af54004366792949813b54de906d675f43cc5f080edfb6c92f1d49d2380",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "linea-as": {
+      "name": "LINEA AS",
+      "tariffs": {
+        "nettleie-husholdning-18": {
+          "name": "Nettleie husholdning, Nordland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:205b53b26933bf03bcb87130408edb442754c7ebb066e5acd2a5d65cce9c88c4",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "linja-as": {
+      "name": "LINJA AS",
+      "tariffs": {
+        "nettleie-husholdning-15": {
+          "name": "Nettleie husholdning, Møre og Romsdal",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bef2cf3a6d8519a01063a1f3d3297fca8f0aaf0341ca88021d023df58b7487a3",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lnett-as": {
+      "name": "LNETT AS",
+      "tariffs": {
+        "nettleie-husholdning-11": {
+          "name": "Nettleie husholdning, Rogaland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5c9441ded81782c36d45dc1345da27c73eb7bba4b96552b981f8383ce5349af1",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lucerna-as": {
+      "name": "LUCERNA AS",
+      "tariffs": {
+        "nettleie-husholdning-56": {
+          "name": "Nettleie husholdning, Finnmark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f14b6e12a64abb9454eeaf425f3c910f37e8dae2dc659568b949ba88068c4dd9",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "luster-energi-as": {
       "name": "Luster Energi AS",
       "tariffs": {
@@ -1971,6 +2676,51 @@
           "revisions": {
             "1": {
               "checksum": "sha256:cd0c5620000a2d9788aecd3f0e5aaf9b30b618e0f6d3f38ebddf2ca14fdb0124",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lysna-as": {
+      "name": "LYSNA AS",
+      "tariffs": {
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:34448f31eb30fb7a7f68480aec65d95d29adb9db8a45354aa90a5a2349b25936",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "mellom-as": {
+      "name": "MELLOM AS",
+      "tariffs": {
+        "nettleie-husholdning-15": {
+          "name": "Nettleie husholdning, Møre og Romsdal",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:da9d5e3a5e68221202a55c0aa588cc971f06630a7dea332d9def6cb6ecfbeb96",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "meloey-energi-as": {
+      "name": "MELØY ENERGI AS",
+      "tariffs": {
+        "nettleie-husholdning-18": {
+          "name": "Nettleie husholdning, Nordland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5016235a8a79af75e9219e059d21631826acfdbfad13a119d206c4d365d54f8d",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -2006,6 +2756,36 @@
           "revisions": {
             "1": {
               "checksum": "sha256:7b4d92c1bab450a8a919a79b750d97e6a33fad155db715fe039c953600c939c8",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "midtnett-as": {
+      "name": "MIDTNETT AS",
+      "tariffs": {
+        "nettleie-husholdning-33": {
+          "name": "Nettleie husholdning, Buskerud",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5fffb2ffe99b395b313cd68495ee90940963afa8b708f2d2ccbb11e532ba855c",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "mostraum-nett-as": {
+      "name": "MOSTRAUM NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:20b1cc77be4fdaa05329072e096f6be49a948f7a06e08cfe80996fefbfbc9f48",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -2086,6 +2866,121 @@
           "revisions": {
             "1": {
               "checksum": "sha256:72b6c4ee16e8f8310103464fe7276f376213579dbb4fb6a9adca0c9c60e5dda0",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "netera-as": {
+      "name": "NETERA AS",
+      "tariffs": {
+        "nettleie-husholdning-15": {
+          "name": "Nettleie husholdning, Møre og Romsdal",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6a1d7d79d0ead20f8847870d68271474ba260f703fae610247a85053d559a456",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "nettselskapet-as": {
+      "name": "NETTSELSKAPET AS",
+      "tariffs": {
+        "nettleie-husholdning-50": {
+          "name": "Nettleie husholdning, Trøndelag",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7bcf907009f5c666118ef463e28d11deb5ffae2bcd1674fd8421fe81c3dc67b0",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "noranett-andoey-as": {
+      "name": "NORANETT ANDØY AS",
+      "tariffs": {
+        "nettleie-husholdning-18": {
+          "name": "Nettleie husholdning, Nordland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:38a828dbfac5d25e690578fa523876dcde58ec6259fb404d7c42b3eb5b5cb0ae",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "noranett-as": {
+      "name": "NORANETT AS",
+      "tariffs": {
+        "nettleie-husholdning-18": {
+          "name": "Nettleie husholdning, Nordland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ee36a86a28a959aeca957a1394e150b68d28b0d53194a274bc6251676cd73947",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-55": {
+          "name": "Nettleie husholdning, Troms",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1f2518acb172b31b8e58447fbc52c39afb2a3911987318a99deaf4a9f7e7d190",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "noranett-hadsel-as": {
+      "name": "NORANETT HADSEL AS",
+      "tariffs": {
+        "nettleie-husholdning-18": {
+          "name": "Nettleie husholdning, Nordland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:195d87dfb287a14ac68a37a8d66a43fb360cddb3c214a81b90d8e2d92491b75d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "nordvest-nett-as": {
+      "name": "NORDVEST NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-15": {
+          "name": "Nettleie husholdning, Møre og Romsdal",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d091860dde931e8e3e7b8701708929ad5130ebaa9d2d0df6f1fe0c2873d834e7",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "norefjell-nett-as": {
+      "name": "NOREFJELL NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-33": {
+          "name": "Nettleie husholdning, Buskerud",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:70c60ee1218681fa2b6d6f7b718e08ef273e88400dd4a9e4adfe11c7b1f3203f",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -2348,6 +3243,21 @@
         }
       }
     },
+    "r-nett-as": {
+      "name": "R-NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-33": {
+          "name": "Nettleie husholdning, Buskerud",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fa830830a90ea8d9d1f960cdfab808605f20fa4bdc0531ab74aaf369c83aeb67",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "rauma-energi-as": {
       "name": "Rauma Energi AS",
       "tariffs": {
@@ -2486,6 +3396,46 @@
           "revisions": {
             "1": {
               "checksum": "sha256:2269d12cc06ac3ec32dfa3a27308e7cefd217cc727f020db4cc0be4af19bf7db",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "rk-nett-as": {
+      "name": "RK NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-40": {
+          "name": "Nettleie husholdning, Telemark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8ddea7c85459a4427518df6d74fd221ff8a8147694cf05105f07af9d44618285",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "s-nett-as": {
+      "name": "S-NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-15": {
+          "name": "Nettleie husholdning, Møre og Romsdal",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f545a3f3efb864894262d816707965d65adc04419e00560ed6e4fcd1e0007dad",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-50": {
+          "name": "Nettleie husholdning, Trøndelag",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:26f3bf44d41b4453dcf7d5e500cc4e9045643aef8124f826d0fd83335c18e786",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -2693,6 +3643,81 @@
         }
       }
     },
+    "soer-aurdal-energi-as": {
+      "name": "SØR AURDAL ENERGI AS",
+      "tariffs": {
+        "nettleie-husholdning-34": {
+          "name": "Nettleie husholdning, Innlandet",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ab2a654fe765c80a257eec4fb27030df79c759467a18934f26590a2ddf596320",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "stannum-as": {
+      "name": "STANNUM AS",
+      "tariffs": {
+        "nettleie-husholdning-40": {
+          "name": "Nettleie husholdning, Telemark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dacc7857517da27a51089304f7e3d614b762213f4d0f236e637fc8aabcd03486",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "stram-as": {
+      "name": "STRAM AS",
+      "tariffs": {
+        "nettleie-husholdning-18": {
+          "name": "Nettleie husholdning, Nordland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5035271e7082954a859cc1c674acd9a31d17ddbc4a505a17209225deb16f020d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "straumen-nett-as": {
+      "name": "STRAUMEN NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-15": {
+          "name": "Nettleie husholdning, Møre og Romsdal",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d08ac9717367f1cd4a70adb5b8b5815b38e21f2286664148b11b6f31c7d58f34",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "straumnett-as": {
+      "name": "STRAUMNETT AS",
+      "tariffs": {
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e888823e73b5c1708484a41476d696575ce0d17442fe35b1c8400c4ef987981d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "stroyma-as": {
       "name": "Strøyma AS",
       "tariffs": {
@@ -2813,6 +3838,21 @@
         }
       }
     },
+    "sygnir-as": {
+      "name": "SYGNIR AS",
+      "tariffs": {
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:024181fa4a35fb2562a833e6f030f624573d4ffbbe247f19d92f760742849e43",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "telemark-kraft-as": {
       "name": "Telemark Kraft AS",
       "tariffs": {
@@ -2821,6 +3861,71 @@
           "revisions": {
             "1": {
               "checksum": "sha256:29950f1f477589e24375996661793c9825919bfb4ea748ad11a1231f313c6388",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tendranett-as": {
+      "name": "TENDRANETT AS",
+      "tariffs": {
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:56bfed2778e0826e2276327fc6df63aec4689efcb52223ee3f9f69fca5601b6b",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tensio-tn-as": {
+      "name": "TENSIO TN AS",
+      "tariffs": {
+        "nettleie-husholdning-18": {
+          "name": "Nettleie husholdning, Nordland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f8a26f31ff32aad5e047ec27b24b06c0a6b3f034b61a008fb40fa3edade00672",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-50": {
+          "name": "Nettleie husholdning, Trøndelag",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f95b59cfd49045b8e8dd77b6b3b586129606f9e960080021a79c043602c79655",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tensio-ts-as": {
+      "name": "TENSIO TS AS",
+      "tariffs": {
+        "nettleie-husholdning-34": {
+          "name": "Nettleie husholdning, Innlandet",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f28323e3b2834d57d56ee5871d9e9c788e0e40bfd71c428a97480cf45ba3fecb",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-50": {
+          "name": "Nettleie husholdning, Trøndelag",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:69f388bbf9bf2ebaf070a3e16c9f8388241b7d524f46f525cf1ba05b0f68360e",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -2856,6 +3961,56 @@
           "revisions": {
             "1": {
               "checksum": "sha256:7819daf45f8855e3d656e5c4a7a884923f33cb9b53af29e5c051ecf0670a518f",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tinfos-as": {
+      "name": "TINFOS AS",
+      "tariffs": {
+        "nettleie-husholdning-40": {
+          "name": "Nettleie husholdning, Telemark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6bba91e167b5a909475379f27f46c7c08dad32e8ca54d18eb25a6666d22e5878",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-42": {
+          "name": "Nettleie husholdning, Agder",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7009130c1ce8ff8d4722bf0abe45273579a80d8c84fe5aeccd4c8c17ddd0b15d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-56": {
+          "name": "Nettleie husholdning, Finnmark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dd2cfe857f3ddb369af9143fd396ece7f2935af96501a8470be9037cdba40d36",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tnett-as": {
+      "name": "TNETT AS",
+      "tariffs": {
+        "nettleie-husholdning-40": {
+          "name": "Nettleie husholdning, Telemark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7b12371dc132a719243dc42d53d63a32f640edabacf5151938ef6c0615da97a3",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -2973,6 +4128,46 @@
         }
       }
     },
+    "uvdal-kraftforsyning-sa": {
+      "name": "UVDAL KRAFTFORSYNING SA",
+      "tariffs": {
+        "nettleie-husholdning-33": {
+          "name": "Nettleie husholdning, Buskerud",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b44f5c18e770e0c36ae7168853cd567991c180e6d419abb186b5459a5813bdfa",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vang-energiverk-as": {
+      "name": "VANG ENERGIVERK AS",
+      "tariffs": {
+        "nettleie-husholdning-34": {
+          "name": "Nettleie husholdning, Innlandet",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8905752c2642b990accd181417c8c89589fd2a7de352e6ebc44e4f52a88d3307",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d7a79110632ea264da1a6b78d0e33c2df5c7f6ada4b00f4f738b9b3671cffde2",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "varanger-kraftmarked-as": {
       "name": "Varanger KraftMarked AS",
       "tariffs": {
@@ -3043,6 +4238,46 @@
         }
       }
     },
+    "vestall-as": {
+      "name": "VESTALL AS",
+      "tariffs": {
+        "nettleie-husholdning-18": {
+          "name": "Nettleie husholdning, Nordland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fae300705d55f57d6a00adf5caf4eb759618f252b08caf878b49940e4b4874fb",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-55": {
+          "name": "Nettleie husholdning, Troms",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b339c6c86d597fa4566fd2e1efd0e5b230027fc2e53a2dd7947599b0ff39e0a1",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vestmar-nett-as": {
+      "name": "VESTMAR NETT AS",
+      "tariffs": {
+        "nettleie-husholdning-40": {
+          "name": "Nettleie husholdning, Telemark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:13b139685f64a7f17499e4d136bbc90ad98f8bbc767f1e77412225a2fc9989e1",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "vev-romerike-as": {
       "name": "VEV Romerike AS",
       "tariffs": {
@@ -3051,6 +4286,31 @@
           "revisions": {
             "1": {
               "checksum": "sha256:b7f50d46a498520eba21ee50feedc06f065a0413c1ee8c47ca636bd6d6751d1e",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vevig-as": {
+      "name": "VEVIG AS",
+      "tariffs": {
+        "nettleie-husholdning-34": {
+          "name": "Nettleie husholdning, Innlandet",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:05dc06f0302d0ade92de9d88ecfdd461765aaee8500e1229539ea2678e89fe58",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-46": {
+          "name": "Nettleie husholdning, Vestland",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2aea1762173402c516495e9ff69d669140179eb2606a6b6ba9d3e60f5adabd4e",
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -3161,6 +4421,56 @@
           "revisions": {
             "1": {
               "checksum": "sha256:62bfd392c0a109a333a6507c1a2923af9e663d97b8fa1e302055c873b9f9607d",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "viermie-as": {
+      "name": "VIERMIE AS",
+      "tariffs": {
+        "nettleie-husholdning-34": {
+          "name": "Nettleie husholdning, Innlandet",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a9d6fca9d4c48698c97ec47926c9feda63eb559c0bee175c21fa7b40798e8899",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-50": {
+          "name": "Nettleie husholdning, Trøndelag",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8a40564fcfc8f9768ed3cc026e613e7470b8cdcb08760389d8301e3eb68eb85b",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vissi-as": {
+      "name": "VISSI AS",
+      "tariffs": {
+        "nettleie-husholdning-55": {
+          "name": "Nettleie husholdning, Troms",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8742c1c0ca8028f831ce3330dc3b6bb45e179cade4ff152cc6fc285ba5f53568",
+              "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "nettleie-husholdning-56": {
+          "name": "Nettleie husholdning, Finnmark",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:63eb70312c59b8c63453ffb958ac3bb2f738a83bda9c8d87d771f349c44abc08",
               "effective_from": "2026-11-28",
               "effective_to": null
             }

@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Nordland",
+  "provider": "BINDAL KRAFTLAG SA",
+  "effective_from": "2026-11-28",
+  "source": {
+    "id": "no-nve-nettleie",
+    "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettleie/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "capacity": {
+          "kind": "capacity_steps",
+          "steps": {
+            "step_1": {
+              "price": "264",
+              "upto_kw": "4.99"
+            },
+            "step_10": {
+              "price": "3954"
+            },
+            "step_2": {
+              "price": "395",
+              "upto_kw": "9.99"
+            },
+            "step_3": {
+              "price": "580",
+              "upto_kw": "14.99"
+            },
+            "step_4": {
+              "price": "738",
+              "upto_kw": "19.99"
+            },
+            "step_5": {
+              "price": "896",
+              "upto_kw": "24.99"
+            },
+            "step_6": {
+              "price": "1055",
+              "upto_kw": "29.99"
+            },
+            "step_7": {
+              "price": "1318",
+              "upto_kw": "49.99"
+            },
+            "step_8": {
+              "price": "2109",
+              "upto_kw": "74.99"
+            },
+            "step_9": {
+              "price": "3164",
+              "upto_kw": "99.99"
+            }
+          },
+          "window": "peak"
+        },
+        "electricity_tax": {
+          "amount": "0.0713",
+          "kind": "per_kwh"
+        },
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekday 22:00-06:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekend 22:00-06:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.263",
+        "Weekday 22:00-06:00": "0.213",
+        "Weekend 22:00-06:00": "0.213"
+      },
+      "standing": "0"
+    }
+  }
+}
