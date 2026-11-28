@@ -36,5 +36,31 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "rura": {
+      "name": "RURA regulated end-user tariff (REG)",
+      "tariffs": {
+        "non-residential": {
+          "name": "Non-residential, by block of monthly use",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3897fe9163ec8b8d34b90cc7e60583445852f703df9294dbba0e0fa22fa96672",
+              "effective_from": "2025-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residential": {
+          "name": "Residential (households), by block of monthly use",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3b402ab6a415e588f5625e5a2d9a896df4916ccaf590629ea365f95a1cd80441",
+              "effective_from": "2025-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

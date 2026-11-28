@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "Residential (households), by block of monthly use",
+  "provider": "RURA regulated end-user tariff (REG)",
+  "effective_from": "2025-10-01",
+  "source": {
+    "id": "rw-rura-end-user-tariff",
+    "url": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/Public_Notice_on_Electricity_End_User_Tariff__October_2025_.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "blocks": {
+        "block_1": {
+          "from_kwh": "0",
+          "price": "89",
+          "upto_kwh": "20"
+        },
+        "block_2": {
+          "from_kwh": "20",
+          "price": "310",
+          "upto_kwh": "50"
+        },
+        "block_3": {
+          "from_kwh": "50",
+          "price": "369"
+        }
+      },
+      "kind": "tiered_energy",
+      "limits": "month",
+      "pricing": "marginal"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "89"
+      },
+      "standing": "0"
+    }
+  }
+}
