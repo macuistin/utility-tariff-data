@@ -1,4 +1,4 @@
-Last updated: 2026-11-25
+Last updated: 2026-11-28
 
 # Namibia: electricity tariff status
 
@@ -10,21 +10,21 @@ Last updated: 2026-11-25
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aroab Village Council | Residential Prepaid | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | na-ecb |
-| Berseba Village Council | Residential Postpaid (15 Amp) | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
-| Berseba Village Council | Residential Prepaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
-| Bethanie VC | Residential Postpaid (15 - 45 Amp) | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
-| Bethanie VC | Residential Prepaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
+| Berseba Village Council | Residential Postpaid (15 Amp) | import | Current | 2025-09-01 | open | 2 | 2026-11-01 | na-ecb |
+| Berseba Village Council | Residential Prepaid | import | Current | 2025-09-01 | open | 2 | 2026-11-01 | na-ecb |
+| Bethanie VC | Residential Postpaid (15 - 45 Amp) | import | Current | 2025-09-01 | open | 2 | 2026-11-01 | na-ecb |
+| Bethanie VC | Residential Prepaid | import | Current | 2025-09-01 | open | 2 | 2026-11-01 | na-ecb |
 | CENORED | Residential Postpaid | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | na-ecb |
 | CENORED | Residential Prepaid | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | na-ecb |
 | Erongo RED | Residential Postpaid | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | na-ecb |
 | Erongo RED | Residential Prepaid | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | na-ecb |
 | Finkenstein Estate | Residential Postpaid | import | Current | 2024-12-01 | open | 1 | 2024-12-01 | na-ecb |
 | Finkenstein Estate | Residential Prepaid | import | Current | 2024-12-01 | open | 1 | 2024-12-01 | na-ecb |
-| Gibeon VC | Residential Postpaid | import | Current | 2025-08-01 | open | 1 | 2025-08-01 | na-ecb |
-| Gibeon VC | Residential Prepaid | import | Current | 2025-08-01 | open | 1 | 2025-08-01 | na-ecb |
+| Gibeon VC | Residential Postpaid | import | Current | 2025-08-01 | open | 2 | 2026-11-01 | na-ecb |
+| Gibeon VC | Residential Prepaid | import | Current | 2025-08-01 | open | 2 | 2026-11-01 | na-ecb |
 | Gobabis Municipality | Residential Postpaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
 | Gobabis Municipality | Residential Prepaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
-| Hardap RC | Residential Prepaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
+| Hardap RC | Residential Prepaid | import | Current | 2025-09-01 | open | 2 | 2026-11-01 | na-ecb |
 | Kalkrand Village Council | Residential Postpaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
 | Kalkrand Village Council | Residential Prepaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
 | Karasburg Municipality | Residential Postpaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
@@ -39,7 +39,7 @@ Last updated: 2026-11-25
 | Koes Village Council | Residential Prepaid | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | na-ecb |
 | Leonardville Village Council | Residential Postpaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
 | Leonardville Village Council | Residential Prepaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
-| Maltahohe Village Council | Residential Prepaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
+| Maltahohe Village Council | Residential Prepaid | import | Current | 2025-09-01 | open | 2 | 2026-11-01 | na-ecb |
 | Mariental Municipality | Residential Postpaid | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | na-ecb |
 | Mariental Municipality | Residential Prepaid | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | na-ecb |
 | NamPower Distribution | Residential Postpaid | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | na-ecb |
@@ -53,8 +53,8 @@ Last updated: 2026-11-25
 | RoshSkor Township (Pty) Ltd | Residential Post Paid 3-Phase Flat | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | na-ecb |
 | RoshSkor Township (Pty) Ltd | Residential Postpaid | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | na-ecb |
 | RoshSkor Township (Pty) Ltd | Residential Prepaid | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | na-ecb |
-| Tses VC | Residential Postpaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
-| Tses VC | Residential Prepaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
+| Tses VC | Residential Postpaid | import | Current | 2025-09-01 | open | 2 | 2026-11-01 | na-ecb |
+| Tses VC | Residential Prepaid | import | Current | 2025-09-01 | open | 2 | 2026-11-01 | na-ecb |
 | Windhoek Municipality | Residential Postpaid Over 20A | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | na-ecb |
 | Windhoek Municipality | Residential Prepaid | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | na-ecb |
 | Windhoek Municipality | Residential Up To 20A | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | na-ecb |
