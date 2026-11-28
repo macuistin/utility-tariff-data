@@ -36,5 +36,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "luz-del-sur": {
+      "name": "Luz del Sur (Lima Sur)",
+      "tariffs": {
+        "bt5b-residencial": {
+          "name": "Residential BT5B, simple energy metering",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b291bb8c6d61a5c32af7f505aa310c45b9e1977ed165118ce962e45c803f898f",
+              "effective_from": "2026-11-04",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

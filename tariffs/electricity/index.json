@@ -418,15 +418,15 @@
     },
     "PE": {
       "availability": "partial",
-      "checksum": "sha256:67f68f3bce930379f683e7aad48fc8b611f52832fad9e665a9bc96453077d8ef",
+      "checksum": "sha256:2a4cd05753749d4b3f41056969a6045f56937cc1ca9f3ee8b253082a3cbdc959",
       "path": "pe/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the residential tariff BT5B (simple energy metering) of Luz del Sur for Lima Sur, from its published tariff schedule: a fixed monthly charge plus a price per kWh, where the month's use picks the rule (up to 30 kWh, 31 to 140 kWh with a flat amount for the first 30 kWh, above 140 kWh). Prices include IGV (18%) as the schedule prints them, so a bill carries no tax line, and public lighting and other levies are not in the schedule. Other distributors (Enel, Electro Sur and the regional companies), other options (BT5D, BT5E, BT5F, prepaid) and business tariffs are not held.",
       "reason_local": {
         "language": "es",
         "text": "Solo la tarifa residencial BT5B (medición simple de energía) de Luz del Sur para Lima Sur, según su pliego tarifario publicado: un cargo fijo mensual más un precio por kWh, donde el consumo del mes define la regla (hasta 30 kWh, de 31 a 140 kWh con un monto fijo por los primeros 30 kWh, más de 140 kWh). Los precios incluyen IGV (18%) tal como los publica el pliego, por lo que la factura no lleva línea de impuesto; el alumbrado público y otros cargos no están en el pliego. No se incluyen otras distribuidoras (Enel, Electro Sur y las empresas regionales), otras opciones (BT5D, BT5E, BT5F, prepago) ni tarifas empresariales."
       },
-      "tariffs": 0
+      "tariffs": 1
     },
     "PL": {
       "availability": "partial",

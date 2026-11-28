@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "name": "Residential BT5B, simple energy metering",
+  "provider": "Luz del Sur (Lima Sur)",
+  "effective_from": "2026-11-04",
+  "source": {
+    "id": "pe-luz-del-sur-pliego",
+    "url": "https://cdn.luzdelsur.com.pe/weblds/nuestraempresa/lds_tarifas.pdf"
+  },
+  "bill": {
+    "total": {
+      "cases": {
+        "above_140": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "0.7202",
+                "kind": "per_kwh"
+              },
+              "fixed": {
+                "amount": "2.44",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          }
+        },
+        "up_to_140": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "blocks": {
+                  "above_30": {
+                    "from_kwh": "30",
+                    "price": "0.7047"
+                  },
+                  "first_30": {
+                    "from_kwh": "0",
+                    "price": "0",
+                    "upto_kwh": "30"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month",
+                "pricing": "marginal"
+              },
+              "fixed": {
+                "amount": "2.4",
+                "kind": "per_period",
+                "per": "month"
+              },
+              "flat": {
+                "amount": "14.8",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          },
+          "upto_kwh": "140"
+        },
+        "up_to_30": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "0.4932",
+                "kind": "per_kwh"
+              },
+              "fixed": {
+                "amount": "2.4",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          },
+          "upto_kwh": "30"
+        }
+      },
+      "kind": "by_total",
+      "limits": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.7202"
+      },
+      "standing": "0"
+    }
+  }
+}
