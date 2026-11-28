@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "Domestic potable water (PUB, Singapore)",
+  "provider": "PUB",
+  "service": "water",
+  "effective_from": "2025-04-01",
+  "source": {
+    "id": "sg-pub-water",
+    "url": "https://www.pub.gov.sg/Public/WaterLoop/Water-Price"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "GST",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "usage": {
+            "blocks": {
+              "block1": {
+                "from_kwh": "0",
+                "price": "3.24",
+                "upto_kwh": "40"
+              },
+              "block2": {
+                "from_kwh": "40",
+                "price": "4.39"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "3.24"
+      },
+      "standing": "0"
+    }
+  }
+}
