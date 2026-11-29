@@ -10,6 +10,7 @@
     "language": "pt",
     "text": "A tarifa simples regulada do comercializador de último recurso, para o continente e potências até 20,7 kVA, lida do ficheiro da entidade reguladora, e as ofertas para clientes domésticos de todos os comercializadores, lidas do simulador de preços da entidade reguladora, nas opções simples e bi-horária em ciclo diário. Não estão incluídas as ofertas indexadas ao mercado grossista, as ofertas com um serviço pago, as ofertas duais, a opção tri-horária nem os preços que o simulador indica com mais de seis casas decimais. O IVA é somado à taxa normal de 23%, com os primeiros 200 kWh de cada período de 30 dias a 6% (Lei n.º 38/2024, para uma potência contratada até 6,9 kVA, que se assume). Uma potência acima de 6,9 kVA paga 23% sobre tudo, e até 3,45 kVA a componente fixa do acesso às redes também paga 6%, o que aqui não se separa. O imposto especial de consumo (IEC, 0,001 EUR por kWh, com IVA a 23%) e a contribuição para o audiovisual (CAV, 2,85 EUR por mês, com IVA a 6%) são somados a partir do manual do simulador da entidade reguladora, de junho de 2026. A tarifa social, isenta do imposto e com contribuição reduzida, não está incluída, nem a taxa da DGEG, por isso uma fatura fica alguns cêntimos abaixo da real."
   },
+  "complete_bill": true,
   "inputs": {
     "bill_start_day": {
       "default": 1,

@@ -1,10 +1,11 @@
-Last updated: 2026-11-28
+Last updated: 2026-11-29
 
 # Poland: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. The household electricity tariff for the single-rate group G11 of three suppliers (Enea, Energa-Obrót and PGE Obrót), each with the charges of its own network operator (Enea Operator, Energa-Operator and PGE Dystrybucja), as net prices before 23% VAT: energy, excise, network, quality, renewable and cogeneration charges per kWh, and the fixed network charge, subscription and capacity charge as a daily standing charge, in an area for each supply (single or three phase) and yearly use step. A plan is valid only in its operator's network area. The two-zone groups (G12, G12w), the other suppliers (Tauron, Stoen) and prepayment meters are not held. The PGE Dystrybucja charges are a transcription of the tariff the regulator approved, which is published as page images.
+- Bill: complete. Each tariff held prices a whole bill, and only coverage is partial.
 - Held: 3 providers and 3 tariffs. 3 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |

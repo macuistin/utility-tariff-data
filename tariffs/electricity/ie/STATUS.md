@@ -71,7 +71,7 @@ Last updated: 2026-11-29
 | Flogas | Standard, 24hr Standard Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | selectra-ie |
 | Pinergy | Pinergy Microgen Export | export | Current | 2026-11-01 | open | 1 | 2026-11-01 | selectra-ie |
 | Pinergy | Standard, 24hr Pay-as-you-go Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | selectra-ie |
-| PrePay Power | Dynamic | import | Current | 2026-11-29 | open | 1 | 2026-11-29 | ie-yuno-prepaypower |
+| PrePay Power | Dynamic | import | Current | 2026-11-29 | open | 2 | 2026-11-29 | ie-yuno-prepaypower |
 | PrePay Power | Standard, 24hr Pay-as-you-go Green | import | Current | 2026-11-09 | open | 2 | 2026-11-23 | selectra-ie |
 | Sse Airtricity | Sse Airtricity Microgen Export | export | Current | 2026-11-01 | open | 1 | 2026-11-01 | selectra-ie |
 | Sse Airtricity | NightSaver Standard Green | import | Current | 2026-11-09 | open | 4 | 2026-11-24 | selectra-ie |
