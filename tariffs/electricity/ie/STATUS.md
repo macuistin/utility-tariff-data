@@ -5,7 +5,7 @@ Last updated: 2026-11-29
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 72 tariffs. 71 current, 0 upcoming, 1 ended, as of the date above.
+- Held: 11 providers and 73 tariffs. 72 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -31,6 +31,7 @@ Last updated: 2026-11-29
 | Community Power | Standard, 24hr Standard Green | import | Current | 2026-11-09 | open | 2 | 2026-11-23 | selectra-ie |
 | Ecopower | NightSaver Standard Green | import | Current | 2026-11-09 | open | 2 | 2026-11-22 | selectra-ie |
 | Ecopower | Standard, 24hr Standard Green | import | Current | 2026-11-09 | open | 2 | 2026-11-22 | selectra-ie |
+| Electric Ireland | Dynamic | import | Current | 2026-05-19 | open | 1 | 2026-05-19 | electric-ireland |
 | Electric Ireland | Electricity | import | Current | 2026-10-14 | open | 2 | 2026-11-13 | electric-ireland |
 | Electric Ireland | Electricity Nightsaver | import | Current | 2026-10-14 | open | 2 | 2026-11-13 | electric-ireland |
 | Electric Ireland | Green Electricity | import | Current | 2026-10-01 | open | 2 | 2026-11-13 | electric-ireland |

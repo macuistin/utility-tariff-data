@@ -321,6 +321,16 @@
     "electric-ireland": {
       "name": "Electric Ireland",
       "tariffs": {
+        "electric-ireland-dynamic": {
+          "name": "Dynamic",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3b2b44e6b945753232d94ea62619295b8fdedd1ee3b4df7a0f6ea31fcf469d78",
+              "effective_from": "2026-05-19",
+              "effective_to": null
+            }
+          }
+        },
         "electric-ireland-electricity": {
           "name": "Electricity",
           "revisions": {
