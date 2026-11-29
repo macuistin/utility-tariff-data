@@ -3,7 +3,7 @@
   "service": "equipment-price",
   "source": "desnz-solar-pv-cost",
   "period": "2025",
-  "fetched": "2026-11-28",
+  "fetched": "2026-11-29",
   "source_url": "https://www.gov.uk/government/statistics/solar-pv-cost-data",
   "credit": "Contains public sector information licensed under the Open Government Licence v3.0. Source: DESNZ, Solar PV cost data (MCS).",
   "rows": [
@@ -18,6 +18,10 @@
       "basis": "median",
       "vat": "incl",
       "size": "0-4 kW",
+      "size_min": "0",
+      "size_max": "4",
+      "size_unit": "kw",
+      "valid_to": "2025-03-31",
       "note": "Median cost per kW of total installed capacity in the financial year 2024/25, April to March, as paid."
     },
     {
@@ -31,6 +35,10 @@
       "basis": "median",
       "vat": "incl",
       "size": "10-50 kW",
+      "size_min": "10",
+      "size_max": "50",
+      "size_unit": "kw",
+      "valid_to": "2025-03-31",
       "note": "Median cost per kW of total installed capacity in the financial year 2024/25, April to March, as paid."
     },
     {
@@ -44,6 +52,10 @@
       "basis": "median",
       "vat": "incl",
       "size": "4-10 kW",
+      "size_min": "4",
+      "size_max": "10",
+      "size_unit": "kw",
+      "valid_to": "2025-03-31",
       "note": "Median cost per kW of total installed capacity in the financial year 2024/25, April to March, as paid."
     }
   ]
