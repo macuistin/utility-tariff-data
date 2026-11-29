@@ -849,8 +849,18 @@
       }
     },
     "prepaypower": {
-      "name": "Prepaypower",
+      "name": "PrePay Power",
       "tariffs": {
+        "prepaypower-dynamic": {
+          "name": "Dynamic",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5e27e88542d40ba62f0d4550a4405fa8bd19fa98cf85b51cca8416094b0deacd",
+              "effective_from": "2026-11-29",
+              "effective_to": null
+            }
+          }
+        },
         "prepaypower-standard-24hr-pay-as-you-go-green": {
           "name": "Standard, 24hr Pay-as-you-go Green",
           "revisions": {
@@ -972,6 +982,16 @@
     "yuno-energy": {
       "name": "Yuno Energy",
       "tariffs": {
+        "yuno-energy-dynamic": {
+          "name": "Dynamic",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d72e4a5f7fb5d41f15ea837f3f58cfe871120d566653173ef319be1908583dff",
+              "effective_from": "2026-11-29",
+              "effective_to": null
+            }
+          }
+        },
         "yuno-energy-microgen-export": {
           "direction": "export",
           "name": "Yuno Energy Microgen Export",
