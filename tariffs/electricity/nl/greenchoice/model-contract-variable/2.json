@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "name": "Variable model contract (supply, energy tax and VAT)",
+  "provider": "Greenchoice",
+  "component": "supply",
+  "effective_from": "2026-05-18",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "nl-greenchoice-model-contract",
+    "url": "https://media.greenchoice.nl/media/5bmlwlh3/tarieven-modelcontract-20260518.pdf"
+  },
+  "prices_include_tax": false,
+  "corrects": 1,
+  "correction_reason": "the energy tax reduction was a flat credit, so low usage priced below zero; it can only offset the tax owed",
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band"
+          },
+          "energy_tax": {
+            "amount": "0.09161",
+            "kind": "per_kwh"
+          },
+          "standing": {
+            "kind": "per_day"
+          },
+          "state_tax": {
+            "amount": "0",
+            "kind": "minimum",
+            "of": {
+              "kind": "sum",
+              "of": {
+                "energy_tax": {
+                  "amount": "0.09161",
+                  "kind": "per_kwh"
+                },
+                "tax_reduction": {
+                  "amount": "-519.80",
+                  "kind": "per_period",
+                  "per": "year",
+                  "share": "days_in_period"
+                }
+              }
+            },
+            "per": "period"
+          },
+          "tax_reduction": {
+            "amount": "-519.80",
+            "kind": "per_period",
+            "per": "year",
+            "share": "days_in_period"
+          }
+        }
+      },
+      "percent": "21"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.12845"
+      },
+      "standing": "0.28767"
+    }
+  }
+}

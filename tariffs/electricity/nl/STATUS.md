@@ -10,6 +10,6 @@ Last updated: 2026-11-29
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enexis (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | nl-netbeheer-tariff-sheets |
-| Greenchoice | Variable model contract (supply, energy tax and VAT) | import | Current | 2026-05-18 | 2026-12-31 | 1 | 2026-05-18 | nl-greenchoice-model-contract |
+| Greenchoice | Variable model contract (supply, energy tax and VAT) | import | Current | 2026-05-18 | 2026-12-31 | 2 | 2026-05-18 | nl-greenchoice-model-contract |
 | Liander (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | nl-netbeheer-tariff-sheets |
 | Stedin (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | nl-netbeheer-tariff-sheets |
