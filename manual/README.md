@@ -13,6 +13,8 @@ tariff files under `tariffs/`.
 | `vsd-cennik-D-2026.txt` | `sk_vsd` | Východoslovenská distribučná's 2026 price list for households |
 | `au-sa-water.json` | `au_sa_water` | SA Water's residential water prices page, 2026-27 |
 | `sg-pub-water.json` | `sg_pub_water` | PUB's water price page |
+| `equipment-prices.json` | `typed_prices` | Official pages and reports of equipment prices (Croatia ceilings, Poland average) |
+| `equipment-incentives.json` | `typed_incentives` | Official pages of grants and tax credits for solar, batteries and heat pumps (NL, AT, HR, NZ, AU Victoria, JP, CZ, US, HK) |
 
 Rules:
 

@@ -1,0 +1,423 @@
+{
+  "documents": [
+    {
+      "source": "nl-rvo-isde-heat-pumps",
+      "period": "2026",
+      "source_url": "https://rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2026",
+      "credit": "Source: RVO (Netherlands Enterprise Agency), ISDE, what changes in 2026.",
+      "read_on": "2026-11-29",
+      "check_by": "2027-01-31",
+      "rows": [
+        {
+          "kind": "grant-fixed",
+          "item": "heat-pump-installed",
+          "scope": {
+            "country": "NL"
+          },
+          "currency": "EUR",
+          "amount": "1025",
+          "size": "air-to-water, start amount for the first unit",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31",
+          "note": "ISDE start amount in 2026 (1,250 euro in 2025). The grant is never below 500 euro for a heat pump.",
+          "means_tested": false
+        },
+        {
+          "kind": "grant-per-unit",
+          "item": "heat-pump-installed",
+          "scope": {
+            "country": "NL"
+          },
+          "currency": "EUR",
+          "amount": "225",
+          "unit": "per-kw",
+          "size": "air-to-water, first unit",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31",
+          "note": "Paid from the first kW in 2026. A second or later air-to-water unit gets only this amount per kW, with no start amount.",
+          "means_tested": false
+        },
+        {
+          "kind": "grant-fixed",
+          "item": "heat-pump-installed",
+          "scope": {
+            "country": "NL"
+          },
+          "currency": "EUR",
+          "amount": "200",
+          "size": "energy label bonus",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31",
+          "note": "Bonus for a heat pump with the top energy label, as in the page's example of an A+++ unit.",
+          "means_tested": false
+        }
+      ]
+    },
+    {
+      "source": "at-oemag-eag-investment-grant",
+      "period": "2026",
+      "source_url": "https://www.oesterreich.gv.at/themen/umwelt_und_klima/energie_und_ressourcen_sparen/1/Seite.2430320.html",
+      "credit": "Source: oesterreich.gv.at, Erneuerbaren-Ausbau-Gesetz investment grant (OeMAG).",
+      "read_on": "2026-11-29",
+      "check_by": "2027-01-31",
+      "rows": [
+        {
+          "kind": "grant-per-unit",
+          "item": "solar-installed",
+          "scope": {
+            "country": "AT"
+          },
+          "currency": "EUR",
+          "amount": "150",
+          "unit": "per-kw",
+          "size": "category A",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31",
+          "note": "Investment grant for each kWpeak, by plant category as the page defines them. 2026 application windows: 23 Apr to 11 May, 16 to 30 Jun, 8 to 22 Oct.",
+          "means_tested": false
+        },
+        {
+          "kind": "grant-per-unit",
+          "item": "solar-installed",
+          "scope": {
+            "country": "AT"
+          },
+          "currency": "EUR",
+          "amount": "140",
+          "unit": "per-kw",
+          "size": "category B",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31",
+          "note": "Investment grant for each kWpeak, by plant category as the page defines them. 2026 application windows: 23 Apr to 11 May, 16 to 30 Jun, 8 to 22 Oct.",
+          "means_tested": false
+        },
+        {
+          "kind": "grant-per-unit",
+          "item": "solar-installed",
+          "scope": {
+            "country": "AT"
+          },
+          "currency": "EUR",
+          "amount": "130",
+          "unit": "per-kw",
+          "size": "category C",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31",
+          "note": "Investment grant for each kWpeak, by plant category as the page defines them, at most this amount. 2026 application windows: 23 Apr to 11 May, 16 to 30 Jun, 8 to 22 Oct.",
+          "means_tested": false
+        },
+        {
+          "kind": "grant-per-unit",
+          "item": "solar-installed",
+          "scope": {
+            "country": "AT"
+          },
+          "currency": "EUR",
+          "amount": "120",
+          "unit": "per-kw",
+          "size": "category D",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31",
+          "note": "Investment grant for each kWpeak, by plant category as the page defines them, at most this amount. 2026 application windows: 23 Apr to 11 May, 16 to 30 Jun, 8 to 22 Oct.",
+          "means_tested": false
+        },
+        {
+          "kind": "grant-per-unit",
+          "item": "battery-installed",
+          "scope": {
+            "country": "AT"
+          },
+          "currency": "EUR",
+          "amount": "150",
+          "unit": "per-kwh",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31",
+          "note": "Storage grant for each kWh, in the same application windows.",
+          "means_tested": false
+        }
+      ]
+    },
+    {
+      "source": "hr-fzoeu-enu-6-26",
+      "period": "2026",
+      "source_url": "https://www.fzoeu.hr/docs/272/JP%20OIE%20i%20pohrana%20energije%20EnU-6_26.pdf",
+      "credit": "Source: Fond za zaštitu okoliša i energetsku učinkovitost, public call EnU-6/26.",
+      "read_on": "2026-11-29",
+      "check_by": "2027-01-15",
+      "rows": [
+        {
+          "kind": "grant-percent",
+          "item": "heat-pump-installed",
+          "scope": {
+            "country": "HR"
+          },
+          "currency": "EUR",
+          "percent": "50",
+          "cap": "6250",
+          "eligibility": "family house owned by a natural person",
+          "valid_from": "2026-09-02",
+          "valid_to": "2026-12-31",
+          "note": "Call EnU-6/26: 50% of eligible cost up to the cap. The call runs to the end of the calendar year or until funds run out.",
+          "means_tested": false
+        },
+        {
+          "kind": "grant-percent",
+          "item": "solar-installed",
+          "scope": {
+            "country": "HR"
+          },
+          "currency": "EUR",
+          "percent": "50",
+          "cap": "6000",
+          "eligibility": "family house owned by a natural person",
+          "valid_from": "2026-09-02",
+          "valid_to": "2026-12-31",
+          "note": "Call EnU-6/26: 50% of eligible cost up to the cap. The call runs to the end of the calendar year or until funds run out.",
+          "means_tested": false
+        },
+        {
+          "kind": "grant-percent",
+          "item": "battery-installed",
+          "scope": {
+            "country": "HR"
+          },
+          "currency": "EUR",
+          "percent": "50",
+          "cap": "5600",
+          "eligibility": "family house owned by a natural person",
+          "valid_from": "2026-09-02",
+          "valid_to": "2026-12-31",
+          "note": "Call EnU-6/26: 50% of eligible cost up to the cap. The call runs to the end of the calendar year or until funds run out.",
+          "means_tested": false
+        },
+        {
+          "kind": "grant-percent",
+          "item": "heat-pump-installed",
+          "scope": {
+            "country": "HR"
+          },
+          "currency": "EUR",
+          "percent": "70",
+          "cap": "8750",
+          "means_tested": true,
+          "eligibility": "energy-poor household, income up to 1,341.42 euro a month per member",
+          "valid_from": "2026-09-02",
+          "valid_to": "2026-12-31",
+          "note": "Call EnU-6/26: 70% tier for energy-poor households, up to the cap."
+        },
+        {
+          "kind": "grant-percent",
+          "item": "solar-installed",
+          "scope": {
+            "country": "HR"
+          },
+          "currency": "EUR",
+          "percent": "70",
+          "cap": "8400",
+          "means_tested": true,
+          "eligibility": "energy-poor household, income up to 1,341.42 euro a month per member",
+          "valid_from": "2026-09-02",
+          "valid_to": "2026-12-31",
+          "note": "Call EnU-6/26: 70% tier for energy-poor households, up to the cap."
+        },
+        {
+          "kind": "grant-percent",
+          "item": "battery-installed",
+          "scope": {
+            "country": "HR"
+          },
+          "currency": "EUR",
+          "percent": "70",
+          "cap": "7840",
+          "means_tested": true,
+          "eligibility": "energy-poor household, income up to 1,341.42 euro a month per member",
+          "valid_from": "2026-09-02",
+          "valid_to": "2026-12-31",
+          "note": "Call EnU-6/26: 70% tier for energy-poor households, up to the cap."
+        }
+      ]
+    },
+    {
+      "source": "nz-eeca-warmer-kiwi-homes",
+      "period": "2026",
+      "source_url": "https://www.eeca.govt.nz/co-funding-and-support/products/warmer-kiwi-homes-programme/",
+      "credit": "Source: EECA, Warmer Kiwi Homes.",
+      "read_on": "2026-11-29",
+      "check_by": "2027-06-30",
+      "rows": [
+        {
+          "kind": "grant-percent",
+          "item": "heat-pump-installed",
+          "scope": {
+            "country": "NZ"
+          },
+          "currency": "NZD",
+          "percent": "90",
+          "cap": "3450",
+          "means_tested": true,
+          "eligibility": "Community Services Card or SuperGold Combo card holders, or highest-need areas",
+          "size": "heating",
+          "note": "Funding is limited and the page gives no end date."
+        }
+      ]
+    },
+    {
+      "source": "au-vic-solar-homes-hot-water",
+      "period": "2026",
+      "source_url": "https://www.solar.vic.gov.au/hot-water",
+      "credit": "Source: Solar Victoria, hot water rebate.",
+      "read_on": "2026-11-29",
+      "check_by": "2027-06-30",
+      "rows": [
+        {
+          "kind": "grant-fixed",
+          "item": "heat-pump-installed",
+          "scope": {
+            "country": "AU",
+            "region": "Victoria"
+          },
+          "currency": "AUD",
+          "amount": "1000",
+          "means_tested": true,
+          "size": "hot water, eligible heat pump or solar hot water",
+          "eligibility": "owner-occupier, property under 3 million dollars, household taxable income under 150,000 dollars a year",
+          "note": "Rebate of up to this amount for an eligible product."
+        },
+        {
+          "kind": "grant-fixed",
+          "item": "heat-pump-installed",
+          "scope": {
+            "country": "AU",
+            "region": "Victoria"
+          },
+          "currency": "AUD",
+          "amount": "1400",
+          "means_tested": true,
+          "size": "hot water, locally made product",
+          "eligibility": "owner-occupier, property under 3 million dollars, household taxable income under 150,000 dollars a year",
+          "note": "Higher rebate for an eligible locally made hot water product."
+        }
+      ]
+    },
+    {
+      "source": "jp-sii-dr-household-battery",
+      "period": "2026",
+      "source_url": "https://dr-battery.sii.or.jp/r7h/assets/doc/aggregator/R7r_dr_ess_kateiyoukouboyouryou.pdf",
+      "credit": "Source: Sustainable open Innovation Initiative (SII), household demand response battery subsidy call.",
+      "read_on": "2026-11-29",
+      "check_by": "2026-12-11",
+      "rows": [
+        {
+          "kind": "grant-per-unit",
+          "item": "battery-installed",
+          "scope": {
+            "country": "JP"
+          },
+          "currency": "JPY",
+          "amount": "34500",
+          "unit": "per-kwh",
+          "cap": "600000",
+          "valid_from": "2026-03-24",
+          "valid_to": "2026-12-10",
+          "eligibility": "household battery joined to a demand response contract until 31 March 2028",
+          "note": "3.45万円 for each kWh of initial effective capacity, at most 60万円 for each application. The call closes on 10 December 2026 or when the budget is used.",
+          "means_tested": false
+        }
+      ]
+    },
+    {
+      "source": "cz-nzu-light",
+      "period": "2026",
+      "source_url": "https://novazelenausporam.cz/nzu-light-zranitelne-domacnosti/",
+      "credit": "Source: Nová zelená úsporám, NZÚ Light for vulnerable households.",
+      "read_on": "2026-11-29",
+      "check_by": "2027-06-30",
+      "rows": [
+        {
+          "kind": "grant-fixed",
+          "item": "heat-pump-installed",
+          "scope": {
+            "country": "CZ"
+          },
+          "currency": "CZK",
+          "amount": "150000",
+          "means_tested": true,
+          "size": "air-to-water",
+          "eligibility": "owner of a family house in a vulnerable household (social benefit, or income below a decile threshold)",
+          "note": "New zelená úsporám Light grant for the heat pump kind named in the size."
+        },
+        {
+          "kind": "grant-fixed",
+          "item": "heat-pump-installed",
+          "scope": {
+            "country": "CZ"
+          },
+          "currency": "CZK",
+          "amount": "100000",
+          "means_tested": true,
+          "size": "air-to-air",
+          "eligibility": "owner of a family house in a vulnerable household (social benefit, or income below a decile threshold)",
+          "note": "New zelená úsporám Light grant for the heat pump kind named in the size."
+        },
+        {
+          "kind": "grant-fixed",
+          "item": "heat-pump-installed",
+          "scope": {
+            "country": "CZ"
+          },
+          "currency": "CZK",
+          "amount": "150000",
+          "means_tested": true,
+          "size": "ground or water source",
+          "eligibility": "owner of a family house in a vulnerable household (social benefit, or income below a decile threshold)",
+          "note": "New zelená úsporám Light grant for the heat pump kind named in the size."
+        }
+      ]
+    },
+    {
+      "source": "us-irs-energy-efficient-home-improvement-credit",
+      "period": "2026",
+      "source_url": "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+      "credit": "Source: US Internal Revenue Service, Energy Efficient Home Improvement Credit.",
+      "read_on": "2026-11-29",
+      "check_by": "2027-12-31",
+      "rows": [
+        {
+          "kind": "tax-credit-percent",
+          "item": "heat-pump-installed",
+          "scope": {
+            "country": "US"
+          },
+          "currency": "USD",
+          "percent": "30",
+          "cap": "2000",
+          "valid_from": "2023-01-01",
+          "valid_to": "2025-12-31",
+          "eligibility": "federal income tax; not refundable",
+          "note": "Heat pumps, heat pump water heaters and biomass stoves and boilers, up to 2,000 dollars a year. Ended for improvements made after 31 December 2025.",
+          "means_tested": false
+        }
+      ]
+    },
+    {
+      "source": "hk-ev-charging-at-home-subsidy",
+      "period": "2023",
+      "source_url": "https://www.evhomecharging.gov.hk/en",
+      "credit": "Source: Hong Kong Environmental Protection Department, EV-charging at Home Subsidy Scheme.",
+      "read_on": "2026-11-29",
+      "check_by": "2027-12-31",
+      "rows": [
+        {
+          "kind": "listed-only",
+          "item": "ev-charger-installed",
+          "scope": {
+            "country": "HK"
+          },
+          "valid_to": "2023-12-31",
+          "note": "The EV-charging at Home Subsidy Scheme reached its funding ceiling and closed to applications on 31 December 2023. Later applications are not processed.",
+          "means_tested": false
+        }
+      ]
+    }
+  ]
+}
