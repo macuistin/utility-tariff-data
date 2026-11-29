@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "no-enova-solar-grant",
+  "period": "2026",
+  "fetched": "2026-11-29",
+  "source_url": "https://enova.no/nb/privat/bolig/stotte/solcelleanlegg",
+  "credit": "Source: Enova SF, Solcelleanlegg (st\u00f8tte til private).",
+  "rows": [
+    {
+      "kind": "grant-percent",
+      "item": "solar-installed",
+      "scope": {
+        "country": "NO"
+      },
+      "percent": "25",
+      "means_tested": false,
+      "eligibility": "solar installation fixed to the home's electrical system, invoices show cost and kW",
+      "note": "25% of approved invoiced costs, at most 2500 NOK for each kW installed (the page states the cap per kW, so it is not stored as a total)."
+    }
+  ]
+}

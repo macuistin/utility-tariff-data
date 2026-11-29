@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "de-verbraucherzentrale-nrw-pv-prices",
+  "period": "2026",
+  "fetched": "2026-11-29",
+  "source_url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/was-kostet-eine-photovoltaikanlage-49155",
+  "credit": "Source: Verbraucherzentrale NRW, Was kostet eine Photovoltaikanlage? (consumer advice centre survey of offers).",
+  "rows": [
+    {
+      "item": "battery-installed",
+      "unit": "per-kwh",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "510",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "4 to 6 kWh",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Battery installed with the solar system."
+    },
+    {
+      "item": "battery-installed",
+      "unit": "per-kwh",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "390",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "over 10 to 12 kWh",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Battery installed with the solar system."
+    },
+    {
+      "item": "battery-installed",
+      "unit": "per-kwh",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "360",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "over 12 to 16 kWh",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Battery installed with the solar system."
+    },
+    {
+      "item": "battery-installed",
+      "unit": "per-kwh",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "480",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "over 6 to 8 kWh",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Battery installed with the solar system."
+    },
+    {
+      "item": "battery-installed",
+      "unit": "per-kwh",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "410",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "over 8 to 10 kWh",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Battery installed with the solar system."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "2090",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "4 to 6 kWp",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Net price; home solar installations carry no VAT."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "1010",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "more than 16 kWp",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Net price; home solar installations carry no VAT."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "1290",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "over 10 to 12 kWp",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Net price; home solar installations carry no VAT."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "1240",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "over 12 to 14 kWp",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Net price; home solar installations carry no VAT."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "1220",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "over 14 to 16 kWp",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Net price; home solar installations carry no VAT."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "1820",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "over 6 to 8 kWp",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Net price; home solar installations carry no VAT."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "1520",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "over 8 to 9 kWp",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Net price; home solar installations carry no VAT."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "DE"
+      },
+      "currency": "EUR",
+      "typical": "1410",
+      "basis": "mean",
+      "vat": "excl",
+      "size": "over 9 to 10 kWp",
+      "note": "Average of offers seen by the advice centre's energy advisers, rounded by the source. Net price; home solar installations carry no VAT."
+    }
+  ]
+}

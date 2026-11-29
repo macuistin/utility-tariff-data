@@ -15,6 +15,15 @@
     "cost-ceiling": "the most a grant scheme counts as cost, not a price paid"
   },
   "sources": {
+    "de-verbraucherzentrale-nrw-pv-prices": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "de-verbraucherzentrale-nrw-pv-prices/2026.json",
+          "checksum": "sha256:1bab9103cbd44bf07939fce4d82e4c798308f371ed0fedadd253734479d0cd2a"
+        }
+      }
+    },
     "desnz-solar-pv-cost": {
       "latest": "2026",
       "periods": {
