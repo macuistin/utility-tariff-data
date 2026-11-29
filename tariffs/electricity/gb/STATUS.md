@@ -1,14 +1,18 @@
-Last updated: 2026-11-28
+Last updated: 2026-11-29
 
 # United Kingdom: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 10 providers and 74 tariffs. 54 current, 0 upcoming, 20 ended, as of the date above.
+- Held: 11 providers and 78 tariffs. 58 current, 0 upcoming, 20 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| British Gas | Export Extra (British Gas electricity customers, over 15 kW) | export | Current | 2026-11-29 | open | 1 | 2026-11-29 | seg-british-gas |
+| British Gas | Export Premium (British Gas electricity customers, up to 15 kW) | export | Current | 2026-11-29 | open | 1 | 2026-11-29 | seg-british-gas |
+| British Gas | Export Voidcare (Voidcare agreements, up to 15 kW) | export | Current | 2026-11-29 | open | 1 | 2026-11-29 | seg-british-gas |
+| British Gas | Standard SEG tariff (anyone) | export | Current | 2026-11-29 | open | 1 | 2026-11-29 | seg-british-gas |
 | Co-op Energy | Co-op Smart Export Guarantee Export Only April 2024 v1 | export | Current | 2024-04-05 | open | 1 | 2024-04-05 | kraken-export-gb |
 | Co-op Energy | Co-op Smart Export Guarantee November 2020 v1 | export | Current | 2020-11-11 | open | 2 | 2022-02-01 | kraken-export-gb |
 | Ecotricity | Smart Export Tariff | export | Current | 2026-11-24 | open | 1 | 2026-11-24 | seg-pages-gb |

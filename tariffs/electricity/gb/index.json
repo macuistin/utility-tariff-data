@@ -223,6 +223,55 @@
     }
   },
   "providers": {
+    "british-gas": {
+      "name": "British Gas",
+      "tariffs": {
+        "export-extra-export": {
+          "direction": "export",
+          "name": "Export Extra (British Gas electricity customers, over 15 kW)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:30d994105e5c2cbafb6a2001233ba846a57d7c7aadff105103a3126d2342fbb2",
+              "effective_from": "2026-11-29",
+              "effective_to": null
+            }
+          }
+        },
+        "export-premium-export": {
+          "direction": "export",
+          "name": "Export Premium (British Gas electricity customers, up to 15 kW)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:feb764a7bd24311103a01e78df2d9e0b06011e16b4e35ec67ed7434499b8990b",
+              "effective_from": "2026-11-29",
+              "effective_to": null
+            }
+          }
+        },
+        "export-voidcare-export": {
+          "direction": "export",
+          "name": "Export Voidcare (Voidcare agreements, up to 15 kW)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e2575ad8deff8c931bf373f6b2ef918f4caf08f183943203faf5967005577cb8",
+              "effective_from": "2026-11-29",
+              "effective_to": null
+            }
+          }
+        },
+        "seg-export": {
+          "direction": "export",
+          "name": "Standard SEG tariff (anyone)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:84158ab021f4e4840db6e0b00d3f090b198f7b9f26c8ce953849f1e3cb231092",
+              "effective_from": "2026-11-29",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "co-op-energy": {
       "name": "Co-op Energy",
       "tariffs": {

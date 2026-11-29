@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Export Extra (British Gas electricity customers, over 15 kW)",
+  "provider": "British Gas",
+  "direction": "export",
+  "effective_from": "2026-11-29",
+  "source": {
+    "id": "seg-british-gas",
+    "url": "https://www.britishgas.co.uk/energy/smart-export-guarantee.html"
+  },
+  "bands": [
+    {
+      "name": "Flat"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Flat": "0.08"
+      }
+    }
+  }
+}
