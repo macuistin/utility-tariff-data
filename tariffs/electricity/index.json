@@ -434,15 +434,15 @@
     },
     "PL": {
       "availability": "partial",
-      "checksum": "sha256:c002e33a6ad9676019f92765e5218b9fe842931f01f96f38ac84a1601a7c9857",
+      "checksum": "sha256:091084b86363f7a6015e3cb244120873f938d5dbd9e8e77860b75248374edcff",
       "path": "pl/index.json",
-      "providers": 3,
+      "providers": 4,
       "reason": "The household electricity tariff for the single-rate group G11 of three suppliers (Enea, Energa-Obrót and PGE Obrót), each with the charges of its own network operator (Enea Operator, Energa-Operator and PGE Dystrybucja), as net prices before 23% VAT: energy, excise, network, quality, renewable and cogeneration charges per kWh, and the fixed network charge, subscription and capacity charge as a daily standing charge, in an area for each supply (single or three phase) and yearly use step. A plan is valid only in its operator's network area. The two-zone groups (G12, G12w), the other suppliers (Tauron, Stoen) and prepayment meters are not held. The PGE Dystrybucja charges are a transcription of the tariff the regulator approved, which is published as page images.",
       "reason_local": {
         "language": "pl",
         "text": "Taryfa dla gospodarstw domowych w grupie jednostrefowej G11 trzech sprzedawców (Enea, Energa-Obrót i PGE Obrót), każda z opłatami właściwego operatora sieci (Enea Operator, Energa-Operator i PGE Dystrybucja), jako ceny netto przed VAT 23%: energia, akcyza, opłata sieciowa, jakościowa, OZE i kogeneracyjna za kWh oraz stała opłata sieciowa, abonament i opłata mocowa jako dzienna opłata stała, w obszarze dla każdego przyłącza (jedno- lub trójfazowe) i progu rocznego zużycia. Plan obowiązuje tylko na obszarze sieci danego operatora. Grupy dwustrefowe (G12, G12w), inni sprzedawcy (Tauron, Stoen) i liczniki przedpłatowe nie są uwzględnione."
       },
-      "tariffs": 3
+      "tariffs": 4
     },
     "PT": {
       "availability": "partial",
@@ -525,13 +525,14 @@
     },
     "TR": {
       "availability": "partial",
-      "checksum": "sha256:e445bf0aa1ab87f26d6026e96e0dde03541a9687dbcc5f1a0903a67c4790c067",
+      "checksum": "sha256:e84a17d10f9acf28cded41138721c124d86184f347fd6217597242b2055b425b",
+      "complete_bill": true,
       "path": "tr/index.json",
       "providers": 1,
-      "reason": "Only the regulated low voltage residential tariffs of the supplier of last resort, from EPDK's tariff tables: single-time with a lower price up to a daily average of 8 kWh, and multi-time with day, peak and night prices (hours for a meter set to continuous summer time). The tables state their prices exclude taxes and give no rates, so a bill carries no tax line and is below a real bill. Other customer classes, medium voltage, the green tariff and suppliers' own offers are not held.",
+      "reason": "The regulated low voltage residential tariffs of the supplier of last resort, from EPDK's tariff tables: single-time with a lower price up to a daily average of 8 kWh, and multi-time with day, peak and night prices (hours for a meter set to continuous summer time). Each bill adds the taxes the statutes set: the 5% electricity consumption tax on the energy charge alone (Law 2464, articles 37 and 38) and 20% VAT on the whole bill. The TRT share and the energy fund share were abolished from 2022 (Law 7346). Other customer classes, medium voltage, the green tariff and suppliers' own offers are not held.",
       "reason_local": {
         "language": "tr",
-        "text": "Yalnızca son kaynak tedarikçinin düzenlenmiş alçak gerilim mesken tarifeleri, EPDK tarife tablolarından: günlük ortalama 8 kWh'a kadar daha düşük fiyatlı tek zamanlı tarife ve gündüz, puant ve gece fiyatlı çok zamanlı tarife (sürekli yaz saati uygulamasına ayarlı bir sayaç için saatler). Tablolar fiyatların vergiler hariç olduğunu belirtir ve oran vermez, bu nedenle faturada vergi satırı yoktur ve gerçek faturanın altındadır. Diğer abone grupları, orta gerilim, yeşil tarife ve tedarikçilerin kendi teklifleri yoktur."
+        "text": "Yalnızca son kaynak tedarikçinin düzenlenmiş alçak gerilim mesken tarifeleri, EPDK tarife tablolarından: günlük ortalama 8 kWh'a kadar daha düşük fiyatlı tek zamanlı tarife ve gündüz, puant ve gece fiyatlı çok zamanlı tarife (sürekli yaz saati uygulamasına ayarlı bir sayaç için saatler). Her fatura kanunların koyduğu vergileri ekler: yalnızca enerji bedeli üzerinden yüzde 5 elektrik tüketim vergisi (2464 sayılı Kanun, madde 37 ve 38) ve tüm fatura üzerinden yüzde 20 KDV. TRT payı ve enerji fonu payı 2022'den itibaren kaldırılmıştır (7346 sayılı Kanun). Diğer abone grupları, orta gerilim, yeşil tarife ve tedarikçilerin kendi teklifleri yoktur."
       },
       "tariffs": 2
     },

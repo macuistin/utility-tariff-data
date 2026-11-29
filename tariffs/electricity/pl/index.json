@@ -87,6 +87,67 @@
           }
         }
       }
+    },
+    "pse": {
+      "name": "PSE",
+      "tariffs": {
+        "rcem-export": {
+          "direction": "export",
+          "name": "Monthly market price of electricity (RCEm), net billing",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dc1e2b7b53c34478a342a786aef2b08a4ad9919c2343cd97db418707d351620d",
+              "effective_from": "2026-01-01",
+              "effective_to": "2026-01-31"
+            },
+            "10": {
+              "checksum": "sha256:46d172108492e7d3669e3836fa744362cf2fdb7b8326214bd4c1717318b782cf",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            },
+            "2": {
+              "checksum": "sha256:008d15d3b8612f0007fd8e4a8c71208f196b2a90fea4844ef445ca51926188e5",
+              "effective_from": "2026-02-01",
+              "effective_to": "2026-02-28"
+            },
+            "3": {
+              "checksum": "sha256:db466d12b853bc97457b403ddd94f256dee3a8da330f98a73b8769e5c4a956cc",
+              "effective_from": "2026-03-01",
+              "effective_to": "2026-03-31"
+            },
+            "4": {
+              "checksum": "sha256:dd870647a99cc11720aac717d2f95a45baa66601118cd19110136591c4ef7525",
+              "effective_from": "2026-04-01",
+              "effective_to": "2026-04-30"
+            },
+            "5": {
+              "checksum": "sha256:49580a2f637f4f046f2d28a83bb1a9dd88c3be9608d440c2fb7eedac82015f34",
+              "effective_from": "2026-05-01",
+              "effective_to": "2026-05-31"
+            },
+            "6": {
+              "checksum": "sha256:9d5dfc998a1952d27156b4624d28cd2da09c7d818f31278965d2abd03f8bcd77",
+              "effective_from": "2026-06-01",
+              "effective_to": "2026-06-30"
+            },
+            "7": {
+              "checksum": "sha256:bf92105eaa837bf20db2fa24afce8d126fc37af3f638f67bc90e89979bf2332d",
+              "effective_from": "2026-07-01",
+              "effective_to": "2026-07-31"
+            },
+            "8": {
+              "checksum": "sha256:59bd39069d996c5f7846f02607154c43c062dfc4183d4d270b4f30355c14885f",
+              "effective_from": "2026-08-01",
+              "effective_to": "2026-08-31"
+            },
+            "9": {
+              "checksum": "sha256:1039a0702570efa2f6dcefa0fe4c107e6e8f343a71bf6244e7e5452c02ecbae5",
+              "effective_from": "2026-09-01",
+              "effective_to": "2026-09-30"
+            }
+          }
+        }
+      }
     }
   }
 }

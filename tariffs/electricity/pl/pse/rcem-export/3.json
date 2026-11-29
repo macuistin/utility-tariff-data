@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "Monthly market price of electricity (RCEm), net billing",
+  "provider": "PSE",
+  "direction": "export",
+  "effective_from": "2026-03-01",
+  "effective_to": "2026-03-31",
+  "source": {
+    "id": "pl-rcem",
+    "url": "https://www.pse.pl/oire/rcem-rynkowa-miesieczna-cena-energii-elektrycznej"
+  },
+  "bands": [
+    {
+      "name": "Export"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Export": "0.19195"
+      }
+    }
+  }
+}
