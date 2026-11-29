@@ -80,7 +80,7 @@
     },
     "BM": {
       "availability": "partial",
-      "checksum": "sha256:d1f683cc4736c338cdab321488dc969c8df70354daf2299edc7337350835269d",
+      "checksum": "sha256:499beb76d58606db41077baddcc63d5842b62e82b97fae542beeb3119aa88278",
       "complete_bill": true,
       "path": "bm/index.json",
       "providers": 1,
@@ -89,7 +89,7 @@
     },
     "BR": {
       "availability": "partial",
-      "checksum": "sha256:b2a61fa8c1ba432446a5b9b582fbec37a2aa82c342ee28f45d54245ea524a082",
+      "checksum": "sha256:246240194965e45dbedb3e58a3df315a071047f8a4dbe285ea2629b3cf2a9e95",
       "path": "br/index.json",
       "providers": 42,
       "reason": "Each distributor's residential conventional tariff. Taxes (ICMS, PIS and COFINS) and the monthly tariff flag surcharge are not in the prices, so a bill priced from them is below a real bill, except for Enel SP, whose plan adds ICMS by consumption and the mean PIS and COFINS rate from its own tax page. The white tariff, low-income and pre-paid tariffs are not held.",
@@ -101,7 +101,7 @@
     },
     "CA": {
       "availability": "partial",
-      "checksum": "sha256:9ac4ee0a0f4c0df5c84b7151e638ab5cbd41c69b70b3e88085587b999f6ac82a",
+      "checksum": "sha256:709722ac9db4fb1755bac4861f31c7d52bfc03b300fcdb8f01243a66cb629284",
       "path": "ca/index.json",
       "providers": 3,
       "reason": "Only Hydro-Québec's domestic Rate D, Manitoba Hydro's residential standard rates and NB Power's residential rates are held, each from its own rate page or book. Sales tax differs by province. NB Power's plans add the HST that the province states, Hydro-Québec's rate adds GST and QST held by hand from Revenu Québec's table, and Manitoba Hydro's plans add GST, with its provincial sales tax and the City of Winnipeg tax not held. Canada spans six time zones, so a tariff names its own where it differs.",
@@ -182,7 +182,7 @@
     },
     "ES": {
       "availability": "partial",
-      "checksum": "sha256:58979cf93b00ab539029b00be198df82aaf30f76a7848c484788f7a6a7263881",
+      "checksum": "sha256:ab14303d1e87f6df2d50c9a5565e0827356b0a8806ad9af3e82f8cfe9e54e350",
       "path": "es/index.json",
       "providers": 28,
       "reason": "Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Only the energy prices by period are held, with VAT and the electricity tax on them. The power term, priced per kW of contracted power per year and billed by the day, is not held, nor are the meter rental, the social bonus financing and promotions, so a bill is short of those. Indexed offers (PVPC), offers with the supplier's own hours, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.",
@@ -564,11 +564,11 @@
     },
     "UG": {
       "availability": "partial",
-      "checksum": "sha256:6b3fb243ea3a9d18985639c131530f190097e382b0dfac01a7dc06903bc67616",
+      "checksum": "sha256:32f5d08b84fcb379cab48822fb3273e81f8dd3fc6a47447ec88621d53ee96735",
       "path": "ug/index.json",
       "providers": 1,
       "reason": "Domestic and small commercial energy prices from the regulator's quarterly schedule. The schedule states no VAT, so a bill carries no tax line. Lifeline, cooking and time-of-use prices are not stored.",
-      "tariffs": 2
+      "tariffs": 3
     },
     "US": {
       "availability": "partial",
@@ -613,7 +613,7 @@
     },
     "ZM": {
       "availability": "partial",
-      "checksum": "sha256:02e252d8094d8b8a85e646f9a291186c97ba89e499378297546f26f2b9ab3539",
+      "checksum": "sha256:24c84ad4a1950c0a0fad97b904c5b0a2fd33777e739e9d929e05f3891cf8e9e2",
       "path": "zm/index.json",
       "providers": 1,
       "reason": "Only ZESCO's residential tariff for supplies up to 15 kVA is held, from its tariff schedule. The page states no VAT, so a bill carries no tax line.",

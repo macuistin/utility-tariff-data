@@ -1,4 +1,4 @@
-Last updated: 2026-11-18
+Last updated: 2026-11-29
 
 # Zambia: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-18
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ZESCO | Residential R1 to R4 | import | Current | 2025-11-01 | open | 1 | 2025-11-01 | zm-zesco |
+| ZESCO | Residential R1 to R4 | import | Current | 2025-11-01 | open | 2 | 2026-11-29 | zm-zesco |

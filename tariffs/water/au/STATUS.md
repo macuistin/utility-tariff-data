@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-11-29
 
 # Australia: water tariff status
 
@@ -15,7 +15,7 @@ Last updated: 2026-11-28
 | South East Water | Residential water and sewerage, renter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-vic-water |
 | South East Water | Residential water only, renter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-vic-water |
 | Sydney Water | Residential water and wastewater | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-sydney-water |
-| Yarra Valley Water | Residential water and sewerage, owner | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-vic-water |
-| Yarra Valley Water | Residential water only, owner | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-vic-water |
+| Yarra Valley Water | Residential water and sewerage, owner | import | Current | 2026-07-01 | open | 2 | 2026-11-29 | au-vic-water |
+| Yarra Valley Water | Residential water only, owner | import | Current | 2026-07-01 | open | 2 | 2026-11-29 | au-vic-water |
 | Yarra Valley Water | Residential water and sewerage, renter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-vic-water |
 | Yarra Valley Water | Residential water only, renter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-vic-water |

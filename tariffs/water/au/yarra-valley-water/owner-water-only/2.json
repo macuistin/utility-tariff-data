@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "Residential water only, owner",
+  "provider": "Yarra Valley Water",
+  "service": "water",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-11-29",
+  "source": {
+    "id": "au-vic-water",
+    "url": "https://www.yvw.com.au/help-advice/financial-help/understand-my-bill/fees-and-charges"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "standing": {
+          "kind": "per_day"
+        },
+        "usage": {
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "2.8594",
+              "upto_kwh": "0.44"
+            },
+            "block2": {
+              "from_kwh": "0.44",
+              "price": "3.6548",
+              "upto_kwh": "0.88"
+            },
+            "block3": {
+              "from_kwh": "0.88",
+              "price": "5.4145"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "day"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "2.8594"
+      },
+      "standing": "0.242356"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "name": "Domestic (code 10.1)",
+  "provider": "Uganda Electricity Distribution Company",
+  "effective_from": "2026-11-29",
+  "source": {
+    "id": "ug-era",
+    "url": "https://www.era.go.ug/tariff-schedules/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "blocks": {
+            "above_150": {
+              "from_kwh": "150",
+              "price": "779.4"
+            },
+            "cooking": {
+              "from_kwh": "80",
+              "price": "412.0",
+              "upto_kwh": "150"
+            },
+            "ordinary": {
+              "from_kwh": "0",
+              "price": "779.4",
+              "upto_kwh": "80"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "779.4"
+      },
+      "standing": "0"
+    }
+  }
+}
