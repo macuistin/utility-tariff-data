@@ -41,6 +41,24 @@
         }
       }
     },
+    "dk-energistyrelsen-heat-pumps": {
+      "latest": "2025",
+      "periods": {
+        "2025": {
+          "path": "dk-energistyrelsen-heat-pumps/2025.json",
+          "checksum": "sha256:7beb0c66dc2056a1437931a4dd208aa2779226bc913c0c62dad7b3cb4babfef3"
+        }
+      }
+    },
+    "hr-fzoeu-eligible-cost-ceilings": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "hr-fzoeu-eligible-cost-ceilings/2026.json",
+          "checksum": "sha256:3c050ec5c2a344b08baf44d794aeabd9215bffc7aef351feb9c5e889d8e35233"
+        }
+      }
+    },
     "iea-pvps-nsr": {
       "latest": "2025",
       "periods": {
@@ -68,6 +86,15 @@
         "2025": {
           "path": "nrel-atb/2025.json",
           "checksum": "sha256:c3636e39088ad5d46725a6d55569d2a1443d6c9736761b54634292f83eef172f"
+        }
+      }
+    },
+    "pl-ieo-pv-market-report": {
+      "latest": "2024",
+      "periods": {
+        "2024": {
+          "path": "pl-ieo-pv-market-report/2024.json",
+          "checksum": "sha256:7c430b0072582262284a0af9f27ccf96b179343374095f1e548f3a4f2f4ac8eb"
         }
       }
     },

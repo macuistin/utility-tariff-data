@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "cz-nzu-light",
+  "period": "2026",
+  "fetched": "2026-11-29",
+  "source_url": "https://novazelenausporam.cz/nzu-light-zranitelne-domacnosti/",
+  "credit": "Source: Nov\u00e1 zelen\u00e1 \u00faspor\u00e1m, NZ\u00da Light for vulnerable households.",
+  "rows": [
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "CZ"
+      },
+      "currency": "CZK",
+      "amount": "100000",
+      "means_tested": true,
+      "size": "air-to-air",
+      "eligibility": "owner of a family house in a vulnerable household (social benefit, or income below a decile threshold)",
+      "note": "New zelen\u00e1 \u00faspor\u00e1m Light grant for the heat pump kind named in the size."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "CZ"
+      },
+      "currency": "CZK",
+      "amount": "150000",
+      "means_tested": true,
+      "size": "air-to-water",
+      "eligibility": "owner of a family house in a vulnerable household (social benefit, or income below a decile threshold)",
+      "note": "New zelen\u00e1 \u00faspor\u00e1m Light grant for the heat pump kind named in the size."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "CZ"
+      },
+      "currency": "CZK",
+      "amount": "150000",
+      "means_tested": true,
+      "size": "ground or water source",
+      "eligibility": "owner of a family house in a vulnerable household (social benefit, or income below a decile threshold)",
+      "note": "New zelen\u00e1 \u00faspor\u00e1m Light grant for the heat pump kind named in the size."
+    }
+  ]
+}

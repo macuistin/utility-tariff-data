@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "jp-sii-dr-household-battery",
+  "period": "2026",
+  "fetched": "2026-11-29",
+  "source_url": "https://dr-battery.sii.or.jp/r7h/assets/doc/aggregator/R7r_dr_ess_kateiyoukouboyouryou.pdf",
+  "credit": "Source: Sustainable open Innovation Initiative (SII), household demand response battery subsidy call.",
+  "rows": [
+    {
+      "kind": "grant-per-unit",
+      "item": "battery-installed",
+      "scope": {
+        "country": "JP"
+      },
+      "currency": "JPY",
+      "amount": "34500",
+      "unit": "per-kwh",
+      "cap": "600000",
+      "valid_from": "2026-03-24",
+      "valid_to": "2026-12-10",
+      "eligibility": "household battery joined to a demand response contract until 31 March 2028",
+      "note": "3.45\u4e07\u5186 for each kWh of initial effective capacity, at most 60\u4e07\u5186 for each application. The call closes on 10 December 2026 or when the budget is used.",
+      "means_tested": false
+    }
+  ]
+}

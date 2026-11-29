@@ -16,12 +16,39 @@
     "ev-charger-installed": "home electric vehicle charger, installed"
   },
   "sources": {
+    "at-oemag-eag-investment-grant": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "at-oemag-eag-investment-grant/2026.json",
+          "checksum": "sha256:90e49b9fe3b1bb525632a34378520517588868a83f5f5a87075f12b5d711cbb0"
+        }
+      }
+    },
+    "au-vic-solar-homes-hot-water": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "au-vic-solar-homes-hot-water/2026.json",
+          "checksum": "sha256:e33535826070a4e0cd3377d0f89426aed16eadf00a2807e2ac7b8f04334d8de1"
+        }
+      }
+    },
     "cer-cheaper-home-batteries": {
       "latest": "2026",
       "periods": {
         "2026": {
           "path": "cer-cheaper-home-batteries/2026.json",
           "checksum": "sha256:0dd3e0845b8d28673d2cb39857816aadad01bc4f2f2aa7e4f37d449f92d83bc8"
+        }
+      }
+    },
+    "cz-nzu-light": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "cz-nzu-light/2026.json",
+          "checksum": "sha256:40b5e3bf67103d90847fb9344720433ab4fbe858e7438263a6263cd1cc5e0d04"
         }
       }
     },
@@ -34,12 +61,30 @@
         }
       }
     },
+    "hk-ev-charging-at-home-subsidy": {
+      "latest": "2023",
+      "periods": {
+        "2023": {
+          "path": "hk-ev-charging-at-home-subsidy/2023.json",
+          "checksum": "sha256:143851ec0951201109af55bfef5a852f916f99e1d0e9b99100a7817863118007"
+        }
+      }
+    },
     "hmrc-vat-energy-saving-materials": {
       "latest": "2026",
       "periods": {
         "2026": {
           "path": "hmrc-vat-energy-saving-materials/2026.json",
           "checksum": "sha256:cb87459e0f20ced76bf937eec684109aeaef97b53835cf773e9b37473ade0137"
+        }
+      }
+    },
+    "hr-fzoeu-enu-6-26": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "hr-fzoeu-enu-6-26/2026.json",
+          "checksum": "sha256:0148b7a2adcfe0e9f479020e7c835d4f89701eeb2d41e2f5073e9b01904f9b6f"
         }
       }
     },
@@ -52,12 +97,30 @@
         }
       }
     },
+    "jp-sii-dr-household-battery": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "jp-sii-dr-household-battery/2026.json",
+          "checksum": "sha256:ccf322a92e10e3fd670280a44afa1e5e58e50b46189bdb7df4f2fea2d18350b5"
+        }
+      }
+    },
     "kfw-heating-grant-458": {
       "latest": "2026",
       "periods": {
         "2026": {
           "path": "kfw-heating-grant-458/2026.json",
           "checksum": "sha256:96905b362a2f1f495b08f0ba7f973e43fb25632b2f3825e535c9194cacc0bcd1"
+        }
+      }
+    },
+    "nl-rvo-isde-heat-pumps": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "nl-rvo-isde-heat-pumps/2026.json",
+          "checksum": "sha256:0932cc340bb2431778dd6d80d900359fcba19841847a0b8a73aa96ecac6b1a5d"
         }
       }
     },
@@ -70,12 +133,30 @@
         }
       }
     },
+    "nz-eeca-warmer-kiwi-homes": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "nz-eeca-warmer-kiwi-homes/2026.json",
+          "checksum": "sha256:f3fcfdb832c040dd9abf8311225b1520737aede950e477a7333788fd28d89e1f"
+        }
+      }
+    },
     "seai-grants": {
       "latest": "2026",
       "periods": {
         "2026": {
           "path": "seai-grants/2026.json",
           "checksum": "sha256:2e5600b2d8b52a606c9e6d664396d0661086c516c180ce77ebe4fa5f4df6c270"
+        }
+      }
+    },
+    "us-irs-energy-efficient-home-improvement-credit": {
+      "latest": "2026",
+      "periods": {
+        "2026": {
+          "path": "us-irs-energy-efficient-home-improvement-credit/2026.json",
+          "checksum": "sha256:26b6cc192d6f6d5a5996e478bc2a86aac5e09119983f8f8dbcbe7ed80819060b"
         }
       }
     }

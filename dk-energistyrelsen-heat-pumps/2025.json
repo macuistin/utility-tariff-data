@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "dk-energistyrelsen-heat-pumps",
+  "period": "2025",
+  "fetched": "2026-11-29",
+  "source_url": "https://ens.dk/media/8518/download",
+  "credit": "Source: Danish Energy Agency (Energistyrelsen), Technology Data for Individual Heating Plants.",
+  "rows": [
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "DK"
+      },
+      "currency": "EUR",
+      "typical": "1469",
+      "low": "1175",
+      "high": "1763",
+      "basis": "benchmark",
+      "vat": "unknown",
+      "size": "air-to-air, existing single-family house",
+      "note": "Technology catalogue estimate for one unit, price year 2025, with its lower and upper bound. Whether VAT is included is not stated."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "DK"
+      },
+      "currency": "EUR",
+      "typical": "1115",
+      "low": "892",
+      "high": "1338",
+      "basis": "benchmark",
+      "vat": "unknown",
+      "size": "air-to-air, new single-family house",
+      "note": "Technology catalogue estimate for one unit, price year 2025, with its lower and upper bound. Whether VAT is included is not stated."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "DK"
+      },
+      "currency": "EUR",
+      "typical": "12869",
+      "low": "10295",
+      "high": "15442",
+      "basis": "benchmark",
+      "vat": "unknown",
+      "size": "air-to-water, existing single-family house",
+      "note": "Technology catalogue estimate for one unit, price year 2025, with its lower and upper bound. Whether VAT is included is not stated."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "DK"
+      },
+      "currency": "EUR",
+      "typical": "10900",
+      "low": "8720",
+      "high": "13080",
+      "basis": "benchmark",
+      "vat": "unknown",
+      "size": "air-to-water, new single-family house",
+      "note": "Technology catalogue estimate for one unit, price year 2025, with its lower and upper bound. Whether VAT is included is not stated."
+    }
+  ]
+}

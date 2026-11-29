@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "au-vic-solar-homes-hot-water",
+  "period": "2026",
+  "fetched": "2026-11-29",
+  "source_url": "https://www.solar.vic.gov.au/hot-water",
+  "credit": "Source: Solar Victoria, hot water rebate.",
+  "rows": [
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "AU",
+        "region": "Victoria"
+      },
+      "currency": "AUD",
+      "amount": "1000",
+      "means_tested": true,
+      "size": "hot water, eligible heat pump or solar hot water",
+      "eligibility": "owner-occupier, property under 3 million dollars, household taxable income under 150,000 dollars a year",
+      "note": "Rebate of up to this amount for an eligible product."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "AU",
+        "region": "Victoria"
+      },
+      "currency": "AUD",
+      "amount": "1400",
+      "means_tested": true,
+      "size": "hot water, locally made product",
+      "eligibility": "owner-occupier, property under 3 million dollars, household taxable income under 150,000 dollars a year",
+      "note": "Higher rebate for an eligible locally made hot water product."
+    }
+  ]
+}

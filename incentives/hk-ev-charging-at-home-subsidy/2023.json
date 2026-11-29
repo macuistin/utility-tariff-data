@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "hk-ev-charging-at-home-subsidy",
+  "period": "2023",
+  "fetched": "2026-11-29",
+  "source_url": "https://www.evhomecharging.gov.hk/en",
+  "credit": "Source: Hong Kong Environmental Protection Department, EV-charging at Home Subsidy Scheme.",
+  "rows": [
+    {
+      "kind": "listed-only",
+      "item": "ev-charger-installed",
+      "scope": {
+        "country": "HK"
+      },
+      "valid_to": "2023-12-31",
+      "note": "The EV-charging at Home Subsidy Scheme reached its funding ceiling and closed to applications on 31 December 2023. Later applications are not processed.",
+      "means_tested": false
+    }
+  ]
+}

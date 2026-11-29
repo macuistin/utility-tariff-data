@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "pl-ieo-pv-market-report",
+  "period": "2024",
+  "fetched": "2026-11-29",
+  "source_url": "https://ieo.pl/en/pv-report/1713-summary-photovoltaic-market-in-poland-2025",
+  "credit": "Source: Instytut Energetyki Odnawialnej (IEO), Photovoltaic market in Poland 2025, summary.",
+  "rows": [
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "PL"
+      },
+      "currency": "PLN",
+      "typical": "4069",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "microgeneration units",
+      "note": "Average cost of microgeneration units in 2024, from the summary of the report. PV farms cost about 2425 PLN/kW, not stored."
+    }
+  ]
+}

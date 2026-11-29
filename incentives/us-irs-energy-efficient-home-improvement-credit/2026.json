@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "us-irs-energy-efficient-home-improvement-credit",
+  "period": "2026",
+  "fetched": "2026-11-29",
+  "source_url": "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+  "credit": "Source: US Internal Revenue Service, Energy Efficient Home Improvement Credit.",
+  "rows": [
+    {
+      "kind": "tax-credit-percent",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "US"
+      },
+      "currency": "USD",
+      "percent": "30",
+      "cap": "2000",
+      "valid_from": "2023-01-01",
+      "valid_to": "2025-12-31",
+      "eligibility": "federal income tax; not refundable",
+      "note": "Heat pumps, heat pump water heaters and biomass stoves and boilers, up to 2,000 dollars a year. Ended for improvements made after 31 December 2025.",
+      "means_tested": false
+    }
+  ]
+}

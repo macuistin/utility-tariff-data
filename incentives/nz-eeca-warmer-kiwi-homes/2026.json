@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "nz-eeca-warmer-kiwi-homes",
+  "period": "2026",
+  "fetched": "2026-11-29",
+  "source_url": "https://www.eeca.govt.nz/co-funding-and-support/products/warmer-kiwi-homes-programme/",
+  "credit": "Source: EECA, Warmer Kiwi Homes.",
+  "rows": [
+    {
+      "kind": "grant-percent",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "NZ"
+      },
+      "currency": "NZD",
+      "percent": "90",
+      "cap": "3450",
+      "means_tested": true,
+      "eligibility": "Community Services Card or SuperGold Combo card holders, or highest-need areas",
+      "size": "heating",
+      "note": "Funding is limited and the page gives no end date."
+    }
+  ]
+}

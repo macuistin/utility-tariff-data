@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "at-oemag-eag-investment-grant",
+  "period": "2026",
+  "fetched": "2026-11-29",
+  "source_url": "https://www.oesterreich.gv.at/themen/umwelt_und_klima/energie_und_ressourcen_sparen/1/Seite.2430320.html",
+  "credit": "Source: oesterreich.gv.at, Erneuerbaren-Ausbau-Gesetz investment grant (OeMAG).",
+  "rows": [
+    {
+      "kind": "grant-per-unit",
+      "item": "battery-installed",
+      "scope": {
+        "country": "AT"
+      },
+      "currency": "EUR",
+      "amount": "150",
+      "unit": "per-kwh",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "note": "Storage grant for each kWh, in the same application windows.",
+      "means_tested": false
+    },
+    {
+      "kind": "grant-per-unit",
+      "item": "solar-installed",
+      "scope": {
+        "country": "AT"
+      },
+      "currency": "EUR",
+      "amount": "150",
+      "unit": "per-kw",
+      "size": "category A",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "note": "Investment grant for each kWpeak, by plant category as the page defines them. 2026 application windows: 23 Apr to 11 May, 16 to 30 Jun, 8 to 22 Oct.",
+      "means_tested": false
+    },
+    {
+      "kind": "grant-per-unit",
+      "item": "solar-installed",
+      "scope": {
+        "country": "AT"
+      },
+      "currency": "EUR",
+      "amount": "140",
+      "unit": "per-kw",
+      "size": "category B",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "note": "Investment grant for each kWpeak, by plant category as the page defines them. 2026 application windows: 23 Apr to 11 May, 16 to 30 Jun, 8 to 22 Oct.",
+      "means_tested": false
+    },
+    {
+      "kind": "grant-per-unit",
+      "item": "solar-installed",
+      "scope": {
+        "country": "AT"
+      },
+      "currency": "EUR",
+      "amount": "130",
+      "unit": "per-kw",
+      "size": "category C",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "note": "Investment grant for each kWpeak, by plant category as the page defines them, at most this amount. 2026 application windows: 23 Apr to 11 May, 16 to 30 Jun, 8 to 22 Oct.",
+      "means_tested": false
+    },
+    {
+      "kind": "grant-per-unit",
+      "item": "solar-installed",
+      "scope": {
+        "country": "AT"
+      },
+      "currency": "EUR",
+      "amount": "120",
+      "unit": "per-kw",
+      "size": "category D",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "note": "Investment grant for each kWpeak, by plant category as the page defines them, at most this amount. 2026 application windows: 23 Apr to 11 May, 16 to 30 Jun, 8 to 22 Oct.",
+      "means_tested": false
+    }
+  ]
+}

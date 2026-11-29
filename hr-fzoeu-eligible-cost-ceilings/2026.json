@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "hr-fzoeu-eligible-cost-ceilings",
+  "period": "2026",
+  "fetched": "2026-11-29",
+  "source_url": "https://www.fzoeu.hr/docs/272/JP%20OIE%20i%20pohrana%20energije%20EnU-6_26.pdf",
+  "credit": "Source: Fond za za\u0161titu okoli\u0161a i energetsku u\u010dinkovitost, public call EnU-6/26.",
+  "rows": [
+    {
+      "item": "battery-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "HR"
+      },
+      "currency": "EUR",
+      "typical": "11200",
+      "basis": "cost-ceiling",
+      "vat": "unknown",
+      "size": "most the call counts as eligible cost",
+      "note": "Maximum eligible cost in call EnU-6/26, not a price paid."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "HR"
+      },
+      "currency": "EUR",
+      "typical": "12500",
+      "basis": "cost-ceiling",
+      "vat": "unknown",
+      "size": "most the call counts as eligible cost",
+      "note": "Maximum eligible cost in call EnU-6/26, not a price paid."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "HR"
+      },
+      "currency": "EUR",
+      "typical": "12000",
+      "basis": "cost-ceiling",
+      "vat": "unknown",
+      "size": "most the call counts as eligible cost",
+      "note": "Maximum eligible cost in call EnU-6/26, not a price paid."
+    }
+  ]
+}

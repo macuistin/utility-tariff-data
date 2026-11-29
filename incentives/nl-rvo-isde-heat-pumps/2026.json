@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "nl-rvo-isde-heat-pumps",
+  "period": "2026",
+  "fetched": "2026-11-29",
+  "source_url": "https://rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2026",
+  "credit": "Source: RVO (Netherlands Enterprise Agency), ISDE, what changes in 2026.",
+  "rows": [
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "amount": "1025",
+      "size": "air-to-water, start amount for the first unit",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "note": "ISDE start amount in 2026 (1,250 euro in 2025). The grant is never below 500 euro for a heat pump.",
+      "means_tested": false
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "amount": "200",
+      "size": "energy label bonus",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "note": "Bonus for a heat pump with the top energy label, as in the page's example of an A+++ unit.",
+      "means_tested": false
+    },
+    {
+      "kind": "grant-per-unit",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "amount": "225",
+      "unit": "per-kw",
+      "size": "air-to-water, first unit",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "note": "Paid from the first kW in 2026. A second or later air-to-water unit gets only this amount per kW, with no start amount.",
+      "means_tested": false
+    }
+  ]
+}
