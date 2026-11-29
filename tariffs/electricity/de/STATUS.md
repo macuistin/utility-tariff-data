@@ -1,10 +1,11 @@
-Last updated: 2026-11-24
+Last updated: 2026-11-29
 
 # Germany: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Only the default supply (Grundversorgung) tariff of the local default supplier is held, for one postcode in each of the largest cities and state capitals. Prices include VAT, grid charges and levies, as a default tariff is quoted all-in. Other tariffs of these and other suppliers are not held.
+- Bill: complete. Each tariff held prices a whole bill, and only coverage is partial.
 - Held: 40 providers and 67 tariffs. 67 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |

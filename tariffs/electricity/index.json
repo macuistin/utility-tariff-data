@@ -59,7 +59,8 @@
     },
     "BG": {
       "availability": "partial",
-      "checksum": "sha256:605606c1173477fc0cd389ad1b88cc4947d25085614cfae4d2ef639640d37779",
+      "checksum": "sha256:a285d16f18dfbb5affffc0c7021b78e8d2d4f327e680ec3efb80650b478d9867",
+      "complete_bill": true,
       "path": "bg/index.json",
       "providers": 3,
       "reason": "The regulated household prices of EVN, Electrohold and ENERGO-PRO from the energy regulator's yearly price decision: the energy price (one rate, or day and night) and the four network charges, with VAT added. Free-market offers, the resort supplier Zlatni Pyasatsi and business customers are not held.",
@@ -155,7 +156,8 @@
     },
     "DE": {
       "availability": "partial",
-      "checksum": "sha256:07d208066cdc6b82896ad81e1bf6c539d9024e07af4439156434cda962afa27d",
+      "checksum": "sha256:c0f98b8bbd8c46b13d15180f112e845041e34de3386162541e8041341b600c24",
+      "complete_bill": true,
       "path": "de/index.json",
       "providers": 40,
       "reason": "Only the default supply (Grundversorgung) tariff of the local default supplier is held, for one postcode in each of the largest cities and state capitals. Prices include VAT, grid charges and levies, as a default tariff is quoted all-in. Other tariffs of these and other suppliers are not held.",
@@ -203,7 +205,8 @@
     },
     "FR": {
       "availability": "partial",
-      "checksum": "sha256:fa2427d7d87716d7befcc23167e24945c2ee2340111651912a9c6034cd6719b5",
+      "checksum": "sha256:4f5fe8b3a5b852cb854dbb48820d2a977ce56adc68c9cd875005dc0379f8f32d",
+      "complete_bill": true,
       "path": "fr/index.json",
       "providers": 1,
       "reason": "Regulated Tarif Bleu, Base option only. Off-peak (Heures Creuses) and Tempo options are skipped. Prices are all-taxes figures, and the real VAT is 5.5% on the subscription and 20% on energy.",
@@ -442,13 +445,13 @@
     },
     "PT": {
       "availability": "partial",
-      "checksum": "sha256:75d58d9c3ef31bdb4a0bc2ef23e65b36664e5eb73ad4c6eefd98dd0994eb01c6",
+      "checksum": "sha256:1394ffbc22ae0696c5c5f2806d7738562d1268c568c7cf2acbf27e5a5878063d",
       "path": "pt/index.json",
       "providers": 15,
-      "reason": "The regulated simple tariff of the last resort supplier for mainland supplies up to 20.7 kVA, from the regulator's workbook, and the household offers of every supplier from the regulator's price simulator, simple and two-rate on the daily cycle. Offers indexed to the wholesale price, offers with a paid service, dual fuel bundles, three-rate options and prices the simulator lists to more than six decimal places are not held. VAT is added at the standard 23%, with the first 200 kWh of every 30 days at 6% (Lei 38/2024, for a contracted power up to 6.9 kVA, which is assumed). A supply above 6.9 kVA pays 23% on all of it, and a supply up to 3.45 kVA also pays 6% on the fixed access charge, which is not split out here. The electricity duty, the audiovisual contribution and the DGEG fee are not held, so a bill is a little low.",
+      "reason": "The regulated simple tariff of the last resort supplier for mainland supplies up to 20.7 kVA, from the regulator's workbook, and the household offers of every supplier from the regulator's price simulator, simple and two-rate on the daily cycle. Offers indexed to the wholesale price, offers with a paid service, dual fuel bundles, three-rate options and prices the simulator lists to more than six decimal places are not held. VAT is added at the standard 23%, with the first 200 kWh of every 30 days at 6% (Lei 38/2024, for a contracted power up to 6.9 kVA, which is assumed). A supply above 6.9 kVA pays 23% on all of it, and a supply up to 3.45 kVA also pays 6% on the fixed access charge, which is not split out here. The electricity duty (IEC, 0.001 EUR per kWh, with VAT at 23%) and the audiovisual contribution (CAV, 2.85 EUR a month, with VAT at 6%) are added from the regulator's simulator manual of June 2026. The social tariff, which is exempt from the duty and pays a lower contribution, is not held, and neither is the DGEG fee, so a bill is a few cents low.",
       "reason_local": {
         "language": "pt",
-        "text": "A tarifa simples regulada do comercializador de último recurso, para o continente e potências até 20,7 kVA, lida do ficheiro da entidade reguladora, e as ofertas para clientes domésticos de todos os comercializadores, lidas do simulador de preços da entidade reguladora, nas opções simples e bi-horária em ciclo diário. Não estão incluídas as ofertas indexadas ao mercado grossista, as ofertas com um serviço pago, as ofertas duais, a opção tri-horária nem os preços que o simulador indica com mais de seis casas decimais. O IVA é somado à taxa normal de 23%, com os primeiros 200 kWh de cada período de 30 dias a 6% (Lei n.º 38/2024, para uma potência contratada até 6,9 kVA, que se assume). Uma potência acima de 6,9 kVA paga 23% sobre tudo, e até 3,45 kVA a componente fixa do acesso às redes também paga 6%, o que aqui não se separa. O imposto especial de consumo, a contribuição para o audiovisual e a taxa da DGEG não estão incluídos, por isso uma fatura fica ligeiramente abaixo da real."
+        "text": "A tarifa simples regulada do comercializador de último recurso, para o continente e potências até 20,7 kVA, lida do ficheiro da entidade reguladora, e as ofertas para clientes domésticos de todos os comercializadores, lidas do simulador de preços da entidade reguladora, nas opções simples e bi-horária em ciclo diário. Não estão incluídas as ofertas indexadas ao mercado grossista, as ofertas com um serviço pago, as ofertas duais, a opção tri-horária nem os preços que o simulador indica com mais de seis casas decimais. O IVA é somado à taxa normal de 23%, com os primeiros 200 kWh de cada período de 30 dias a 6% (Lei n.º 38/2024, para uma potência contratada até 6,9 kVA, que se assume). Uma potência acima de 6,9 kVA paga 23% sobre tudo, e até 3,45 kVA a componente fixa do acesso às redes também paga 6%, o que aqui não se separa. O imposto especial de consumo (IEC, 0,001 EUR por kWh, com IVA a 23%) e a contribuição para o audiovisual (CAV, 2,85 EUR por mês, com IVA a 6%) são somados a partir do manual do simulador da entidade reguladora, de junho de 2026. A tarifa social, isenta do imposto e com contribuição reduzida, não está incluída, nem a taxa da DGEG, por isso uma fatura fica alguns cêntimos abaixo da real."
       },
       "tariffs": 142
     },
@@ -493,7 +496,7 @@
     },
     "SK": {
       "availability": "partial",
-      "checksum": "sha256:d1b4c572e5ca3b9897371764347e4f9984d5fa199086db4ca0237fe5e9be1e88",
+      "checksum": "sha256:d25d3fd42fa528ade4c76ddec386ee8618f886a0ad4bfdfd50f4414dadc06cdc",
       "path": "sk/index.json",
       "providers": 1,
       "reason": "Only ZSE's two single-rate household products are held, at the price for supplying the energy. The network charges, the monthly payments, the two-rate products and the targeted energy aid are not, so a bill priced from them differs from a real bill.",
