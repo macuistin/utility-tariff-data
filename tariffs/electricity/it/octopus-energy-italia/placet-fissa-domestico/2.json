@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "name": "PLACET Fissa Domestico, Residence, registered home",
+  "provider": "Octopus Energy Italia",
+  "effective_from": "2026-11-29",
+  "source": {
+    "id": "it-octopus",
+    "url": "https://octopusenergy.it/le-nostre-tariffe"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "excise": {
+            "blocks": {
+              "free": {
+                "from_kwh": "0",
+                "price": "0",
+                "upto_kwh": "150"
+              },
+              "rest": {
+                "from_kwh": "150",
+                "price": "0.0227"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month"
+          },
+          "fixed": {
+            "amount": "23.04",
+            "kind": "per_period",
+            "per": "year",
+            "share": "days_in_period"
+          },
+          "network_and_system_energy": {
+            "amount": "0.047883",
+            "kind": "per_kwh"
+          },
+          "power": {
+            "bands": {
+              "all": {
+                "price": "23.7188"
+              }
+            },
+            "kind": "connected_load",
+            "load": "contracted_power",
+            "per": "year"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "10"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.3"
+      },
+      "standing": "0.547945"
+    }
+  }
+}
