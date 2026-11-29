@@ -5,7 +5,7 @@ Last updated: 2026-11-29
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 71 tariffs. 70 current, 0 upcoming, 1 ended, as of the date above.
+- Held: 11 providers and 72 tariffs. 71 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -62,6 +62,7 @@ Last updated: 2026-11-29
 | Energia | Smart Data Variable price | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | selectra-ie |
 | Energia | Smart Day Night Variable price | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | selectra-ie |
 | Energia | Standard Smart | import | Current | 2026-10-12 | open | 1 | 2026-10-12 | energia |
+| Energia | Smart Track Dynamic | import | Current | 2026-10-12 | open | 1 | 2026-10-12 | energia |
 | Energia | SST Variable price | import | Current | 2026-11-17 | open | 2 | 2026-11-23 | selectra-ie |
 | Energia | Standard, 24hr Standard Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | selectra-ie |
 | Flogas | Flogas Microgen Export | export | Current | 2026-11-01 | open | 1 | 2026-11-01 | selectra-ie |
