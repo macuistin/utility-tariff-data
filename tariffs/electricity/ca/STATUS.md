@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-11-29
 
 # Canada: electricity tariff status
 
@@ -10,7 +10,7 @@ Last updated: 2026-11-28
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hydro-Québec | Domestic Rate D | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | hq-rate-d |
-| Manitoba Hydro | Residential standard, up to 200 amp | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ca-manitoba-hydro |
-| Manitoba Hydro | Residential standard, over 200 amp | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ca-manitoba-hydro |
+| Manitoba Hydro | Residential standard, up to 200 amp | import | Current | 2026-01-01 | open | 2 | 2026-11-29 | ca-manitoba-hydro |
+| Manitoba Hydro | Residential standard, over 200 amp | import | Current | 2026-01-01 | open | 2 | 2026-11-29 | ca-manitoba-hydro |
 | NB Power | Residential, rural or seasonal | import | Current | 2026-04-14 | open | 1 | 2026-04-14 | ca-nb-power |
 | NB Power | Residential, urban | import | Current | 2026-04-14 | open | 1 | 2026-04-14 | ca-nb-power |
