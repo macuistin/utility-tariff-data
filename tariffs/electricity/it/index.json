@@ -140,6 +140,22 @@
         }
       }
     },
+    "gse": {
+      "name": "GSE",
+      "tariffs": {
+        "ritiro-dedicato-minimum-export": {
+          "direction": "export",
+          "name": "Ritiro dedicato, guaranteed minimum price for solar (a floor, the zonal price is paid when higher)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e2bcb6811cd4854373d33710ea608bb6f83d3ff7f9c62c383cb7009b7421894a",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "octopus-energy-italia": {
       "name": "Octopus Energy Italia",
       "tariffs": {

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Ritiro dedicato, guaranteed minimum price for solar (a floor, the zonal price is paid when higher)",
+  "provider": "GSE",
+  "direction": "export",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "it-gse-export",
+    "url": "https://www.arera.it/fileadmin/allegati/docs/26/PMG_comunicato_2026.xlsx"
+  },
+  "bands": [
+    {
+      "name": "Export"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Export": "0.0475"
+      }
+    }
+  }
+}

@@ -6,7 +6,7 @@ Last updated: 2026-11-29
 
 - Coverage: partial. The regulated household service (tutele graduali) from ARERA, single-rate and time-of-use (F1, F2, F3) prices, and the fixed-price household electricity offers of Octopus Energy Italia, from its tariff page. Each bill holds the supplier's energy and fixed fee, the ARERA network and system charges, excise and VAT, and needs the contracted power. It does not hold the TV licence (canone Rai), which is charged separately. Not held: other suppliers, offers indexed to the wholesale price, offers with separate F1 and F23 prices, offers that can only be taken by phone, the vulnerable-customer service and gas offers. The ARERA Portale Offerte, which lists every offer, refuses automated requests.
 - Bill: complete. Each tariff held prices a whole bill, and only coverage is partial.
-- Held: 2 providers and 10 tariffs. 10 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 3 providers and 11 tariffs. 11 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Last updated: 2026-11-29
 | ARERA, regulated service (tutele graduali) | Tutele graduali, time-of-use F1 F2 F3, Residence, registered home | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | it-arera |
 | ARERA, regulated service (tutele graduali) | Tutele graduali, single rate, Other homes | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | it-arera |
 | ARERA, regulated service (tutele graduali) | Tutele graduali, single rate, Residence, registered home | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | it-arera |
+| GSE | Ritiro dedicato, guaranteed minimum price for solar (a floor, the zonal price is paid when higher) | export | Current | 2026-01-01 | open | 1 | 2026-01-01 | it-gse-export |
 | Octopus Energy Italia | Octopus Fissa 12M, Residence, registered home | import | Current | 2026-11-26 | open | 3 | 2026-11-29 | it-octopus |
 | Octopus Energy Italia | Octopus Fissa 12M, Other homes | import | Current | 2026-11-29 | open | 1 | 2026-11-29 | it-octopus |
 | Octopus Energy Italia | Octopus Fissa 24M, Residence, registered home | import | Current | 2026-11-26 | open | 3 | 2026-11-29 | it-octopus |

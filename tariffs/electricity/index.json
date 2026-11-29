@@ -284,16 +284,16 @@
     },
     "IT": {
       "availability": "partial",
-      "checksum": "sha256:4f75b57f696f996297ba3a0300e9129ab30c8f63728f2e94fce4dbc96088cc3e",
+      "checksum": "sha256:0a2e453ce94d51fdf458d64568b4a6ab612b960501aeb52ce61e2cd98eb3fe2c",
       "complete_bill": true,
       "path": "it/index.json",
-      "providers": 2,
+      "providers": 3,
       "reason": "The regulated household service (tutele graduali) from ARERA, single-rate and time-of-use (F1, F2, F3) prices, and the fixed-price household electricity offers of Octopus Energy Italia, from its tariff page. Each bill holds the supplier's energy and fixed fee, the ARERA network and system charges, excise and VAT, and needs the contracted power. It does not hold the TV licence (canone Rai), which is charged separately. Not held: other suppliers, offers indexed to the wholesale price, offers with separate F1 and F23 prices, offers that can only be taken by phone, the vulnerable-customer service and gas offers. The ARERA Portale Offerte, which lists every offer, refuses automated requests.",
       "reason_local": {
         "language": "it",
         "text": "Il servizio regolato per le famiglie (tutele graduali) di ARERA, a prezzo monorario e a fasce orarie (F1, F2, F3), e le offerte di energia elettrica a prezzo fisso per le famiglie di Octopus Energy Italia, lette dalla sua pagina delle tariffe. Ogni bolletta comprende l'energia e la quota fissa del fornitore, trasporto e oneri di sistema di ARERA, accise e IVA, e richiede la potenza impegnata. Non include il canone Rai, che si paga a parte. Non sono incluse: altri fornitori, offerte indicizzate al prezzo all'ingrosso, offerte con prezzi separati F1 e F23, offerte attivabili solo per telefono, il servizio per i clienti vulnerabili e le offerte gas. Il Portale Offerte di ARERA, che elenca tutte le offerte, rifiuta le richieste automatiche."
       },
-      "tariffs": 10
+      "tariffs": 11
     },
     "JP": {
       "availability": "partial",
