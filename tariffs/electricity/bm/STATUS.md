@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-11-29
 
 # Bermuda: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BELCO | Residential | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | bm-belco |
+| BELCO | Residential | import | Current | 2026-10-01 | open | 2 | 2026-11-29 | bm-belco |
