@@ -23,10 +23,6 @@
           "energy": {
             "kind": "energy_by_band"
           },
-          "energy_tax": {
-            "amount": "0.09161",
-            "kind": "per_kwh"
-          },
           "standing": {
             "kind": "per_day"
           },
@@ -49,12 +45,6 @@
               }
             },
             "per": "period"
-          },
-          "tax_reduction": {
-            "amount": "-519.80",
-            "kind": "per_period",
-            "per": "year",
-            "share": "days_in_period"
           }
         }
       },
