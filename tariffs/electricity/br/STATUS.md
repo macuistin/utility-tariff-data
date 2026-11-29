@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-11-29
 
 # Brazil: electricity tariff status
 
@@ -27,7 +27,7 @@ Last updated: 2026-11-28
 | Eletrocar | Residential conventional (B1) | import | Current | 2026-07-22 | open | 1 | 2026-07-22 | br-aneel |
 | ELFSM | Residential conventional (B1) | import | Current | 2026-09-22 | open | 1 | 2026-09-22 | br-aneel |
 | Enel RJ | Residential conventional (B1) | import | Current | 2026-03-15 | open | 1 | 2026-03-15 | br-aneel |
-| Enel SP | Residential conventional (B1) | import | Current | 2026-07-04 | open | 1 | 2026-07-04 | br-aneel |
+| Enel SP | Residential conventional (B1) | import | Current | 2026-07-04 | open | 2 | 2026-11-29 | br-aneel |
 | Energisa AC | Residential conventional (B1) | import | Current | 2026-08-26 | open | 1 | 2026-08-26 | br-aneel |
 | Energisa Minas Rio | Residential conventional (B1) | import | Current | 2026-06-22 | open | 1 | 2026-06-22 | br-aneel |
 | Energisa MS | Residential conventional (B1) | import | Current | 2026-04-24 | open | 1 | 2026-04-24 | br-aneel |

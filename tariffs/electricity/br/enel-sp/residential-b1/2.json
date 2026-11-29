@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "name": "Residential conventional (B1)",
+  "provider": "Enel SP",
+  "effective_from": "2026-11-29",
+  "source": {
+    "id": "br-aneel",
+    "url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "cases": {
+        "exempt": {
+          "of": {
+            "kind": "tax",
+            "mode": "gross_up",
+            "name": "PIS and COFINS",
+            "of": {
+              "kind": "energy_by_band",
+              "round_bands": true
+            },
+            "percent": "5.30"
+          },
+          "upto_kwh": "90"
+        },
+        "high": {
+          "of": {
+            "kind": "tax",
+            "mode": "gross_up",
+            "name": "ICMS",
+            "of": {
+              "kind": "tax",
+              "mode": "gross_up",
+              "name": "PIS and COFINS",
+              "of": {
+                "kind": "energy_by_band",
+                "round_bands": true
+              },
+              "percent": "5.30"
+            },
+            "percent": "18"
+          }
+        },
+        "middle": {
+          "of": {
+            "kind": "tax",
+            "mode": "gross_up",
+            "name": "ICMS",
+            "of": {
+              "kind": "tax",
+              "mode": "gross_up",
+              "name": "PIS and COFINS",
+              "of": {
+                "kind": "energy_by_band",
+                "round_bands": true
+              },
+              "percent": "5.30"
+            },
+            "percent": "12"
+          },
+          "upto_kwh": "200"
+        }
+      },
+      "kind": "by_total",
+      "limits": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.78938"
+      },
+      "standing": "0"
+    }
+  }
+}
