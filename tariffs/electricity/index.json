@@ -80,8 +80,7 @@
     },
     "BM": {
       "availability": "partial",
-      "checksum": "sha256:499beb76d58606db41077baddcc63d5842b62e82b97fae542beeb3119aa88278",
-      "complete_bill": true,
+      "checksum": "sha256:f87e90540544da86f30a4400ee1f2f6eaebd77f43f4a201a5576f76939ca6370",
       "path": "bm/index.json",
       "providers": 1,
       "reason": "BELCO's residential energy charge, fuel adjustment rate, Regulatory Authority fee and the monthly Graduated Facilities Charge (by average daily use) are held. Commercial rates, the feed-in tariff and the distributed generation customer rate are not.",
@@ -297,8 +296,7 @@
     },
     "JP": {
       "availability": "partial",
-      "checksum": "sha256:05cbdb0dc57fd98265d341f9fb896727a4862d3742916595226f5cba52d5f567",
-      "complete_bill": true,
+      "checksum": "sha256:ee3661f107cb61fe6447d6b8a085c0c29654f2b27a8d852b4810427a42888479",
       "path": "jp/index.json",
       "providers": 1,
       "reason": "The standard household tariffs (10 to 60 amperes) of Hokuriku Electric Power, which supplies Toyama and Ishikawa, from its price page. Prices include consumption tax. The newest monthly fuel cost adjustment and the renewable energy levy are added from the company's own table and notice, so each month's change is a new revision. A government subsidy in some months is not held. Other regions and suppliers are not held yet: several large utilities refuse automated requests.",
@@ -435,8 +433,7 @@
     },
     "PL": {
       "availability": "partial",
-      "checksum": "sha256:f58e655214ddb1f699cc2681773dd736957ae9d5d024404c62333854b2e3f1dd",
-      "complete_bill": true,
+      "checksum": "sha256:c002e33a6ad9676019f92765e5218b9fe842931f01f96f38ac84a1601a7c9857",
       "path": "pl/index.json",
       "providers": 3,
       "reason": "The household electricity tariff for the single-rate group G11 of three suppliers (Enea, Energa-Obrót and PGE Obrót), each with the charges of its own network operator (Enea Operator, Energa-Operator and PGE Dystrybucja), as net prices before 23% VAT: energy, excise, network, quality, renewable and cogeneration charges per kWh, and the fixed network charge, subscription and capacity charge as a daily standing charge, in an area for each supply (single or three phase) and yearly use step. A plan is valid only in its operator's network area. The two-zone groups (G12, G12w), the other suppliers (Tauron, Stoen) and prepayment meters are not held. The PGE Dystrybucja charges are a transcription of the tariff the regulator approved, which is published as page images.",
@@ -448,8 +445,7 @@
     },
     "PT": {
       "availability": "partial",
-      "checksum": "sha256:763d836d52850a2bfe547ed2189237f164afc45a4bfcae4cb1ee3991e1425756",
-      "complete_bill": true,
+      "checksum": "sha256:1394ffbc22ae0696c5c5f2806d7738562d1268c568c7cf2acbf27e5a5878063d",
       "path": "pt/index.json",
       "providers": 15,
       "reason": "The regulated simple tariff of the last resort supplier for mainland supplies up to 20.7 kVA, from the regulator's workbook, and the household offers of every supplier from the regulator's price simulator, simple and two-rate on the daily cycle. Offers indexed to the wholesale price, offers with a paid service, dual fuel bundles, three-rate options and prices the simulator lists to more than six decimal places are not held. VAT is added at the standard 23%, with the first 200 kWh of every 30 days at 6% (Lei 38/2024, for a contracted power up to 6.9 kVA, which is assumed). A supply above 6.9 kVA pays 23% on all of it, and a supply up to 3.45 kVA also pays 6% on the fixed access charge, which is not split out here. The electricity duty (IEC, 0.001 EUR per kWh, with VAT at 23%) and the audiovisual contribution (CAV, 2.85 EUR a month, with VAT at 6%) are added from the regulator's simulator manual of June 2026. The social tariff, which is exempt from the duty and pays a lower contribution, is not held, and neither is the DGEG fee, so a bill is a few cents low.",
@@ -604,8 +600,7 @@
     },
     "ZA": {
       "availability": "partial",
-      "checksum": "sha256:595351bfdc1d41e71a0125608bb9a07d02a26ea37684723d97adb2947c212a65",
-      "complete_bill": true,
+      "checksum": "sha256:ee1ba193216204ccb15e6f1b7809952d465d3448df570ebb783c457dbda751ae",
       "path": "za/index.json",
       "providers": 1,
       "reason": "Eskom direct residential tariffs from the 2026/27 tariff booklet (Homelight and Homepower). Homeflex, bulk, generation-offset and municipal tariffs are not held.",
