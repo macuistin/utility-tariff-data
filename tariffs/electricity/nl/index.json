@@ -58,6 +58,22 @@
         }
       }
     },
+    "greenchoice": {
+      "name": "Greenchoice",
+      "tariffs": {
+        "model-contract-variable": {
+          "component": "supply",
+          "name": "Variable model contract (supply, energy tax and VAT)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1bb8dc089acd31559d1e11a7c44badc3f009d9785a4411a574c543e8634d6089",
+              "effective_from": "2026-05-18",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
     "liander": {
       "name": "Liander (grid operator)",
       "tariffs": {
