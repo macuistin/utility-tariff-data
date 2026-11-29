@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "us-ny-nyserda-solar-cost",
+  "period": "2026",
+  "fetched": "2026-11-29",
+  "source_url": "https://data.ny.gov/d/3x8r-34rs",
+  "credit": "Source: NYSERDA, Solar Electric Programs Reported by NYSERDA, on the New York State open data portal. Medians computed by this project.",
+  "rows": [
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "US",
+        "region": "NY"
+      },
+      "currency": "USD",
+      "typical": "3421",
+      "basis": "computed-median",
+      "vat": "unknown",
+      "size": "12 to under 20 kW",
+      "size_min": "12",
+      "size_max": "20",
+      "size_unit": "kw",
+      "note": "Median of 1270 completed residential projects, cost before incentives.",
+      "valid_to": "2026-10-31"
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "US",
+        "region": "NY"
+      },
+      "currency": "USD",
+      "typical": "5030",
+      "basis": "computed-median",
+      "vat": "unknown",
+      "size": "2 to under 4 kW",
+      "size_min": "2",
+      "size_max": "4",
+      "size_unit": "kw",
+      "note": "Median of 139 completed residential projects, cost before incentives.",
+      "valid_to": "2026-10-31"
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "US",
+        "region": "NY"
+      },
+      "currency": "USD",
+      "typical": "4579",
+      "basis": "computed-median",
+      "vat": "unknown",
+      "size": "4 to under 6 kW",
+      "size_min": "4",
+      "size_max": "6",
+      "size_unit": "kw",
+      "note": "Median of 614 completed residential projects, cost before incentives.",
+      "valid_to": "2026-10-31"
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "US",
+        "region": "NY"
+      },
+      "currency": "USD",
+      "typical": "4059",
+      "basis": "computed-median",
+      "vat": "unknown",
+      "size": "6 to under 8 kW",
+      "size_min": "6",
+      "size_max": "8",
+      "size_unit": "kw",
+      "note": "Median of 766 completed residential projects, cost before incentives.",
+      "valid_to": "2026-10-31"
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "US",
+        "region": "NY"
+      },
+      "currency": "USD",
+      "typical": "3743",
+      "basis": "computed-median",
+      "vat": "unknown",
+      "size": "8 to under 12 kW",
+      "size_min": "8",
+      "size_max": "12",
+      "size_unit": "kw",
+      "note": "Median of 1406 completed residential projects, cost before incentives.",
+      "valid_to": "2026-10-31"
+    }
+  ]
+}

@@ -15,4 +15,4 @@ open source was found, not that the price is zero. Prices are in the files, not 
 | IT | iea-pvps-nsr 2025 |  |  |  |
 | PL | pl-ieo-pv-market-report 2024 |  |  |  |
 | SE | iea-pvps-nsr 2025 |  |  |  |
-| US |  | nrel-atb 2025 |  |  |
+| US | us-ny-nyserda-solar-cost 2026 | nrel-atb 2025 |  |  |
