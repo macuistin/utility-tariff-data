@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "name": "Solstrøm (surplus)",
+  "provider": "Varanger KraftMarked AS",
+  "direction": "export",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "no-forbrukerradet",
+    "url": "https://strom-api.forbrukerradet.no/products/grid/339"
+  },
+  "prices_include_tax": false,
+  "export_series": {
+    "adder": "0",
+    "series": "hvakosterstrommen"
+  },
+  "bands": [
+    {
+      "name": "Spot"
+    }
+  ],
+  "areas": {
+    "no4": {
+      "label": "NO4 Nord",
+      "rates": {
+        "Spot": "0"
+      },
+      "region": "NO4"
+    }
+  }
+}

@@ -1,4 +1,4 @@
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 # Türkiye: electricity tariff status
 
@@ -10,5 +10,5 @@ Last updated: 2026-11-29
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EPDK regulated tariff (supplier of last resort) | Residential, low voltage, multi-time (day, peak, night) | import | Current | 2026-04-04 | open | 1 | 2026-04-04 | tr-epdk-tariff-tables |
-| EPDK regulated tariff (supplier of last resort) | Residential, low voltage, single-time (with the 8 kWh a day step) | import | Current | 2026-04-04 | open | 1 | 2026-04-04 | tr-epdk-tariff-tables |
+| EPDK regulated tariff (supplier of last resort) | Residential, low voltage, multi-time (day, peak, night) | import | Current | 2026-04-04 | open | 2 | 2026-11-30 | tr-epdk-tariff-tables |
+| EPDK regulated tariff (supplier of last resort) | Residential, low voltage, single-time (with the 8 kWh a day step) | import | Current | 2026-04-04 | open | 2 | 2026-11-30 | tr-epdk-tariff-tables |

@@ -5,7 +5,8 @@
   "timezone": "Africa/Windhoek",
   "vat_percent": "0",
   "availability": "partial",
-  "reason": "The flat residential tariffs of the distributors in the Electricity Control Board's Schedules of Approved Tariffs, with the ECB levy, the NEF levy and any local authority surcharge added to the energy price. VAT is zero rated for residential supply. Inclining block and time-of-use tariffs are not held. A postpaid bill needs the supply size in amperes.",
+  "reason": "The flat residential tariffs of the distributors in the Electricity Control Board's Schedules of Approved Tariffs, with the ECB levy, the NEF levy and any local authority surcharge added to the energy price. VAT is zero rated for residential supply. Inclining block and time-of-use tariffs are not held. A postpaid bill needs the supply size in amperes. Every charge on the held tariffs is on the bill: the energy price, the ECB and NEF levies, the local authority surcharge and the capacity charge by supply size.",
+  "complete_bill": true,
   "inputs": {
     "bill_start_day": {
       "default": 1,

@@ -5,11 +5,12 @@
   "timezone": "Africa/Addis_Ababa",
   "vat_percent": "15",
   "availability": "partial",
-  "reason": "Only the residential tariff of Ethiopian Electric Utility, seven blocks of monthly kWh where the whole month is billed at the rate of the block reached, with the monthly service charge for a postpaid or prepaid meter, from the utility's tariff page. VAT (15%, with homes under 200 kWh a month exempt), the 0.5% regulator's fee and the 10 birr TV licence fee are added from the page's own sentence. The order of the fee and VAT is assumed. General and industrial tariffs are not held.",
+  "reason": "Only the residential tariff of Ethiopian Electric Utility, seven blocks of monthly kWh where the whole month is billed at the rate of the block reached, with the monthly service charge for a postpaid or prepaid meter, from the utility's tariff page. VAT (15%, with homes under 200 kWh a month exempt), the 0.5% regulator's fee and the 10 birr TV licence fee are added from the page's own sentence. The order of the fee and VAT is assumed. General and industrial tariffs are not held. The page states the extras, so the bill is complete for the held tariffs.",
   "reason_local": {
     "language": "am",
     "text": "የኢትዮጵያ ኤሌክትሪክ አገልግሎት የመኖሪያ ቤት ታሪፍ ብቻ ነው የተያዘው፤ ሰባት የወር ፍጆታ ደረጃዎች ሲሆኑ ሙሉው ወር በደረሰበት ደረጃ ዋጋ ይሰላል፤ የድህረ ክፍያና የቅድመ ክፍያ ቆጣሪ ወርሃዊ የአገልግሎት ክፍያም አለ። ተጨማሪ እሴት ታክስ (15%፣ ከ200 ኪ.ዋ.ሰ በታች ለሚጠቀሙ ነፃ)፣ የ0.5% የተቆጣጣሪ ክፍያና የ10 ብር የቴሌቪዥን ፈቃድ ክፍያ በሂሳቡ ውስጥ ተካትተዋል። የጠቅላላና የኢንዱስትሪ ታሪፎች አልተያዙም።"
   },
+  "complete_bill": true,
   "inputs": {
     "bill_start_day": {
       "default": 1,

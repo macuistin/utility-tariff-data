@@ -36,6 +36,39 @@
       }
     }
   },
+  "holidays": {
+    "source": "https://www.oeb.ca/consumer-information-and-protection/electricity-rates/holiday-schedule-time-use-and-ultra-low",
+    "years": {
+      "2026": [
+        "2026-01-01",
+        "2026-02-16",
+        "2026-04-03",
+        "2026-05-18",
+        "2026-07-01",
+        "2026-08-03",
+        "2026-09-07",
+        "2026-10-12",
+        "2026-12-25",
+        "2026-12-28"
+      ]
+    },
+    "regions": {
+      "CA-ON": {
+        "2026": [
+          "2026-01-01",
+          "2026-02-16",
+          "2026-04-03",
+          "2026-05-18",
+          "2026-07-01",
+          "2026-08-03",
+          "2026-09-07",
+          "2026-10-12",
+          "2026-12-25",
+          "2026-12-28"
+        ]
+      }
+    }
+  },
   "regions": {
     "CA-AB": {
       "name": "Alberta"
@@ -184,6 +217,24 @@
             "1": {
               "checksum": "sha256:19736a8a88af4873abaf68c27f2486673d1d580919de1ea438769cd9102b7c56",
               "effective_from": "2026-04-14",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "toronto-hydro": {
+      "name": "Toronto Hydro",
+      "tariffs": {
+        "residential-tiered": {
+          "name": "Residential tiered (Regulated Price Plan)",
+          "regions": [
+            "CA-ON"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:613f0a46a3060e8c0ece8ba1ceb98753f269c447b07800e9a2da51532cd1a3e8",
+              "effective_from": "2026-11-01",
               "effective_to": null
             }
           }

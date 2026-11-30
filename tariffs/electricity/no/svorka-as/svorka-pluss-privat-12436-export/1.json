@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "name": "Svorka PLUSS - privat (surplus)",
+  "provider": "Svorka AS",
+  "direction": "export",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "no-forbrukerradet",
+    "url": "https://strom-api.forbrukerradet.no/products/grid/249"
+  },
+  "prices_include_tax": false,
+  "export_series": {
+    "adder": "0",
+    "series": "hvakosterstrommen"
+  },
+  "bands": [
+    {
+      "name": "Spot"
+    }
+  ],
+  "areas": {
+    "no3": {
+      "label": "NO3 Midt",
+      "rates": {
+        "Spot": "0"
+      },
+      "region": "NO3"
+    }
+  }
+}

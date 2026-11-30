@@ -5,10 +5,10 @@
   "timezone": "Asia/Seoul",
   "vat_percent": "0",
   "availability": "partial",
-  "reason": "Only the residential low-voltage tariff of KEPCO: three steps by the month's kWh, the wider limits of July and August, and the super user rate above 1,000 kWh in summer and winter. The steps match KEPCO's page. The climate charge, VAT and the power industry fund come from a blog and are not confirmed. The fuel cost adjustment, other tariffs and discounts are not held.",
+  "reason": "Only the residential low-voltage tariff of KEPCO: three steps by the month's kWh, the wider limits of July and August, and the super user rate above 1,000 kWh in summer and winter. The steps match KEPCO's page. VAT (10%) and the power industry fund (2.7%) are from the statutes. The climate charge comes from a blog and is not confirmed. The fuel cost adjustment (a few won per kWh, set each quarter), other tariffs and discounts are not held.",
   "reason_local": {
     "language": "ko",
-    "text": "한국전력의 주택용 저압 요금만 있습니다. 월 사용량에 따른 3단계, 7~8월의 넓은 구간, 여름과 겨울의 1,000kWh 초과 슈퍼유저요금을 포함합니다. 단계별 요금은 한국전력 페이지와 일치합니다. 기후환경요금, 부가가치세, 전력산업기반기금은 블로그에서 옮긴 값으로 확인되지 않았습니다. 연료비조정요금, 다른 요금제와 할인은 포함하지 않습니다."
+    "text": "한국전력의 주택용 저압 요금만 있습니다. 월 사용량에 따른 3단계, 7~8월의 넓은 구간, 여름과 겨울의 1,000kWh 초과 슈퍼유저요금을 포함합니다. 단계별 요금은 한국전력 페이지와 일치합니다. 부가가치세(10%)와 전력산업기반기금(2.7%)은 법령에서 확인한 값입니다. 기후환경요금은 블로그에서 옮긴 값으로 확인되지 않았습니다. 연료비조정요금(분기마다 정해지는 kWh당 수 원), 다른 요금제와 할인은 포함하지 않습니다."
   },
   "inputs": {
     "bill_start_day": {
@@ -46,6 +46,11 @@
             "1": {
               "checksum": "sha256:3e5afde6057e6f4f5a3f6cd7ff2e5355f7e3f42e6f65798edaa0c6869e19cea9",
               "effective_from": "2026-11-28",
+              "effective_to": "2026-11-30"
+            },
+            "2": {
+              "checksum": "sha256:9e5f06888f2f7bf0d7b59469e0e7401a05163f561b2636f020255f08fd8c9126",
+              "effective_from": "2026-11-30",
               "effective_to": null
             }
           }

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "Domestic with lifeline (code 10.1)",
+  "provider": "Uganda Electricity Distribution Company",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "ug-era",
+    "url": "https://www.era.go.ug/tariff-schedules/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "above_150": {
+                "from_kwh": "150",
+                "price": "779.4"
+              },
+              "cooking": {
+                "from_kwh": "80",
+                "price": "412.0",
+                "upto_kwh": "150"
+              },
+              "lifeline": {
+                "from_kwh": "0",
+                "price": "250.0",
+                "upto_kwh": "15"
+              },
+              "ordinary": {
+                "from_kwh": "15",
+                "price": "779.4",
+                "upto_kwh": "80"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "779.4"
+      },
+      "standing": "0"
+    }
+  }
+}
