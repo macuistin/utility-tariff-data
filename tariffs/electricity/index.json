@@ -181,7 +181,7 @@
     },
     "ES": {
       "availability": "partial",
-      "checksum": "sha256:ab14303d1e87f6df2d50c9a5565e0827356b0a8806ad9af3e82f8cfe9e54e350",
+      "checksum": "sha256:90cd05b1a1fa0161beb5adde17f7b5e93d09efcb6c294935bb6ce9dbeef9a42d",
       "path": "es/index.json",
       "providers": 28,
       "reason": "Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Only the energy prices by period are held, with VAT and the electricity tax on them. The power term, priced per kW of contracted power per year and billed by the day, is not held, nor are the meter rental, the social bonus financing and promotions, so a bill is short of those. Indexed offers (PVPC), offers with the supplier's own hours, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.",
