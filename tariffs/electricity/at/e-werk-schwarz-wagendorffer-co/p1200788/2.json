@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Ausseer Strom",
+  "provider": "E-Werk Schwarz, Wagendorffer & Co",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "schwarz-wagendorffer-co-elektrizitatswerk-gmbh": {
+      "label": "Grid area of Schwarz, Wagendorffer & Co, Elektrizitätswerk GmbH, grid costs included",
+      "rates": {
+        "All day": "0.20438"
+      },
+      "standing": "0.483332"
+    }
+  }
+}

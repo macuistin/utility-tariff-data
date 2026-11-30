@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Energie Haushalt/Landwirtschaft bis 30.000 kWh",
+  "provider": "E-Werk Dietrichschlag",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "e-werk-dietrichschlag-egen": {
+      "label": "Grid area of E-Werk Dietrichschlag eGen, grid costs included",
+      "rates": {
+        "All day": "0.23728"
+      },
+      "standing": "0.429085"
+    }
+  }
+}

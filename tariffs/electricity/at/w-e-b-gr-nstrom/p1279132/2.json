@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "W.E.B-Grünstrom premium",
+  "provider": "W.E.B. grünstrom",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerk-fernitz-ing-franz-purkarthofer-gmbh-co-kg": {
+      "label": "Grid area of Elektrizitätswerk Fernitz Ing. Franz Purkarthofer GmbH & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.26776"
+      },
+      "standing": "0.486619"
+    },
+    "netz-niederosterreich-gmbh": {
+      "label": "Grid area of Netz Niederösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.26794"
+      },
+      "standing": "0.479386"
+    },
+    "reverterasches-elektrizitatswerk": {
+      "label": "Grid area of Reverterasches Elektrizitätswerk, grid costs included",
+      "rates": {
+        "All day": "0.24438"
+      },
+      "standing": "0.486619"
+    },
+    "stadtwerke-judenburg-ag": {
+      "label": "Grid area of Stadtwerke Judenburg AG, grid costs included",
+      "rates": {
+        "All day": "0.26776"
+      },
+      "standing": "0.486619"
+    },
+    "wusterstrom-e-werk-gmbh": {
+      "label": "Grid area of wüsterstrom E-Werk GmbH, grid costs included",
+      "rates": {
+        "All day": "0.26794"
+      },
+      "standing": "0.486619"
+    }
+  }
+}

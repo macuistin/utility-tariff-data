@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Winkler-Strom Privat",
+  "provider": "Elektrizitätswerk Winkler GmbH",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerk-winkler-gmbh": {
+      "label": "Grid area of Elektrizitätswerk Winkler GmbH, grid costs included",
+      "rates": {
+        "All day": "0.17793"
+      },
+      "standing": "0.368263"
+    }
+  }
+}

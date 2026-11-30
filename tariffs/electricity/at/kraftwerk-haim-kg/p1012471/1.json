@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "HAIM_Privat",
+  "provider": "Kraftwerk Haim KG",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "kraftwerk-haim-kg": {
+      "label": "Grid area of Kraftwerk Haim KG, grid costs included",
+      "rates": {
+        "All day": "0.17473"
+      },
+      "standing": "0.371551"
+    }
+  }
+}

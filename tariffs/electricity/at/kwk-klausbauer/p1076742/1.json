@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt Normaltarif",
+  "provider": "KWK Klausbauer",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "klausbauer-wasser-kraft-gesmbh-co-kg": {
+      "label": "Grid area of Klausbauer Wasser Kraft GesmbH. & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.29326"
+      },
+      "standing": "0.396893"
+    }
+  }
+}

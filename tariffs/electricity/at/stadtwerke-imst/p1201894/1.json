@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "IMST Natur 08_23",
+  "provider": "Stadtwerke Imst",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "stadtgemeinde-imst-inhaberin-der-nicht-prot-fa-stadtwerke-imst": {
+      "label": "Grid area of Stadtgemeinde Imst, Inhaberin der nicht prot. Fa. \"Stadtwerke Imst\", grid costs included",
+      "rates": {
+        "All day": "0.182924"
+      },
+      "standing": "0.388912"
+    }
+  }
+}

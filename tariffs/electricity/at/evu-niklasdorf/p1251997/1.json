@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Privat",
+  "provider": "EVU Niklasdorf",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "evu-der-marktgemeinde-niklasdorf": {
+      "label": "Grid area of EVU der Marktgemeinde Niklasdorf, grid costs included",
+      "rates": {
+        "All day": "0.28876"
+      },
+      "standing": "0.466893"
+    }
+  }
+}

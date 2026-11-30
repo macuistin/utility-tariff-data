@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Strom für Daheim",
+  "provider": "Kommunalbetriebe Rinn GmbH",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "kommunalbetriebe-rinn-gmbh": {
+      "label": "Grid area of Kommunalbetriebe Rinn GmbH, grid costs included",
+      "rates": {
+        "All day": "0.18773"
+      },
+      "standing": "0.330455"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Admonter Ökostrom KLASSIK",
+  "provider": "Envesta GmbH",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "envesta-energie-und-dienstleistungs-gmbh": {
+      "label": "Grid area of Envesta Energie- und Dienstleistungs GmbH, grid costs included",
+      "rates": {
+        "All day": "0.23756"
+      },
+      "standing": "0.494838"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt Energie",
+  "provider": "E-Werk Tassotti",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "mag-engelbert-tassotti-e-werk-und-evu": {
+      "label": "Grid area of Mag. Engelbert Tassotti E-Werk und EVU, grid costs included",
+      "rates": {
+        "All day": "0.24376"
+      },
+      "standing": "0.345249"
+    }
+  }
+}

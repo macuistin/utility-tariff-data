@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "WasserkraftPLUS Haushalt",
+  "provider": "E-Werk Altenfelden GmbH",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "e-werk-altenfelden-gmbh": {
+      "label": "Grid area of E-Werk Altenfelden GmbH , grid costs included",
+      "rates": {
+        "All day": "0.26538"
+      },
+      "standing": "0.404427"
+    }
+  }
+}

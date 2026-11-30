@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Almtal-Strom Privat",
+  "provider": "KFD - Almtaler Wasserkraft",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "k-u-f-drack-gmbh-co-kg": {
+      "label": "Grid area of K.u.F. Drack GmbH & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.28548"
+      },
+      "standing": "0.372208"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Ökostrom Fix 26",
+  "provider": "Wels Strom GmbH",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "eww-ag": {
+      "label": "Grid area of eww ag, grid costs included",
+      "rates": {
+        "All day": "0.20838"
+      },
+      "standing": "0.42514"
+    }
+  }
+}

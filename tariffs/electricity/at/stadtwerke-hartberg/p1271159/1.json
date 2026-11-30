@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Home 2026_11",
+  "provider": "Stadtwerke Hartberg",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "stadtwerke-hartberg-energieversorgungs-gmbh": {
+      "label": "Grid area of Stadtwerke Hartberg Energieversorgungs GmbH, grid costs included",
+      "rates": {
+        "All day": "0.28876"
+      },
+      "standing": "0.453085"
+    }
+  }
+}

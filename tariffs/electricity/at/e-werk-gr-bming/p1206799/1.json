@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Ennstal Strom 100 % ÖKO",
+  "provider": "E-Werk Gröbming",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerk-grobming-kg": {
+      "label": "Grid area of Elektrizitätswerk Gröbming KG., grid costs included",
+      "rates": {
+        "All day": "0.22776"
+      },
+      "standing": "0.483332"
+    }
+  }
+}

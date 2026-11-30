@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "OPTIMA Ybbstal",
+  "provider": "OPTIMA Ybbstal",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "licht-und-kraftvertrieb-der-gemeinde-hollenstein-an-der-ybbs": {
+      "label": "Grid area of Licht- und Kraftvertrieb der Gemeinde Hollenstein an der Ybbs, grid costs included",
+      "rates": {
+        "All day": "0.224153"
+      },
+      "standing": "0.453742"
+    }
+  }
+}

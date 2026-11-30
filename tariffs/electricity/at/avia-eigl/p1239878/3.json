@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "name": "AVIA Strom Klassik",
+  "provider": "AVIA Eigl",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Supplier's part only, without grid costs",
+      "rates": {
+        "All day": "0.15825"
+      },
+      "standing": "0.115068"
+    },
+    "anton-kittel-muhle-plaika-gmbh": {
+      "label": "Grid area of Anton Kittel Mühle Plaika GmbH, grid costs included",
+      "rates": {
+        "All day": "0.25719"
+      },
+      "standing": "0.397195"
+    },
+    "e-werk-schwaighofer-gmbh": {
+      "label": "Grid area of E-Werk Schwaighofer GmbH, grid costs included",
+      "rates": {
+        "All day": "0.25719"
+      },
+      "standing": "0.397195"
+    },
+    "elektrizitatswerke-eisenhuber-gmbh-co-kg": {
+      "label": "Grid area of Elektrizitätswerke Eisenhuber GmbH & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.25719"
+      },
+      "standing": "0.404427"
+    },
+    "energie-gussing-gmbh": {
+      "label": "Grid area of Energie Güssing GmbH, grid costs included",
+      "rates": {
+        "All day": "0.25005"
+      },
+      "standing": "0.404427"
+    },
+    "forstverwaltung-seehof-gmbh": {
+      "label": "Grid area of Forstverwaltung Seehof GmbH, grid costs included",
+      "rates": {
+        "All day": "0.25719"
+      },
+      "standing": "0.404427"
+    },
+    "heinrich-polsterer-mitgesellschafter-gesnbr": {
+      "label": "Grid area of Heinrich Polsterer & Mitgesellschafter GesnbR, grid costs included",
+      "rates": {
+        "All day": "0.25719"
+      },
+      "standing": "0.404427"
+    },
+    "licht-und-kraftstromvertrieb-der-gemeinde-opponitz": {
+      "label": "Grid area of Licht- und Kraftstromvertrieb der Gemeinde Opponitz, grid costs included",
+      "rates": {
+        "All day": "0.25719"
+      },
+      "standing": "0.404427"
+    },
+    "licht-und-kraftstromvertrieb-der-marktgemeinde-gostling-an-der-ybbs": {
+      "label": "Grid area of Licht- und Kraftstromvertrieb der Marktgemeinde Göstling an der Ybbs, grid costs included",
+      "rates": {
+        "All day": "0.258203"
+      },
+      "standing": "0.404427"
+    },
+    "licht-und-kraftvertrieb-der-gemeinde-hollenstein-an-der-ybbs": {
+      "label": "Grid area of Licht- und Kraftvertrieb der Gemeinde Hollenstein an der Ybbs, grid costs included",
+      "rates": {
+        "All day": "0.258203"
+      },
+      "standing": "0.404427"
+    },
+    "netz-burgenland-gmbh": {
+      "label": "Grid area of Netz Burgenland GmbH, grid costs included",
+      "rates": {
+        "All day": "0.25005"
+      },
+      "standing": "0.404427"
+    },
+    "netz-niederosterreich-gmbh": {
+      "label": "Grid area of Netz Niederösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.25719"
+      },
+      "standing": "0.397195"
+    },
+    "polsterer-kerres-ruttin-holding-gmbh": {
+      "label": "Grid area of Polsterer Kerres Ruttin Holding GmbH, grid costs included",
+      "rates": {
+        "All day": "0.258249"
+      },
+      "standing": "0.404427"
+    },
+    "stadtwerke-amstetten": {
+      "label": "Grid area of Stadtwerke Amstetten, grid costs included",
+      "rates": {
+        "All day": "0.25719"
+      },
+      "standing": "0.404427"
+    },
+    "wiener-netze-gmbh": {
+      "label": "Grid area of Wiener Netze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.247626"
+      },
+      "standing": "0.412568"
+    },
+    "wusterstrom-e-werk-gmbh": {
+      "label": "Grid area of wüsterstrom E-Werk GmbH, grid costs included",
+      "rates": {
+        "All day": "0.25719"
+      },
+      "standing": "0.404427"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EWSA Midi Strom",
+  "provider": "EWSA",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "e-werk-sarmingstein-ing-h-engelmann-co-kg": {
+      "label": "Grid area of E-Werk Sarmingstein Ing. H. Engelmann & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.21077"
+      },
+      "standing": "0.335934"
+    }
+  }
+}

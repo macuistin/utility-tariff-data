@@ -1,0 +1,795 @@
+{
+  "schema": 1,
+  "name": "Auri One",
+  "provider": "Auri",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "aae-wasserkraft-gesellschaft-m-b-h": {
+      "label": "Grid area of AAE Wasserkraft Gesellschaft m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.32008"
+      },
+      "standing": "0.426126"
+    },
+    "all": {
+      "label": "Supplier's part only, without grid costs",
+      "rates": {
+        "All day": "0.2125"
+      },
+      "standing": "0.136767"
+    },
+    "anton-kittel-muhle-plaika-gmbh": {
+      "label": "Grid area of Anton Kittel Mühle Plaika GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31144"
+      },
+      "standing": "0.418893"
+    },
+    "anton-kittel-muhle-plaika-gmbh-tirol": {
+      "label": "Grid area of Anton Kittel Mühle Plaika GmbH (Tirol), grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "bad-gleichenberger-energie-gmbh": {
+      "label": "Grid area of Bad Gleichenberger Energie GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "braunstein-energie-gmbh": {
+      "label": "Grid area of Braunstein Energie GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-altenfelden-gmbh": {
+      "label": "Grid area of E-Werk Altenfelden GmbH , grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-der-marktgemeinde-unzmarkt-frauenberg": {
+      "label": "Grid area of E-Werk der Marktgemeinde Unzmarkt-Frauenberg, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-dietrichschlag-egen": {
+      "label": "Grid area of E-Werk Dietrichschlag eGen, grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-ebner-gesmbh": {
+      "label": "Grid area of E-Werk Ebner GesmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-gleinstatten-gmbh": {
+      "label": "Grid area of E-Werk Gleinstätten GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-gosting-stromversorgungs-gmbh": {
+      "label": "Grid area of E-Werk Gösting Stromversorgungs GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-ingrid-reinisch": {
+      "label": "Grid area of E-Werk Ingrid Reinisch, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-kindberg-gmbh": {
+      "label": "Grid area of E-Werk Kindberg GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-ranklleiten": {
+      "label": "Grid area of E-Werk Ranklleiten, grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-redlmuhle": {
+      "label": "Grid area of E-Werk Redlmühle, grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-sarmingstein-ing-h-engelmann-co-kg": {
+      "label": "Grid area of E-Werk Sarmingstein Ing. H. Engelmann & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.28027"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-schwaighofer-gmbh": {
+      "label": "Grid area of E-Werk Schwaighofer GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31144"
+      },
+      "standing": "0.418893"
+    },
+    "e-werk-sigl-gmbh-co-kg": {
+      "label": "Grid area of E-Werk Sigl GmbH & Co. KG, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-stadler-gmbh": {
+      "label": "Grid area of E-Werk Stadler GmbH, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "e-werk-stubenberg-registrierte-genossenschaft-mit-beschrankter-haftung": {
+      "label": "Grid area of E-Werk Stubenberg registrierte Genossenschaft mit beschränkter Haftung, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "ebner-strom-gmbh": {
+      "label": "Grid area of Ebner Strom GmbH, grid costs included",
+      "rates": {
+        "All day": "0.28027"
+      },
+      "standing": "0.426126"
+    },
+    "elektrizitatsgenossenschaft-laintal-registrierte-genossenschaft-mit-beschrankter-haftung": {
+      "label": "Grid area of Elektrizitätsgenossenschaft Laintal registrierte Genossenschaft mit beschränkter Haftung, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "elektrizitatswerk-bad-hofgastein-gesellschaft-m-b-h": {
+      "label": "Grid area of Elektrizitätswerk Bad Hofgastein Gesellschaft m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.294063"
+      },
+      "standing": "0.422838"
+    },
+    "elektrizitatswerk-clam-carl-philip-clam-martinic-e-u": {
+      "label": "Grid area of Elektrizitätswerk Clam Carl-Philip Clam-Martinic e.U., grid costs included",
+      "rates": {
+        "All day": "0.28027"
+      },
+      "standing": "0.426126"
+    },
+    "elektrizitatswerk-der-gemeinde-gries-am-brenner": {
+      "label": "Grid area of Elektrizitätswerk der Gemeinde Gries am Brenner, grid costs included",
+      "rates": {
+        "All day": "0.295424"
+      },
+      "standing": "0.412123"
+    },
+    "elektrizitatswerk-fernitz-ing-franz-purkarthofer-gmbh-co-kg": {
+      "label": "Grid area of Elektrizitätswerk Fernitz Ing. Franz Purkarthofer GmbH & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "elektrizitatswerk-grobming-kg": {
+      "label": "Grid area of Elektrizitätswerk Gröbming KG., grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "elektrizitatswerk-mariahof-gmbh": {
+      "label": "Grid area of Elektrizitätswerk Mariahof GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "elektrizitatswerk-murzsteg": {
+      "label": "Grid area of Elektrizitätswerk Mürzsteg, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "elektrizitatswerk-perg-gmbh": {
+      "label": "Grid area of Elektrizitätswerk Perg GmbH, grid costs included",
+      "rates": {
+        "All day": "0.28027"
+      },
+      "standing": "0.426126"
+    },
+    "elektrizitatswerk-prantl-gesellschaft-m-b-h-co-kg": {
+      "label": "Grid area of Elektrizitätswerk Prantl Gesellschaft m.b.H. & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "elektrizitatswerk-winkler-gmbh": {
+      "label": "Grid area of Elektrizitätswerk Winkler GmbH, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "elektrizitatswerke-eisenhuber-gmbh-co-kg": {
+      "label": "Grid area of Elektrizitätswerke Eisenhuber GmbH & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.31144"
+      },
+      "standing": "0.426126"
+    },
+    "elektrizitatswerke-frastanz-gesellschaft-m-b-h": {
+      "label": "Grid area of Elektrizitätswerke Frastanz Gesellschaft m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.27323"
+      },
+      "standing": "0.399825"
+    },
+    "elektrizitatswerke-reutte-ag": {
+      "label": "Grid area of Elektrizitätswerke Reutte AG, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "elektrogenossenschaft-weerberg-reg-gen-m-b-h": {
+      "label": "Grid area of Elektrogenossenschaft Weerberg reg.Gen.m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "elektrowerk-assling-egen": {
+      "label": "Grid area of Elektrowerk Assling eGen , grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "elektrowerk-schoder-gmbh": {
+      "label": "Grid area of Elektrowerk Schöder GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "elektrowerkgenossenschaft-hopfgarten-i-d-reg-gen-m-b-h": {
+      "label": "Grid area of Elektrowerkgenossenschaft Hopfgarten i. D. reg.Gen.m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "energie-gussing-gmbh": {
+      "label": "Grid area of Energie Güssing GmbH, grid costs included",
+      "rates": {
+        "All day": "0.3043"
+      },
+      "standing": "0.426126"
+    },
+    "energie-klagenfurt-gmbh": {
+      "label": "Grid area of Energie Klagenfurt GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31085"
+      },
+      "standing": "0.426126"
+    },
+    "energie-ried-gmbh": {
+      "label": "Grid area of Energie Ried GmbH, grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.426126"
+    },
+    "energienetze-steiermark-gmbh": {
+      "label": "Grid area of Energienetze Steiermark GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "energieversorgungs-gmbh": {
+      "label": "Grid area of Energieversorgungs GmbH, grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.426126"
+    },
+    "envesta-energie-und-dienstleistungs-gmbh": {
+      "label": "Grid area of Envesta Energie- und Dienstleistungs GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "evu-der-marktgemeinde-niklasdorf": {
+      "label": "Grid area of EVU der Marktgemeinde Niklasdorf, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "evu-gerald-mathe-e-u": {
+      "label": "Grid area of EVU Gerald Mathe e.U., grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.426126"
+    },
+    "ewa-energie-und-wirtschaftsbetriebe-der-gemeinde-st-anton-gmbh": {
+      "label": "Grid area of EWA Energie- und Wirtschaftsbetriebe der Gemeinde St. Anton GmbH, grid costs included",
+      "rates": {
+        "All day": "0.295424"
+      },
+      "standing": "0.443488"
+    },
+    "eww-ag": {
+      "label": "Grid area of eww ag, grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.426126"
+    },
+    "feistritzthaler-elektrizitatswerk-egen": {
+      "label": "Grid area of Feistritzthaler Elektrizitätswerk eGen, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "feistritzwerke-steweag-gmbh": {
+      "label": "Grid area of Feistritzwerke-STEWEAG GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "forstverwaltung-seehof-gmbh": {
+      "label": "Grid area of Forstverwaltung Seehof GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31144"
+      },
+      "standing": "0.426126"
+    },
+    "gemeinde-kematen": {
+      "label": "Grid area of Gemeinde Kematen, grid costs included",
+      "rates": {
+        "All day": "0.295424"
+      },
+      "standing": "0.443488"
+    },
+    "gertraud-schafler-gmbh": {
+      "label": "Grid area of Gertraud Schafler GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "getzner-mutter-cie-gesellschaft-m-b-h-co-kg": {
+      "label": "Grid area of Getzner, Mutter & Cie. Gesellschaft m.b.H. & Co. KG, grid costs included",
+      "rates": {
+        "All day": "0.27323"
+      },
+      "standing": "0.426126"
+    },
+    "hallag-kommunal-gmbh": {
+      "label": "Grid area of HALLAG Kommunal GmbH, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "heinrich-polsterer-mitgesellschafter-gesnbr": {
+      "label": "Grid area of Heinrich Polsterer & Mitgesellschafter GesnbR, grid costs included",
+      "rates": {
+        "All day": "0.31144"
+      },
+      "standing": "0.426126"
+    },
+    "ing-peter-bohm-inhaber-der-nicht-prot-fa-e-werk-piwetz": {
+      "label": "Grid area of Ing.Peter Böhm, Inhaber der nicht prot. Fa. \"E-Werk Piwetz\", grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "innsbrucker-kommunalbetriebe-ag": {
+      "label": "Grid area of Innsbrucker Kommunalbetriebe AG, grid costs included",
+      "rates": {
+        "All day": "0.30453"
+      },
+      "standing": "0.426126"
+    },
+    "joh-pengg-holding-gesellschaft-m-b-h": {
+      "label": "Grid area of Joh. Pengg Holding Gesellschaft m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "k-u-f-drack-gmbh-co-kg": {
+      "label": "Grid area of K.u.F. Drack GmbH & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.426126"
+    },
+    "klausbauer-wasser-kraft-gesmbh-co-kg": {
+      "label": "Grid area of Klausbauer Wasser Kraft GesmbH. & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "kng-karnten-netz-gmbh": {
+      "label": "Grid area of KNG-Kärnten Netz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.32008"
+      },
+      "standing": "0.426126"
+    },
+    "kommunalbetriebe-hopfgarten-gmbh": {
+      "label": "Grid area of Kommunalbetriebe Hopfgarten GmbH, grid costs included",
+      "rates": {
+        "All day": "0.294992"
+      },
+      "standing": "0.439737"
+    },
+    "kommunalbetriebe-rinn-gmbh": {
+      "label": "Grid area of Kommunalbetriebe Rinn GmbH, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "kraftwerk-glatzing-rustorf-egen": {
+      "label": "Grid area of Kraftwerk Glatzing-Rüstorf eGen, grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.418893"
+    },
+    "kraftwerk-haim-kg": {
+      "label": "Grid area of Kraftwerk Haim KG, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "licht-und-kraftstromvertrieb-der-gemeinde-opponitz": {
+      "label": "Grid area of Licht- und Kraftstromvertrieb der Gemeinde Opponitz, grid costs included",
+      "rates": {
+        "All day": "0.31144"
+      },
+      "standing": "0.426126"
+    },
+    "licht-und-kraftstromvertrieb-der-marktgemeinde-gostling-an-der-ybbs": {
+      "label": "Grid area of Licht- und Kraftstromvertrieb der Marktgemeinde Göstling an der Ybbs, grid costs included",
+      "rates": {
+        "All day": "0.312453"
+      },
+      "standing": "0.426126"
+    },
+    "licht-und-kraftvertrieb-der-gemeinde-hollenstein-an-der-ybbs": {
+      "label": "Grid area of Licht- und Kraftvertrieb der Gemeinde Hollenstein an der Ybbs, grid costs included",
+      "rates": {
+        "All day": "0.312453"
+      },
+      "standing": "0.426126"
+    },
+    "lichtgenossenschaft-neukirchen-egen": {
+      "label": "Grid area of Lichtgenossenschaft Neukirchen eGen, grid costs included",
+      "rates": {
+        "All day": "0.28917"
+      },
+      "standing": "0.422838"
+    },
+    "linz-netz-gmbh": {
+      "label": "Grid area of LINZ NETZ GmbH, grid costs included",
+      "rates": {
+        "All day": "0.28027"
+      },
+      "standing": "0.425468"
+    },
+    "mag-engelbert-tassotti-e-werk-und-evu": {
+      "label": "Grid area of Mag. Engelbert Tassotti E-Werk und EVU, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "marktgemeinde-eibiswald": {
+      "label": "Grid area of Marktgemeinde Eibiswald, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "marktgemeinde-neumarkt-versorgungsbetriebsges-m-b-h": {
+      "label": "Grid area of Marktgemeinde Neumarkt Versorgungsbetriebsges.m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.314007"
+      },
+      "standing": "0.432932"
+    },
+    "montafonerbahn-aktiengesellschaft": {
+      "label": "Grid area of Montafonerbahn Aktiengesellschaft, grid costs included",
+      "rates": {
+        "All day": "0.27323"
+      },
+      "standing": "0.399825"
+    },
+    "murauer-stadtwerke-gesellschaft-m-b-h": {
+      "label": "Grid area of Murauer Stadtwerke Gesellschaft m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "netz-burgenland-gmbh": {
+      "label": "Grid area of Netz Burgenland GmbH, grid costs included",
+      "rates": {
+        "All day": "0.3043"
+      },
+      "standing": "0.426126"
+    },
+    "netz-niederosterreich-gmbh": {
+      "label": "Grid area of Netz Niederösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31144"
+      },
+      "standing": "0.418893"
+    },
+    "netz-oberosterreich-gmbh": {
+      "label": "Grid area of Netz Oberösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.418893"
+    },
+    "p-k-energieversorgungs-gmbh": {
+      "label": "Grid area of P.K. Energieversorgungs-GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "polsterer-kerres-ruttin-holding-gmbh": {
+      "label": "Grid area of Polsterer Kerres Ruttin Holding GmbH, grid costs included",
+      "rates": {
+        "All day": "0.312499"
+      },
+      "standing": "0.426126"
+    },
+    "reverterasches-elektrizitatswerk": {
+      "label": "Grid area of Reverterasches Elektrizitätswerk, grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.426126"
+    },
+    "salzburg-netz-gmbh": {
+      "label": "Grid area of Salzburg Netz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.292959"
+      },
+      "standing": "0.422838"
+    },
+    "schwarz-wagendorffer-co-elektrizitatswerk-gmbh": {
+      "label": "Grid area of Schwarz, Wagendorffer & Co, Elektrizitätswerk GmbH, grid costs included",
+      "rates": {
+        "All day": "0.28788"
+      },
+      "standing": "0.426126"
+    },
+    "stadtbetriebe-mariazell-ges-m-b-h": {
+      "label": "Grid area of Stadtbetriebe Mariazell Ges.m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.314007"
+      },
+      "standing": "0.432932"
+    },
+    "stadtgemeinde-imst-inhaberin-der-nicht-prot-fa-stadtwerke-imst": {
+      "label": "Grid area of Stadtgemeinde Imst, Inhaberin der nicht prot. Fa. \"Stadtwerke Imst\", grid costs included",
+      "rates": {
+        "All day": "0.295424"
+      },
+      "standing": "0.443488"
+    },
+    "stadtgemeinde-mureck-inhaberin-der-nicht-prot-fa-evu-der-stadtgemeinde-mureck": {
+      "label": "Grid area of Stadtgemeinde Mureck, Inhaberin der nicht prot. Fa. \"EVU der Stadtgemeinde Mureck\", grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "stadtische-betriebe-rottenmann-gmbh": {
+      "label": "Grid area of Städtische Betriebe Rottenmann GmbH, grid costs included",
+      "rates": {
+        "All day": "0.314007"
+      },
+      "standing": "0.432932"
+    },
+    "stadtwerke-amstetten": {
+      "label": "Grid area of Stadtwerke Amstetten, grid costs included",
+      "rates": {
+        "All day": "0.31144"
+      },
+      "standing": "0.426126"
+    },
+    "stadtwerke-bruck-an-der-mur-gmbh": {
+      "label": "Grid area of Stadtwerke Bruck an der Mur GmbH, grid costs included",
+      "rates": {
+        "All day": "0.314007"
+      },
+      "standing": "0.430564"
+    },
+    "stadtwerke-feldkirch": {
+      "label": "Grid area of Stadtwerke Feldkirch, grid costs included",
+      "rates": {
+        "All day": "0.27323"
+      },
+      "standing": "0.426126"
+    },
+    "stadtwerke-furstenfeld-gmbh": {
+      "label": "Grid area of Stadtwerke Fürstenfeld GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "stadtwerke-hartberg-energieversorgungs-gmbh": {
+      "label": "Grid area of Stadtwerke Hartberg Energieversorgungs GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "stadtwerke-judenburg-ag": {
+      "label": "Grid area of Stadtwerke Judenburg AG, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "stadtwerke-kapfenberg-gmbh": {
+      "label": "Grid area of Stadtwerke Kapfenberg GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "stadtwerke-kitzbuhel": {
+      "label": "Grid area of Stadtwerke Kitzbühel, grid costs included",
+      "rates": {
+        "All day": "0.295424"
+      },
+      "standing": "0.443488"
+    },
+    "stadtwerke-koflach-gmbh": {
+      "label": "Grid area of Stadtwerke Köflach GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "stadtwerke-kufstein-gmbh": {
+      "label": "Grid area of Stadtwerke Kufstein GmbH, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "stadtwerke-murzzuschlag-ges-m-b-h": {
+      "label": "Grid area of Stadtwerke Mürzzuschlag Ges.m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "stadtwerke-schwaz-gmbh": {
+      "label": "Grid area of Stadtwerke Schwaz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "stadtwerke-trofaiach-gesellschaft-m-b-h": {
+      "label": "Grid area of Stadtwerke Trofaiach Gesellschaft m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "stadtwerke-voitsberg-gmbh": {
+      "label": "Grid area of Stadtwerke Voitsberg GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31126"
+      },
+      "standing": "0.426126"
+    },
+    "stadtwerke-worgl-gmbh": {
+      "label": "Grid area of Stadtwerke Wörgl GmbH, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "stromnetz-graz-gmbh": {
+      "label": "Grid area of Stromnetz Graz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.27798"
+      },
+      "standing": "0.416263"
+    },
+    "tinetz-tiroler-netze-gmbh": {
+      "label": "Grid area of TINETZ-Tiroler Netze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "vorarlberger-energienetze-gmbh": {
+      "label": "Grid area of Vorarlberger Energienetze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.27323"
+      },
+      "standing": "0.399825"
+    },
+    "wasserkraft-solden-egen": {
+      "label": "Grid area of Wasserkraft Sölden eGen, grid costs included",
+      "rates": {
+        "All day": "0.29073"
+      },
+      "standing": "0.426126"
+    },
+    "wiener-netze-gmbh": {
+      "label": "Grid area of Wiener Netze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.301876"
+      },
+      "standing": "0.434266"
+    },
+    "wusterstrom-e-werk-gmbh": {
+      "label": "Grid area of wüsterstrom E-Werk GmbH, grid costs included",
+      "rates": {
+        "All day": "0.31144"
+      },
+      "standing": "0.426126"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EWG grün Flex",
+  "provider": "E-Werk Gleinstätten GmbH",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "e-werk-gleinstatten-gmbh": {
+      "label": "Grid area of E-Werk Gleinstätten GmbH, grid costs included",
+      "rates": {
+        "All day": "0.36346"
+      },
+      "standing": "0.397852"
+    }
+  }
+}

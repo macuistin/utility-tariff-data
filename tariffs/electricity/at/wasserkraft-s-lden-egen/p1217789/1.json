@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Wasserkraft Sölden ÖKO Privat",
+  "provider": "Wasserkraft Sölden eGen",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "wasserkraft-solden-egen": {
+      "label": "Grid area of Wasserkraft Sölden eGen, grid costs included",
+      "rates": {
+        "All day": "0.16823"
+      },
+      "standing": "0.355112"
+    }
+  }
+}

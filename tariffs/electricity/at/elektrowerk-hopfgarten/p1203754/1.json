@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EWH ÖKO",
+  "provider": "Elektrowerk Hopfgarten",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrowerkgenossenschaft-hopfgarten-i-d-reg-gen-m-b-h": {
+      "label": "Grid area of Elektrowerkgenossenschaft Hopfgarten i. D. reg.Gen.m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.14406"
+      },
+      "standing": "0.328811"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "kufstein.strom privat",
+  "provider": "Stadtwerke Kufstein",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "stadtwerke-kufstein-gmbh": {
+      "label": "Grid area of Stadtwerke Kufstein GmbH, grid costs included",
+      "rates": {
+        "All day": "0.20723"
+      },
+      "standing": "0.334455"
+    }
+  }
+}

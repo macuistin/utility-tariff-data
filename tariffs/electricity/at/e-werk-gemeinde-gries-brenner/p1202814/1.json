@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "FAIR+PLUS PRIVAT",
+  "provider": "E-Werk Gemeinde Gries/Brenner",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerk-der-gemeinde-gries-am-brenner": {
+      "label": "Grid area of Elektrizitätswerk der Gemeinde Gries am Brenner, grid costs included",
+      "rates": {
+        "All day": "0.176924"
+      },
+      "standing": "0.308233"
+    }
+  }
+}

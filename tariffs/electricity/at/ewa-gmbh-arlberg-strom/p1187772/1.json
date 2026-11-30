@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Arlbergstrom Privat",
+  "provider": "EWA GmbH - Arlberg Strom",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "ewa-energie-und-wirtschaftsbetriebe-der-gemeinde-st-anton-gmbh": {
+      "label": "Grid area of EWA Energie- und Wirtschaftsbetriebe der Gemeinde St. Anton GmbH, grid costs included",
+      "rates": {
+        "All day": "0.176924"
+      },
+      "standing": "0.34946"
+    }
+  }
+}

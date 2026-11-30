@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Privat FIX",
+  "provider": "Stadtwerke Voitsberg GmbH",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "stadtwerke-voitsberg-gmbh": {
+      "label": "Grid area of Stadtwerke Voitsberg GmbH, grid costs included",
+      "rates": {
+        "All day": "0.23776"
+      },
+      "standing": "0.450455"
+    }
+  }
+}

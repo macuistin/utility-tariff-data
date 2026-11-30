@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "Strom Duo",
+  "provider": "vkw",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerke-frastanz-gesellschaft-m-b-h": {
+      "label": "Grid area of Elektrizitätswerke Frastanz Gesellschaft m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.18273"
+      },
+      "standing": "0.361688"
+    },
+    "getzner-mutter-cie-gesellschaft-m-b-h-co-kg": {
+      "label": "Grid area of Getzner, Mutter & Cie. Gesellschaft m.b.H. & Co. KG, grid costs included",
+      "rates": {
+        "All day": "0.18273"
+      },
+      "standing": "0.387989"
+    },
+    "montafonerbahn-aktiengesellschaft": {
+      "label": "Grid area of Montafonerbahn Aktiengesellschaft, grid costs included",
+      "rates": {
+        "All day": "0.18273"
+      },
+      "standing": "0.361688"
+    },
+    "stadtwerke-feldkirch": {
+      "label": "Grid area of Stadtwerke Feldkirch, grid costs included",
+      "rates": {
+        "All day": "0.18273"
+      },
+      "standing": "0.387989"
+    },
+    "vorarlberger-energienetze-gmbh": {
+      "label": "Grid area of Vorarlberger Energienetze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.18273"
+      },
+      "standing": "0.361688"
+    }
+  }
+}

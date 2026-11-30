@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Privat OK",
+  "provider": "E-Werk Bad Hofgastein",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerk-bad-hofgastein-gesellschaft-m-b-h": {
+      "label": "Grid area of Elektrizitätswerk Bad Hofgastein Gesellschaft m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.198563"
+      },
+      "standing": "0.368263"
+    }
+  }
+}

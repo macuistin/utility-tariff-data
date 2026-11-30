@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt/Landwirtschaft",
+  "provider": "Städtische Betriebe Rottenmann",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "stadtische-betriebe-rottenmann-gmbh": {
+      "label": "Grid area of Städtische Betriebe Rottenmann GmbH, grid costs included",
+      "rates": {
+        "All day": "0.251007"
+      },
+      "standing": "0.447397"
+    }
+  }
+}

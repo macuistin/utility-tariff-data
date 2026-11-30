@@ -27,15 +27,15 @@
     },
     "AT": {
       "availability": "partial",
-      "checksum": "sha256:551d3b1206a870e0d4eb94487641ee82c3e8e62f6efdc5fc8128956c68a5e6f6",
+      "checksum": "sha256:5f5c3b632d6d5d1769da4e4c0ee03918b9baa7b7d4ef5f0f2ddb0f65bea49d5c",
       "path": "at/index.json",
-      "providers": 45,
+      "providers": 106,
       "reason": "The electricity products of E-Control's tariff calculator. The area all holds the supplier's energy price and base charge alone. For 16 grid operators (Vienna, Lower and Upper Austria, Linz, Styria, Graz, Carinthia, Burgenland, Salzburg, Tyrol, Innsbruck, Vorarlberg, Klagenfurt, Ried and Reutte) an area of the operator's name adds the grid charges, the levies and the municipal tax on the grid, so a bill is complete apart from VAT and any discounts. The 94 smaller grid operators and discounts are not held.",
       "reason_local": {
         "language": "de",
         "text": "Die Strom-Produkte des Tarifkalkulators der E-Control. Der Bereich all enthält nur Energiepreis und Grundpreis des Lieferanten. Für 16 Netzbetreiber gibt es einen Bereich mit dem Namen des Betreibers, der Netzentgelte, Abgaben und die Gemeindeabgabe auf das Netz enthält; eine Rechnung ist damit bis auf die Umsatzsteuer und etwaige Rabatte vollständig. Die 94 kleineren Netzbetreiber und Rabatte sind nicht enthalten."
       },
-      "tariffs": 78
+      "tariffs": 145
     },
     "AU": {
       "availability": "partial",
@@ -181,14 +181,13 @@
     },
     "ES": {
       "availability": "partial",
-      "checksum": "sha256:d51dd3fc59c1b68c3042cc30ce6dc04feda0e1d90f12ae28ec86546fbbcc405c",
-      "complete_bill": true,
+      "checksum": "sha256:ab14303d1e87f6df2d50c9a5565e0827356b0a8806ad9af3e82f8cfe9e54e350",
       "path": "es/index.json",
       "providers": 28,
-      "reason": "Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. A bill holds the energy prices by period, the power term (priced per kW of contracted power per year and billed by the day), the regulated single-phase meter rental, the social bonus financing, the electricity tax and VAT. Indexed offers (PVPC), offers with the supplier's own hours, offers with a one-off promotion applied, three-phase and owned meters, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.",
+      "reason": "Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Only the energy prices by period are held, with VAT and the electricity tax on them. The power term, priced per kW of contracted power per year and billed by the day, is not held, nor are the meter rental, the social bonus financing and promotions, so a bill is short of those. Indexed offers (PVPC), offers with the supplier's own hours, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.",
       "reason_local": {
         "language": "es",
-        "text": "Se incluyen las ofertas de precio fijo para hogares (2.0TD) del comparador de la CNMC, para la Península y las Illes Balears. La factura incluye los precios de la energía por periodo, el término de potencia (por kW contratado y año, facturado por días), el alquiler regulado del contador monofásico, la financiación del bono social, el impuesto sobre la electricidad y el IVA. No se incluyen las ofertas indexadas (PVPC), las de horarios propios del comercializador, las promociones puntuales, los contadores trifásicos o en propiedad, ni Canarias, Ceuta y Melilla. Los precios son los que figuran en el comparador, que pueden ir por detrás de la web del comercializador."
+        "text": "Se incluyen las ofertas de precio fijo para hogares (2.0TD) del comparador de la CNMC, para la Península y las Illes Balears. Solo se guardan los precios de la energía por periodo, con el IVA y el impuesto sobre la electricidad. No se guarda el término de potencia, que se fija por kW contratado y año y se factura por días, ni el alquiler del contador, la financiación del bono social y las promociones, así que la factura no los incluye. No se incluyen las ofertas indexadas (PVPC), las de horarios propios del comercializador, ni Canarias, Ceuta y Melilla. Los precios son los que figuran en el comparador, que pueden ir por detrás de la web del comercializador."
       },
       "tariffs": 60
     },

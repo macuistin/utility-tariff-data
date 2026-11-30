@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "KBH Privat",
+  "provider": "Kommunalbetriebe Hopfgarten",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "kommunalbetriebe-hopfgarten-gmbh": {
+      "label": "Grid area of Kommunalbetriebe Hopfgarten GmbH, grid costs included",
+      "rates": {
+        "All day": "0.179992"
+      },
+      "standing": "0.344066"
+    }
+  }
+}
