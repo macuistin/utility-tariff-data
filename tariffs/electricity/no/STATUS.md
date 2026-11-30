@@ -1,11 +1,11 @@
-Last updated: 2026-11-28
+Last updated: 2026-11-30
 
 # Norway: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Two kinds of plan are held, and a bill needs one of each. The suppliers' plans hold the energy price and monthly fee of fixed, variable and hourly spot price contracts, from Forbrukerrådet's price comparison. The grid companies' plans (NVE) hold the grid charge for households: energy by hour on a weekday and at the weekend, a monthly fixed part by the household's own peak in kW (the bill needs the peaks of the month), the electricity tax and VAT, but not another season's price or public holidays. An hourly spot contract is priced on the hourly spot price of its price area plus the supplier's markup. A supplier's plan alone leaves out the grid tariff and the electricity tax, so a bill priced from it is below a real bill. Monthly spot price contracts, Norgespris and surplus buy-back are not held. Prices include 25% VAT; the VAT-free prices of Nordland, Troms and Finnmark are not held.
-- Held: 129 providers and 388 tariffs. 388 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 129 providers and 417 tariffs. 417 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ Last updated: 2026-11-28
 | ARVA AS | Nettleie husholdning, Nordland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | ARVA AS | Nettleie husholdning, Troms | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | ASKER NETT AS | Nettleie husholdning, Akershus | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
+| Austevoll Kraftlag SA | Austevoll Kraft Pluss (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Austevoll Kraftlag SA | Austevoll Kraft Time | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Bærum Energiomsetning AS | Bærum spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Bærum Energiomsetning AS | Fastpris 1 år | import | Current | 2026-11-19 | open | 2 | 2026-11-27 | no-forbrukerradet |
@@ -44,6 +45,7 @@ Last updated: 2026-11-28
 | BKK AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Bodø Energi Kraftsalg AS | Fastpris 1 år | import | Current | 2026-09-10 | open | 1 | 2026-09-10 | no-forbrukerradet |
 | Bodø Energi Kraftsalg AS | Fastpris 3 år | import | Current | 2026-09-10 | open | 1 | 2026-09-10 | no-forbrukerradet |
+| Bodø Energi Kraftsalg AS | Plusskunde (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Bodø Energi Kraftsalg AS | Spotpris  | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | BØMLO KRAFTNETT AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | BREHEIM NETT AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
@@ -57,10 +59,12 @@ Last updated: 2026-11-28
 | Dalane Energisalg AS | Kraft24 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Dalane Energisalg AS | Kraft365 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Dalane Energisalg AS | Kraftspot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Dalane Energisalg AS | PLUSSKUNDE (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Dalane Energisalg AS | Standard Variabel | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | no-forbrukerradet |
 | DE NETT AS | Nettleie husholdning, Telemark | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Dragefossen AS | Boligstrøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Dragefossen AS | Fastpris 2 år | import | Current | 2026-03-26 | open | 1 | 2026-03-26 | no-forbrukerradet |
+| Dragefossen AS | Plusskundeavtale (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Dragefossen AS | Strøm til spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Drangedal Kraft AS | Drangedal Enkel | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Drangedal Kraft AS | Drangedal Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
@@ -89,6 +93,7 @@ Last updated: 2026-11-28
 | EVERKET AS | Nettleie husholdning, Telemark | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | FAGNE AS | Nettleie husholdning, Rogaland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | FAGNE AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
+| Fitjar Kraftlag SA | Solstraum (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Fitjar Kraftlag SA | Spot time for time | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | FJELLNETT AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Fjordkraft AS | Forutsigbar Strømpris | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | no-forbrukerradet |
@@ -98,6 +103,7 @@ Last updated: 2026-11-28
 | Fjordkraft AS | Stabil Strømpris | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | no-forbrukerradet |
 | Fjordkraft AS | Strøm til Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Fjordkraft AS | Timespot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Fjordkraft AS | Timespot med Solkonto (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Fjordkraft AS | Variabel Strømpris | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | no-forbrukerradet |
 | FØIE AS | Nettleie husholdning, Akershus | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | FØIE AS | Nettleie husholdning, Buskerud | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
@@ -119,6 +125,7 @@ Last updated: 2026-11-28
 | Fortum | Spotpris Elbil Litt | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Fortum | Spotpris Elbil Mer | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Fortum | Spotpris Elbil Mest | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Fortum | Spotpris for Plusskunder (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Fortum | Spotpris - inngått før 02.06.26 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Fortum | Spotpris Kampanje | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Fortum | Spotpris Kampanje 6 mnd | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
@@ -129,7 +136,9 @@ Last updated: 2026-11-28
 | FosenKraft Energi | Fastkraft | import | Current | 2026-04-29 | open | 1 | 2026-04-29 | no-forbrukerradet |
 | FosenKraft Energi | Kystkraft | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | FosenKraft Energi | Markedskraft | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| FosenKraft Energi | Markedskraft plusskunde (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | FosenKraft Energi | Timekraft 2 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| FosenKraft Energi | Timekraft plusskunde (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | GLITRE NETT AS | Nettleie husholdning, Oslo | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | GLITRE NETT AS | Nettleie husholdning, Rogaland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | GLITRE NETT AS | Nettleie husholdning, Østfold | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
@@ -146,6 +155,7 @@ Last updated: 2026-11-28
 | Gudbrandsdal Energi AS | Spotpris Goo 15 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Gudbrandsdal Energi AS | Standard Timespot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Hammerfest Energi Kraftomsetning | Spotkraft | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Hardanger Energi AS | Hardanger Pluss (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Hardanger Energi AS | Hardanger Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Hardanger Energi AS | Spot marknadspris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | HARINGNETT AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
@@ -153,6 +163,7 @@ Last updated: 2026-11-28
 | Haugaland Kraft Energi AS | Fastpris 5 år | import | Current | 2026-08-28 | open | 1 | 2026-08-28 | no-forbrukerradet |
 | Haugaland Kraft Energi AS | Følg Markedet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Haugaland Kraft Energi AS | Nordvik Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Haugaland Kraft Energi AS | Solkraft Strømavtale (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Haugaland Kraft Energi AS | Stordastraum | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | HAVNETT AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Helgeland Kraft Strøm AS | 100% Fornybar Strøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
@@ -174,6 +185,7 @@ Last updated: 2026-11-28
 | Hurum Kraft AS | Hurum Kraft Lavpris | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | no-forbrukerradet |
 | Hurum Kraft AS | Hurum Kraft Null | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Hurum Kraft AS | Hurum Kraft Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Hurum Kraft AS | Solkonto med timespot (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Hurum Kraft AS | Spot kampanje | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Hurum Kraft AS | Spotpris privatkunder | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | INDRE HORDALAND KRAFTNETT AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
@@ -182,6 +194,7 @@ Last updated: 2026-11-28
 | Ishavskraft AS | Fastpris Privat 1 år | import | Current | 2025-09-30 | open | 1 | 2025-09-30 | no-forbrukerradet |
 | Ishavskraft AS | Fastpris Privat 3 år | import | Current | 2025-09-30 | open | 1 | 2025-09-30 | no-forbrukerradet |
 | Ishavskraft AS | Ishavsspot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Ishavskraft AS | SpotPluss (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Ishavskraft AS | Spotpris Nord | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Ishavskraft AS | Spotpris privat n | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Ishavskraft AS | Spotpris privat s | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
@@ -193,6 +206,7 @@ Last updated: 2026-11-28
 | Istad Kraft AS | Istad Lokal | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Istad Kraft AS | Istad Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Istad Kraft AS | Istad Spot Web | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Istad Kraft AS | Istad Spotpris plusskunde (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Istad Kraft AS | Istad Web  | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Istad Kraft AS | Istad Web pris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Istad Kraft AS | Istad Web Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
@@ -200,6 +214,7 @@ Last updated: 2026-11-28
 | JÆREN EVERK AS | Nettleie husholdning, Rogaland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Jærkraft AS | Kun strøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Jærkraft AS | Kun strøm med app | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Jærkraft AS | Kun strøm med app plussavtale (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | KE NETT AS | Nettleie husholdning, Rogaland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Kilden Kraft AS | Family | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Kilden Kraft AS | Fastpris 1 år | import | Current | 2026-11-19 | open | 2 | 2026-11-27 | no-forbrukerradet |
@@ -213,6 +228,7 @@ Last updated: 2026-11-28
 | Kilden Kraft AS | Spot Garanti | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Kilden Kraft AS | Spot Standard | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Kilden Kraft AS | Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Klarkraft AS | Standard plussavtale privat (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Klarkraft AS | Standard spotavtale privat | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | KLIVE AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Kraftriket AS | Digitalstrøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
@@ -221,6 +237,7 @@ Last updated: 2026-11-28
 | Kraftriket AS | Lokalstrøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Kraftriket AS | NMK Medlemsspot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Kraftriket AS | SmartSpot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Kraftriket AS | Solstrøm (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Kraftriket AS | Spot Ordinær | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Kraftriket AS | Strøm til lavpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Kraftriket AS | Variabelstrøm | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | no-forbrukerradet |
@@ -235,6 +252,7 @@ Last updated: 2026-11-28
 | LNETT AS | Nettleie husholdning, Rogaland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | LUCERNA AS | Nettleie husholdning, Finnmark | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Luster Energi AS | Lustrakraft - standard timespot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Lyse Energi AS | Lyse Pluss (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Lyse Energi AS | Lyse Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | LYSNA AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | MELLOM AS | Nettleie husholdning, Møre og Romsdal | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
@@ -251,6 +269,7 @@ Last updated: 2026-11-28
 | NEAS AS | NEAS Fast 6 mnd | import | Current | 2026-11-09 | open | 1 | 2026-11-09 | no-forbrukerradet |
 | NEAS AS | NEAS Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | NEAS AS | NEAS Spot Lokal Fornybar | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| NEAS AS | Plusskunde spotpris (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | NETERA AS | Nettleie husholdning, Møre og Romsdal | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | NETTSELSKAPET AS | Nettleie husholdning, Trøndelag | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | NORANETT ANDØY AS | Nettleie husholdning, Nordland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
@@ -291,12 +310,15 @@ Last updated: 2026-11-28
 | Rauma Energi AS | Spot 2 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Rauma Energi AS | Spot Mannen | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Rauma Energi AS | Spot Romsdalseggen | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Rauma Energi AS | Spot solstrøm (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Rauma Energi AS | Spot web | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| REN Røros Strøm AS | Plusskunde spot (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | REN Røros Strøm AS | Ren Strøm  | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | REN Røros Strøm AS | Røros spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | RK Energi og Fiber As | Elbilavtale - Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | RK Energi og Fiber As | Fornybar Energi - Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | RK Energi og Fiber As | Markedskraft - Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| RK Energi og Fiber As | Plusskundeavtale (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | RK NETT AS | Nettleie husholdning, Telemark | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | S-NETT AS | Nettleie husholdning, Møre og Romsdal | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | S-NETT AS | Nettleie husholdning, Trøndelag | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
@@ -324,13 +346,17 @@ Last updated: 2026-11-28
 | STRAUMEN NETT AS | Nettleie husholdning, Møre og Romsdal | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | STRAUMNETT AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Strøyma AS | Strøyma Garantert | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Strøyma AS | Strøyma Solstraum (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Strøyma AS | Strøyma TimeSpot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Strøyma AS | Strøyma TimeSpot med Solkonto (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Sunndal Energi AS | Sunndal fastpris 1 år | import | Current | 2026-08-31 | 2027-06-12 | 1 | 2026-08-31 | no-forbrukerradet |
 | Sunndal Energi AS | Sunndal Timespot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Sunndal Energi AS | Sunndal variabel pris | import | Current | 2026-11-24 | open | 2 | 2026-11-28 | no-forbrukerradet |
 | Svorka AS | Buvik IL Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Svorka AS | Ranheim strøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Svorka AS | Solkonto Privat (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Svorka AS | Svorka Fastpris | import | Current | 2025-10-07 | open | 1 | 2025-10-07 | no-forbrukerradet |
+| Svorka AS | Svorka PLUSS - privat (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Svorka AS | Svorka STRØM | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Svorka AS | Svorka WebSpot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | SYGNIR AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
@@ -349,6 +375,7 @@ Last updated: 2026-11-28
 | TNETT AS | Nettleie husholdning, Telemark | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | TrøndelagKraft AS | Forutsigbar Strømpris | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | no-forbrukerradet |
 | TrøndelagKraft AS | Garantistrøm | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | no-forbrukerradet |
+| TrøndelagKraft AS | Solstrøm (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | TrøndelagKraft AS | Timespot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | TrøndelagKraft AS | Trønderspot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Ustekveikja Energi AS | Ustekveikja Lavpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
@@ -362,6 +389,7 @@ Last updated: 2026-11-28
 | VANG ENERGIVERK AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Varanger KraftMarked AS | Fastpris 1 år | import | Current | 2026-08-28 | open | 1 | 2026-08-28 | no-forbrukerradet |
 | Varanger KraftMarked AS | Fastpris 2 år | import | Current | 2026-08-28 | open | 1 | 2026-08-28 | no-forbrukerradet |
+| Varanger KraftMarked AS | Solstrøm (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | Varanger KraftMarked AS | Spotavtale | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Varanger KraftMarked AS | Standard Markedspris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Varanger KraftMarked AS | Varanger Flyt | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
@@ -370,6 +398,7 @@ Last updated: 2026-11-28
 | VESTALL AS | Nettleie husholdning, Troms | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | VESTMAR NETT AS | Nettleie husholdning, Telemark | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | VEV Romerike AS | VEV Spot Standard | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| VEV Romerike AS | VEV Spot Standard Pluss (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
 | VEVIG AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | VEVIG AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Vibb AS | Å Digitalspot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |

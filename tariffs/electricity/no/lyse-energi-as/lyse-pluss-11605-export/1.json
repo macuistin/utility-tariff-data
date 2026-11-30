@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "name": "Lyse Pluss (surplus)",
+  "provider": "Lyse Energi AS",
+  "direction": "export",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "no-forbrukerradet",
+    "url": "https://strom-api.forbrukerradet.no/products/grid/5"
+  },
+  "prices_include_tax": false,
+  "export_series": {
+    "adder": "0",
+    "series": "hvakosterstrommen"
+  },
+  "bands": [
+    {
+      "name": "Spot"
+    }
+  ],
+  "areas": {
+    "no1": {
+      "label": "NO1 Øst",
+      "rates": {
+        "Spot": "0"
+      },
+      "region": "NO1"
+    },
+    "no2": {
+      "label": "NO2 Sør",
+      "rates": {
+        "Spot": "0"
+      },
+      "region": "NO2"
+    },
+    "no3": {
+      "label": "NO3 Midt",
+      "rates": {
+        "Spot": "0"
+      },
+      "region": "NO3"
+    },
+    "no4": {
+      "label": "NO4 Nord",
+      "rates": {
+        "Spot": "0"
+      },
+      "region": "NO4"
+    },
+    "no5": {
+      "label": "NO5 Vest",
+      "rates": {
+        "Spot": "0"
+      },
+      "region": "NO5"
+    }
+  }
+}
