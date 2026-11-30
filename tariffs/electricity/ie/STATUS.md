@@ -1,11 +1,11 @@
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 # Ireland: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 73 tariffs. 72 current, 0 upcoming, 1 ended, as of the date above.
+- Held: 11 providers and 75 tariffs. 74 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -71,14 +71,16 @@ Last updated: 2026-11-29
 | Flogas | Standard, 24hr Standard Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | selectra-ie |
 | Pinergy | Pinergy Microgen Export | export | Current | 2026-11-01 | open | 1 | 2026-11-01 | selectra-ie |
 | Pinergy | Standard, 24hr Pay-as-you-go Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | selectra-ie |
-| PrePay Power | Dynamic | import | Current | 2026-11-29 | open | 2 | 2026-11-29 | ie-yuno-prepaypower |
+| PrePay Power | Dynamic | import | Current | 2026-11-29 | open | 3 | 2026-11-30 | ie-yuno-prepaypower |
+| PrePay Power | Dynamic Export | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | ie-yuno-prepaypower |
 | PrePay Power | Standard, 24hr Pay-as-you-go Green | import | Current | 2026-11-09 | open | 2 | 2026-11-23 | selectra-ie |
 | Sse Airtricity | Sse Airtricity Microgen Export | export | Current | 2026-11-01 | open | 1 | 2026-11-01 | selectra-ie |
 | Sse Airtricity | NightSaver Standard Green | import | Current | 2026-11-09 | open | 4 | 2026-11-24 | selectra-ie |
 | Sse Airtricity | Standard, 24hr Standard Green | import | Current | 2026-11-09 | open | 4 | 2026-11-24 | selectra-ie |
 | Waterpower | NightSaver Standard Green | import | Current | 2026-11-09 | open | 2 | 2026-11-23 | selectra-ie |
 | Waterpower | Standard, 24hr Standard Green | import | Current | 2026-11-09 | open | 2 | 2026-11-23 | selectra-ie |
-| Yuno Energy | Dynamic | import | Current | 2026-11-29 | open | 1 | 2026-11-29 | ie-yuno-prepaypower |
+| Yuno Energy | Dynamic | import | Current | 2026-11-29 | open | 2 | 2026-11-30 | ie-yuno-prepaypower |
+| Yuno Energy | Dynamic Export | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | ie-yuno-prepaypower |
 | Yuno Energy | Yuno Energy Microgen Export | export | Current | 2026-11-01 | open | 1 | 2026-11-01 | selectra-ie |
 | Yuno Energy | NightSaver Standard Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | selectra-ie |
 | Yuno Energy | Standard, 24hr Standard Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | selectra-ie |

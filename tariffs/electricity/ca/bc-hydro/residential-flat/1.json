@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "name": "Residential flat (schedule 1151)",
+  "provider": "BC Hydro",
+  "timezone": "America/Vancouver",
+  "regions": [
+    "CA-BC"
+  ],
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "ca-bc-hydro",
+    "url": "https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates/flat.html"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "GST",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "basic": {
+            "kind": "per_day"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          }
+        }
+      },
+      "percent": "5"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.127"
+      },
+      "standing": "0.25"
+    }
+  }
+}

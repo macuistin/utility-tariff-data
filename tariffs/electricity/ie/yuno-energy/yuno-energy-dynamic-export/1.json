@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Dynamic Export",
+  "provider": "Yuno Energy",
+  "direction": "export",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "ie-yuno-prepaypower",
+    "url": "https://yunoenergy.ie/pricing-page"
+  },
+  "export_series": {
+    "hours": "05:00-21:59",
+    "series": "bord_gais_wholesale"
+  },
+  "bands": [
+    {
+      "name": "Dynamic"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Dynamic": "0"
+      }
+    }
+  }
+}

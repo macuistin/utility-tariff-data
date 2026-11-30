@@ -1,4 +1,4 @@
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 # Germany: electricity tariff status
 
@@ -6,7 +6,7 @@ Last updated: 2026-11-29
 
 - Coverage: partial. Only the default supply (Grundversorgung) tariff of the local default supplier is held, for one postcode in each of the largest cities and state capitals. Prices include VAT, grid charges and levies, as a default tariff is quoted all-in. Other tariffs of these and other suppliers are not held.
 - Bill: complete. Each tariff held prices a whole bill, and only coverage is partial.
-- Held: 40 providers and 67 tariffs. 67 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 40 providers and 67 tariffs. 66 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Last updated: 2026-11-29
 | MVV Energie AG | CLASSICA Strom | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | de-grundversorgung |
 | N-ERGIE Aktiengesellschaft | Strom Extra HH | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | de-grundversorgung |
 | N-ERGIE Aktiengesellschaft | Strom Standard HH | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | de-grundversorgung |
-| NEW Niederrhein Energie und Wasser GmbH | NEW Grundversorgung Strom HH | import | Current | 2026-03-01 | 2026-11-30 | 1 | 2026-03-01 | de-grundversorgung |
+| NEW Niederrhein Energie und Wasser GmbH | NEW Grundversorgung Strom HH | import | Ended | 2026-03-01 | 2026-11-30 | 1 | 2026-03-01 | de-grundversorgung |
 | RheinEnergie AG | FairRegio Strom basis | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | de-grundversorgung |
 | SachsenEnergie AG | Strom Klassik | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | de-grundversorgung |
 | Stadtwerke Augsburg Energie GmbH | swa Strom Basis HH | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | de-grundversorgung |

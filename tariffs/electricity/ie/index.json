@@ -877,13 +877,29 @@
             "1": {
               "checksum": "sha256:36bad07caa02145d9cbb2ad8553fb7643ac5405cd5a028a137363dd208e0a1ba",
               "effective_from": "2026-11-29",
-              "effective_to": null,
+              "effective_to": "2026-11-30",
               "superseded_by": 2
             },
             "2": {
               "checksum": "sha256:f988c0d8e807c955e6fb20f7e2c41667ff7751fddd566c0216fe02899c357038",
               "corrects": 1,
               "effective_from": "2026-11-29",
+              "effective_to": "2026-11-30"
+            },
+            "3": {
+              "checksum": "sha256:78eb1c8193e4ee71ad7e7699a2b8679b1ffbd33de5331d17039afc8f664fda14",
+              "effective_from": "2026-11-30",
+              "effective_to": null
+            }
+          }
+        },
+        "prepaypower-dynamic-export": {
+          "direction": "export",
+          "name": "Dynamic Export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:becf124b5b8bb8cc8ae9b979ee648abf6a204ec19e9c49ef5c8c47b16954a757",
+              "effective_from": "2026-11-30",
               "effective_to": null
             }
           }
@@ -1015,6 +1031,22 @@
             "1": {
               "checksum": "sha256:d72e4a5f7fb5d41f15ea837f3f58cfe871120d566653173ef319be1908583dff",
               "effective_from": "2026-11-29",
+              "effective_to": "2026-11-30"
+            },
+            "2": {
+              "checksum": "sha256:9b85eb8ffdf97ed3439c9af5f0b14af78ba621483fa3a666df6b5f95c40ceee4",
+              "effective_from": "2026-11-30",
+              "effective_to": null
+            }
+          }
+        },
+        "yuno-energy-dynamic-export": {
+          "direction": "export",
+          "name": "Dynamic Export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:60a01ca87912540c177bf97d33e7e8045025b63622137d126db44c9fd919085f",
+              "effective_from": "2026-11-30",
               "effective_to": null
             }
           }

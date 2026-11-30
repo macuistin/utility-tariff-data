@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "name": "Residential tiered (schedule 1101)",
+  "provider": "BC Hydro",
+  "timezone": "America/Vancouver",
+  "regions": [
+    "CA-BC"
+  ],
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "ca-bc-hydro",
+    "url": "https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates/tiered.html"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "GST",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "basic": {
+            "kind": "per_day"
+          },
+          "energy": {
+            "blocks": {
+              "tier_1": {
+                "from_kwh": "0",
+                "price": "0.1187",
+                "upto_kwh": "22.1918"
+              },
+              "tier_2": {
+                "from_kwh": "22.1918",
+                "price": "0.1408"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "day"
+          }
+        }
+      },
+      "percent": "5"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.1187"
+      },
+      "standing": "0.2344"
+    }
+  }
+}

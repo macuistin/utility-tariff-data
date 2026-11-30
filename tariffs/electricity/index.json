@@ -100,15 +100,15 @@
     },
     "CA": {
       "availability": "partial",
-      "checksum": "sha256:709722ac9db4fb1755bac4861f31c7d52bfc03b300fcdb8f01243a66cb629284",
+      "checksum": "sha256:9b1d2ac899c3c0e4f2a0711e32f011ae9542faf619a1cf184d2285cb2d2bb79b",
       "path": "ca/index.json",
-      "providers": 3,
+      "providers": 4,
       "reason": "Only Hydro-Québec's domestic Rate D, Manitoba Hydro's residential standard rates and NB Power's residential rates are held, each from its own rate page or book. Sales tax differs by province. NB Power's plans add the HST that the province states, Hydro-Québec's rate adds GST and QST held by hand from Revenu Québec's table, and Manitoba Hydro's plans add GST, with its provincial sales tax and the City of Winnipeg tax not held. Canada spans six time zones, so a tariff names its own where it differs.",
       "reason_local": {
         "language": "fr",
         "text": "Seuls le tarif D de Hydro-Québec, les tarifs résidentiels standard de Manitoba Hydro et les tarifs résidentiels de NB Power sont inclus, chacun tiré de sa propre page ou de son propre recueil de tarifs. La taxe de vente varie selon la province. Les tarifs de NB Power ajoutent la TVH que la province indique, le tarif de Hydro-Québec ajoute la TPS et la TVQ saisies à la main d'après le tableau de Revenu Québec, et les tarifs de Manitoba Hydro ajoutent la TPS, sans la taxe de vente provinciale ni la taxe de la Ville de Winnipeg. Le Canada couvre six fuseaux horaires, c'est pourquoi un tarif indique le sien lorsqu'il diffère."
       },
-      "tariffs": 5
+      "tariffs": 7
     },
     "CH": {
       "availability": "partial",
@@ -257,10 +257,10 @@
     },
     "IE": {
       "availability": "available",
-      "checksum": "sha256:c4f454a7a1c1a88c43260e201eccc4a4ec67e295f1494d132eeda14e6675a52a",
+      "checksum": "sha256:bacd0cd20f00fbbe844ee9a1f62b1e079a050ebd09870f4cfc665c2f8c3dff50",
       "path": "ie/index.json",
       "providers": 11,
-      "tariffs": 73
+      "tariffs": 75
     },
     "IN": {
       "availability": "partial",
