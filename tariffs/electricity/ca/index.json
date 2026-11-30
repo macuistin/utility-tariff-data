@@ -189,6 +189,24 @@
           }
         }
       }
+    },
+    "toronto-hydro": {
+      "name": "Toronto Hydro",
+      "tariffs": {
+        "residential-tiered": {
+          "name": "Residential tiered (Regulated Price Plan)",
+          "regions": [
+            "CA-ON"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:613f0a46a3060e8c0ece8ba1ceb98753f269c447b07800e9a2da51532cd1a3e8",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
     }
   }
 }

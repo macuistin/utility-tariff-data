@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "Residential tiered (Regulated Price Plan)",
+  "provider": "Toronto Hydro",
+  "timezone": "America/Toronto",
+  "regions": [
+    "CA-ON"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "ca-toronto-hydro",
+    "url": "https://www.torontohydro.com/for-home/rates"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "adjust",
+      "name": "HST less the Ontario Electricity Rebate",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "tier_1": {
+                "from_kwh": "0",
+                "price": "0.112",
+                "upto_kwh": "1000"
+              },
+              "tier_2": {
+                "from_kwh": "1000",
+                "price": "0.132"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month"
+          },
+          "fixed": {
+            "kind": "per_day"
+          },
+          "per_kwh": {
+            "amount": "0.02931",
+            "kind": "per_kwh"
+          }
+        }
+      },
+      "percent": "-2.7"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.112"
+      },
+      "standing": "1.637"
+    }
+  }
+}
