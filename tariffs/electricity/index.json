@@ -193,10 +193,11 @@
     },
     "ET": {
       "availability": "partial",
-      "checksum": "sha256:683ddc5378b9a93a877583c318eaa35ceb7bbf1aab7375b356a345645388789f",
+      "checksum": "sha256:cbe9ce0369db03d053816b573abc164a0bc5b6723ad0280a5a509fa26f2e5a5a",
+      "complete_bill": true,
       "path": "et/index.json",
       "providers": 1,
-      "reason": "Only the residential tariff of Ethiopian Electric Utility, seven blocks of monthly kWh where the whole month is billed at the rate of the block reached, with the monthly service charge for a postpaid or prepaid meter, from the utility's tariff page. VAT (15%, with homes under 200 kWh a month exempt), the 0.5% regulator's fee and the 10 birr TV licence fee are added from the page's own sentence. The order of the fee and VAT is assumed. General and industrial tariffs are not held.",
+      "reason": "Only the residential tariff of Ethiopian Electric Utility, seven blocks of monthly kWh where the whole month is billed at the rate of the block reached, with the monthly service charge for a postpaid or prepaid meter, from the utility's tariff page. VAT (15%, with homes under 200 kWh a month exempt), the 0.5% regulator's fee and the 10 birr TV licence fee are added from the page's own sentence. The order of the fee and VAT is assumed. General and industrial tariffs are not held. The page states the extras, so the bill is complete for the held tariffs.",
       "reason_local": {
         "language": "am",
         "text": "የኢትዮጵያ ኤሌክትሪክ አገልግሎት የመኖሪያ ቤት ታሪፍ ብቻ ነው የተያዘው፤ ሰባት የወር ፍጆታ ደረጃዎች ሲሆኑ ሙሉው ወር በደረሰበት ደረጃ ዋጋ ይሰላል፤ የድህረ ክፍያና የቅድመ ክፍያ ቆጣሪ ወርሃዊ የአገልግሎት ክፍያም አለ። ተጨማሪ እሴት ታክስ (15%፣ ከ200 ኪ.ዋ.ሰ በታች ለሚጠቀሙ ነፃ)፣ የ0.5% የተቆጣጣሪ ክፍያና የ10 ብር የቴሌቪዥን ፈቃድ ክፍያ በሂሳቡ ውስጥ ተካትተዋል። የጠቅላላና የኢንዱስትሪ ታሪፎች አልተያዙም።"
@@ -321,13 +322,13 @@
     },
     "KR": {
       "availability": "partial",
-      "checksum": "sha256:aa75a4a9e1cd5119e753af5fa13400eb33158839084ec8edffae28a2051cef15",
+      "checksum": "sha256:4aa3497de0edc5ae0618893c0abc33643f6923e3e80e129e7cd406412d42cccd",
       "path": "kr/index.json",
       "providers": 1,
-      "reason": "Only the residential low-voltage tariff of KEPCO: three steps by the month's kWh, the wider limits of July and August, and the super user rate above 1,000 kWh in summer and winter. The steps match KEPCO's page. The climate charge, VAT and the power industry fund come from a blog and are not confirmed. The fuel cost adjustment, other tariffs and discounts are not held.",
+      "reason": "Only the residential low-voltage tariff of KEPCO: three steps by the month's kWh, the wider limits of July and August, and the super user rate above 1,000 kWh in summer and winter. The steps match KEPCO's page. VAT (10%) and the power industry fund (2.7%) are from the statutes. The climate charge comes from a blog and is not confirmed. The fuel cost adjustment (a few won per kWh, set each quarter), other tariffs and discounts are not held.",
       "reason_local": {
         "language": "ko",
-        "text": "한국전력의 주택용 저압 요금만 있습니다. 월 사용량에 따른 3단계, 7~8월의 넓은 구간, 여름과 겨울의 1,000kWh 초과 슈퍼유저요금을 포함합니다. 단계별 요금은 한국전력 페이지와 일치합니다. 기후환경요금, 부가가치세, 전력산업기반기금은 블로그에서 옮긴 값으로 확인되지 않았습니다. 연료비조정요금, 다른 요금제와 할인은 포함하지 않습니다."
+        "text": "한국전력의 주택용 저압 요금만 있습니다. 월 사용량에 따른 3단계, 7~8월의 넓은 구간, 여름과 겨울의 1,000kWh 초과 슈퍼유저요금을 포함합니다. 단계별 요금은 한국전력 페이지와 일치합니다. 부가가치세(10%)와 전력산업기반기금(2.7%)은 법령에서 확인한 값입니다. 기후환경요금은 블로그에서 옮긴 값으로 확인되지 않았습니다. 연료비조정요금(분기마다 정해지는 kWh당 수 원), 다른 요금제와 할인은 포함하지 않습니다."
       },
       "tariffs": 1
     },
@@ -378,22 +379,24 @@
     },
     "MY": {
       "availability": "partial",
-      "checksum": "sha256:d9fef15938d735dae4855edefd7d195a235f637699a005608e624cb2b0750db7",
+      "checksum": "sha256:8b029f351097f0c6ff5853959384c7d26981b720990dd9ef04f943f666063db4",
+      "complete_bill": true,
       "path": "my/index.json",
       "providers": 1,
-      "reason": "Only the general domestic tariff of Tenaga Nasional in Peninsular Malaysia, from the Energy Commission schedule. The energy price steps up for every unit once a month passes 1,500 kWh, and the 10 ringgit retail charge is waived at 600 kWh or less. The monthly fuel adjustment is added above the household exemption, read from the Single Buyer page. The bill adds the renewable energy fund surcharge (1.6% above 300 kWh a month) and the 8% service tax on use above the protection threshold (800 kWh while the government measure lasts, otherwise 600), so a bill can still differ. The domestic time-of-use tariff, Sabah and Sarawak, and non-domestic tariffs are not held.",
+      "reason": "Only the general domestic tariff of Tenaga Nasional in Peninsular Malaysia, from the Energy Commission schedule. The energy price steps up for every unit once a month passes 1,500 kWh, and the 10 ringgit retail charge is waived at 600 kWh or less. The monthly fuel adjustment is added above the household exemption, read from the Single Buyer page. The bill adds the renewable energy fund surcharge (1.6% above 300 kWh a month) and the 8% service tax on use above the protection threshold (800 kWh while the government measure lasts, otherwise 600). The order of the surcharge and the service tax is not stated, and the other order moves a bill by under 0.13%. The domestic time-of-use tariff, Sabah and Sarawak, and non-domestic tariffs are not held.",
       "reason_local": {
         "language": "ms",
-        "text": "Hanya tarif domestik am Tenaga Nasional di Semenanjung Malaysia, daripada jadual Suruhanjaya Tenaga. Caj tenaga naik bagi semua unit apabila penggunaan sebulan melebihi 1,500 kWj, dan caj peruncitan RM10 sebulan dikecualikan bagi penggunaan 600 kWj dan ke bawah. Pelarasan bahan api automatik bulanan ditambah bagi penggunaan melebihi pengecualian isi rumah, dibaca daripada laman Single Buyer. Bil termasuk Kumpulan Wang Tenaga Boleh Baharu (1.6% melebihi 300 kWj sebulan) dan cukai perkhidmatan 8% atas penggunaan melebihi ambang perlindungan (800 kWj sementara langkah kerajaan berlaku, jika tidak 600), jadi bil sebenar masih boleh berbeza. Tarif domestik ToU, Sabah dan Sarawak serta tarif bukan domestik tidak disimpan."
+        "text": "Hanya tarif domestik am Tenaga Nasional di Semenanjung Malaysia, daripada jadual Suruhanjaya Tenaga. Caj tenaga naik bagi semua unit apabila penggunaan sebulan melebihi 1,500 kWj, dan caj peruncitan RM10 sebulan dikecualikan bagi penggunaan 600 kWj dan ke bawah. Pelarasan bahan api automatik bulanan ditambah bagi penggunaan melebihi pengecualian isi rumah, dibaca daripada laman Single Buyer. Bil termasuk Kumpulan Wang Tenaga Boleh Baharu (1.6% melebihi 300 kWj sebulan) dan cukai perkhidmatan 8% atas penggunaan melebihi ambang perlindungan (800 kWj sementara langkah kerajaan berlaku, jika tidak 600), Susunan surcaj dan cukai perkhidmatan tidak dinyatakan, dan susunan lain mengubah bil kurang daripada 0.13%. Tarif domestik ToU, Sabah dan Sarawak serta tarif bukan domestik tidak disimpan."
       },
       "tariffs": 1
     },
     "NA": {
       "availability": "partial",
-      "checksum": "sha256:03ed3da174fb2d072891777e3d2db0e1bde14f2ee8e196ff57b7571c6fbbb198",
+      "checksum": "sha256:f1f839f46875f23bf5a8d26d08089d96f5ad5f09907d87354b349ba390e428c1",
+      "complete_bill": true,
       "path": "na/index.json",
       "providers": 25,
-      "reason": "The flat residential tariffs of the distributors in the Electricity Control Board's Schedules of Approved Tariffs, with the ECB levy, the NEF levy and any local authority surcharge added to the energy price. VAT is zero rated for residential supply. Inclining block and time-of-use tariffs are not held. A postpaid bill needs the supply size in amperes.",
+      "reason": "The flat residential tariffs of the distributors in the Electricity Control Board's Schedules of Approved Tariffs, with the ECB levy, the NEF levy and any local authority surcharge added to the energy price. VAT is zero rated for residential supply. Inclining block and time-of-use tariffs are not held. A postpaid bill needs the supply size in amperes. Every charge on the held tariffs is on the bill: the energy price, the ECB and NEF levies, the local authority surcharge and the capacity charge by supply size.",
       "tariffs": 52
     },
     "NL": {
@@ -458,13 +461,14 @@
     },
     "RW": {
       "availability": "partial",
-      "checksum": "sha256:e624bf43ff7a38bdfee899ae46050b4c4aed42789b675ae81044e933ad8111cb",
+      "checksum": "sha256:73f2bda9d16da4235c6a4066d7f992187bf9932f95d93712f083fc8839fb2b9c",
+      "complete_bill": true,
       "path": "rw/index.json",
       "providers": 1,
-      "reason": "Only the residential and non-residential end-user tariffs of RURA, from its public notice effective 1 October 2025: francs per kWh by block of monthly use (residential 0-20, 21-50, above 50 kWh; non-residential 0-100 and above 100 kWh). The notice does not say whether a block price is marginal, so it is read as marginal. It says its prices exclude VAT and gives no rate, so a bill carries no tax line and is below a real bill. Telecom, hotel, health, school, broadcaster and industrial categories are not held.",
+      "reason": "Only the residential and non-residential end-user tariffs of RURA, from its public notice effective 1 October 2025: francs per kWh by block of monthly use (residential 0-20, 21-50, above 50 kWh; non-residential 0-100 and above 100 kWh). The notice does not say whether a block price is marginal, so it is read as marginal. It says its prices exclude VAT and gives no rate, so each bill adds 18% VAT, the rate of the VAT law, which lists no exemption for electricity. There is no standing charge. Telecom, hotel, health, school, broadcaster and industrial categories are not held.",
       "reason_local": {
         "language": "fr",
-        "text": "Uniquement les tarifs résidentiel et non résidentiel de RURA, d'après son avis public en vigueur au 1er octobre 2025: francs rwandais par kWh selon la tranche de consommation mensuelle (résidentiel 0-20, 21-50, plus de 50 kWh; non résidentiel 0-100 et plus de 100 kWh). L'avis ne dit pas si le prix d'une tranche est marginal, il est lu comme marginal. Il indique que ses prix sont hors TVA sans donner le taux, donc la facture n'a pas de ligne de taxe et reste inférieure à une facture réelle. Les autres catégories ne sont pas incluses."
+        "text": "Uniquement les tarifs résidentiel et non résidentiel de RURA, d'après son avis public en vigueur au 1er octobre 2025: francs rwandais par kWh selon la tranche de consommation mensuelle (résidentiel 0-20, 21-50, plus de 50 kWh; non résidentiel 0-100 et plus de 100 kWh). L'avis ne dit pas si le prix d'une tranche est marginal, il est lu comme marginal. Il indique que ses prix sont hors TVA sans donner le taux: chaque facture ajoute 18 % de TVA, le taux de la loi sur la TVA, qui ne prévoit aucune exonération pour l'électricité. Il n'y a pas de redevance fixe. Les autres catégories ne sont pas incluses."
       },
       "tariffs": 2
     },
@@ -505,10 +509,11 @@
     },
     "TH": {
       "availability": "partial",
-      "checksum": "sha256:2bd7664ea33f61fde996aa8a0ae55bcead16bb99ff53157ee20cf855d60ef90e",
+      "checksum": "sha256:4ea962176007aa1155d81df0f68e0f61b4070e194ea3488234a40b0dcd5283e6",
+      "complete_bill": true,
       "path": "th/index.json",
       "providers": 0,
-      "reason": "Only the normal residential rate (types 1.1 and 1.2) of the Metropolitan Electricity Authority, which serves Bangkok, Nonthaburi and Samut Prakan, from its tariff and Ft pages. A month of 150 kWh or less is priced by type 1.1 and a larger month by type 1.2. The automatic tariff adjustment (Ft) is read for the month of each run, and VAT of 7% is added. The time-of-use rate, the free-electricity entitlement, and the Provincial Electricity Authority area (the rest of Thailand) are not held.",
+      "reason": "Only the normal residential rate (types 1.1 and 1.2) of the Metropolitan Electricity Authority, which serves Bangkok, Nonthaburi and Samut Prakan, from its tariff and Ft pages. A month of 150 kWh or less is priced by type 1.1 and a larger month by type 1.2. The automatic tariff adjustment (Ft) is read for the month of each run, and VAT of 7% is added, so the held bill is the whole bill: energy, service charge, Ft and VAT. The 7% is kept to 30 September 2027 by Royal Decree No. 807 B.E. 2569. The time-of-use rate, the free-electricity entitlement, and the Provincial Electricity Authority area (the rest of Thailand) are not held.",
       "reason_local": {
         "language": "th",
         "text": "มีเฉพาะอัตราปกติบ้านอยู่อาศัย (ประเภท 1.1 และ 1.2) ของการไฟฟ้านครหลวง ซึ่งให้บริการกรุงเทพมหานคร นนทบุรี และสมุทรปราการ จากหน้าอัตราค่าไฟฟ้าและค่า Ft ของ กฟน. เดือนที่ใช้ไม่เกิน 150 หน่วยคิดตามประเภท 1.1 และเดือนที่ใช้มากกว่านั้นคิดตามประเภท 1.2 ค่า Ft อ่านตามเดือนของการอัปเดตแต่ละครั้ง และบวกภาษีมูลค่าเพิ่ม 7% ยังไม่มีอัตราตามช่วงเวลา (TOU) สิทธิ์ใช้ไฟฟ้าฟรี และพื้นที่ของการไฟฟ้าส่วนภูมิภาค (ส่วนอื่นของประเทศ)"
@@ -562,10 +567,11 @@
     },
     "UG": {
       "availability": "partial",
-      "checksum": "sha256:32f5d08b84fcb379cab48822fb3273e81f8dd3fc6a47447ec88621d53ee96735",
+      "checksum": "sha256:6c1745408696ae6a46b66ded1b3bf0e2eb0736f5d588302bb8df1e88334e1b85",
+      "complete_bill": true,
       "path": "ug/index.json",
       "providers": 1,
-      "reason": "Domestic and small commercial energy prices from the regulator's quarterly schedule. The schedule states no VAT, so a bill carries no tax line. Lifeline, cooking and time-of-use prices are not stored.",
+      "reason": "Domestic and small commercial energy prices from the regulator's quarterly schedule, with the lifeline and cooking blocks of the domestic tariff. The schedule states no VAT, so each bill adds the 18% standard rate of the VAT Act, which has no exemption for electricity supply. There is no standing charge. Time-of-use and industrial prices are not stored.",
       "tariffs": 3
     },
     "US": {
@@ -590,30 +596,33 @@
     },
     "VN": {
       "availability": "partial",
-      "checksum": "sha256:a5bf70afc92db75ff0859a5addcb49e0509fe9d1aaf749b9df10b3d3976a48c5",
+      "checksum": "sha256:c0f658fb93ebd3159167b35ccb9cb688296acb94194f37539d53fe9d1b8dc3f6",
+      "complete_bill": true,
       "path": "vn/index.json",
       "providers": 1,
-      "reason": "Only the national residential tariff of EVN, five blocks of monthly kWh, from its English tariff pages. Prices exclude VAT, which is added at the general rate of 10%, so a bill can differ if a temporary reduced rate applies. Business, public and time-of-use tariffs are not held.",
+      "reason": "Only the national residential tariff of EVN, five blocks of monthly kWh, from its English tariff pages. Prices exclude VAT, which each bill adds: 8% while the temporary cut in Decree 174/2025/ND-CP lasts (to 31 December 2026), and 10% by law after it unless it is extended. There is no standing charge or other levy, so the bill is complete. Business, public and time-of-use tariffs are not held.",
       "reason_local": {
         "language": "vi",
-        "text": "Chỉ có biểu giá điện sinh hoạt toàn quốc của EVN, gồm năm bậc theo kWh mỗi tháng, lấy từ trang biểu giá tiếng Anh của EVN. Giá chưa gồm thuế GTGT, được cộng thêm theo thuế suất chung 10%, nên hóa đơn có thể khác nếu đang áp dụng mức giảm tạm thời. Giá điện kinh doanh, cơ quan công và theo giờ chưa được đưa vào."
+        "text": "Chỉ có biểu giá điện sinh hoạt toàn quốc của EVN, gồm năm bậc theo kWh mỗi tháng, lấy từ trang biểu giá tiếng Anh của EVN. Giá chưa gồm thuế GTGT, mỗi hóa đơn cộng thêm 8% trong thời gian áp dụng giảm thuế theo Nghị định 174/2025/NĐ-CP (đến 31/12/2026) và 10% theo luật sau đó, trừ khi được gia hạn. Không có phí cố định hay khoản thu nào khác nên hóa đơn đầy đủ. Giá điện kinh doanh, cơ quan công và theo giờ chưa được đưa vào."
       },
       "tariffs": 1
     },
     "ZA": {
       "availability": "partial",
-      "checksum": "sha256:ee1ba193216204ccb15e6f1b7809952d465d3448df570ebb783c457dbda751ae",
+      "checksum": "sha256:5d81cd5a45f2bce0019cd557984fb9f2fe54310c4ebf48ba1cb8fb9b3aa66380",
+      "complete_bill": true,
       "path": "za/index.json",
       "providers": 1,
-      "reason": "Eskom direct residential tariffs from the 2026/27 tariff booklet (Homelight and Homepower). Homeflex, bulk, generation-offset and municipal tariffs are not held.",
+      "reason": "Eskom direct residential tariffs from the 2026/27 tariff booklet (Homelight, with one energy charge, and Homepower, with its energy, ancillary service and network demand charges per kWh and its network capacity, generation capacity and service and administration charges per day), with 15% VAT added. Every charge the booklet lists for these tariffs is on the bill. Homeflex, bulk, generation-offset and municipal tariffs are not held.",
       "tariffs": 6
     },
     "ZM": {
       "availability": "partial",
-      "checksum": "sha256:24c84ad4a1950c0a0fad97b904c5b0a2fd33777e739e9d929e05f3891cf8e9e2",
+      "checksum": "sha256:22179cd52b5239b41a2c905265bc5cc80903e53fce59a5671f9a8581f51db036",
+      "complete_bill": true,
       "path": "zm/index.json",
       "providers": 1,
-      "reason": "Only ZESCO's residential tariff for supplies up to 15 kVA is held, from its tariff schedule. The page states no VAT, so a bill carries no tax line.",
+      "reason": "Only ZESCO's residential tariff for supplies up to 15 kVA is held, from its tariff schedule. The page states no tax; the regulator's approved schedule says its prices exclude the 3% excise duty and 16% VAT, so each bill adds the duty to the energy and VAT to the sum (that VAT is charged on the duty is the usual base and is not stated). There is no standing charge. Other tariffs are not held.",
       "tariffs": 1
     }
   }

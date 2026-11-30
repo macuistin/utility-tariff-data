@@ -5,7 +5,8 @@
   "timezone": "Africa/Johannesburg",
   "vat_percent": "15",
   "availability": "partial",
-  "reason": "Eskom direct residential tariffs from the 2026/27 tariff booklet (Homelight and Homepower). Homeflex, bulk, generation-offset and municipal tariffs are not held.",
+  "reason": "Eskom direct residential tariffs from the 2026/27 tariff booklet (Homelight, with one energy charge, and Homepower, with its energy, ancillary service and network demand charges per kWh and its network capacity, generation capacity and service and administration charges per day), with 15% VAT added. Every charge the booklet lists for these tariffs is on the bill. Homeflex, bulk, generation-offset and municipal tariffs are not held.",
+  "complete_bill": true,
   "inputs": {
     "bill_start_day": {
       "default": 1,

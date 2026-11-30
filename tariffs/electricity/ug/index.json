@@ -3,9 +3,10 @@
   "country": "UG",
   "currency": "UGX",
   "timezone": "Africa/Kampala",
-  "vat_percent": "0",
+  "vat_percent": "18",
   "availability": "partial",
-  "reason": "Domestic and small commercial energy prices from the regulator's quarterly schedule. The schedule states no VAT, so a bill carries no tax line. Lifeline, cooking and time-of-use prices are not stored.",
+  "reason": "Domestic and small commercial energy prices from the regulator's quarterly schedule, with the lifeline and cooking blocks of the domestic tariff. The schedule states no VAT, so each bill adds the 18% standard rate of the VAT Act, which has no exemption for electricity supply. There is no standing charge. Time-of-use and industrial prices are not stored.",
+  "complete_bill": true,
   "inputs": {
     "bill_start_day": {
       "default": 1,
@@ -20,16 +21,22 @@
       "start_day": "$input.bill_start_day"
     },
     "total": {
-      "kind": "sum",
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
       "of": {
-        "energy": {
-          "kind": "energy_by_band",
-          "round_bands": true
-        },
-        "standing": {
-          "kind": "per_day"
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
         }
-      }
+      },
+      "percent": "$country.vat_percent"
     }
   },
   "providers": {
