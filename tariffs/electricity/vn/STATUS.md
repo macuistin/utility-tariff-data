@@ -10,4 +10,4 @@ Last updated: 2026-11-30
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Vietnam Electricity (EVN) | Residential tariff, Decision 2892/QD-BCT | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | vn-evn |
+| Vietnam Electricity (EVN) | Residential tariff, Decision 2892/QD-BCT | import | Current | 2026-11-01 | open | 2 | 2026-11-30 | vn-evn |
