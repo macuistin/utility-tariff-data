@@ -238,6 +238,32 @@
               "effective_to": null
             }
           }
+        },
+        "residential-time-of-use": {
+          "name": "Residential time-of-use (Regulated Price Plan)",
+          "regions": [
+            "CA-ON"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e42abc8aebcff352edfbf8ceb328ae249cb09dc19ead75058d8216616545e54c",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residential-ultra-low-overnight": {
+          "name": "Residential ultra-low overnight (Regulated Price Plan)",
+          "regions": [
+            "CA-ON"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c23c61c0f1d642589dcc29a8f22d17c309a198e6efa85d64ecef2b48e04d9a81",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
         }
       }
     }

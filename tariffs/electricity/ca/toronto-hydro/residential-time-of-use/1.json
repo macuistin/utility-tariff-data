@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "name": "Residential time-of-use (Regulated Price Plan)",
+  "provider": "Toronto Hydro",
+  "timezone": "America/Toronto",
+  "regions": [
+    "CA-ON"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "ca-toronto-hydro",
+    "url": "https://www.torontohydro.com/for-home/rates"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "adjust",
+      "name": "HST less the Ontario Electricity Rebate",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band"
+          },
+          "fixed": {
+            "kind": "per_day"
+          },
+          "per_kwh": {
+            "amount": "0.02931",
+            "kind": "per_kwh"
+          }
+        }
+      },
+      "percent": "-2.7"
+    }
+  },
+  "bands": [
+    {
+      "name": "Off-peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "11:00-17:00",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "Mid-peak (winter)"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "07:00-11:00",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "On-peak (winter morning)"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "17:00-19:00",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "On-peak (winter evening)"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "07:00-11:00",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Mid-peak (summer morning)"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "17:00-19:00",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Mid-peak (summer evening)"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "11:00-17:00",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "On-peak (summer)"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Mid-peak (summer evening)": "0.146",
+        "Mid-peak (summer morning)": "0.146",
+        "Mid-peak (winter)": "0.146",
+        "Off-peak": "0.091",
+        "On-peak (summer)": "0.189",
+        "On-peak (winter evening)": "0.189",
+        "On-peak (winter morning)": "0.189"
+      },
+      "standing": "1.637"
+    }
+  }
+}

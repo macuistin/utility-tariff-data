@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "name": "Residential ultra-low overnight (Regulated Price Plan)",
+  "provider": "Toronto Hydro",
+  "timezone": "America/Toronto",
+  "regions": [
+    "CA-ON"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "ca-toronto-hydro",
+    "url": "https://www.torontohydro.com/for-home/rates"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "adjust",
+      "name": "HST less the Ontario Electricity Rebate",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band"
+          },
+          "fixed": {
+            "kind": "per_day"
+          },
+          "per_kwh": {
+            "amount": "0.02931",
+            "kind": "per_kwh"
+          }
+        }
+      },
+      "percent": "-2.7"
+    }
+  },
+  "bands": [
+    {
+      "name": "Mid-peak"
+    },
+    {
+      "hours": "23:00-07:00",
+      "name": "Ultra-low overnight"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "holidays": "weekend",
+      "hours": "07:00-23:00",
+      "name": "Weekend off-peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "16:00-21:00",
+      "name": "On-peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Mid-peak": "0.146",
+        "On-peak": "0.377",
+        "Ultra-low overnight": "0.037",
+        "Weekend off-peak": "0.091"
+      },
+      "standing": "1.637"
+    }
+  }
+}
