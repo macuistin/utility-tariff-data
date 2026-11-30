@@ -10,5 +10,5 @@ Last updated: 2026-11-30
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RURA regulated end-user tariff (REG) | Non-residential, by block of monthly use | import | Current | 2025-10-01 | open | 1 | 2025-10-01 | rw-rura-end-user-tariff |
-| RURA regulated end-user tariff (REG) | Residential (households), by block of monthly use | import | Current | 2025-10-01 | open | 1 | 2025-10-01 | rw-rura-end-user-tariff |
+| RURA regulated end-user tariff (REG) | Non-residential, by block of monthly use | import | Current | 2025-10-01 | open | 2 | 2026-11-30 | rw-rura-end-user-tariff |
+| RURA regulated end-user tariff (REG) | Residential (households), by block of monthly use | import | Current | 2025-10-01 | open | 2 | 2026-11-30 | rw-rura-end-user-tariff |
