@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "name": "Battery Evening Export TOU - November 2026 (Energex)",
+  "provider": "Nectr",
+  "timezone": "Australia/Brisbane",
+  "effective_from": "2026-11-25",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/nectr/cds-au/v1/energy/plans/NTR1042711MRE1@EME"
+  },
+  "prices_include_tax": false,
+  "export": "nectr/nectr-ntr1042711mre1-eme-export",
+  "bands": [
+    {
+      "name": "Shoulder"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Off-peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-peak": "0.135258",
+        "Peak": "0.336311",
+        "Shoulder": "0.194626"
+      },
+      "standing": "0.927513"
+    }
+  }
+}

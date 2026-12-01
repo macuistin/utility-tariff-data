@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "Kogan Energy Basic (Energex)",
+  "provider": "Kogan Energy",
+  "timezone": "Australia/Brisbane",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/kogan/cds-au/v1/energy/plans/KOG1060614MRE2@EME"
+  },
+  "prices_include_tax": false,
+  "export": "kogan/kogan-kog1060614mre2-eme-export",
+  "bands": [
+    {
+      "name": "Shoulder"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Off Peak"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Shoulder 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.063498",
+        "Peak": "0.434416",
+        "Shoulder": "0.22996",
+        "Shoulder 2": "0.22996"
+      },
+      "standing": "1.616846"
+    }
+  }
+}

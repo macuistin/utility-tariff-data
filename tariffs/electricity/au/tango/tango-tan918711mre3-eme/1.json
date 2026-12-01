@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Home Select (Energex)",
+  "provider": "Tango Energy",
+  "timezone": "Australia/Brisbane",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/tango/cds-au/v1/energy/plans/TAN918711MRE3@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.3115"
+      },
+      "standing": "1.175"
+    }
+  }
+}

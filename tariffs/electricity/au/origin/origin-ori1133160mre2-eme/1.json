@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex)",
+  "provider": "Origin Energy",
+  "timezone": "Australia/Brisbane",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/origin/cds-au/v1/energy/plans/ORI1133160MRE2@EME"
+  },
+  "prices_include_tax": false,
+  "export": "origin/origin-ori1133160mre2-eme-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2416"
+      },
+      "standing": "1.6583"
+    }
+  }
+}

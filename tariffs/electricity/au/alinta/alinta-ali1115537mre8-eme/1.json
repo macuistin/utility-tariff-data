@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "name": "SolarBalance Choice - Time of Use (Interval) (SA Power Networks)",
+  "provider": "Alinta Energy",
+  "timezone": "Australia/Adelaide",
+  "effective_from": "2026-11-24",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/alinta/cds-au/v1/energy/plans/ALI1115537MRE8@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "00:00-06:00",
+      "name": "Off-peak"
+    },
+    {
+      "hours": "10:00-16:00",
+      "name": "Shoulder consumption"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-peak": "0.3107",
+        "Peak": "0.5367",
+        "Peak 2": "0.5367",
+        "Shoulder consumption": "0.1627"
+      },
+      "standing": "1.7187"
+    }
+  }
+}

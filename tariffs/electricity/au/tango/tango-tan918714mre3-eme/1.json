@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "name": "Home Select (Energex)",
+  "provider": "Tango Energy",
+  "timezone": "Australia/Brisbane",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/tango/cds-au/v1/energy/plans/TAN918714MRE3@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Shoulder"
+    },
+    {
+      "hours": "09:00-16:00",
+      "name": "Off Peak"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.267",
+        "Peak": "0.348",
+        "Shoulder": "0.312"
+      },
+      "standing": "1.175"
+    }
+  }
+}

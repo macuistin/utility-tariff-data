@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Kogan Energy Basic (Energex)",
+  "provider": "Kogan Energy",
+  "timezone": "Australia/Brisbane",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/kogan/cds-au/v1/energy/plans/KOG1060613MRE2@EME"
+  },
+  "prices_include_tax": false,
+  "export": "kogan/kogan-kog1060613mre2-eme-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.254312"
+      },
+      "standing": "1.745599"
+    }
+  }
+}

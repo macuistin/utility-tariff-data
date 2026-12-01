@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "Suit Yourself Electricity (SA Power Networks)",
+  "provider": "Momentum Energy",
+  "timezone": "Australia/Adelaide",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/momentum/cds-au/v1/energy/plans/MOM1151250MRE2@EME"
+  },
+  "prices_include_tax": false,
+  "export": "momentum/momentum-mom1151250mre2-eme-export",
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "10:00-16:00",
+      "name": "Off-Peak"
+    },
+    {
+      "hours": "00:00-06:00",
+      "name": "Shoulder"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.155",
+        "Peak": "0.511",
+        "Peak 2": "0.511",
+        "Shoulder": "0.296"
+      },
+      "standing": "1.636"
+    }
+  }
+}

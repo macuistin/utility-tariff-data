@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Nectr GreenPower - August 2026 (SA Power Networks)",
+  "provider": "Nectr",
+  "timezone": "Australia/Adelaide",
+  "effective_from": "2026-08-07",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/nectr/cds-au/v1/energy/plans/NTR1154734MRE1@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.377192"
+      },
+      "standing": "1.62046"
+    }
+  }
+}

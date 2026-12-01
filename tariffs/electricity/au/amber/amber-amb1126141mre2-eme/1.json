@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Amber Plan (Energex)",
+  "provider": "Amber Electric",
+  "timezone": "Australia/Brisbane",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/amber/cds-au/v1/energy/plans/AMB1126141MRE2@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.372595"
+      },
+      "standing": "1.336606"
+    }
+  }
+}

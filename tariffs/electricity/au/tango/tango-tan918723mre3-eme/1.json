@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "name": "Home Select (SA Power Networks)",
+  "provider": "Tango Energy",
+  "timezone": "Australia/Adelaide",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/tango/cds-au/v1/energy/plans/TAN918723MRE3@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "10:00-15:00",
+      "name": "Off Peak"
+    },
+    {
+      "hours": "01:00-06:00",
+      "name": "Shoulder"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.267",
+        "Peak": "0.4665",
+        "Peak 2": "0.4665",
+        "Shoulder": "0.355"
+      },
+      "standing": "0.99"
+    }
+  }
+}

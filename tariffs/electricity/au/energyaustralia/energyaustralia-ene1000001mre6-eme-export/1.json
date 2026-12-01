@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Balance Plan - My Connect - 7 Day TOU + CL 1 & 2 (Energex) export",
+  "provider": "EnergyAustralia",
+  "direction": "export",
+  "timezone": "Australia/Brisbane",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/energyaustralia/cds-au/v1/energy/plans/ENE1000001MRE6@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Retailer Feed-in-Tariff"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Retailer Feed-in-Tariff": "0.04"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Anytime Switched On 2.2! (Energex)",
+  "provider": "Flipped Energy",
+  "timezone": "Australia/Brisbane",
+  "effective_from": "2026-09-15",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/flipped/cds-au/v1/energy/plans/FEA1154604MRE2@EME"
+  },
+  "prices_include_tax": false,
+  "export": "flipped/flipped-fea1154604mre2-eme-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.248395"
+      },
+      "standing": "1.078169"
+    }
+  }
+}

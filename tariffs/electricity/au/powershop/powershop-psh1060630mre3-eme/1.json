@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "name": "Solar Sharer (Energex)",
+  "provider": "Powershop",
+  "timezone": "Australia/Brisbane",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/powershop/cds-au/v1/energy/plans/PSH1060630MRE3@EME"
+  },
+  "prices_include_tax": false,
+  "export": "powershop/powershop-psh1060630mre3-eme-export",
+  "bands": [
+    {
+      "name": "Shoulder"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Shoulder 2"
+    },
+    {
+      "hours": "11:00-14:00",
+      "name": "Super Off Peak"
+    },
+    {
+      "hours": "14:00-16:00",
+      "name": "Off Peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.073646",
+        "Peak": "0.444563",
+        "Shoulder": "0.240107",
+        "Shoulder 2": "0.240107",
+        "Super Off Peak": "0"
+      },
+      "standing": "1.566846"
+    }
+  }
+}

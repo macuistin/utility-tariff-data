@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "SA _ ENGIE Home Business Flyer Elec (SA Power Networks)",
+  "provider": "ENGIE",
+  "timezone": "Australia/Adelaide",
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/engie/cds-au/v1/energy/plans/ENG1111705MRE1@EME"
+  },
+  "prices_include_tax": false,
+  "export": "engie/engie-eng1111705mre1-eme-export",
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "00:00-06:00",
+      "name": "Off-Peak"
+    },
+    {
+      "hours": "10:00-16:00",
+      "name": "Solar Sponge"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.2959",
+        "Peak": "0.5111",
+        "Peak 2": "0.5111",
+        "Solar Sponge": "0.1549"
+      },
+      "standing": "1.6368"
+    }
+  }
+}

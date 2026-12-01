@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "name": "QLD _ ENGIE Solar Elec (Energex)",
+  "provider": "ENGIE",
+  "timezone": "Australia/Brisbane",
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/engie/cds-au/v1/energy/plans/ENG1111425MRE1@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Shoulder"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Off-Peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.1206",
+        "Peak": "0.3172",
+        "Shoulder": "0.2759"
+      },
+      "standing": "1.4168"
+    }
+  }
+}

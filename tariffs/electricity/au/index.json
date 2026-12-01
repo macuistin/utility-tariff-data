@@ -156,6 +156,66 @@
     "alinta": {
       "name": "Alinta Energy",
       "tariffs": {
+        "alinta-ali1115535mre8-eme": {
+          "name": "SolarBalance Choice - Single Rate + CL (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:551ab80a78e50ebed77c5bd48328a95bbcd746d1933317bf5ade31cbf4f44583",
+              "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali1115536mre8-eme": {
+          "name": "SolarBalance Choice - Demand Single Rate (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0dc64eed3809a137e619f58a7602eceba271bb75728843c0ab79aaee84feebb0",
+              "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali1115537mre8-eme": {
+          "name": "SolarBalance Choice - Time of Use (Interval) (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2484a2a074ed8cd7501683765c8c3431bdd49291526143ec3040187e7d2cabf0",
+              "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali1151047mre5-eme": {
+          "name": "SolarBalance Ready - Time of Use + CL (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:19afd4012b43dce36b0cbdaf9a43a61e127243736971e450f1b71a6191ade943",
+              "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali1151048mre5-eme": {
+          "name": "SolarBalance Ready - Demand Single Rate + CL (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ecbd9b8c2c9d6f61b5f5370e466d17dc927a8bb0f228332fc12875655ae0f93e",
+              "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali1151049mre5-eme": {
+          "name": "SolarBalance Ready - Demand Single Rate (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2ead9a489effebf1a6e93c2d138b60e89c290c9213e52f2201161e53a0edf970",
+              "effective_from": "2026-11-24",
+              "effective_to": null
+            }
+          }
+        },
         "alinta-ali1215509mre1-eme": {
           "name": "SolarBalance Smart - Single Rate + CL (Endeavour)",
           "revisions": {
@@ -201,6 +261,66 @@
     "amber": {
       "name": "Amber Electric",
       "tariffs": {
+        "amber-amb1126141mre2-eme": {
+          "name": "Amber Plan (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:aad0f04c836f6ec7e8c276b407b51174458f083c9f3b006fd7620442a3df2905",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "amber-amb1126144mre2-eme": {
+          "name": "Amber Plan (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:78c82c062cffaf006360850a1b2746bfd7504c9dd1c90f595ac457e8e91e4227",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "amber-amb1126147mre2-eme": {
+          "name": "CommBank Yello (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:65c2d2c61008dafa3d950abd8016cf0b54ea9cc773d31ee7cadb1a8c1a478160",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "amber-amb1126150mre2-eme": {
+          "name": "CommBank Yello (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:17570f3b2a5324f0c0a36baeff7036a7d2c22c499d63a4b8dc0afc115d9c5b05",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "amber-amb1126153mre2-eme": {
+          "name": "CommBank Yello Plus (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ddafe127fbb4965049263632b7f9ce56432d74ad8cddc4085015330bc75efc11",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "amber-amb1126156mre2-eme": {
+          "name": "CommBank Yello Plus (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8033d48cbb849e12a5d9f2e19c2ec3d092864b392d6f4fef432277fd1fcedd1b",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "amber-amb1202045mre1-eme": {
           "name": "Solar Only: Variable Prices (estimate only) (Endeavour)",
           "revisions": {
@@ -418,6 +538,26 @@
               "effective_to": null
             }
           }
+        },
+        "covau-cov1147497mre2-eme": {
+          "name": "Freedom Residential Single (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:81be6a01c9054a2841ccf0f8d8e5ea57d52d4f1c1e60e16e912be9e4fa53b4e1",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "covau-cov1147893mre2-eme": {
+          "name": "Freedom Residential Flexible + CL (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bcd689927e0af7ca74b8969cb616c21461f47280fb4dbc0c51316b535d035a74",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -502,6 +642,27 @@
             }
           }
         },
+        "dodo-dod1209546mre1-eme": {
+          "name": "Real Deal (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:06ef24975a2458e29c85823bcaebd78da9f4f1b49643167a94bb89484530ace9",
+              "effective_from": "2026-10-17",
+              "effective_to": null
+            }
+          }
+        },
+        "dodo-dod1209546mre1-eme-export": {
+          "direction": "export",
+          "name": "Real Deal (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6835923d08c3432b68b866b879cdf18764ab788d6087c3bb1ca3f9965e376f6a",
+              "effective_from": "2026-10-17",
+              "effective_to": null
+            }
+          }
+        },
         "dodo-dod771012mr-vec": {
           "name": "Real Deal - Time of Use with Controlled Load (Jemena)",
           "revisions": {
@@ -569,6 +730,99 @@
     "energyaustralia": {
       "name": "EnergyAustralia",
       "tariffs": {
+        "energyaustralia-ene1000000mre6-eme": {
+          "name": "Balance Plan - My Connect - 7 Day TOU (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:684f64b18a1e28299762a827c0b2aa30f04ca1530b081200364d305fca1449a1",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene1000000mre6-eme-export": {
+          "direction": "export",
+          "name": "Balance Plan - My Connect - 7 Day TOU (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:609da051e8e08568972c19cfd950682d5d5366fe18e2c4178a45436ab0a28270",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene1000001mre6-eme": {
+          "name": "Balance Plan - My Connect - 7 Day TOU + CL 1 & 2 (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e99ad4ad48549833e22e5dd3e2356fca2b1499f18fd7a0d73ea887dd9b6ebc02",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene1000001mre6-eme-export": {
+          "direction": "export",
+          "name": "Balance Plan - My Connect - 7 Day TOU + CL 1 & 2 (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f3cde6f6df1affee6f05673d6b8f9944d5604c254f48246b9031f9c9e23621b9",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene1000002mre6-eme": {
+          "name": "Balance Plan - My Connect - 7 Day TOU + CL 1 (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:665634c538d99ac715de928f84d3d63313067d9cdc4fc217ae9f5e1b289d143b",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene1000002mre6-eme-export": {
+          "direction": "export",
+          "name": "Balance Plan - My Connect - 7 Day TOU + CL 1 (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4f0a0f64c0137924f135a43036b3d6c31c11a92f95c9bfd61a590ee24d108a6f",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene360412mre29-eme": {
+          "name": "Solar Max (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:69e46df7aba221bbe9323b776bbbcf6d5df727a3a5ca19fb50958292bd24537c",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene360418mre29-eme": {
+          "name": "Solar Max (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9c9da07c84bf3ab05215288964b81fd1198431787fd7402771eaac1237c06883",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene360428mre29-eme": {
+          "name": "Solar Max (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4a3a80fe405153ff3d6c1785cd15c88923d8ac133fc7184f3fee724e87d703ba",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "energyaustralia-ene932476mre11-eme": {
           "name": "Balance Plan - Third Party Offer (Essential Energy Standard + Essential Energy Far West + Essential Energy)",
           "revisions": {
@@ -672,6 +926,57 @@
     "engie": {
       "name": "ENGIE",
       "tariffs": {
+        "engie-eng1111424mre1-eme": {
+          "name": "QLD _ ENGIE Solar Elec (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:09ccf7c5d453674aead6a75c70d92426c4030ead8108a1aeff3de95457f41139",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "engie-eng1111425mre1-eme": {
+          "name": "QLD _ ENGIE Solar Elec (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:083f1124340cb48d16c1b18debce5d80f4e5b3b1435f5a8ef57038dbb143fd5d",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "engie-eng1111426mre1-eme": {
+          "name": "QLD _ ENGIE Solar Elec (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:646dd8b434e0969f1d7930fd6fa50fda26accd69a0fba3baa5e0ed851cdcc716",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "engie-eng1111705mre1-eme": {
+          "name": "SA _ ENGIE Home Business Flyer Elec (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d44a86c43b7fb3b54301292a5c376104cc9e479490f2296d714ad1c9e55d085f",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "engie-eng1111705mre1-eme-export": {
+          "direction": "export",
+          "name": "SA _ ENGIE Home Business Flyer Elec (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:84fe51a1a11b13199af1d47a337a128c39ebe4b31c497e7737553f4f9c81bfbb",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
         "engie-eng814230mr-vec": {
           "name": "VIC-ENGIE Perks Plus Plus Elec (Citipower)",
           "revisions": {
@@ -781,6 +1086,111 @@
     "flipped": {
       "name": "Flipped Energy",
       "tariffs": {
+        "flipped-fea1154590mre2-eme": {
+          "name": "Anytime Switched On 2.2! Controlled Load (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:422320ae9255055f22e7bfba1700401f3aaf4eabdc22221c8c09552c6f3211da",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1154590mre2-eme-export": {
+          "direction": "export",
+          "name": "Anytime Switched On 2.2! Controlled Load (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c1691f86a429ccad3d4068e525f41497ae5e7fe728c64cef84b456b8db2cf86b",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1154591mre2-eme": {
+          "name": "Freedom Switched On 2.2! Controlled Load (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:77d1243c6780118e6604462e223d46fdb211ccf8ba546b92aeb9e9c73f2120fc",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1154591mre2-eme-export": {
+          "direction": "export",
+          "name": "Freedom Switched On 2.2! Controlled Load (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:18965f30b270f3758ebcdedc9b9a8c724a823b058bde03ffc711a5922c3b300a",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1154604mre2-eme": {
+          "name": "Anytime Switched On 2.2! (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:76003a64bf55b9617b2bb14645c5c016406b48739d3bc38e67a4931de966d2c3",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1154604mre2-eme-export": {
+          "direction": "export",
+          "name": "Anytime Switched On 2.2! (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b4a9af9b3fbc91c4ffdbb62f0469e06de6536d853c17d789a9301a9f7d2b6a75",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1154613mre2-eme": {
+          "name": "Anytime Switched On 2.2! Controlled Load (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:196b5f34811fd16a41dda4976883181c78e4a84f0169b64d8868d963e78110c9",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1154613mre2-eme-export": {
+          "direction": "export",
+          "name": "Anytime Switched On 2.2! Controlled Load (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:266290999299b49a39c22cf5b495e3b87e786cde0132e1e7c4159e2fa4a20e05",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1154617mre2-eme": {
+          "name": "Anytime Switched On 2.2! (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9774a229975b9a0476b68c6485e40b53152281cab084fc22d60a8be82941959f",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1154617mre2-eme-export": {
+          "direction": "export",
+          "name": "Anytime Switched On 2.2! (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:df5f5397a73a85ae29d6b7638f559f7a7dc4b3715aeee247bdf0601de4f0a696",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
         "flipped-fea1159370mre2-eme": {
           "name": "Anytime Switched On 2.2! (Essential Energy Standard)",
           "revisions": {
@@ -803,6 +1213,27 @@
             "1": {
               "checksum": "sha256:223d3436de08f78d690e572f396526bb1fb126883a912dee5a99f59b87d6e9ef",
               "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1174524mre1-eme": {
+          "name": "Freedom Switched On 2.3! (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:91555b919936decbc25c31cdc41367750434f17246031bacecc081ba09e6bfa1",
+              "effective_from": "2026-09-22",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1174524mre1-eme-export": {
+          "direction": "export",
+          "name": "Freedom Switched On 2.3! (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c79b9784ded997f7ffa4c4fec2da3a72f8ca88fd3bf171dc6698f43269e1ac5a",
+              "effective_from": "2026-09-22",
               "effective_to": null
             }
           }
@@ -919,6 +1350,69 @@
     "kogan": {
       "name": "Kogan Energy",
       "tariffs": {
+        "kogan-kog1060392mre2-eme": {
+          "name": "Kogan Energy with free FIRST (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ee89b0a32dd9d81ba11bfb12ddec6c54ef440790d9e9569e4112fdf560ec5422",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kogan-kog1060392mre2-eme-export": {
+          "direction": "export",
+          "name": "Kogan Energy with free FIRST (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:528a970e27e1319f4b58a4f4613aa8d3e48686aeeea68f30fab40f812fbbe6ca",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kogan-kog1060393mre2-eme": {
+          "name": "Kogan Energy with free FIRST (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5ac08b679086c0186ae9a458613a25f02e1847c80d954453d2c1997eb8ce1996",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kogan-kog1060393mre2-eme-export": {
+          "direction": "export",
+          "name": "Kogan Energy with free FIRST (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:55d094d8840f3980c77e06fa3d41cd15271dd5e0a086745c8ccab9d7491587d1",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kogan-kog1060394mre2-eme": {
+          "name": "Kogan Energy with free FIRST (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eeea05c152d179f72629abe9385e6a6cb72867f48f168e6eac5af5bf901e141e",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kogan-kog1060394mre2-eme-export": {
+          "direction": "export",
+          "name": "Kogan Energy with free FIRST (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4aea9bd23e642b1f5770ad8ab0d0a72178a8364ff8fc2b71be42cd6c6b702bef",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "kogan-kog1060532mre5-eme": {
           "name": "Kogan Solar Sharer (Ausgrid)",
           "revisions": {
@@ -940,6 +1434,69 @@
           "revisions": {
             "1": {
               "checksum": "sha256:435f670512fb38f58bf6302c4ddc43710093aa41f36efa67f69a67bee04c5283",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kogan-kog1060613mre2-eme": {
+          "name": "Kogan Energy Basic (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dd9dbda60aab3f7d3b15c2d1a2c9da2f3aa6634700a0b0c608c2a64163bc1c08",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kogan-kog1060613mre2-eme-export": {
+          "direction": "export",
+          "name": "Kogan Energy Basic (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:acd1958c24a8d24222614e24aef076eb5fc9778342cb3fb9a8f4691944571fd0",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kogan-kog1060614mre2-eme": {
+          "name": "Kogan Energy Basic (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:93356b87c042d64a998edf6405d0955e43e0a2418dd877349b0c2218847fe347",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kogan-kog1060614mre2-eme-export": {
+          "direction": "export",
+          "name": "Kogan Energy Basic (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:af2914dc0e36df30fa185b1cfcf48cd531d38cbb2382751d435a5d661a349511",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kogan-kog1060615mre2-eme": {
+          "name": "Kogan Energy Basic (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:33bb45c8a07bd211890fd9448d2a88da2727424b373b1a0bbe197577870909ca",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kogan-kog1060615mre2-eme-export": {
+          "direction": "export",
+          "name": "Kogan Energy Basic (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ae5952ecb2eadd2c8bfe5bab8c2c0b7ffd2d0aa256cf390f4401c8bfcbd6806b",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -998,7 +1555,7 @@
       }
     },
     "lumo": {
-      "name": "Lumo Energy",
+      "name": "Lumo Energy (SA)",
       "tariffs": {
         "lumo-lu2809868mr-vec": {
           "name": "Lumo Basic (AusNet Services (electricity))",
@@ -1181,12 +1738,201 @@
               "effective_to": null
             }
           }
+        },
+        "lumo-lum203089mre22-eme": {
+          "name": "Lumo Basic (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:804b63084ea0c2cab482119145858513ec22335a618ddfaf0389fcfd8b04607d",
+              "effective_from": "2026-09-08",
+              "effective_to": null
+            }
+          }
+        },
+        "lumo-lum203089mre22-eme-export": {
+          "direction": "export",
+          "name": "Lumo Basic (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1e0a12e16b4c0ef29f9dbfb4ae3cefa3ecb1c55c1f58ad0a31e1612a6797fc7b",
+              "effective_from": "2026-09-08",
+              "effective_to": null
+            }
+          }
+        },
+        "lumo-lum203101mre26-eme": {
+          "name": "Lumo Basic (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3a73c4888bac13e2d06153cf38fc946b9a0089bf44ac0b2a6600ce879064b144",
+              "effective_from": "2026-09-08",
+              "effective_to": null
+            }
+          }
+        },
+        "lumo-lum203101mre26-eme-export": {
+          "direction": "export",
+          "name": "Lumo Basic (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4cd8192545145e9ee21c641e4bc4cb5c5dfa5a6257c7794a7efaaf0873f9f67e",
+              "effective_from": "2026-09-08",
+              "effective_to": null
+            }
+          }
+        },
+        "lumo-lum203103mre23-eme": {
+          "name": "Lumo Basic (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:424f4b0878b20db86c07da710b02617b83811a5c49be43644f3734f020e93e43",
+              "effective_from": "2026-11-17",
+              "effective_to": null
+            }
+          }
+        },
+        "lumo-lum203103mre23-eme-export": {
+          "direction": "export",
+          "name": "Lumo Basic (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:869ee6dd4debe2d06f9de0f81aafcccf4c8d5a35a5dac994a4c96b4f82610d9b",
+              "effective_from": "2026-11-17",
+              "effective_to": null
+            }
+          }
         }
       }
     },
     "momentum": {
       "name": "Momentum Energy",
       "tariffs": {
+        "momentum-mom1151208mre3-eme": {
+          "name": "Suit Yourself Electricity (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:88dc04f378e13132e561ab67ef1e7bb55562625ea4bdf36a2b70c0d6419cd031",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom1151208mre3-eme-export": {
+          "direction": "export",
+          "name": "Suit Yourself Electricity (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c4ea579eb56cda6ba2d23a03607f6dbeba672eda0645bc237ebf67dc18b72454",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom1151228mre2-eme": {
+          "name": "Suit Yourself Electricity (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1c7cc03cf1aed5e20254dd0b21c1f5cb5e580b5154063ff5bd148663a3bb3cde",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom1151228mre2-eme-export": {
+          "direction": "export",
+          "name": "Suit Yourself Electricity (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:21189e270d5e09d6bd4906330e8ab31c0aefd08da8859be9aeaef4bd76104c08",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom1151229mre2-eme": {
+          "name": "Suit Yourself Electricity (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3dfcd3ee9850a0e5c1ca74c667838d77fd906d69c421b9286011efba42c5b66f",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom1151229mre2-eme-export": {
+          "direction": "export",
+          "name": "Suit Yourself Electricity (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e35023ab1d6dfcb6472bc9daa13ba0a817138a61e411c7742c31d4895af0fbf8",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom1151248mre2-eme": {
+          "name": "Suit Yourself Electricity (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:797ceef8fddb12154e6c434d3c8187b436b9133b6770cc7627035f5596c6358e",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom1151248mre2-eme-export": {
+          "direction": "export",
+          "name": "Suit Yourself Electricity (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f4257129f749d349316197d3496dab2af45f09f868200e526cca934cc79f71ad",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom1151250mre2-eme": {
+          "name": "Suit Yourself Electricity (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:50bf194430133fcdb767bf28f2be8b836901f64e952d5dfcc06ea4bef7e3af94",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom1151250mre2-eme-export": {
+          "direction": "export",
+          "name": "Suit Yourself Electricity (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:968ea2b94fccd04f16e095957851ae56a0015a3c349706361f9ec9aae95b930e",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom1151384mre2-eme": {
+          "name": "Suit Yourself Electricity (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:09be0a6f8855050172b261513e7bbb2b72e40f8f5b076067bf4c4acff2c8a227",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom1151384mre2-eme-export": {
+          "direction": "export",
+          "name": "Suit Yourself Electricity (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8c0fb68268318c152e7ef9dc7ba634d6bbd22a27a7362732742d30c050695519",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "momentum-mom1162853mre2-eme": {
           "name": "Bill Boss Electricity (Endeavour)",
           "revisions": {
@@ -1399,6 +2145,99 @@
               "effective_to": null
             }
           }
+        },
+        "nectr-ntr1042711mre1-eme": {
+          "name": "Battery Evening Export TOU - November 2026 (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5e75f3f00d12405da764154a5d3413cae81fc959b7f2ca9c7739e84850c915ef",
+              "effective_from": "2026-11-25",
+              "effective_to": null
+            }
+          }
+        },
+        "nectr-ntr1042711mre1-eme-export": {
+          "direction": "export",
+          "name": "Battery Evening Export TOU - November 2026 (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:49d0e62bfae0320b38d8c5ff4c289bf1fe89869adb832c722cb7a6bbb028df8e",
+              "effective_from": "2026-11-25",
+              "effective_to": null
+            }
+          }
+        },
+        "nectr-ntr1042712mre1-eme": {
+          "name": "Battery Evening Export TOU + CL 1 - November 2026 (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bf5d52f55949965ea8579ba1b6f06800c85ce5d97326ac425024450492e75b2f",
+              "effective_from": "2026-11-25",
+              "effective_to": null
+            }
+          }
+        },
+        "nectr-ntr1042712mre1-eme-export": {
+          "direction": "export",
+          "name": "Battery Evening Export TOU + CL 1 - November 2026 (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:da7c3c589dd347bf33b15cecc024a2e5a3abd76110d12e77e9126842775fa3c7",
+              "effective_from": "2026-11-25",
+              "effective_to": null
+            }
+          }
+        },
+        "nectr-ntr1042713mre1-eme": {
+          "name": "Battery Evening Export TOU + CL 2 - November 2026 (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d03786635c97f1c8d5c1e4128c13bff4a4984ced3ddfb482443925292e0bf76c",
+              "effective_from": "2026-11-25",
+              "effective_to": null
+            }
+          }
+        },
+        "nectr-ntr1042713mre1-eme-export": {
+          "direction": "export",
+          "name": "Battery Evening Export TOU + CL 2 - November 2026 (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:70fe0c977408de681d5d3dd59032bf47f496652911b4c6442f76983e60a85619",
+              "effective_from": "2026-11-25",
+              "effective_to": null
+            }
+          }
+        },
+        "nectr-ntr1154734mre1-eme": {
+          "name": "Nectr GreenPower - August 2026 (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9277f1d6a0a060adf5c2fd589c5ca9d9d5425f9759bfd6a66df7f483e1084dd0",
+              "effective_from": "2026-08-07",
+              "effective_to": null
+            }
+          }
+        },
+        "nectr-ntr1154735mre1-eme": {
+          "name": "Nectr GreenPower + CL 1 - August 2026 (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f442849525931d9b7b0ef608aaaf0c51a5ab406725c9dc9daa28e864b34f7263",
+              "effective_from": "2026-08-07",
+              "effective_to": null
+            }
+          }
+        },
+        "nectr-ntr1154736mre1-eme": {
+          "name": "Nectr GreenPower + CL 2 - August 2026 (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e3faa90ee2dc70ff638ff96571d71685d847eb597d71d75886c737b54dfc4098",
+              "effective_from": "2026-08-07",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -1453,6 +2292,90 @@
             "1": {
               "checksum": "sha256:0ddc445899ac34fd689bd717e1e1588410829f0581f9d8c144478e14b55c8d94",
               "effective_from": "2026-10-29",
+              "effective_to": null
+            }
+          }
+        },
+        "origin-ori1133145mre2-eme": {
+          "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:346e20194ab2d40f40f06a1483a3dfd72f57300a48be37a30aa3451f344508a9",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "origin-ori1133145mre2-eme-export": {
+          "direction": "export",
+          "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d4412607d92fb60a92d4cb6e3134126e4a7dabe347fa87beae4a8bdf33aca0e2",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "origin-ori1133159mre2-eme": {
+          "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bfc0e0064ae10511955246ea7b35824697aa5d56be2747f37392397e1de17c72",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "origin-ori1133159mre2-eme-export": {
+          "direction": "export",
+          "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0279f38a57e3f3fbbda65b537898be6154c4ad5c8b25d988aa98b0f3cf56da09",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "origin-ori1133160mre2-eme": {
+          "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0df0129ad77fb05a278bbef34fa8338e09a449c562c44e35e0c141a6acc60289",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "origin-ori1133160mre2-eme-export": {
+          "direction": "export",
+          "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0c5beb0b6e3353aef137b666ced9e498488eb99ca1675505cb9a4d1b93a2e88d",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "origin-ori1133162mre2-eme": {
+          "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f91193ad3c05f24ea62a685eab077931efa26b5d1809d46fd23ffe763fa2c69e",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "origin-ori1133162mre2-eme-export": {
+          "direction": "export",
+          "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bf1d54be27a1a69582754acdd3635f1cfd42996a813a72713c19815480fc9b19",
+              "effective_from": "2026-10-01",
               "effective_to": null
             }
           }
@@ -1592,6 +2515,69 @@
             }
           }
         },
+        "powershop-psh1060368mre3-eme": {
+          "name": "Switch Saver (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a0d7023c6887dffd09260038eb4b3e45a166e4164a0a3b40b2be8446ffd3ebe4",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-psh1060368mre3-eme-export": {
+          "direction": "export",
+          "name": "Switch Saver (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d944c5751be4ca68a3dc1194df1b8b5049344575fc6c46c87f10664f9cc88674",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-psh1060369mre3-eme": {
+          "name": "Switch Saver (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:86045b60a92da2a25124b16f04ce286486a96ec598ff20ef45c5f3b05d53802a",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-psh1060369mre3-eme-export": {
+          "direction": "export",
+          "name": "Switch Saver (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c9622d0119a65e7c7e95ec2be568762d1302df08bbad79a6d3f6d5958c08d179",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-psh1060370mre2-eme": {
+          "name": "Power House (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c610b609da4ca3c276966677f659717e5f7c8bddb3dafd488bc3a427fbddbdc3",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-psh1060370mre2-eme-export": {
+          "direction": "export",
+          "name": "Power House (SA Power Networks) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7ae63ab859f8d289560de781cb98541a8c922a17d72f5c3b53420f43d91d31c3",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "powershop-psh1060535mre4-eme": {
           "name": "Solar Sharer (Ausgrid)",
           "revisions": {
@@ -1613,6 +2599,69 @@
           "revisions": {
             "1": {
               "checksum": "sha256:918a76d5f76498ed510b9847840cdfc1bceef83603361c35f73b7b7129e48ceb",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-psh1060629mre3-eme": {
+          "name": "Solar Sharer (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3f89768f44f829e4db4387f844433a6212ec00086ac83022f9fefcafaad1b62f",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-psh1060629mre3-eme-export": {
+          "direction": "export",
+          "name": "Solar Sharer (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c0568550b2f0efb565d97bb91b6381a0734549cefa9738a59aa82469504d4786",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-psh1060630mre3-eme": {
+          "name": "Solar Sharer (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8be59b629d7b3e48c8f518bc82adcad8ed3e1ae4b9320e189172ca6caf22a0bc",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-psh1060630mre3-eme-export": {
+          "direction": "export",
+          "name": "Solar Sharer (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1feb2a41fdb8c39f4c2d8ad6d7ba21d3242be2ee88828d8a8a0ebf245a0a1680",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-psh1060631mre3-eme": {
+          "name": "Solar Sharer (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9332177b883426be6f0535a369ac4c767019a123995157197bf8fec5f4edce8a",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-psh1060631mre3-eme-export": {
+          "direction": "export",
+          "name": "Solar Sharer (Energex) export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ea5cb7a62d3480df5e1a13e7a7f867c3fbb9b2da0af0d066ffe7fe7f7940e891",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1641,6 +2690,16 @@
     "tango": {
       "name": "Tango Energy",
       "tariffs": {
+        "tango-tan1118935mre2-eme": {
+          "name": "Home Select (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e868ac36775aff9d596dc156c05c76979896a8a89b119289d07a40d13366ad9b",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "tango-tan804547mr-vec": {
           "name": "Bonus Booster (Jemena)",
           "revisions": {
@@ -1715,6 +2774,56 @@
             "1": {
               "checksum": "sha256:6f3e0bd9ee3f6be462d0eb689ee73cfadf4e6690b2f87086f9449c1386234247",
               "effective_from": "2026-09-28",
+              "effective_to": null
+            }
+          }
+        },
+        "tango-tan918711mre3-eme": {
+          "name": "Home Select (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4676ec7a4baccbcadb6dd043df47bb4099452319f02b80e66c2f14814c5f5ecf",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tango-tan918714mre3-eme": {
+          "name": "Home Select (Energex)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ffe7239f907ce0027a567bd720dd15a4fbfffc5df2a779ce3e5fadf1109966b8",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tango-tan918721mre3-eme": {
+          "name": "Home Select (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c1dabc29976ad7d9c2558e5d6c9ade1f26a1b494b4bf1d6b120747ed1b50d7b1",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tango-tan918722mre3-eme": {
+          "name": "Home Select (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c1839e3c52515f799fc35da700413ea64fbb2d78e1da83e822fdc3f2487282ef",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tango-tan918723mre3-eme": {
+          "name": "Home Select (SA Power Networks)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:825d7c9b8806a09a7e6c27fdf8fccda6df2cddefd43b8d1e454ed5a7197a72f7",
+              "effective_from": "2026-10-01",
               "effective_to": null
             }
           }

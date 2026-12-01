@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Home Select (SA Power Networks)",
+  "provider": "Tango Energy",
+  "timezone": "Australia/Adelaide",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/tango/cds-au/v1/energy/plans/TAN918721MRE3@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.4123"
+      },
+      "standing": "0.99"
+    }
+  }
+}

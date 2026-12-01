@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "name": "Freedom Switched On 2.3! (Energex)",
+  "provider": "Flipped Energy",
+  "timezone": "Australia/Brisbane",
+  "effective_from": "2026-09-22",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/flipped/cds-au/v1/energy/plans/FEA1174524MRE1@EME"
+  },
+  "prices_include_tax": false,
+  "export": "flipped/flipped-fea1174524mre1-eme-export",
+  "bands": [
+    {
+      "name": "Overnight"
+    },
+    {
+      "hours": "08:00-16:00",
+      "name": "Day"
+    },
+    {
+      "hours": "16:00-20:00",
+      "name": "Evening"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "0.07",
+        "Evening": "0.43",
+        "Overnight": "0.24"
+      },
+      "standing": "1.2"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Lumo Basic (SA Power Networks) export",
+  "provider": "Lumo Energy (SA)",
+  "direction": "export",
+  "timezone": "Australia/Adelaide",
+  "effective_from": "2026-09-08",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/lumo/cds-au/v1/energy/plans/LUM203101MRE26@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Solar feed-in tariffs (FIT)"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Solar feed-in tariffs (FIT)": "0.01"
+      }
+    }
+  }
+}

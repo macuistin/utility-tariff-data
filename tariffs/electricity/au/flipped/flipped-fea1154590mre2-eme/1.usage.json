@@ -1,0 +1,529 @@
+{
+ "tariff_checksum": "sha256:422320ae9255055f22e7bfba1700401f3aaf4eabdc22221c8c09552c6f3211da",
+ "currency": "AUD",
+ "scenario_set": {
+  "version": 1,
+  "checksum": "sha256:a4ebe2dffe9a2545e40c209b585ca4cfbd4f4c6a11b2fd7917a3d5c93eec6b6b"
+ },
+ "engine": "0.9.0",
+ "area": "all",
+ "prices_include_tax": false,
+ "results": {
+  "winter-home": {
+   "status": "priced",
+   "import": "113.59",
+   "export": "0",
+   "total": "164.37"
+  },
+  "winter-home+solar": {
+   "status": "priced",
+   "import": "99.7",
+   "export": "1.33",
+   "total": "147.76"
+  },
+  "winter-home+battery": {
+   "status": "priced",
+   "import": "123.08",
+   "export": "0",
+   "total": "174.82"
+  },
+  "winter-home+shift": {
+   "status": "priced",
+   "import": "113.59",
+   "export": "0",
+   "total": "164.37"
+  },
+  "winter-home+shift+battery": {
+   "status": "priced",
+   "import": "122.71",
+   "export": "0",
+   "total": "174.4"
+  },
+  "winter-home+solar+battery": {
+   "status": "priced",
+   "import": "88.54",
+   "export": "0.01",
+   "total": "136.81"
+  },
+  "winter-home+solar+shift+battery": {
+   "status": "priced",
+   "import": "90.93",
+   "export": "0.23",
+   "total": "139.22"
+  },
+  "winter-home+ev": {
+   "status": "priced",
+   "import": "213.8",
+   "export": "0",
+   "total": "274.6"
+  },
+  "winter-home+ev+solar": {
+   "status": "priced",
+   "import": "199.05",
+   "export": "2.36",
+   "total": "256.02"
+  },
+  "winter-home+ev+battery": {
+   "status": "priced",
+   "import": "223.3",
+   "export": "0",
+   "total": "285.05"
+  },
+  "winter-home+ev+shift": {
+   "status": "priced",
+   "import": "213.8",
+   "export": "0",
+   "total": "274.6"
+  },
+  "winter-home+ev+shift+battery": {
+   "status": "priced",
+   "import": "222.92",
+   "export": "0",
+   "total": "284.64"
+  },
+  "winter-home+ev+solar+battery": {
+   "status": "priced",
+   "import": "180.96",
+   "export": "0.52",
+   "total": "237.96"
+  },
+  "winter-home+ev+solar+shift+battery": {
+   "status": "priced",
+   "import": "187.06",
+   "export": "1.08",
+   "total": "244.11"
+  },
+  "spring-home": {
+   "status": "priced",
+   "import": "93.53",
+   "export": "0",
+   "total": "142.29"
+  },
+  "spring-home+solar": {
+   "status": "priced",
+   "import": "55.94",
+   "export": "4.95",
+   "total": "96"
+  },
+  "spring-home+battery": {
+   "status": "priced",
+   "import": "103.02",
+   "export": "0",
+   "total": "152.73"
+  },
+  "spring-home+shift": {
+   "status": "priced",
+   "import": "93.53",
+   "export": "0",
+   "total": "142.29"
+  },
+  "spring-home+shift+battery": {
+   "status": "priced",
+   "import": "101.76",
+   "export": "0",
+   "total": "151.35"
+  },
+  "spring-home+solar+battery": {
+   "status": "priced",
+   "import": "46.12",
+   "export": "3.89",
+   "total": "86.26"
+  },
+  "spring-home+solar+shift+battery": {
+   "status": "priced",
+   "import": "56.97",
+   "export": "4.63",
+   "total": "97.45"
+  },
+  "spring-home+ev": {
+   "status": "priced",
+   "import": "193.76",
+   "export": "0",
+   "total": "252.55"
+  },
+  "spring-home+ev+solar": {
+   "status": "priced",
+   "import": "146.54",
+   "export": "7.97",
+   "total": "192.63"
+  },
+  "spring-home+ev+battery": {
+   "status": "priced",
+   "import": "203.26",
+   "export": "0",
+   "total": "263"
+  },
+  "spring-home+ev+shift": {
+   "status": "priced",
+   "import": "193.75",
+   "export": "0",
+   "total": "252.54"
+  },
+  "spring-home+ev+shift+battery": {
+   "status": "priced",
+   "import": "201.98",
+   "export": "0",
+   "total": "261.6"
+  },
+  "spring-home+ev+solar+battery": {
+   "status": "priced",
+   "import": "144.11",
+   "export": "7.18",
+   "total": "190.76"
+  },
+  "spring-home+ev+solar+shift+battery": {
+   "status": "priced",
+   "import": "152.99",
+   "export": "8.02",
+   "total": "199.68"
+  },
+  "summer-home": {
+   "status": "priced",
+   "import": "80.17",
+   "export": "0",
+   "total": "127.6"
+  },
+  "summer-home+solar": {
+   "status": "priced",
+   "import": "26.26",
+   "export": "7.33",
+   "total": "60.97"
+  },
+  "summer-home+battery": {
+   "status": "priced",
+   "import": "88.85",
+   "export": "0",
+   "total": "137.15"
+  },
+  "summer-home+shift": {
+   "status": "priced",
+   "import": "80.16",
+   "export": "0",
+   "total": "127.59"
+  },
+  "summer-home+shift+battery": {
+   "status": "priced",
+   "import": "87.27",
+   "export": "0",
+   "total": "135.41"
+  },
+  "summer-home+solar+battery": {
+   "status": "priced",
+   "import": "26.52",
+   "export": "7.04",
+   "total": "61.55"
+  },
+  "summer-home+solar+shift+battery": {
+   "status": "priced",
+   "import": "41.19",
+   "export": "7.98",
+   "total": "76.74"
+  },
+  "summer-home+ev": {
+   "status": "priced",
+   "import": "180.39",
+   "export": "0",
+   "total": "237.84"
+  },
+  "summer-home+ev+solar": {
+   "status": "priced",
+   "import": "115.22",
+   "export": "11.94",
+   "total": "154.22"
+  },
+  "summer-home+ev+battery": {
+   "status": "priced",
+   "import": "189.89",
+   "export": "0",
+   "total": "248.3"
+  },
+  "summer-home+ev+shift": {
+   "status": "priced",
+   "import": "180.38",
+   "export": "0",
+   "total": "237.83"
+  },
+  "summer-home+ev+shift+battery": {
+   "status": "priced",
+   "import": "187.49",
+   "export": "0",
+   "total": "245.65"
+  },
+  "summer-home+ev+solar+battery": {
+   "status": "priced",
+   "import": "122.76",
+   "export": "11.82",
+   "total": "162.63"
+  },
+  "summer-home+ev+solar+shift+battery": {
+   "status": "priced",
+   "import": "138.38",
+   "export": "13.09",
+   "total": "178.54"
+  },
+  "autumn-home": {
+   "status": "priced",
+   "import": "100.22",
+   "export": "0",
+   "total": "149.66"
+  },
+  "autumn-home+solar": {
+   "status": "priced",
+   "import": "81.34",
+   "export": "2.95",
+   "total": "125.94"
+  },
+  "autumn-home+battery": {
+   "status": "priced",
+   "import": "109.72",
+   "export": "0",
+   "total": "160.11"
+  },
+  "autumn-home+shift": {
+   "status": "priced",
+   "import": "100.21",
+   "export": "0",
+   "total": "149.65"
+  },
+  "autumn-home+shift+battery": {
+   "status": "priced",
+   "import": "108.68",
+   "export": "0",
+   "total": "158.96"
+  },
+  "autumn-home+solar+battery": {
+   "status": "priced",
+   "import": "66.29",
+   "export": "1.47",
+   "total": "110.86"
+  },
+  "autumn-home+solar+shift+battery": {
+   "status": "priced",
+   "import": "74.74",
+   "export": "2.07",
+   "total": "119.55"
+  },
+  "autumn-home+ev": {
+   "status": "priced",
+   "import": "200.44",
+   "export": "0",
+   "total": "259.9"
+  },
+  "autumn-home+ev+solar": {
+   "status": "priced",
+   "import": "178.86",
+   "export": "4.83",
+   "total": "231.33"
+  },
+  "autumn-home+ev+battery": {
+   "status": "priced",
+   "import": "209.93",
+   "export": "0",
+   "total": "270.34"
+  },
+  "autumn-home+ev+shift": {
+   "status": "priced",
+   "import": "200.43",
+   "export": "0",
+   "total": "259.89"
+  },
+  "autumn-home+ev+shift+battery": {
+   "status": "priced",
+   "import": "208.89",
+   "export": "0",
+   "total": "269.2"
+  },
+  "autumn-home+ev+solar+battery": {
+   "status": "priced",
+   "import": "166.62",
+   "export": "3.38",
+   "total": "219.31"
+  },
+  "autumn-home+ev+solar+shift+battery": {
+   "status": "priced",
+   "import": "174.76",
+   "export": "4.12",
+   "total": "227.53"
+  },
+  "winter-heat-pump": {
+   "status": "priced",
+   "import": "334.05",
+   "export": "0",
+   "total": "406.88"
+  },
+  "winter-heat-pump+shift": {
+   "status": "priced",
+   "import": "334.06",
+   "export": "0",
+   "total": "406.89"
+  },
+  "winter-heat-pump+shift+battery": {
+   "status": "priced",
+   "import": "343.56",
+   "export": "0",
+   "total": "417.34"
+  },
+  "winter-heat-pump+solar+shift+battery": {
+   "status": "priced",
+   "import": "307.53",
+   "export": "0",
+   "total": "377.71"
+  },
+  "winter-heat-pump+ev": {
+   "status": "priced",
+   "import": "434.26",
+   "export": "0",
+   "total": "517.11"
+  },
+  "winter-heat-pump+ev+shift": {
+   "status": "priced",
+   "import": "434.27",
+   "export": "0",
+   "total": "517.12"
+  },
+  "winter-heat-pump+ev+shift+battery": {
+   "status": "priced",
+   "import": "443.78",
+   "export": "0",
+   "total": "527.58"
+  },
+  "winter-heat-pump+ev+solar+shift+battery": {
+   "status": "priced",
+   "import": "390.36",
+   "export": "0",
+   "total": "468.82"
+  },
+  "winter-flat": {
+   "status": "priced",
+   "import": "43.43",
+   "export": "0",
+   "total": "87.2"
+  },
+  "winter-flat+shift": {
+   "status": "priced",
+   "import": "43.43",
+   "export": "0",
+   "total": "87.2"
+  },
+  "winter-home+battery5": {
+   "status": "priced",
+   "import": "118.34",
+   "export": "0",
+   "total": "169.59"
+  },
+  "winter-home+solar+shift+battery5": {
+   "status": "priced",
+   "import": "88.46",
+   "export": "0.23",
+   "total": "136.5"
+  },
+  "winter-home+battery15": {
+   "status": "priced",
+   "import": "126.23",
+   "export": "0",
+   "total": "178.28"
+  },
+  "winter-home+solar+shift+battery15": {
+   "status": "priced",
+   "import": "92.51",
+   "export": "0.23",
+   "total": "140.96"
+  },
+  "spring-home+battery5": {
+   "status": "priced",
+   "import": "98.29",
+   "export": "0",
+   "total": "147.53"
+  },
+  "spring-home+solar+shift+battery5": {
+   "status": "priced",
+   "import": "55.39",
+   "export": "4.63",
+   "total": "95.71"
+  },
+  "spring-home+battery15": {
+   "status": "priced",
+   "import": "105.05",
+   "export": "0",
+   "total": "154.97"
+  },
+  "spring-home+solar+shift+battery15": {
+   "status": "priced",
+   "import": "58.56",
+   "export": "4.63",
+   "total": "99.2"
+  },
+  "summer-home+battery5": {
+   "status": "priced",
+   "import": "84.93",
+   "export": "0",
+   "total": "132.84"
+  },
+  "summer-home+solar+shift+battery5": {
+   "status": "priced",
+   "import": "39.61",
+   "export": "7.98",
+   "total": "75"
+  },
+  "summer-home+battery15": {
+   "status": "priced",
+   "import": "90.43",
+   "export": "0",
+   "total": "138.89"
+  },
+  "summer-home+solar+shift+battery15": {
+   "status": "priced",
+   "import": "42.77",
+   "export": "7.98",
+   "total": "78.48"
+  },
+  "autumn-home+battery5": {
+   "status": "priced",
+   "import": "104.97",
+   "export": "0",
+   "total": "154.88"
+  },
+  "autumn-home+solar+shift+battery5": {
+   "status": "priced",
+   "import": "73.11",
+   "export": "2.07",
+   "total": "117.76"
+  },
+  "autumn-home+battery15": {
+   "status": "priced",
+   "import": "111.95",
+   "export": "0",
+   "total": "162.56"
+  },
+  "autumn-home+solar+shift+battery15": {
+   "status": "priced",
+   "import": "76.33",
+   "export": "2.07",
+   "total": "121.3"
+  },
+  "winter-heat-pump+shift+battery5": {
+   "status": "priced",
+   "import": "338.82",
+   "export": "0",
+   "total": "412.12"
+  },
+  "winter-heat-pump+solar+shift+battery5": {
+   "status": "priced",
+   "import": "302.77",
+   "export": "0",
+   "total": "372.47"
+  },
+  "winter-heat-pump+shift+battery15": {
+   "status": "priced",
+   "import": "348.32",
+   "export": "0",
+   "total": "422.58"
+  },
+  "winter-heat-pump+solar+shift+battery15": {
+   "status": "priced",
+   "import": "312.28",
+   "export": "0",
+   "total": "382.93"
+  }
+ }
+}

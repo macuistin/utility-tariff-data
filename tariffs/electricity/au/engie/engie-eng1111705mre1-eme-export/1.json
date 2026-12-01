@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "SA _ ENGIE Home Business Flyer Elec (SA Power Networks) export",
+  "provider": "ENGIE",
+  "direction": "export",
+  "timezone": "Australia/Adelaide",
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/engie/cds-au/v1/energy/plans/ENG1111705MRE1@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Single Rate Solar FiT"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single Rate Solar FiT": "0.01"
+      }
+    }
+  }
+}

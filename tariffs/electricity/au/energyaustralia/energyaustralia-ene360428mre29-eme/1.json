@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "name": "Solar Max (SA Power Networks)",
+  "provider": "EnergyAustralia",
+  "timezone": "Australia/Adelaide",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/energyaustralia/cds-au/v1/energy/plans/ENE360428MRE29@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "00:00-06:00",
+      "name": "Off-peak"
+    },
+    {
+      "hours": "10:00-16:00",
+      "name": "Shoulder"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-peak": "0.295914",
+        "Peak": "0.511107",
+        "Peak 2": "0.511107",
+        "Shoulder": "0.154937"
+      },
+      "standing": "1.63682"
+    }
+  }
+}

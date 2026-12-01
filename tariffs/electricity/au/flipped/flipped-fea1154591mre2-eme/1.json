@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "name": "Freedom Switched On 2.2! Controlled Load (SA Power Networks)",
+  "provider": "Flipped Energy",
+  "timezone": "Australia/Adelaide",
+  "effective_from": "2026-09-15",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/flipped/cds-au/v1/energy/plans/FEA1154591MRE2@EME"
+  },
+  "prices_include_tax": false,
+  "export": "flipped/flipped-fea1154591mre2-eme-export",
+  "bands": [
+    {
+      "name": "Overnight"
+    },
+    {
+      "hours": "09:00-17:00",
+      "name": "Day"
+    },
+    {
+      "hours": "17:00-21:00",
+      "name": "Evening"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "0.119604",
+        "Evening": "0.57563",
+        "Overnight": "0.385559"
+      },
+      "standing": "1.194531"
+    }
+  }
+}

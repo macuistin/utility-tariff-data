@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "name": "Freedom Residential Flexible + CL (SA Power Networks)",
+  "provider": "CovaU",
+  "timezone": "Australia/Adelaide",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "au-cdr-energy",
+    "url": "https://cdr.energymadeeasy.gov.au/covau/cds-au/v1/energy/plans/COV1147893MRE2@EME"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "01:00-06:00",
+      "name": "Off Peak"
+    },
+    {
+      "hours": "10:00-15:00",
+      "name": "Solar Sponge Usage"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.3765",
+        "Peak": "0.5176",
+        "Peak 2": "0.5176",
+        "Solar Sponge Usage": "0.2353"
+      },
+      "standing": "1.42"
+    }
+  }
+}
