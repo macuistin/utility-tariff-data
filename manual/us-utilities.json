@@ -1,0 +1,3939 @@
+{
+ "entries": [
+  {
+   "read_on": "2026-12-01",
+   "check_by": "2027-04-30",
+   "fixed_monthly": null,
+   "standing_daily": "0.660",
+   "tiers": [],
+   "skipped": "Time-of-day and EV rates not read.",
+   "provider_id": "green-mountain-power",
+   "provider": "Green Mountain Power",
+   "tariff_id": "residential-rate-1",
+   "name": "Residential Service Rate 1",
+   "regions": [
+    "US-VT"
+   ],
+   "page": "https://static.greenmountainpower.com/tariffs/rates/Rate-1-Residential.pdf",
+   "effective_from": "2026-10-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.22639"
+   },
+   "riders": "base rate as printed; the sheet says it is subject to adjustment and prints no adjustment amounts"
+  },
+  {
+   "read_on": "2026-12-01",
+   "check_by": "2027-04-30",
+   "fixed_monthly": "10.97",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "100",
+       "0.144424"
+      ],
+      [
+       "100",
+       null,
+       "0.197435"
+      ]
+     ]
+    }
+   ],
+   "skipped": "Power Miser credit of $1.82 a month (water heater control) left out. The sheet reads effective 1 September 2026 for bills rendered on and after 1 October 2026.",
+   "provider_id": "burlington-electric-department",
+   "provider": "Burlington Electric Department",
+   "tariff_id": "residential-service-rs",
+   "name": "Residential Service (RS)",
+   "regions": [
+    "US-VT"
+   ],
+   "page": "https://www.burlingtonelectric.com/wp-content/uploads/Tariff-Sheet-RS.pdf",
+   "effective_from": "2026-09-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.144424"
+   },
+   "riders": "rates as printed on the tariff sheet, no other adjustment amounts printed"
+  },
+  {
+   "read_on": "2026-12-01",
+   "check_by": "2027-04-30",
+   "fixed_monthly": "22.97",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "100",
+       "0.11635"
+      ],
+      [
+       "100",
+       null,
+       "0.23483"
+      ]
+     ]
+    }
+   ],
+   "skipped": "Second and later meters at the same home (customer charge 7.47, all kWh 0.23483) left out. Sheet 58 is dated 1 January 2026 inside a tariff book dated 1 August 2026.",
+   "provider_id": "vermont-electric-cooperative",
+   "provider": "Vermont Electric Cooperative",
+   "tariff_id": "sc-1-residential",
+   "name": "Service Classification #1 Residential Rate",
+   "regions": [
+    "US-VT"
+   ],
+   "page": "https://vermontelectric.coop/client_media/files/VEC_tariff_effective_8_1_26.pdf",
+   "effective_from": "2026-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.11635"
+   },
+   "riders": "rates as printed on sheet 58, no other adjustment amounts printed"
+  },
+  {
+   "read_on": "2026-12-01",
+   "check_by": "2027-04-30",
+   "timezone": "America/New_York",
+   "fixed_monthly": "22.97",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Rate 1.2 time-of-use pilot not read. All day is the off-peak rate. Eligibility needs approval from the cooperative.",
+   "provider_id": "vermont-electric-cooperative",
+   "provider": "Vermont Electric Cooperative",
+   "tariff_id": "sc-1-1-residential-time-of-use",
+   "name": "Service Classification #1.1 Residential Time of Use",
+   "regions": [
+    "US-VT"
+   ],
+   "page": "https://vermontelectric.coop/client_media/files/VEC_tariff_effective_8_1_26.pdf",
+   "effective_from": "2026-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "On-peak",
+     "hours": "06:00-22:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.19022",
+    "On-peak": "0.26374"
+   },
+   "riders": "rates as printed on sheet 60, no other adjustment amounts printed"
+  },
+  {
+   "read_on": "2026-12-01",
+   "check_by": "2027-04-30",
+   "fixed_monthly": "29.00",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Time-of-day codes TDF and TDN not written because the sheet prints no hours. Renewable options BR1 and BR2 left out.",
+   "provider_id": "new-hampshire-electric-cooperative",
+   "provider": "New Hampshire Electric Cooperative",
+   "tariff_id": "residential-rate-b",
+   "name": "Residential Basic Single Phase, Rate B (up to 400 amps)",
+   "regions": [
+    "US-NH"
+   ],
+   "page": "https://www.nhec.com/wp-content/uploads/2026/06/Schedule_of_Rates_202608.pdf",
+   "effective_from": "2026-08-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.24713"
+   },
+   "riders": "the printed effective billing rate, which sums distribution delivery, regional access, system benefits and co-op power charges"
+  },
+  {
+   "read_on": "2026-12-01",
+   "check_by": "2027-04-30",
+   "fixed_monthly": "6.00",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Local tax adjustment excluded.",
+   "provider_id": "monongahela-power",
+   "provider": "Monongahela Power",
+   "tariff_id": "residential-schedule-a",
+   "name": "Residential Service Rate Schedule A",
+   "regions": [
+    "US-WV"
+   ],
+   "page": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/west-virginia/tariffs/WVMPRetailTariff.pdf",
+   "effective_from": "2026-08-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.12023"
+   },
+   "riders": "base energy charge only; environmental control charges and the vegetation management surcharge are separate sheets and excluded"
+  },
+  {
+   "read_on": "2026-12-01",
+   "check_by": "2027-04-30",
+   "fixed_monthly": "6.00",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Local tax adjustment excluded.",
+   "provider_id": "potomac-edison-west-virginia",
+   "provider": "The Potomac Edison Company",
+   "tariff_id": "residential-schedule-r",
+   "name": "Residential Service Rate Schedule R",
+   "regions": [
+    "US-WV"
+   ],
+   "page": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/west-virginia/tariffs/WVPERetailTariff.pdf",
+   "effective_from": "2026-08-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.12023"
+   },
+   "riders": "base energy charge only; environmental control charges and the vegetation management surcharge are separate sheets and excluded"
+  },
+  {
+   "read_on": "2026-12-01",
+   "check_by": "2027-04-30",
+   "fixed_monthly": null,
+   "standing_daily": "0.5600",
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       "250",
+       "0.1064"
+      ],
+      [
+       "250",
+       null,
+       "0.1348"
+      ]
+     ]
+    }
+   ],
+   "skipped": "Rate code 580 space heating and the time-of-use codes 194 and 195 are separate. All day covers October to May, a flat 0.1064.",
+   "provider_id": "long-island-power-authority",
+   "provider": "Long Island Power Authority",
+   "tariff_id": "sc-1-rate-code-180",
+   "name": "Service Classification No. 1 Residential, Rate Code 180",
+   "regions": [
+    "US-NY"
+   ],
+   "page": "https://www.lipower.org/wp-content/uploads/2026/06/LIPA-Tariff-June-2026.pdf",
+   "effective_from": "2026-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.1064",
+    "Summer": "0.1064"
+   },
+   "riders": "base rates only; Power Supply Charge, delivery service adjustment and the other adjustments listed on leaf 186 are excluded"
+  },
+  {
+   "read_on": "2026-12-01",
+   "check_by": "2027-04-30",
+   "timezone": "America/New_York",
+   "fixed_monthly": null,
+   "standing_daily": "0.5600",
+   "tiers": [],
+   "skipped": "Federal holidays count as off-peak on the sheet but the bands cannot express that, so peak is priced on those weekdays. All day is the off-peak rate for October to May. Rate code 195 not written.",
+   "provider_id": "long-island-power-authority",
+   "provider": "Long Island Power Authority",
+   "tariff_id": "sc-1-rate-code-194",
+   "name": "Service Classification No. 1 Residential, Rate Code 194 Time of Day",
+   "regions": [
+    "US-NY"
+   ],
+   "page": "https://www.lipower.org/wp-content/uploads/2026/06/LIPA-Tariff-June-2026.pdf",
+   "effective_from": "2026-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer off-peak",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Peak other months",
+     "hours": "15:00-19:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "name": "Summer peak",
+     "hours": "15:00-19:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.0929",
+    "Summer off-peak": "0.1093",
+    "Peak other months": "0.1885",
+    "Summer peak": "0.2217"
+   },
+   "riders": "base rates only; Power Supply Charge and the other adjustments listed on leaf 186 are excluded"
+  },
+  {
+   "provider_id": "interstate-power-and-light",
+   "provider": "Interstate Power and Light",
+   "tariff_id": "residential-400",
+   "name": "Electric Residential Service, rate code 400",
+   "regions": [
+    "US-IA"
+   ],
+   "page": "https://www.alliantenergy.com/-/media/alliant/documents/accountandbilling/ratesandtariffs/iowaelectricrates/electricresidentialserviceusage.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2024-10-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.09992",
+    "Summer": "0.13398"
+   },
+   "fixed_monthly": null,
+   "standing_daily": "0.5096",
+   "tiers": [],
+   "riders": "base energy and service charge only, Energy Cost Adjustment (Rider EAC) excluded",
+   "skipped": "Time-of-day rates 407 and 427, the three-phase extra charge and the Second Nature charge are left out. The All day band is the winter rate."
+  },
+  {
+   "provider_id": "nipsco",
+   "provider": "Northern Indiana Public Service Company",
+   "tariff_id": "residential-611",
+   "name": "Rate 611 Rate for Electric Service Residential",
+   "regions": [
+    "US-IN"
+   ],
+   "page": "https://www.nipsco.com/docs/librariesprovider11/rates-and-tariffs/electric-rates/2025-to-current/rate-611.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-03-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.205000"
+   },
+   "fixed_monthly": "14.00",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base customer and energy charge only, Appendix A riders excluded",
+   "skipped": ""
+  },
+  {
+   "provider_id": "evergy-kansas-central",
+   "provider": "Evergy Kansas Central",
+   "tariff_id": "residential-rs",
+   "name": "Schedule RS Residential Standard Service",
+   "regions": [
+    "US-KS"
+   ],
+   "page": "https://bcg.evergy.com/-/media/documents/billing/kansas-central/other/ks-central-rates.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-11-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.09126",
+    "Summer": "0.09126"
+   },
+   "fixed_monthly": "15.25",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "900",
+       "0.09126"
+      ],
+      [
+       "900",
+       null,
+       "0.07460"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       "900",
+       "0.09126"
+      ],
+      [
+       "900",
+       null,
+       "0.10068"
+      ]
+     ]
+    }
+   ],
+   "riders": "base rates only, all adjustments and surcharges listed on the sheet excluded",
+   "skipped": "The sheet prints first 500 kWh and next 400 kWh at the same 0.09126, shown here as one 900 kWh block. All day is the winter band (October to May). Time-of-use schedule left out. Kansas South is named in the issuing line but only the Central rate area is shown."
+  },
+  {
+   "provider_id": "evergy-kansas-metro",
+   "provider": "Evergy Kansas Metro",
+   "tariff_id": "residential-r-general",
+   "name": "Schedule R Residential Service, general use one meter (2RS1A)",
+   "regions": [
+    "US-KS"
+   ],
+   "page": "https://www.evergy.com/-/media/documents/billing/kansas-metro/detailed-tariffs/residential-service.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2023-12-21",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.07735",
+    "Summer": "0.10021"
+   },
+   "fixed_monthly": "14.25",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rates only, ECA, EER, PTS, TA and TDC adjustments excluded",
+   "skipped": "The sheet prints first 1000 kWh and over 1000 kWh at the same price in each season. Space heat options left out. The sheet is dated 2023, so a newer one may exist."
+  },
+  {
+   "provider_id": "evergy-missouri-west",
+   "provider": "Evergy Missouri West",
+   "tariff_id": "residential-standard-tier",
+   "name": "Residential Standard Tier Service",
+   "regions": [
+    "US-MO"
+   ],
+   "page": "https://www.evergy.com/-/media/documents/billing/missouri/detailed_tariffs_mo/mo-west/residential-service.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-02-04",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.11254",
+    "Summer": "0.12450"
+   },
+   "fixed_monthly": "12.90",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "600",
+       "0.11254"
+      ],
+      [
+       "600",
+       "1000",
+       "0.08877"
+      ],
+      [
+       "1000",
+       null,
+       "0.08877"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       "600",
+       "0.12450"
+      ],
+      [
+       "600",
+       "1000",
+       "0.12450"
+      ],
+      [
+       "1000",
+       null,
+       "0.13575"
+      ]
+     ]
+    }
+   ],
+   "riders": "base rates only, FAC, RESRAM, DSIM and Tax and License Rider excluded",
+   "skipped": "Effective date is the rate sheet 146.1. Availability sheet 146 is dated 2026-07-01. This is the standard tier for customers without AMI or opting in. Most customers are on the peak adjustment plan. All day is the winter band."
+  },
+  {
+   "provider_id": "connexus-energy",
+   "provider": "Connexus Energy",
+   "tariff_id": "residential-single-phase",
+   "name": "Section III Residential and Single Phase",
+   "regions": [
+    "US-MN"
+   ],
+   "page": "https://connexusenergy.com/download_file/view/82b43e23-b577-44a9-9e10-614c04a9e826",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-01-15",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.1290",
+    "Summer": "0.1390"
+   },
+   "fixed_monthly": "16.50",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rates only, Power Cost Adjustment Rider excluded",
+   "skipped": "All day is the October to May rate. Surcharge rider left out."
+  },
+  {
+   "provider_id": "dakota-electric-association",
+   "provider": "Dakota Electric Association",
+   "tariff_id": "residential",
+   "name": "Residential member rates, final rates",
+   "regions": [
+    "US-MN"
+   ],
+   "page": "https://www.dakotaelectric.com/wp-content/uploads/2026/06/Final-Rates-Brochure-2026.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-06-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.1320",
+    "Summer": "0.1460"
+   },
+   "fixed_monthly": "12.00",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rates only, Resource and Tax Adjustment excluded",
+   "skipped": "Read from the member rate notice, not a tariff sheet. Time-of-use and off-peak programmes left out. All day is the September to May rate."
+  },
+  {
+   "provider_id": "ameren-missouri",
+   "provider": "Ameren Missouri",
+   "tariff_id": "residential-1m",
+   "name": "Service Classification 1(M) Residential Anytime Service",
+   "regions": [
+    "US-MO"
+   ],
+   "page": "https://www.ameren.com/-/media/rates/files/missouri/uecsheet54rate1mres.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2025-06-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.1062",
+    "Summer": "0.1560"
+   },
+   "fixed_monthly": "9.00",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "750",
+       "0.1062"
+      ],
+      [
+       "750",
+       null,
+       "0.0714"
+      ]
+     ]
+    }
+   ],
+   "riders": "base rates only, FAC, EEIC, RESRAM and tax adjustments excluded",
+   "skipped": "A separate Low-Income Pilot Program Charge of 0.19 dollars a month is not in the fixed charge. For customers without an advanced meter or who choose it. All day is the winter band (October to May)."
+  },
+  {
+   "provider_id": "northern-states-power-north-dakota",
+   "provider": "Northern States Power (Xcel Energy) North Dakota",
+   "tariff_id": "residential-d01-d03",
+   "name": "Residential Services rate codes D01 and D03",
+   "regions": [
+    "US-ND"
+   ],
+   "page": "https://www.psc.nd.gov/webdocs/case/24-0376/112-010.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-05-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.07937",
+    "Summer": "0.09536"
+   },
+   "fixed_monthly": "21.50",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rates only, fuel, renewable, transmission and city fee riders excluded",
+   "skipped": "Read from a redline compliance filing, final figure is the second of each pair, and the customer notice in the same filing agrees. Electric space heating (7.236 cents) and time-of-day D02 and D04 left out. All day is the October to May rate."
+  },
+  {
+   "provider_id": "omaha-public-power-district",
+   "provider": "Omaha Public Power District",
+   "tariff_id": "residential-110",
+   "name": "Rate Schedule 110 Standard Residential Service",
+   "regions": [
+    "US-NE"
+   ],
+   "page": "https://oppd.com/media/172612/oppd-rate-manual.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-01-15",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.09503",
+    "Summer": "0.11937"
+   },
+   "fixed_monthly": "30.00",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rates only, Rider 461 Fuel and Purchased Power Adjustment excluded",
+   "skipped": "The manual cover says DRAFT although the rate page prints Effective 01/01/2026. OPPD sets new rates each December, so check after the board acts. All day is the October to May rate."
+  },
+  {
+   "provider_id": "northern-states-power-south-dakota",
+   "provider": "Northern States Power (Xcel Energy) South Dakota",
+   "tariff_id": "residential-e01-e03",
+   "name": "Residential Service rate codes E01 and E03",
+   "regions": [
+    "US-SD"
+   ],
+   "page": "https://puc.sd.gov/commission/Tariffs/Electric/Xcel/section5/1.1.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-07-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.12096",
+    "Summer": "0.13655"
+   },
+   "fixed_monthly": "10.00",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.12096"
+      ],
+      [
+       "1000",
+       null,
+       "0.11838"
+      ]
+     ]
+    }
+   ],
+   "riders": "base rates only, fuel clause and listed riders excluded",
+   "skipped": "Electric space heating rate (0.09396 over 1000 kWh) and community surcharge left out. All day is the October to May rate without space heating."
+  },
+  {
+   "provider_id": "black-hills-power-south-dakota",
+   "provider": "Black Hills Power",
+   "tariff_id": "residential-r",
+   "name": "Rate R Residential Service",
+   "regions": [
+    "US-SD"
+   ],
+   "page": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-003/TariffPages113026.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-12-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.11225"
+   },
+   "fixed_monthly": "12.75",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rates only, riders excluded",
+   "skipped": "Read from the compliance tariff pages in docket EL26-003, filed 2026-11-30. The regulator's current-tariff page still shows the older 2019 sheet."
+  },
+  {
+   "provider_id": "otter-tail-power-south-dakota",
+   "provider": "Otter Tail Power",
+   "tariff_id": "residential-s101",
+   "name": "Residential Service S101",
+   "regions": [
+    "US-SD"
+   ],
+   "page": "https://www.otpco.com/media/okzjcvtw/sd_0901.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-04-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.10022"
+   },
+   "fixed_monthly": "11.00",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rates only, riders in Sections 12 to 14 excluded",
+   "skipped": ""
+  },
+  {
+   "provider_id": "we-energies",
+   "provider": "We Energies",
+   "tariff_id": "residential-rg1",
+   "name": "Residential and Farm Rg1, Fg1",
+   "regions": [
+    "US-WI"
+   ],
+   "page": "https://www.we-energies.com/olb/26/2026-01-we-electric-rates.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-01-15",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.19342"
+   },
+   "fixed_monthly": null,
+   "standing_daily": "0.49315",
+   "tiers": [],
+   "riders": "energy charge only, fuel cost adjustment (0.00199 per kWh) and environmental control charge (0.00052 per kWh) printed separately and excluded",
+   "skipped": "Time-of-use Rg2 left out. The booklet is reissued each January."
+  },
+  {
+   "provider_id": "wisconsin-power-and-light",
+   "provider": "Wisconsin Power and Light",
+   "tariff_id": "residential-rg1",
+   "name": "Schedule Rg-1 Residential Service",
+   "regions": [
+    "US-WI"
+   ],
+   "page": "https://www.alliantenergy.com/-/media/alliant/documents/accountandbilling/ratesandtariffs/wisconsinelectricrates/wisconsinelectricscheduleofrates.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-01-15",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.17011"
+   },
+   "fixed_monthly": null,
+   "standing_daily": "0.5260",
+   "tiers": [],
+   "riders": "base rates only, fuel adjustment and riders excluded",
+   "skipped": "Single-phase customer charge. Three-phase is 0.7890 a day. New premises are placed on Rg-5 by default."
+  },
+  {
+   "provider_id": "wisconsin-public-service",
+   "provider": "Wisconsin Public Service",
+   "tariff_id": "residential-rg1",
+   "name": "Schedule Rg-1 Residential Service",
+   "regions": [
+    "US-WI"
+   ],
+   "page": "https://www.wisconsinpublicservice.com/company/wi_tariffs/rg1.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-01-15",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.14802"
+   },
+   "fixed_monthly": null,
+   "standing_daily": "0.58915",
+   "tiers": [],
+   "riders": "base rates only, Energy Cost Adjustment (Schedule RgX) excluded",
+   "skipped": "Single-phase year-round customer charge. Seasonal customers pay 1.17830 a day."
+  },
+  {
+   "provider_id": "huntsville-utilities",
+   "provider": "Huntsville Utilities",
+   "tariff_id": "residential-rs",
+   "name": "Schedule RS",
+   "regions": [
+    "US-AL"
+   ],
+   "page": "https://huntsvilleutility.revize.com/revize/huntsvilleutilitiesal/residential_services/residential_rates.php",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-12-01",
+   "check_by": "2027-03-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.08378"
+   },
+   "fixed_monthly": "17.23",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1400",
+       "0.08378"
+      ],
+      [
+       "1400",
+       null,
+       "0.08882"
+      ]
+     ]
+    }
+   ],
+   "riders": "base energy charge only, TVA fuel cost adjustment (printed as $0.02499 per kWh) excluded",
+   "skipped": "Customer charge is $21.70 for 200 amp and over, only the under 200 amp charge is written."
+  },
+  {
+   "provider_id": "duke-energy-florida",
+   "provider": "Duke Energy Florida",
+   "tariff_id": "residential-rs-1",
+   "name": "Rate Schedule RS-1 Residential Service (Sheet 6.120)",
+   "regions": [
+    "US-FL"
+   ],
+   "page": "https://www.floridapsc.com/library/filings/2026/03866-2026/03866-2026.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-09-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Winter",
+     "months": [
+      12,
+      1,
+      2
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.07731",
+    "Winter": "0.08805"
+   },
+   "fixed_monthly": "14.43",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.07731"
+      ],
+      [
+       "1000",
+       null,
+       "0.08503"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Winter"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.08805"
+      ],
+      [
+       "1000",
+       null,
+       "0.10302"
+      ]
+     ]
+    }
+   ],
+   "riders": "non-fuel energy charge only, the cost recovery factors on Sheets 6.105 and 6.106 and the fuel and securitisation factors excluded",
+   "skipped": "Read from the clean copy tariff in a PSC filing, not from the utility site. The off-peak EV credit of $7.50 a month is left out."
+  },
+  {
+   "provider_id": "tampa-electric",
+   "provider": "Tampa Electric",
+   "tariff_id": "residential-rs",
+   "name": "Schedule RS Residential Service (Sheet 6.030)",
+   "regions": [
+    "US-FL"
+   ],
+   "page": "https://www.tampaelectric.com/49c6cd/siteassets/files/tariff/tariffsection6.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.08948"
+   },
+   "fixed_monthly": null,
+   "standing_daily": "0.45",
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.08948"
+      ],
+      [
+       "1000",
+       null,
+       "0.09948"
+      ]
+     ]
+    }
+   ],
+   "riders": "energy and demand charge only, fuel, conservation, capacity, environmental and storm charges excluded",
+   "skipped": ""
+  },
+  {
+   "provider_id": "georgia-power",
+   "provider": "Georgia Power",
+   "tariff_id": "residential-r-31",
+   "name": "Residential Service R-31",
+   "regions": [
+    "US-GA"
+   ],
+   "page": "https://www.georgiapower.com/content/dam/georgia-power/pdfs/tariffs/r.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-06-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.082116",
+    "Summer": "0.087738"
+   },
+   "fixed_monthly": null,
+   "standing_daily": "0.4603",
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       "650",
+       "0.087738"
+      ],
+      [
+       "650",
+       "1000",
+       "0.145738"
+      ],
+      [
+       "1000",
+       null,
+       "0.150828"
+      ]
+     ]
+    }
+   ],
+   "riders": "base rate only, environmental, demand side management, fuel cost recovery and franchise fee excluded",
+   "skipped": "Sheet prints 'billing month of June, 2026' with no day, so the 1st is used. The winter rate (October to May) is the flat All day rate."
+  },
+  {
+   "provider_id": "kentucky-utilities",
+   "provider": "Kentucky Utilities",
+   "tariff_id": "residential-rs",
+   "name": "Standard Rate RS Residential Service",
+   "regions": [
+    "US-KY"
+   ],
+   "page": "https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-09-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.11396"
+   },
+   "fixed_monthly": null,
+   "standing_daily": "0.58",
+   "tiers": [],
+   "riders": "infrastructure $0.07377 plus variable $0.04019 per kWh as printed in the Total column, adjustment clauses on other sheets excluded",
+   "skipped": ""
+  },
+  {
+   "provider_id": "louisville-gas-and-electric",
+   "provider": "Louisville Gas and Electric",
+   "tariff_id": "residential-rs",
+   "name": "Standard Rate RS Residential Service",
+   "regions": [
+    "US-KY"
+   ],
+   "page": "https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-09-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.11499"
+   },
+   "fixed_monthly": null,
+   "standing_daily": "0.48",
+   "tiers": [],
+   "riders": "infrastructure $0.07481 plus variable $0.04018 per kWh as printed in the Total column, adjustment clauses on other sheets excluded",
+   "skipped": ""
+  },
+  {
+   "provider_id": "duke-energy-kentucky",
+   "provider": "Duke Energy Kentucky",
+   "tariff_id": "residential-rs",
+   "name": "Rate RS Residential Service (Sheet 30)",
+   "regions": [
+    "US-KY"
+   ],
+   "page": "https://psc.ky.gov/tariffs/Electric/Duke%20Energy%20Kentucky/Tariff.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-09-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.128121"
+   },
+   "fixed_monthly": "14.75",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rate only, riders ESM, DSMR, FAC and PSM excluded",
+   "skipped": ""
+  },
+  {
+   "provider_id": "south-kentucky-recc",
+   "provider": "South Kentucky RECC",
+   "tariff_id": "residential-schedule-a",
+   "name": "Schedule A Residential, Farm and Non-Farm Service",
+   "regions": [
+    "US-KY"
+   ],
+   "page": "https://psc.ky.gov/tariffs/Electric/South%20Kentucky%20RECC/Tariff.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-05-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.10822"
+   },
+   "fixed_monthly": "24.04",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rate only, fuel adjustment clause (Appendix B) excluded",
+   "skipped": ""
+  },
+  {
+   "provider_id": "bluegrass-energy",
+   "provider": "Blue Grass Energy",
+   "tariff_id": "residential-gs-1",
+   "name": "GS-1 Residential and Farm",
+   "regions": [
+    "US-KY"
+   ],
+   "page": "https://psc.ky.gov/tariffs/Electric/Bluegrass%20Energy%20Coop.%20Corp/Tariff.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-05-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.09908"
+   },
+   "fixed_monthly": "22.12",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rate only, wholesale fuel adjustment pass-through excluded",
+   "skipped": ""
+  },
+  {
+   "provider_id": "cleco-power",
+   "provider": "Cleco Power",
+   "tariff_id": "residential-rs",
+   "name": "Rate Schedule RS Residential Electric Service",
+   "regions": [
+    "US-LA"
+   ],
+   "page": "https://www.cleco.com/docs/default-source/rates-and-fees/rate-schedule/2026/01-residential-electric-service-06-01-2026-clean.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-06-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.08230",
+    "Summer": "0.08230"
+   },
+   "fixed_monthly": "12.00",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.08230"
+      ],
+      [
+       "1000",
+       "1500",
+       "0.09875"
+      ],
+      [
+       "1500",
+       null,
+       "0.11851"
+      ]
+     ]
+    }
+   ],
+   "riders": "base rate only, fuel, environmental, storm, surcredit and energy transition adjustments excluded",
+   "skipped": "November to April is the flat All day rate."
+  },
+  {
+   "provider_id": "mississippi-power",
+   "provider": "Mississippi Power",
+   "tariff_id": "residential-r-62",
+   "name": "Rate Schedule R-62 Residential Electric Service",
+   "regions": [
+    "US-MS"
+   ],
+   "page": "https://www.mississippipower.com/content/dam/mississippi-power/business/pricing-and-rates/2026/residential/1_Sch%201%20R-62_ESB.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-06-18",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Shoulder",
+     "months": [
+      4,
+      5,
+      10,
+      11
+     ]
+    },
+    {
+     "name": "Winter",
+     "months": [
+      12,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.04996",
+    "Summer": "0.04996",
+    "Shoulder": "0.04996",
+    "Winter": "0.04996"
+   },
+   "fixed_monthly": null,
+   "standing_daily": "1.60",
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       "650",
+       "0.04996"
+      ],
+      [
+       "650",
+       "1000",
+       "0.07073"
+      ],
+      [
+       "1000",
+       null,
+       "0.08436"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Shoulder"
+     ],
+     "blocks": [
+      [
+       "0",
+       "650",
+       "0.04996"
+      ],
+      [
+       "650",
+       null,
+       "0.06593"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Winter"
+     ],
+     "blocks": [
+      [
+       "0",
+       "650",
+       "0.04996"
+      ],
+      [
+       "650",
+       null,
+       "0.06956"
+      ]
+     ]
+    }
+   ],
+   "riders": "base rates only, fuel cost recovery clause and other rate adjustments excluded",
+   "skipped": "Single phase base charge. Three phase is $2.20 a day."
+  },
+  {
+   "provider_id": "dominion-energy-south-carolina",
+   "provider": "Dominion Energy South Carolina",
+   "tariff_id": "residential-rate-8",
+   "name": "Rate 8 Residential Service",
+   "regions": [
+    "US-SC"
+   ],
+   "page": "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/south-carolina/electric/rates/rate8.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-07-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.15878",
+    "Summer": "0.15878"
+   },
+   "fixed_monthly": null,
+   "standing_daily": "0.36164",
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "800",
+       "0.15878"
+      ],
+      [
+       "800",
+       null,
+       "0.15253"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       "800",
+       "0.15878"
+      ],
+      [
+       "800",
+       null,
+       "0.17442"
+      ]
+     ]
+    }
+   ],
+   "riders": "fuel ($0.03949), demand side management, pension and storm components are included in the printed energy charge, nothing else added",
+   "skipped": "Sheet prints 'first billing cycle of July 2026', so the 1st is used. The $1.00 a month Distributed Energy Resource Program charge per account is left out."
+  },
+  {
+   "provider_id": "memphis-light-gas-and-water",
+   "provider": "Memphis Light, Gas and Water",
+   "tariff_id": "residential-rs",
+   "name": "Schedule RS (E-1) Standard Residential Rate",
+   "regions": [
+    "US-TN"
+   ],
+   "page": "https://www.mlgw.com/images/content/files/pdf_rates/RS%20Jan26.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-05",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Winter",
+     "months": [
+      12,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.09494",
+    "Summer": "0.10154",
+    "Winter": "0.09742"
+   },
+   "fixed_monthly": "16.64",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "500",
+       "0.09494"
+      ],
+      [
+       "500",
+       null,
+       "0.09377"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       "500",
+       "0.10154"
+      ],
+      [
+       "500",
+       null,
+       "0.10035"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Winter"
+     ],
+     "blocks": [
+      [
+       "0",
+       "500",
+       "0.09742"
+      ],
+      [
+       "500",
+       null,
+       "0.09625"
+      ]
+     ]
+    }
+   ],
+   "riders": "base energy charge only, TVA fuel cost and purchased power adjustment excluded",
+   "skipped": "The sheet prints a hydro allocation credit of $1.54 a month against the $16.64 service charge. It is not netted off. All day is the transition period (April, May, October, November)."
+  },
+  {
+   "provider_id": "memphis-light-gas-and-water",
+   "provider": "Memphis Light, Gas and Water",
+   "tariff_id": "residential-rs-tou",
+   "name": "Schedule RS-TOU Time-of-Use Residential Rate",
+   "regions": [
+    "US-TN"
+   ],
+   "page": "https://www.mlgw.com/images/content/files/pdf_rates/RS%20TOU%20Jan26.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer peak",
+     "hours": "13:00-19:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Winter peak",
+     "hours": "04:00-10:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      12,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.08126",
+    "Summer peak": "0.18019",
+    "Winter peak": "0.12206"
+   },
+   "timezone": "America/Chicago",
+   "fixed_monthly": "16.64",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base energy charge only, TVA fuel cost and purchased power adjustment excluded",
+   "skipped": "Hydro allocation credit of $1.54 a month not netted off. Six weekday holidays count as off-peak and are not modelled. April, May, October and November are one rate, shown as All day. Needs a smart meter."
+  },
+  {
+   "provider_id": "middle-tennessee-emc",
+   "provider": "Middle Tennessee Electric",
+   "tariff_id": "residential-rs",
+   "name": "Residential RS",
+   "regions": [
+    "US-TN"
+   ],
+   "page": "https://mte.com/sites/default/files/Documents/Finance/MTE_Rate_Schedule.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-12-01",
+   "check_by": "2027-01-05",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.08226"
+   },
+   "fixed_monthly": "21.81",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rate only, TVA fuel cost adjustment (printed as $0.02458 per kWh) excluded",
+   "skipped": "Sheet prints 'Effective December 2026' with no day, so the 1st is used. The file is replaced every month at the same address."
+  },
+  {
+   "provider_id": "knoxville-utilities-board",
+   "provider": "Knoxville Utilities Board",
+   "tariff_id": "residential-rs",
+   "name": "Residential Power Rate Schedule RS",
+   "regions": [
+    "US-TN"
+   ],
+   "page": "https://www.kub.org/uploads/RS_1202.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-08-01",
+   "check_by": "2027-01-05",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.12567",
+    "Summer": "0.12608"
+   },
+   "fixed_monthly": "20.50",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "includes the purchased power adjustment of 1.537 cents per kWh effective 1 August 2026",
+   "skipped": "The sheet shows resolution effective 1 April 2026 and the adjustment effective 1 August 2026, the later date is used. Winter and transition share the All day rate."
+  },
+  {
+   "provider_id": "cobb-emc",
+   "provider": "Cobb Electric Membership Corporation",
+   "tariff_id": "residential-r-12",
+   "name": "Residential Service Schedule R-12 (Rate 10)",
+   "regions": [
+    "US-GA"
+   ],
+   "page": "https://www.cobbemc.com/sites/default/files/documents/rates/residential/2026/0126_Standard_Rate_Schedule.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Winter",
+     "months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": "Summer",
+     "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.083",
+    "Winter": "0.083",
+    "Summer": "0.083"
+   },
+   "fixed_monthly": "33.00",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "Winter"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.083"
+      ],
+      [
+       "1000",
+       null,
+       "0.09"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.083"
+      ],
+      [
+       "1000",
+       null,
+       "0.125"
+      ]
+     ]
+    }
+   ],
+   "riders": "base rate only, Power Cost Adjustment excluded",
+   "skipped": ""
+  },
+  {
+   "provider_id": "fayetteville-public-works-commission",
+   "provider": "Fayetteville Public Works Commission",
+   "tariff_id": "residential-rl",
+   "name": "Electric Rate Schedule RL Residential Service",
+   "regions": [
+    "US-NC"
+   ],
+   "page": "https://www.faypwc.com/wp-content/uploads/2026/02/R.B.1-Residential-Svc-Final-5.1.26.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-05-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer peak",
+     "hours": "15:00-18:00",
+     "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "name": "Winter peak",
+     "hours": "06:00-09:00",
+     "months": [
+      11,
+      12,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.09765",
+    "Summer peak": "0.14980",
+    "Winter peak": "0.14980"
+   },
+   "timezone": "America/New_York",
+   "fixed_monthly": "26.00",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rates only, monthly power supply adjustment excluded",
+   "skipped": "Single phase service charge. Three phase is $32.50. The extra $4.00 community street lighting charge is left out. Peak applies every day."
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "13.90",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "350",
+       "0.490888"
+      ],
+      [
+       "350",
+       "1200",
+       "0.504833"
+      ],
+      [
+       "1200",
+       null,
+       "0.527529"
+      ]
+     ]
+    }
+   ],
+   "skipped": "Three phase charges, the minimum charge and Schedule ARD TOU R are left out; the monthly summary changes every month.",
+   "provider_id": "hawaiian-electric",
+   "provider": "Hawaiian Electric Company, Inc.",
+   "tariff_id": "residential-r",
+   "name": "Schedule R Residential",
+   "regions": [
+    "US-HI"
+   ],
+   "page": "https://www.hawaiianelectric.com/documents/billing_and_payment/rates/effective_rate_summary/2026/efs_2026_12.pdf",
+   "effective_from": "2026-12-01",
+   "check_by": "2027-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.490888"
+   },
+   "riders": "effective rates as printed, which include the adjustment clauses; single phase customer charge; green infrastructure fee per month not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "13.14",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "300",
+       "0.450510"
+      ],
+      [
+       "300",
+       "1000",
+       "0.488804"
+      ],
+      [
+       "1000",
+       null,
+       "0.501362"
+      ]
+     ]
+    }
+   ],
+   "skipped": "Three phase charges, the minimum charge and the time-of-use schedule are left out; the monthly summary changes every month.",
+   "provider_id": "hawaii-electric-light",
+   "provider": "Hawaii Electric Light Company, Inc.",
+   "tariff_id": "residential-r",
+   "name": "Schedule R Residential",
+   "regions": [
+    "US-HI"
+   ],
+   "page": "https://www.hawaiianelectric.com/documents/billing_and_payment/rates/effective_rate_summary/2026/efs_2026_12.pdf",
+   "effective_from": "2026-12-01",
+   "check_by": "2027-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.450510"
+   },
+   "riders": "effective rates as printed, which include the adjustment clauses; single phase customer charge; green infrastructure fee per month not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "13.54",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "350",
+       "0.473536"
+      ],
+      [
+       "350",
+       "1200",
+       "0.500152"
+      ],
+      [
+       "1200",
+       null,
+       "0.507689"
+      ]
+     ]
+    }
+   ],
+   "skipped": "Lanai and Molokai divisions, three phase charges and the minimum charge are left out; the monthly summary changes every month.",
+   "provider_id": "maui-electric",
+   "provider": "Maui Electric Company, Limited (Maui Division)",
+   "tariff_id": "residential-r",
+   "name": "Schedule R Residential",
+   "regions": [
+    "US-HI"
+   ],
+   "page": "https://www.hawaiianelectric.com/documents/billing_and_payment/rates/effective_rate_summary/2026/efs_2026_12.pdf",
+   "effective_from": "2026-12-01",
+   "check_by": "2027-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.473536"
+   },
+   "riders": "effective rates as printed, which include the adjustment clauses; single phase customer charge; green infrastructure fee per month not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "17.50",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "500",
+       "0.103070"
+      ],
+      [
+       "500",
+       "1000",
+       "0.126441"
+      ],
+      [
+       "1000",
+       null,
+       "0.135010"
+      ]
+     ]
+    }
+   ],
+   "skipped": "Single phase basic service charge only. The sheet prints its decision number as XXXXX, the new rates took effect on 1 December 2026.",
+   "provider_id": "tucson-electric-power",
+   "provider": "Tucson Electric Power Company",
+   "tariff_id": "residential-trres",
+   "name": "Residential Service Basic (TRRES)",
+   "regions": [
+    "US-AZ"
+   ],
+   "page": "https://docs.tep.com/wp-content/uploads/101-TRRES.pdf",
+   "effective_from": "2026-12-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.103070"
+   },
+   "riders": "bundled energy charge only; the separate power supply charge (base $0.038767 a kWh plus the PPFAC) and the TEP statement of charges are not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "12.79",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "North District has its own page and is not entered. Rates change each quarter.",
+   "provider_id": "chugach-electric-association",
+   "provider": "Chugach Electric Association (South District)",
+   "tariff_id": "residential-service-south-district",
+   "name": "Residential Service, South District",
+   "regions": [
+    "US-AK"
+   ],
+   "page": "https://www.chugachelectric.com/member-services/billing-payments/rate-information-south-district",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.242488"
+   },
+   "riders": "total per kWh as printed: energy, fuel, purchased power, Fire Island wind, BRU surcharge, regulatory cost, electric reliability organisation and gross revenue tax; the 2% Anchorage undergrounding surcharge is not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "13.00",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1300",
+       "0.15025"
+      ],
+      [
+       "1300",
+       null,
+       "0.13511"
+      ]
+     ]
+    }
+   ],
+   "skipped": "The EV off-peak option is left out. The file name changes each quarter; the Current Rates page links to it.",
+   "provider_id": "matanuska-electric-association",
+   "provider": "Matanuska Electric Association",
+   "tariff_id": "single-phase-service",
+   "name": "Single-Phase Service",
+   "regions": [
+    "US-AK"
+   ],
+   "page": "https://cdn.prod.website-files.com/5fb09132bb96e90cc49a17eb/6abea2fe8f4dea369aa7312f_4Q%2020206%20Rate%20Sheet.pdf",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.15025"
+   },
+   "riders": "base energy charge only; the Cost of Power Adjustment of $0.0934 a kWh printed on the same sheet is not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "timezone": "America/Denver",
+   "fixed_monthly": null,
+   "standing_daily": "0.6832",
+   "tiers": [],
+   "skipped": "The sheet does not say how holidays are treated. Energy Wise Plus (ETR-P) is left out because of its critical peak events.",
+   "provider_id": "colorado-springs-utilities",
+   "provider": "Colorado Springs Utilities",
+   "tariff_id": "energy-wise-standard-etr",
+   "name": "Energy Wise Standard Time-of-Day Option (ETR)",
+   "regions": [
+    "US-CO"
+   ],
+   "page": "https://www.csu.org/hubfs/Document-Library/ResidentialRateSheet.pdf",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Winter on-peak",
+     "hours": "17:00-21:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "name": "Summer on-peak",
+     "hours": "17:00-21:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.0726",
+    "Winter on-peak": "0.1451",
+    "Summer on-peak": "0.2903"
+   },
+   "riders": "access and facilities energy charge only; the Electric Cost Adjustment (on-peak $0.0372, off-peak $0.0186) and the Electric Capacity Charge ($0.0066) printed on the sheet are not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "timezone": "America/Denver",
+   "fixed_monthly": null,
+   "standing_daily": "0.7784",
+   "tiers": [],
+   "skipped": "",
+   "provider_id": "colorado-springs-utilities",
+   "provider": "Colorado Springs Utilities",
+   "tariff_id": "energy-wise-fixed-seasonal-etr-f",
+   "name": "Fixed Seasonal Option (ETR-F)",
+   "regions": [
+    "US-CO"
+   ],
+   "page": "https://www.csu.org/hubfs/Document-Library/ResidentialRateSheet.pdf",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer first half",
+     "hours": "00:00-12:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Summer second half",
+     "hours": "12:00-00:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.0812",
+    "Summer first half": "0.1071",
+    "Summer second half": "0.1071"
+   },
+   "riders": "access and facilities energy charge only; the fixed Electric Cost Adjustment ($0.0211) and the Electric Capacity Charge ($0.0066) printed on the sheet are not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "18.00",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "The time-of-use and multi-family schedules are left out. The sheet is reissued each quarter.",
+   "provider_id": "nevada-power",
+   "provider": "Nevada Power Company dba NV Energy",
+   "tariff_id": "rs-residential-service",
+   "name": "RS Residential Service",
+   "regions": [
+    "US-NV"
+   ],
+   "page": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/electric-schedules-south/StatementofRates.pdf",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.11441"
+   },
+   "riders": "total rate as printed: base tariff general and energy rates plus DEAA, TRED, REPR, UEC, NDPP, ESAP and EE; local government fees not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "timezone": "America/Boise",
+   "fixed_monthly": "15.00",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "800",
+       "0.099332"
+      ],
+      [
+       "800",
+       "2000",
+       "0.104305"
+      ],
+      [
+       "2000",
+       null,
+       "0.110052"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Summer first half",
+      "Summer second half"
+     ],
+     "blocks": [
+      [
+       "0",
+       "800",
+       "0.121195"
+      ],
+      [
+       "800",
+       "2000",
+       "0.132995"
+      ],
+      [
+       "2000",
+       null,
+       "0.146185"
+      ]
+     ]
+    }
+   ],
+   "skipped": "The time-of-use plan (Schedule 5) is left out. The summer season is 1 June to 30 September; the other months use the All day rates.",
+   "provider_id": "idaho-power",
+   "provider": "Idaho Power Company",
+   "tariff_id": "schedule-1-residential-standard",
+   "name": "Schedule 1 Residential Service, Standard Plan",
+   "regions": [
+    "US-ID"
+   ],
+   "page": "https://docs.idahopower.com/pdfs/aboutus/ratesregulatory/tariffs/156.pdf",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer first half",
+     "hours": "00:00-12:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Summer second half",
+     "hours": "12:00-00:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.099332",
+    "Summer first half": "0.121195",
+    "Summer second half": "0.121195"
+   },
+   "riders": "base service and energy charges only; adjustment schedules 54, 55, 91, 95, 96 and 98 are not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "timezone": "America/Denver",
+   "fixed_monthly": "12.00",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "400",
+       "0.08702"
+      ],
+      [
+       "400",
+       null,
+       "0.110852"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Summer first half",
+      "Summer second half"
+     ],
+     "blocks": [
+      [
+       "0",
+       "400",
+       "0.098332"
+      ],
+      [
+       "400",
+       null,
+       "0.125263"
+      ]
+     ]
+    }
+   ],
+   "skipped": "Single-family single phase customer charge. Three phase and multi-family charges are left out. The energy sheet is dated 10 August 2026 and the customer charge sheet 25 April 2025.",
+   "provider_id": "rocky-mountain-power",
+   "provider": "Rocky Mountain Power (PacifiCorp)",
+   "tariff_id": "schedule-1-residential-utah",
+   "name": "Schedule 1 Residential Service (Utah)",
+   "regions": [
+    "US-UT"
+   ],
+   "page": "https://www.rockymountainpower.net/content/dam/pcorp/documents/en/rockymountainpower/rates-regulation/utah/rates/001_Residential_Service.pdf",
+   "effective_from": "2026-08-10",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer first half",
+     "hours": "00:00-12:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Summer second half",
+     "hours": "12:00-00:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.08702",
+    "Summer first half": "0.098332",
+    "Summer second half": "0.098332"
+   },
+   "riders": "energy charges as printed on the schedule; the surcharge adjustment of Schedule 80 is not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "timezone": "America/Denver",
+   "fixed_monthly": "12.00",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "On-peak is 6 pm to 10 pm Monday to Friday except holidays; the sheet's holiday list may differ from the holidays the engine applies. Single-family single phase customer charge.",
+   "provider_id": "rocky-mountain-power",
+   "provider": "Rocky Mountain Power (PacifiCorp)",
+   "tariff_id": "schedule-1-residential-utah-tou",
+   "name": "Schedule 1 Residential Service, Time-of-Use Option (Utah)",
+   "regions": [
+    "US-UT"
+   ],
+   "page": "https://www.rockymountainpower.net/content/dam/pcorp/documents/en/rockymountainpower/rates-regulation/utah/rates/001_Residential_Service.pdf",
+   "effective_from": "2026-08-10",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer off-peak first half",
+     "hours": "00:00-12:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Summer off-peak second half",
+     "hours": "12:00-00:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Winter on-peak",
+     "hours": "18:00-22:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "name": "Summer on-peak",
+     "hours": "18:00-22:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.066111",
+    "Summer off-peak first half": "0.074705",
+    "Summer off-peak second half": "0.074705",
+    "Winter on-peak": "0.297498",
+    "Summer on-peak": "0.336173"
+   },
+   "riders": "energy charges as printed on the schedule; the surcharge adjustment of Schedule 80 is not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "23.00",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Single phase basic charge only. A 2026 compliance filing (docket 20000-687-ET-25) was not found on the tariff page.",
+   "provider_id": "rocky-mountain-power",
+   "provider": "Rocky Mountain Power (PacifiCorp)",
+   "tariff_id": "schedule-2-residential-wyoming",
+   "name": "Schedule 2 Residential Service (Wyoming)",
+   "regions": [
+    "US-WY"
+   ],
+   "page": "https://www.rockymountainpower.net/content/dam/pcorp/documents/en/rockymountainpower/rates-regulation/wyoming/rates/002_Residential_Service.pdf",
+   "effective_from": "2025-11-17",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.08136"
+   },
+   "riders": "total of the delivery, transmission and generation charges as printed; adjustment Schedules 92, 93, 95, 191 and 198 are not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "timezone": "America/Los_Angeles",
+   "fixed_monthly": "27.00",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "The sheet prints a 1 January 2027 column with higher prices. Off-peak holidays follow the sheet's own list, which may differ from the engine's. The low-use option is left out.",
+   "provider_id": "sacramento-municipal-utility-district",
+   "provider": "Sacramento Municipal Utility District",
+   "tariff_id": "r-tod-residential-time-of-day",
+   "name": "Residential Time-of-Day (5-8 p.m.) Rate Schedule R-TOD (RT02)",
+   "regions": [
+    "US-CA"
+   ],
+   "page": "https://smud.org/-/media/Documents/Rate-Information/Rates/1-R-TOD.ashx",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Non-summer peak",
+     "hours": "17:00-20:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "name": "Summer off-peak first half",
+     "hours": "00:00-12:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Summer off-peak second half",
+     "hours": "12:00-00:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Summer mid-peak",
+     "hours": "12:00-00:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Summer peak",
+     "hours": "17:00-20:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.1285",
+    "Non-summer peak": "0.1776",
+    "Summer off-peak first half": "0.1550",
+    "Summer off-peak second half": "0.1550",
+    "Summer mid-peak": "0.2139",
+    "Summer peak": "0.3765"
+   },
+   "riders": "electricity usage charges and system infrastructure fixed charge as printed in the column effective 1 January 2026; the Hydro Generation Adjustment (Schedule HGA) is not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "timezone": "America/Los_Angeles",
+   "fixed_monthly": "27.00",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "The sheet prints a 1 January 2027 column with higher prices.",
+   "provider_id": "sacramento-municipal-utility-district",
+   "provider": "Sacramento Municipal Utility District",
+   "tariff_id": "r-residential-fixed-rate",
+   "name": "Residential Service Rate Schedule R, Fixed Rate (RF01)",
+   "regions": [
+    "US-CA"
+   ],
+   "page": "https://smud.org/-/media/Documents/Rate-Information/Rates/1-R.ashx",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer first half",
+     "hours": "00:00-12:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Summer second half",
+     "hours": "12:00-00:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.1371",
+    "Summer first half": "0.2189",
+    "Summer second half": "0.2189"
+   },
+   "riders": "electricity usage charge and system infrastructure fixed charge as printed in the column effective 1 January 2026; the Hydro Generation Adjustment (Schedule HGA) is not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "14.00",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "The sheet prints the date as 'In Effect as of October 31, 2026', not as an effective date. The optional time-of-use adders are left out.",
+   "provider_id": "pacific-power",
+   "provider": "Pacific Power (PacifiCorp)",
+   "tariff_id": "schedule-4-residential-single-family",
+   "name": "Schedule 4 Residential, single family (Oregon)",
+   "regions": [
+    "US-OR"
+   ],
+   "page": "https://www.pacificpower.net/content/dam/pcorp/documents/en/pacificpower/rates-regulation/oregon/tariffs/Oregon_Price_Summary.pdf",
+   "effective_from": "2026-10-31",
+   "check_by": "2027-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.14128"
+   },
+   "riders": "combined delivery and supply subtotal as printed; the system benefits charge, Energy Trust charge, public purpose charge, BPA credit and the Schedule 91 and 92 per-meter charges are not included"
+  },
+  {
+   "provider_id": "holyoke-gas-and-electric",
+   "provider": "Holyoke Gas & Electric Department",
+   "tariff_id": "residential-dpu-239e",
+   "name": "Residential Electric Schedule (Mass. DPU 239E)",
+   "regions": [
+    "US-MA"
+   ],
+   "page": "https://www.hged.com/residential/res-rates/239e-Residential-Electric-Sched-26.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.16682"
+   },
+   "fixed_monthly": "5.55",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "all kWh charge as printed; renewable energy charge 0.00050 per kWh, purchased power adjustment and hydroelectric adjustment excluded; the 10% prompt payment discount is not applied",
+   "skipped": ""
+  },
+  {
+   "provider_id": "shrewsbury-electric-and-cable-operations",
+   "provider": "Shrewsbury Electric and Cable Operations (SELCO)",
+   "tariff_id": "residential-1r",
+   "name": "Residential bill code 1R",
+   "regions": [
+    "US-MA"
+   ],
+   "page": "https://selco.shrewsburyma.gov/electric-rates/",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-11-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.1709"
+   },
+   "fixed_monthly": "13.17",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "the printed total price without the customer charge for bills issued as of 1 November 2026, which includes distribution, generation and transmission adjustment, transmission, NYPA credit and generation",
+   "skipped": "Income qualified and net metered classes not read. The web rate page is newer than the March 2026 tariff PDF, whose table printed 0.1545 with a different adjustment and NYPA credit."
+  },
+  {
+   "provider_id": "norwich-public-utilities",
+   "provider": "Norwich Public Utilities",
+   "tariff_id": "residential-eres",
+   "name": "Residential Electric Service Rate ERES",
+   "regions": [
+    "US-CT"
+   ],
+   "page": "https://norwichpublicutilities.com/DocumentCenter/View/762/Electric-Service-Rates-Effective-11-01-26",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-11-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.16612"
+   },
+   "fixed_monthly": "26.21",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "all kWh charge as printed; Purchased Power Adjustment and Energy Efficiency Fund charge excluded",
+   "skipped": "The sheet also prints steps for 1 November 2027 (0.17477, customer charge 28.02) and 2028. Generation credit for customer generation not used."
+  },
+  {
+   "provider_id": "wallingford-electric-division",
+   "provider": "Wallingford Electric Division",
+   "tariff_id": "residential-rate-1",
+   "name": "Rate No. 1 Residential",
+   "regions": [
+    "US-CT"
+   ],
+   "page": "https://www.wallingfordct.gov/Customer-Content/www/CMS/files/Electric_Division/Rate_Tariffs_FY_27_Quick_Reference.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-08-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.1516"
+   },
+   "fixed_monthly": "19.90",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "energy charge as printed; Power Cost Adjustment (0.020910 for 1 July to 31 December 2026) excluded",
+   "skipped": "Quick reference sheet gives the period 1 August 2026 to 31 July 2027 and prints no separate effective date line."
+  },
+  {
+   "provider_id": "city-of-dover-electric",
+   "provider": "City of Dover Electric",
+   "tariff_id": "residential-r",
+   "name": "Residential Service Classification R",
+   "regions": [
+    "US-DE"
+   ],
+   "page": "https://www.cityofdover.gov/media/Customer%20Service/rates-and-tariffs/rates-tariffs-as-of-07012026--final-update.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-07-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.1668"
+   },
+   "fixed_monthly": "11.24",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "energy charge as printed; Purchase Cost Adjustment, public utility tax and green energy fund rider (0.000178 per kWh) excluded",
+   "skipped": ""
+  },
+  {
+   "provider_id": "lansing-board-of-water-and-light",
+   "provider": "Lansing Board of Water & Light",
+   "tariff_id": "residential-res1",
+   "name": "Standard Residential Electric Service RES1",
+   "regions": [
+    "US-MI"
+   ],
+   "page": "https://www.lbwl.com/documents/bwl-proposed-2027-rates",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "On-peak summer",
+     "hours": "13:00-20:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "On-peak winter",
+     "hours": "13:00-20:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.15040",
+    "On-peak summer": "0.17777",
+    "On-peak winter": "0.17409"
+   },
+   "timezone": "America/Detroit",
+   "fixed_monthly": "23.00",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base commodity charge only, surcharges and riders on separate schedules excluded",
+   "skipped": "The schedule pages are headed Proposed (FY2027 schedules, Effective Date 10/1/2026). The board's news release of 2026-08-11 says the increase was approved and takes effect on 1 October 2026, but no page headed as adopted was found. Weekday US holidays that are listed as off-peak are not modelled. Off-peak Saturday and Sunday use the All day rate. Off-Peak Savers RESTOU and other residential rates not read."
+  },
+  {
+   "provider_id": "cedar-falls-utilities",
+   "provider": "Cedar Falls Utilities",
+   "tariff_id": "residential-el-100",
+   "name": "Residential Service EL-100",
+   "regions": [
+    "US-IA"
+   ],
+   "page": "https://www.cfu.net/filesimages/Utilities%20PDFs/2026%20Electric%20Rate%20Schedules.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.0648",
+    "Summer": "0.0648"
+   },
+   "fixed_monthly": "23.75",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "800",
+       "0.0648"
+      ],
+      [
+       "800",
+       null,
+       "0.0590"
+      ]
+     ]
+    }
+   ],
+   "riders": "base rates only, Energy Cost Adjustment and Revenue Giveback Adjustment excluded",
+   "skipped": "All day is the October to May band, with 0.0648 for the first 800 kWh and 0.0590 above. Summer (June to September) is 0.0648 for all kWh. The $1.55 per meter Public Street Lighting fee (rider PSL, dated 2016) and the rural service fee are not included. Rural, all-electric (EL-150), time-of-use and energy exchange schedules not entered."
+  },
+  {
+   "provider_id": "rochester-public-utilities",
+   "provider": "Rochester Public Utilities",
+   "tariff_id": "residential-service",
+   "name": "Residential Service",
+   "regions": [
+    "US-MN"
+   ],
+   "page": "https://www.rpu.org/media/oasgqxox/2026-2027-rpu-rate-schedule-ada.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-01-15",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.12619",
+    "Summer": "0.15074"
+   },
+   "fixed_monthly": "24.44",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rates only, Power Cost Adjustment excluded",
+   "skipped": "The 2026 column is entered. The same sheet prints 2027 values (customer charge $26.00, non-summer $0.13483, summer $0.16108) that start in January 2027, so replace this entry then. All day is the non-summer rate (January to May, October to December). Dual fuel, high efficiency HVAC and time-of-use schedules not entered."
+  },
+  {
+   "provider_id": "austin-utilities",
+   "provider": "Austin Utilities",
+   "tariff_id": "residential-110",
+   "name": "Residential Service (110)",
+   "regions": [
+    "US-MN"
+   ],
+   "page": "https://www.austinutilities.com/assetmanager/downloads/rates/Electric%20Rates%202026%20updated20260721151247.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.12033"
+   },
+   "fixed_monthly": "19.00",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rates only, Cost Adjustment (CA) excluded",
+   "skipped": "The sheet prints Effective Date: Jan 2026 with no day, so 2026-01-01 is the first of that month. Issued 11/17/25. All-electric schedule 115 not entered."
+  },
+  {
+   "provider_id": "austin-energy",
+   "provider": "Austin Energy",
+   "tariff_id": "residential-service-inside-city",
+   "name": "Residential Service (inside city limits)",
+   "regions": [
+    "US-TX"
+   ],
+   "page": "https://austinenergy.com/-/media/Project/Websites/shared/PDFs/Rates/City-of-Austin-Electric-Tariff-FY-2026-2027.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.04872"
+   },
+   "fixed_monthly": "17.35",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "300",
+       "0.04872"
+      ],
+      [
+       "300",
+       "900",
+       "0.05395"
+      ],
+      [
+       "900",
+       "2000",
+       "0.07901"
+      ],
+      [
+       "2000",
+       null,
+       "0.11428"
+      ]
+     ]
+    }
+   ],
+   "riders": "energy charges only, the Power Supply Adjustment (0.03912 per kWh), Community Benefit Charges (0.00415, 0.00272 and 0.00410 per kWh), Regulatory Charge (0.01799 per kWh) and the Administrative Adjustment to the Power Supply Adjustment printed on other sheets of the tariff are excluded; no all-in total is printed",
+   "skipped": "Outside city limits column left out. Customer Assistance Program discount, Value of Solar and the optional time-of-day rate left out."
+  },
+  {
+   "provider_id": "ozarks-electric-cooperative",
+   "provider": "Ozarks Electric Cooperative",
+   "tariff_id": "residential-arkansas",
+   "name": "Arkansas Residential / General Service",
+   "regions": [
+    "US-AR"
+   ],
+   "page": "https://www.ozarksecc.com/storyblok-asset/x/29feef2a58/2026-oecc-member-handbook-ar-aug-2026.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-06-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.089860",
+    "Summer": "0.099860"
+   },
+   "fixed_monthly": "27.00",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.089860"
+      ],
+      [
+       "1000",
+       null,
+       "0.084860"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       null,
+       "0.099860"
+      ]
+     ]
+    }
+   ],
+   "riders": "base rates only, the fuel adjustment charge and debt reduction adjustment itemised on the bill excluded",
+   "skipped": "Read from the August 2026 member handbook, which prints 'Monthly Rate (Effective June 1, 2026)', not from a stand-alone tariff sheet. All day is the off-peak season (November to April), Summer is the peak season (May to October). Energy Flex Plan pilot left out."
+  },
+  {
+   "provider_id": "sawnee-emc",
+   "provider": "Sawnee Electric Membership Corporation",
+   "tariff_id": "residential-h-26",
+   "name": "Residential Service Schedule H-26",
+   "regions": [
+    "US-GA"
+   ],
+   "page": "https://file.sawnee.coop/web-docs/rates/Residential-Service-Rate-Schedule-H26.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-02",
+   "check_by": "2027-01-04",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.0767",
+    "Summer": "0.0767"
+   },
+   "fixed_monthly": "28.85",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "500",
+       "0.0767"
+      ],
+      [
+       "500",
+       "1000",
+       "0.0736"
+      ],
+      [
+       "1000",
+       null,
+       "0.0540"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       "500",
+       "0.0767"
+      ],
+      [
+       "500",
+       "1000",
+       "0.0736"
+      ],
+      [
+       "1000",
+       null,
+       "0.0860"
+      ]
+     ]
+    }
+   ],
+   "riders": "base rates only, the wholesale power cost adjustment excluded",
+   "skipped": "Single-phase base charge written; three-phase is $51.00. All day is October to May. The sheet prints its revision history, the last line is 'May 15, 2025 / January 2, 2026'. Time-of-use schedule left out."
+  },
+  {
+   "provider_id": "piedmont-emc",
+   "provider": "Piedmont Electric Membership Corporation",
+   "tariff_id": "residential-rs",
+   "name": "Residential Service Schedule RS",
+   "regions": [
+    "US-NC"
+   ],
+   "page": "https://pemc.coop/wp-content/uploads/2026/07/Piedmont_Rates_05012026.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-05-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.1302"
+   },
+   "fixed_monthly": "41.00",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.1302"
+      ],
+      [
+       "1000",
+       null,
+       "0.0962"
+      ]
+     ]
+    }
+   ],
+   "riders": "base rates only, the wholesale power cost adjustment, energy efficiency rider, REPS adjustment and storm damage rider excluded",
+   "skipped": "Single-phase facilities charge written; three-phase is $92.00. Energy efficient, Energy Star, time-of-day and demand schedules left out."
+  },
+  {
+   "provider_id": "tupelo-water-and-light",
+   "provider": "Tupelo Water and Light Department",
+   "tariff_id": "residential-electric",
+   "name": "Residential Electric Rates",
+   "regions": [
+    "US-MS"
+   ],
+   "page": "https://www.tupeloms.gov/wp-content/uploads/2026/08/Residential-Electric-Rates-Effective-2026-08.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-08-01",
+   "check_by": "2027-02-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.08430"
+   },
+   "fixed_monthly": "11.56",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "energy charge only, the TVA fuel cost adjustment (printed as 0.02634 per kWh) excluded",
+   "skipped": "The city posts a new monthly file, so a newer file may exist. The base figures were the same in the July 2026 file."
+  },
+  {
+   "provider_id": "cullman-electric-cooperative",
+   "provider": "Cullman Electric Cooperative",
+   "tariff_id": "residential-rate-class",
+   "name": "Residential Rate Class",
+   "regions": [
+    "US-AL"
+   ],
+   "page": "https://cullmanec.com/sites/default/files/documents/Cullman%20EC%20Rates%20November%202026.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-11-01",
+   "check_by": "2027-01-31",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.11900"
+   },
+   "fixed_monthly": "42.54",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "all figures printed on the sheet, which has no separate fuel line",
+   "skipped": "Customer charge for under 400 amps, 400 amps and over is $48.54. A hydro credit of $1.54 a month is printed and not netted off. The sheet is headed 'Transition Period' and the September 2026 file (summer period) printed 12.327 cents, so the figure changes by TVA season."
+  },
+  {
+   "provider_id": "southern-pine-electric-power-association",
+   "provider": "Southern Pine Electric Power Association",
+   "tariff_id": "residential-rate-a",
+   "name": "Residential Service Rate Schedule A",
+   "regions": [
+    "US-MS"
+   ],
+   "page": "https://southernpine.coop/wp-content/uploads/RS-A.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-01-04",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.09761"
+   },
+   "fixed_monthly": null,
+   "standing_daily": "1.50",
+   "tiers": [],
+   "riders": "base energy charge only, the environmental compliance charge and cost of power adjustment excluded",
+   "skipped": "Residential time-of-use schedule left out."
+  },
+  {
+   "provider_id": "lakeland-electric",
+   "provider": "Lakeland Electric",
+   "tariff_id": "residential-rs",
+   "name": "Rate Schedule RS Residential Service",
+   "regions": [
+    "US-FL"
+   ],
+   "page": "https://cdn.kubra.com/a_published/lakelandelectric/assets-docs/le%20tariff%20effective%20oct%201.%202026.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.05673"
+   },
+   "fixed_monthly": "15.25",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.05673"
+      ],
+      [
+       "1000",
+       "1500",
+       "0.06699"
+      ],
+      [
+       "1500",
+       null,
+       "0.07412"
+      ]
+     ]
+    }
+   ],
+   "riders": "base energy charge only, the fuel charge (BA-1), taxes and fees (BA-2) and environmental compliance charge (BA-3) excluded",
+   "skipped": "Shift to Save time-of-day (RSX-1) and the demand schedule (RSD) left out. Solar customers must take RSD from 2026-01-01."
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "20.00",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "600",
+       "0.11424"
+      ],
+      [
+       "600",
+       null,
+       "0.12712"
+      ]
+     ]
+    }
+   ],
+   "skipped": "The seasonal charge of $20.00 and the Schedule 57 tax rate ($0.000923) are left out.",
+   "provider_id": "avista-utilities-idaho",
+   "provider": "Avista Utilities",
+   "tariff_id": "schedule-1-residential-service",
+   "name": "Schedule 1 Residential Service",
+   "regions": [
+    "US-ID"
+   ],
+   "page": "https://www.myavista.com/-/media/myavista/content-documents/our-rates-and-tariffs/id/ideshortcuts10126.pdf",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.11424"
+   },
+   "riders": "the printed billing total, which includes Schedules 59, 66, 75 and 91; Schedule 58 is excluded and the Schedule 57 tax adjustment is not added"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "10.00",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "800",
+       "0.12748"
+      ],
+      [
+       "800",
+       "1500",
+       "0.14553"
+      ],
+      [
+       "1500",
+       null,
+       "0.16750"
+      ]
+     ]
+    }
+   ],
+   "skipped": "",
+   "provider_id": "avista-utilities-washington",
+   "provider": "Avista Utilities",
+   "tariff_id": "schedule-1-residential-service",
+   "name": "Schedule 1 Residential Service",
+   "regions": [
+    "US-WA"
+   ],
+   "page": "https://www.myavista.com/-/media/myavista/content-documents/our-rates-and-tariffs/wa/wae2calcresbills11126.pdf",
+   "effective_from": "2026-11-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.12748"
+   },
+   "riders": "includes the effect of Schedules 59, 64, 66, 75, 78, 88, 91, 92, 93, 98 and 99; franchise fees excluded"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "18.50",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "The optional time-of-use plans (OD-1 TOU) are not entered.",
+   "provider_id": "sierra-pacific-power",
+   "provider": "Sierra Pacific Power Company d/b/a NV Energy",
+   "tariff_id": "d-1-domestic-service",
+   "name": "Domestic Service (D-1)",
+   "regions": [
+    "US-NV"
+   ],
+   "page": "https://www.nvenergy.com/publish/content/dam/nvenergy/bill_inserts/2026/10_oct/spp_nv_resrates-10_1_30.pdf",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-04-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.11386"
+   },
+   "riders": "the printed Total Effective Rate Per kWh, which adds DEAA, TRED, EE, NDPP, ESAP and the UEC of $0.00039 to the base $0.11240"
+  },
+  {
+   "read_on": "2026-12-01",
+   "timezone": "America/Boise",
+   "fixed_monthly": "25.00",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.102638"
+      ],
+      [
+       "1000",
+       null,
+       "0.117577"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Summer first half",
+      "Summer second half"
+     ],
+     "blocks": [
+      [
+       "0",
+       "700",
+       "0.120214"
+      ],
+      [
+       "700",
+       null,
+       "0.138140"
+      ]
+     ]
+    }
+   ],
+   "skipped": "The Schedule 36 time-of-day plan is left out because the sheet does not print its hours. Summer is June to October and the other months use the All day rates. The sheet is headed In Effect as of June 1, 2026.",
+   "provider_id": "rocky-mountain-power",
+   "provider": "Rocky Mountain Power (PacifiCorp)",
+   "tariff_id": "schedule-1-residential-idaho",
+   "name": "Schedule 1 Residential Service (Idaho)",
+   "regions": [
+    "US-ID"
+   ],
+   "page": "https://www.rockymountainpower.net/content/dam/pcorp/documents/en/rockymountainpower/rates-regulation/idaho/ID_Price_Summary.pdf",
+   "effective_from": "2026-06-01",
+   "check_by": "2027-04-15",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer first half",
+     "hours": "00:00-12:00",
+     "months": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "name": "Summer second half",
+     "hours": "12:00-00:00",
+     "months": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.102638",
+    "Summer first half": "0.120214",
+    "Summer second half": "0.120214"
+   },
+   "riders": "the printed combined effective rate (base plus Schedules 92, 94 and 98); the Schedule 191 charge (1.92 percent) and the Schedule 34 BPA credit are not included"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "12.29",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Three-phase and multi-family basic charges are left out.",
+   "provider_id": "pacific-power-washington",
+   "provider": "Pacific Power (PacifiCorp)",
+   "tariff_id": "schedule-16-residential-service",
+   "name": "Schedule 16 Residential Service",
+   "regions": [
+    "US-WA"
+   ],
+   "page": "https://www.pacificpower.net/content/dam/pcorp/documents/en/pacificpower/rates-regulation/washington/WA_Price_Summary.pdf",
+   "effective_from": "2026-11-07",
+   "check_by": "2027-03-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.13331"
+   },
+   "riders": "the printed combined effective rate including Schedules 97 and 99; fixed charge is the $8.50 single-phase single-family basic charge plus the $3.79 Schedule 91 charge; Schedule 98 credit (1.217 cents, not applicable to all customers) excluded"
+  },
+  {
+   "read_on": "2026-12-01",
+   "timezone": "America/Los_Angeles",
+   "fixed_monthly": "14.29",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Three-phase and multi-family basic charges are left out.",
+   "provider_id": "pacific-power-washington",
+   "provider": "Pacific Power (PacifiCorp)",
+   "tariff_id": "schedule-19-optional-time-of-use-pilot",
+   "name": "Schedule 19 Optional Residential Service Time of Use Pilot Program",
+   "regions": [
+    "US-WA"
+   ],
+   "page": "https://www.pacificpower.net/content/dam/pcorp/documents/en/pacificpower/rates-regulation/washington/WA_Price_Summary.pdf",
+   "effective_from": "2026-11-07",
+   "check_by": "2027-03-01",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer on-peak",
+     "hours": "14:00-22:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Winter morning on-peak",
+     "hours": "06:00-08:00",
+     "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "name": "Winter evening on-peak",
+     "hours": "16:00-22:00",
+     "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.11086",
+    "Summer on-peak": "0.16391",
+    "Winter morning on-peak": "0.16391",
+    "Winter evening on-peak": "0.16391"
+   },
+   "riders": "the printed combined effective rates including Schedules 97 and 99; All day is the off-peak rate; fixed charge is $8.50 basic plus $2.00 time-of-use metering plus $3.79 Schedule 91; Schedule 98 credit excluded"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": null,
+   "standing_daily": "1.154",
+   "tiers": [],
+   "skipped": "",
+   "provider_id": "montana-dakota-utilities-wyoming",
+   "provider": "Montana-Dakota Utilities Co.",
+   "tariff_id": "rate-10-residential-electric-service",
+   "name": "Residential Electric Service Rate 10",
+   "regions": [
+    "US-WY"
+   ],
+   "page": "https://www.montana-dakota.com/wp-content/uploads/PDFs/Rates-Tariffs/Wyoming/Electric/WYElectricRateSummarySheet.pdf",
+   "effective_from": "2026-05-01",
+   "check_by": "2027-04-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.11469"
+   },
+   "riders": "the printed total per kWh: energy charge $0.05537 plus Power Supply Cost Adjustment $0.05932"
+  },
+  {
+   "read_on": "2026-12-01",
+   "fixed_monthly": "19.50",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "300",
+       "0.1800"
+      ],
+      [
+       "300",
+       null,
+       "0.2782"
+      ]
+     ]
+    }
+   ],
+   "skipped": "The meter service size charge ($4.45 for a typical single-family meter) is not in the fixed charge. The electric vehicle time-of-use plan is left out. The page says All the electric rates shown below are in effect as of January 1, 2026.",
+   "provider_id": "burbank-water-and-power",
+   "provider": "Burbank Water and Power",
+   "tariff_id": "residential-electric-service",
+   "name": "Residential Rates",
+   "regions": [
+    "US-CA"
+   ],
+   "page": "https://burbankwaterandpower.com/electric/rates-and-charges",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.1800"
+   },
+   "riders": "the printed composite rate (energy plus the Energy Cost Adjustment Charge of $0.0340, which can move up to 10 percent a month)"
+  }
+ ]
+}

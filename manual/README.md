@@ -14,6 +14,7 @@ tariff files under `tariffs/`.
 | `au-sa-water.json` | `au_sa_water` | SA Water's residential water prices page, 2026-27 |
 | `sg-pub-water.json` | `sg_pub_water` | PUB's water price page |
 | `equipment-prices.json` | `typed_prices` | Official pages and reports of equipment prices (Croatia ceilings, Poland average) |
+| `us-utilities.json` | `us-utility-rate-sheets` | Each US utility's own residential rate sheet, one entry per plan, read twice |
 | `equipment-incentives.json` | `typed_incentives` | Official pages of grants and tax credits for solar, batteries and heat pumps (NL, AT, HR, NZ, AU Victoria, JP, CZ, US, HK) |
 
 Rules:
