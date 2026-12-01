@@ -1,4 +1,4 @@
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 # Spain: electricity tariff status
 
@@ -55,11 +55,11 @@ Last updated: 2026-11-30
 | nobe.es | Tarifa tipo 2.0 TD | import | Current | 2026-09-24 | open | 2 | 2026-11-29 | es-cnmc |
 | nordy.es | Tarifa 24 H | import | Current | 2026-07-17 | open | 2 | 2026-11-29 | es-cnmc |
 | nordy.es | Tarifa fija 3P Nordy | import | Current | 2026-06-12 | open | 2 | 2026-11-29 | es-cnmc |
-| octopusenergy.es | OCTOPUS 3 | import | Current | 2026-10-02 | open | 1 | 2026-10-02 | es-cnmc |
-| octopusenergy.es | OCTOPUS GO (Vehículo eléctrico) | import | Current | 2026-06-16 | open | 1 | 2026-06-16 | es-cnmc |
-| octopusenergy.es | OCTOPUS RELAX | import | Current | 2026-07-27 | open | 1 | 2026-07-27 | es-cnmc |
+| octopusenergy.es | OCTOPUS 3 | import | Current | 2026-10-02 | open | 2 | 2026-10-02 | es-cnmc |
+| octopusenergy.es | OCTOPUS GO (Vehículo eléctrico) | import | Current | 2026-06-16 | open | 2 | 2026-06-16 | es-cnmc |
+| octopusenergy.es | OCTOPUS RELAX | import | Current | 2026-07-27 | open | 2 | 2026-07-27 | es-cnmc |
 | octopusenergy.es | Octopus Relax Dúo | import | Current | 2026-11-22 | open | 1 | 2026-11-22 | es-cnmc |
-| octopusenergy.es | OCTOPUS SOLAR | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | es-cnmc |
+| octopusenergy.es | OCTOPUS SOLAR | import | Current | 2026-09-01 | open | 2 | 2026-09-01 | es-cnmc |
 | papernest.es | Tarifa 24h | import | Current | 2026-09-01 | open | 2 | 2026-11-29 | es-cnmc |
 | qener.es | 2.0 TD Fija | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | es-cnmc |
 | urusenergy.com | URUS 3P | import | Current | 2026-11-01 | open | 2 | 2026-11-29 | es-cnmc |
