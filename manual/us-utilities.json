@@ -3934,6 +3934,306 @@
     "All day": "0.1800"
    },
    "riders": "the printed composite rate (energy plus the Energy Cost Adjustment Charge of $0.0340, which can move up to 10 percent a month)"
+  },
+  {
+   "provider_id": "aes-ohio-delivery",
+   "provider": "AES Ohio (Dayton Power and Light)",
+   "tariff_id": "residential-d17-delivery",
+   "name": "AES Ohio territory, Delivery, Electric Distribution Service Residential Sheet D17",
+   "regions": [
+    "US-OH"
+   ],
+   "page": "https://vault.aes.com/sites/aesvault.com/files/2026-01/D17-Residential-1-1-2026.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-01-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.0493180"
+   },
+   "fixed_monthly": "9.75",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "distribution customer charge and distribution energy charge only, riders on Sheets D27 to D30 and others excluded",
+   "skipped": "Delivery only. Transmission (Sheet T8) is separate. Supply is the separate Standard Offer entry. Residential Heating (D18) not entered.",
+   "extra": {
+    "component": "network"
+   }
+  },
+  {
+   "provider_id": "aes-ohio-default-supply",
+   "provider": "AES Ohio (Dayton Power and Light)",
+   "tariff_id": "residential-standard-offer-g10-supply",
+   "name": "AES Ohio territory, Default supply, Electric Generation Service Standard Offer Rate Residential Sheet G10",
+   "regions": [
+    "US-OH"
+   ],
+   "page": "https://vault.aes.com/sites/aesvault.com/files/2026-06/G10-Standard-Offer-Rate-6-1-2026.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-06-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.1085598"
+   },
+   "fixed_monthly": null,
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "generation (standard offer) energy charge only, non-PIPP. Distribution, transmission and riders excluded",
+   "skipped": "Supply only, pairs with aes-ohio-delivery. Residential Heating prints 0.1085598 summer and 0.0918275 winter (not entered). PIPP customers pay 0.1046067.",
+   "extra": {
+    "component": "supply"
+   }
+  },
+  {
+   "provider_id": "ppl-electric-delivery",
+   "provider": "PPL Electric Utilities",
+   "tariff_id": "residential-rs-delivery",
+   "name": "PPL Electric Utilities delivery, Residential Service RS",
+   "regions": [
+    "US-PA"
+   ],
+   "page": "https://www.pplelectric.com/site/-/media/PPLElectric/At-Your-Service/Docs/Current-Electric-Tariff/2026/October/402master4_posted-10-2-26.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.06175"
+   },
+   "fixed_monthly": "15.00",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "distribution charge as printed (includes ACR 5, USR and SDER); transmission, generation supply and other riders excluded",
+   "skipped": "Time-of-use and thermal storage rates not read.",
+   "extra": {
+    "component": "network"
+   }
+  },
+  {
+   "provider_id": "ppl-electric-default-supply",
+   "provider": "PPL Electric Utilities",
+   "tariff_id": "residential-rs-price-to-compare",
+   "name": "PPL Electric default service (price to compare), Residential RS",
+   "regions": [
+    "US-PA"
+   ],
+   "page": "https://www.pplelectric.com/site/-/media/PPLElectric/At-Your-Service/Docs/Current-Electric-Tariff/2026/November/PTC_Effective-Date_12-01-26.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-12-01",
+   "check_by": "2027-05-31",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.14428"
+   },
+   "fixed_monthly": null,
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "Price to Compare as printed, one total for generation supply (10.133c) and transmission (4.295c); valid 2026-12-01 to 2027-05-31",
+   "skipped": "Time-of-use default service rates not read.",
+   "extra": {
+    "component": "supply"
+   }
+  },
+  {
+   "provider_id": "potomac-edison-maryland-delivery",
+   "provider": "Potomac Edison Maryland",
+   "tariff_id": "residential-schedule-r-delivery",
+   "name": "Potomac Edison Maryland delivery, Residential Service Schedule R",
+   "regions": [
+    "US-MD"
+   ],
+   "page": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/pending-tariff-revisions/PEMD%20Residential%20SOS%20January%202026.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-06-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.02287"
+   },
+   "fixed_monthly": "6.00",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "fixed and variable distribution charges as printed; the transmission charge (0.396c) applies only to Standard Offer customers and is excluded, as are surcharges and riders",
+   "skipped": "",
+   "extra": {
+    "component": "network"
+   }
+  },
+  {
+   "provider_id": "potomac-edison-maryland-default-supply",
+   "provider": "Potomac Edison Maryland",
+   "tariff_id": "residential-schedule-r-sos",
+   "name": "Potomac Edison Maryland Residential SOS, Schedule R electric supply charge",
+   "regions": [
+    "US-MD"
+   ],
+   "page": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/pending-tariff-revisions/PEMD%20Residential%20SOS%20January%202026.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-06-01",
+   "check_by": "2027-05-31",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.10209",
+    "Summer": "0.10824"
+   },
+   "fixed_monthly": null,
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "electric supply charge as printed, summer 2026-06-01 to 2026-09-30, non-summer (All day) 2026-10-01 to 2027-05-31; the transmission charge (0.396c) is a separate item and excluded",
+   "skipped": "",
+   "extra": {
+    "component": "supply"
+   }
+  },
+  {
+   "provider_id": "unitil-massachusetts-delivery",
+   "provider": "Unitil (Fitchburg Gas and Electric Light)",
+   "tariff_id": "residential-r1-delivery",
+   "name": "Unitil Massachusetts delivery, Standard Residential Rate R1",
+   "regions": [
+    "US-MA"
+   ],
+   "page": "https://unitil.com/rates/resident-massachusetts-electric",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-11-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.27798"
+   },
+   "fixed_monthly": "8.50",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "customer charge and Total Delivery Charge as printed (distribution, transmission, net metering, distributed solar, energy efficiency and renewable resource items); Basic Service excluded",
+   "skipped": "",
+   "extra": {
+    "component": "network"
+   }
+  },
+  {
+   "provider_id": "unitil-massachusetts-default-supply",
+   "provider": "Unitil (Fitchburg Gas and Electric Light)",
+   "tariff_id": "residential-r1-basic-service",
+   "name": "Unitil Massachusetts Basic Service, Standard Residential Rate R1 fixed price",
+   "regions": [
+    "US-MA"
+   ],
+   "page": "https://unitil.com/rates/resident-massachusetts-electric",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-08-01",
+   "check_by": "2027-01-31",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.18921"
+   },
+   "fixed_monthly": null,
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "fixed Basic Service charge for 2026-08-01 to 2027-01-31 as printed; the monthly variable charge is left out",
+   "skipped": "",
+   "extra": {
+    "component": "supply"
+   }
+  },
+  {
+   "provider_id": "liberty-new-hampshire-delivery",
+   "provider": "Liberty Utilities New Hampshire",
+   "tariff_id": "residential-rate-d-delivery",
+   "name": "Liberty Utilities New Hampshire delivery, Domestic Rate D",
+   "regions": [
+    "US-NH"
+   ],
+   "page": "https://new-hampshire.libertyutilities.com/uploads/2026-10%20Summary%20of%20Rates%20for%20Electricity%20Delivery%20Service.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-03-31",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.12531"
+   },
+   "fixed_monthly": "14.74",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "customer charge and Total Delivery Service as printed (distribution, reconciliation, transmission, stranded cost, storm recovery and system benefits); Energy Service excluded",
+   "skipped": "Off-peak water heating, time-of-use D-10 not read.",
+   "extra": {
+    "component": "network"
+   }
+  },
+  {
+   "provider_id": "liberty-new-hampshire-default-supply",
+   "provider": "Liberty Utilities New Hampshire",
+   "tariff_id": "residential-rate-d-energy-service",
+   "name": "Liberty Utilities New Hampshire Energy Service, Domestic Rate D",
+   "regions": [
+    "US-NH"
+   ],
+   "page": "https://new-hampshire.libertyutilities.com/uploads/2026-10%20Summary%20of%20Rates%20for%20Electricity%20Delivery%20Service.pdf",
+   "read_on": "2026-12-01",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-01-31",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.15835"
+   },
+   "fixed_monthly": null,
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "Energy Service charge as printed on the Summary of Rates effective 2026-10-01; the sheet does not print the period it covers",
+   "skipped": "",
+   "extra": {
+    "component": "supply"
+   }
   }
  ]
 }
