@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "us-ma-mass-save-heat-pumps",
+  "period": "2026",
+  "fetched": "2026-12-02",
+  "source_url": "https://www.masssave.com/residential/rebates-and-incentives/heating-and-cooling/heat-pumps/air-source-heat-pumps",
+  "credit": "Source: Mass Save, air source heat pump rebates.",
+  "rows": [
+    {
+      "kind": "grant-per-unit",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "US",
+        "region": "Massachusetts"
+      },
+      "currency": "USD",
+      "amount": "1125",
+      "unit": "per-ton",
+      "cap": "8500",
+      "size": "partial-home",
+      "means_tested": false,
+      "eligibility": "Massachusetts Mass Save sponsor customers replacing oil, propane, resistance or gas heating",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "note": "Rebate for each ton of cooling capacity, up to the cap. Projects installed in the year stated."
+    },
+    {
+      "kind": "grant-per-unit",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "US",
+        "region": "Massachusetts"
+      },
+      "currency": "USD",
+      "amount": "1000",
+      "unit": "per-ton",
+      "cap": "7500",
+      "size": "partial-home",
+      "means_tested": false,
+      "eligibility": "Massachusetts Mass Save sponsor customers replacing oil, propane, resistance or gas heating",
+      "valid_from": "2027-01-01",
+      "note": "Rebate for each ton of cooling capacity, up to the cap. Projects installed in the year stated."
+    },
+    {
+      "kind": "grant-per-unit",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "US",
+        "region": "Massachusetts"
+      },
+      "currency": "USD",
+      "amount": "2650",
+      "unit": "per-ton",
+      "cap": "8500",
+      "size": "whole-home",
+      "means_tested": false,
+      "eligibility": "Massachusetts Mass Save sponsor customers replacing oil, propane, resistance or gas heating",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "note": "Rebate for each ton of cooling capacity, up to the cap. Projects installed in the year stated."
+    },
+    {
+      "kind": "grant-per-unit",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "US",
+        "region": "Massachusetts"
+      },
+      "currency": "USD",
+      "amount": "2350",
+      "unit": "per-ton",
+      "cap": "7500",
+      "size": "whole-home",
+      "means_tested": false,
+      "eligibility": "Massachusetts Mass Save sponsor customers replacing oil, propane, resistance or gas heating",
+      "valid_from": "2027-01-01",
+      "note": "Rebate for each ton of cooling capacity, up to the cap. Projects installed in the year stated."
+    }
+  ]
+}
