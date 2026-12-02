@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "MånedsEnergi",
+  "provider": "Bornholms Energi",
+  "component": "supply",
+  "effective_from": "2026-12-01",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "dk-elpris",
+    "url": "https://elpris.dk/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.99"
+      },
+      "standing": "0.526027"
+    }
+  }
+}

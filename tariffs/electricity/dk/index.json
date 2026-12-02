@@ -47,6 +47,7 @@
       "name": "Andel Energi",
       "tariffs": {
         "fastenergi-12-479-0": {
+          "component": "supply",
           "name": "FastEnergi 12",
           "revisions": {
             "1": {
@@ -55,13 +56,14 @@
               "effective_to": "2026-11-26"
             },
             "2": {
-              "checksum": "sha256:e2fb6fc3abf0936678e9196c1502fddef68f5c247ae1fe564bbecdeae8e6c1fe",
+              "checksum": "sha256:9cb1c3857a76825768493c90f847119832b7994ef69d64a59963668b61883ea3",
               "effective_from": "2026-11-27",
               "effective_to": "2026-12-03"
             }
           }
         },
         "fastenergi-6-272-0": {
+          "component": "supply",
           "name": "FastEnergi 6",
           "revisions": {
             "1": {
@@ -70,19 +72,25 @@
               "effective_to": "2026-11-26"
             },
             "2": {
-              "checksum": "sha256:533b8c643cdd86dcadb77f47953911a93a9d67319483d2b250b43d2d2648f2ce",
+              "checksum": "sha256:0575c1db18af5883f3ac9469e4259cce4ebd29a6605817f6e845a2e7372488e4",
               "effective_from": "2026-11-27",
               "effective_to": "2026-12-03"
             }
           }
         },
         "maanedsenergi-273-0": {
+          "component": "supply",
           "name": "MånedsEnergi",
           "revisions": {
             "1": {
               "checksum": "sha256:c38dfa1a814eadf180bf287b6e497c7a3e158fc455ab987edd1f131ce08f2755",
               "effective_from": "2026-11-01",
               "effective_to": "2026-11-30"
+            },
+            "2": {
+              "checksum": "sha256:e43ac9ef6e8a446abc57e1ec414a2157a37c499ccd37585313d75445265cc085",
+              "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
             }
           }
         }
@@ -92,40 +100,44 @@
       "name": "AURA",
       "tariffs": {
         "aura-fastel-5108-0": {
+          "component": "supply",
           "name": "AURA FastEl",
           "revisions": {
             "1": {
-              "checksum": "sha256:97207b4bd150231c0a75529d320815e29b21a2ff5e5ba65557eecfb3fce82783",
+              "checksum": "sha256:e653c20fc2024bd1b72edb246e50c95c8b229a0cfa856a027f2c7da73fb376b5",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "aura-fastel-5109-0": {
+          "component": "supply",
           "name": "AURA FastEl",
           "revisions": {
             "1": {
-              "checksum": "sha256:df8b757eed4c1ef31318c9f381e19222d24abaede7281ac2cc7958aa78a52983",
+              "checksum": "sha256:61de811fa2678687c8427ae16437b76c2170f6096568fbc9527af16993370276",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "aura-fastel-rabat-500-kr-739-0": {
+          "component": "supply",
           "name": "AURA FastEl Rabat 500 kr.",
           "revisions": {
             "1": {
-              "checksum": "sha256:6217e123a90394307b4a2fd4f1f287e1a7173bcc53a833d1a3a475907eb46ef3",
+              "checksum": "sha256:f056ef58b1e785fde569c819706ca5c9dbd098e308b8578a1143b218d9962b25",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "aura-fastel-rabat-500-kr-740-0": {
+          "component": "supply",
           "name": "AURA FastEl Rabat 500 kr",
           "revisions": {
             "1": {
-              "checksum": "sha256:2a8c8444bf30a1c2f3e032109525862810805ec1d20fc88f177a41f9965a400b",
+              "checksum": "sha256:211ac2675a8bf225c9720f5edd56b055b6a80b7a30a279cd2c0131be11aaba28",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }
@@ -137,12 +149,18 @@
       "name": "Bornholms Energi",
       "tariffs": {
         "maanedsenergi-577-0": {
+          "component": "supply",
           "name": "MånedsEnergi",
           "revisions": {
             "1": {
               "checksum": "sha256:5b86cdaebd905e1ea92b54cfc08f52bf996b8552bb2d2d43e9741be780708e23",
               "effective_from": "2026-11-01",
               "effective_to": "2026-11-30"
+            },
+            "2": {
+              "checksum": "sha256:6965fd88c9a3a962d6e3002a71211b9724b779ceb25c7dd387e7d7203489f06e",
+              "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
             }
           }
         }
@@ -172,10 +190,11 @@
       "name": "Dansk Strøm",
       "tariffs": {
         "fast-rabat-331-0": {
+          "component": "supply",
           "name": "Fast + Rabat",
           "revisions": {
             "1": {
-              "checksum": "sha256:728ddd37ab4571ae469b14d91592baee813627365ac39855b85d1db68b0c2b88",
+              "checksum": "sha256:41259bf43016f8ac1a5855f812d80585d694240bb8cdc2c7a905dfdad5517a04",
               "effective_from": "2026-10-22",
               "effective_to": "2029-11-01"
             }
@@ -262,20 +281,22 @@
       "name": "Energi Fyn Handel",
       "tariffs": {
         "kvartalsel-563-0": {
+          "component": "supply",
           "name": "KvartalsEl",
           "revisions": {
             "1": {
-              "checksum": "sha256:7824572676ab5fbabef78e4bfbbfcce8fd3f312aedc9b4d912befc09db84b250",
+              "checksum": "sha256:b0d59be3e6cf62e2d6b69e7b152c3f37748adf65af6841329faaddefbcc4cf1d",
               "effective_from": "2020-12-18",
               "effective_to": null
             }
           }
         },
         "kvartalsel-657-0": {
+          "component": "supply",
           "name": "KvartalsEl",
           "revisions": {
             "1": {
-              "checksum": "sha256:83c6041cf7bb07681011924a140a05602208fba1d49e38fa7c1c9e121c6784cb",
+              "checksum": "sha256:724bdb8052cf9485e691ee7e207d63f99816fe5fba9ef2ca01a2713f5d0f90da",
               "effective_from": "2025-08-01",
               "effective_to": null
             }
@@ -287,40 +308,44 @@
       "name": "Energi Viborg",
       "tariffs": {
         "dit-el-5095-0": {
+          "component": "supply",
           "name": "Dit El",
           "revisions": {
             "1": {
-              "checksum": "sha256:c7b1c44ce4ce8f4d832fb867f884857c2778f592791dbdaae88e744b487ea40c",
+              "checksum": "sha256:d41af9dc3053f2576ab00e8e2230a4af1846bdf4c0e0dc4fdf22c6da7399a1bb",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "dit-el-med-klima-el-6516-0": {
+          "component": "supply",
           "name": "Dit El med Klima El",
           "revisions": {
             "1": {
-              "checksum": "sha256:77830d0712bb9d7ec93b769fe27376d566996b23f968f6338b2d3bdce9748b0b",
+              "checksum": "sha256:8e63f03ec1dd7b5bf50273ce099df2319ef717e8269b205a8620e7d9d0260d66",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "saml-el-5103-0": {
+          "component": "supply",
           "name": "Saml El",
           "revisions": {
             "1": {
-              "checksum": "sha256:5ba4ca96b0b1a0a9b74cb2f63faa9052aa71bc2e349304377b58ebf8a8e62bb8",
+              "checksum": "sha256:40fd3dbf3109d725ff0d201af85ba03b298cf70b4763a959f62801d4e1b29cc5",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "saml-el-klima-6514-0": {
+          "component": "supply",
           "name": "Saml El Klima",
           "revisions": {
             "1": {
-              "checksum": "sha256:438dca9504a101d374b27d3b7b65a98616cdebbc7b6a879cf13efccc15aec721",
+              "checksum": "sha256:b0236eef0f35104e5794ad597ddc561d37579a4afb508c52209171fc1afc66c3",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }
@@ -347,10 +372,11 @@
       "name": "EnergiX",
       "tariffs": {
         "fast-x-615-0": {
+          "component": "supply",
           "name": "Fast X+",
           "revisions": {
             "1": {
-              "checksum": "sha256:fd485d70b790e5a58b9f1e19e7cf18a8c2acdac7cee0b46e85cfb277e5f0a065",
+              "checksum": "sha256:823b199c07ee647422cb81457e43e40e6bec59929dd6e38c660c5b7995179701",
               "effective_from": "2025-09-29",
               "effective_to": "2027-09-30"
             }
@@ -362,10 +388,11 @@
       "name": "ENLY",
       "tariffs": {
         "groen-fast-245-0": {
+          "component": "supply",
           "name": "Grøn Fast",
           "revisions": {
             "1": {
-              "checksum": "sha256:037bbb364bf79f483db48451e0c0aad0af47c680dedc062edeb57fd5486e245b",
+              "checksum": "sha256:7134c07801e1e0c1b9830aede8e31e287e809df56e8b74695441bdb064d082c6",
               "effective_from": "2025-09-19",
               "effective_to": "2039-08-01"
             }
@@ -392,10 +419,11 @@
       "name": "Fair Strøm",
       "tariffs": {
         "fair-fast-698-0": {
+          "component": "supply",
           "name": "Fair fast",
           "revisions": {
             "1": {
-              "checksum": "sha256:a8881971ad6f2239816425b762e44b009537f36c4b0de13b8bebfdb0266b62b0",
+              "checksum": "sha256:a2e17f08325d14f83520f21eda1a04f82482a50ed5db9b27f1b9407d6ffb514f",
               "effective_from": "2026-02-10",
               "effective_to": "2030-02-01"
             }
@@ -442,30 +470,33 @@
       "name": "Jysk Energi",
       "tariffs": {
         "fast-groen-stroem-317-0": {
+          "component": "supply",
           "name": "Fast Grøn Strøm",
           "revisions": {
             "1": {
-              "checksum": "sha256:25bccf78e6efc40aef1f86adb574e19c7cf49162d68696cef62af022b406ff31",
+              "checksum": "sha256:5f578cd8fd82a33aa47dd34501e260d3e4617f14f3f109372cd333eaf5eba40e",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "fast-stroem-318-0": {
+          "component": "supply",
           "name": "Fast Strøm",
           "revisions": {
             "1": {
-              "checksum": "sha256:49ac582259627fc69fbc26d1bc2f441eda5052c9e42ebc10d85877cd7b05eb61",
+              "checksum": "sha256:0cf0d1f6505b1c05ec64388ce09ddec26e76682d15f7eccd3033459e275c82b7",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "tryg-vedvarende-stroem-711-0": {
+          "component": "supply",
           "name": "Tryg Vedvarende Strøm",
           "revisions": {
             "1": {
-              "checksum": "sha256:265749023f4f4a869c5de24e22c56ba7a5ae2e4e406a0b78639510c217bdcb10",
+              "checksum": "sha256:cc4622cd69744196eb5d51e8e33bf79cf360e22ee355ed8d5ede6d51c538992e",
               "effective_from": "2026-11-04",
               "effective_to": "2026-12-31"
             }
@@ -697,22 +728,29 @@
       "name": "Norlys Energi",
       "tariffs": {
         "fastel-1-aar-476-0": {
+          "component": "supply",
           "name": "FastEl 1 år",
           "revisions": {
             "1": {
-              "checksum": "sha256:1b1524039a79a4b390fc750631511c31b594d848b95c07f405a006f5ed400a56",
+              "checksum": "sha256:5dd16ad1773b5a2c06912287a3df218babdf139924c75741e09bce55e8ba51d3",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "maanedsel-552-0": {
+          "component": "supply",
           "name": "MånedsEl",
           "revisions": {
             "1": {
               "checksum": "sha256:7177e8ff87f0c1e7309182ba232a7d6cdf2ccc07e2abf6b81d01f83e69f1ab53",
               "effective_from": "2026-11-01",
               "effective_to": "2026-11-30"
+            },
+            "2": {
+              "checksum": "sha256:ca85bcc477b5d40db5686dd08833fe5aaf8b4c62b98dfbbae27767f09e725b5b",
+              "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
             }
           }
         }
@@ -722,20 +760,22 @@
       "name": "NRGi Elhandel",
       "tariffs": {
         "nrgi-fast-486-0": {
+          "component": "supply",
           "name": "NRGi Fast",
           "revisions": {
             "1": {
-              "checksum": "sha256:ac40823bb151a37395fe2df0ba9bcc07014fade7ed5ae8dc1036d2d187e6e7d5",
+              "checksum": "sha256:7b57f0f5a0d8172cbdfb576dd54c26d3f41e91be95b550b0a2a44a4b5357f856",
               "effective_from": "2025-02-01",
               "effective_to": "2027-07-31"
             }
           }
         },
         "nrgi-kvartal-298-0": {
+          "component": "supply",
           "name": "NRGi Kvartal",
           "revisions": {
             "1": {
-              "checksum": "sha256:c6934f9b45cbaeb4910006d90cab75125a259f85b43e0f4f2c81cc4bf23b5409",
+              "checksum": "sha256:7683b07814c2c0b415afe6925640493599e91b6f48456636e4f17458ced09742",
               "effective_from": "2025-11-08",
               "effective_to": "2027-11-12"
             }
@@ -757,22 +797,34 @@
       "name": "Ørsted Erhverv",
       "tariffs": {
         "fast-maanedsel-vind-727-0": {
+          "component": "supply",
           "name": "Fast MånedsEl +Vind",
           "revisions": {
             "1": {
               "checksum": "sha256:061086095965373c466f902962087eba2e406c9bb8bc862d4992a2dfdfa61a9f",
               "effective_from": "2026-11-01",
               "effective_to": "2026-11-30"
+            },
+            "2": {
+              "checksum": "sha256:556d0f6146baae2be107f88c2bd6cc33dc22c526f537434fd16566bc4260d072",
+              "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
             }
           }
         },
         "flexpris-726-0": {
+          "component": "supply",
           "name": "Flexpris",
           "revisions": {
             "1": {
               "checksum": "sha256:1f3bd60478676ab61e5c17037e8d1e999c55475c0bb09db49c6b8f09602ebe92",
               "effective_from": "2026-11-01",
               "effective_to": "2026-11-30"
+            },
+            "2": {
+              "checksum": "sha256:748474e6cdd63145e10216e586b98b25bda15e5206e185892c9522b9adf2c294",
+              "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
             }
           }
         }
@@ -782,12 +834,18 @@
       "name": "OK",
       "tariffs": {
         "ok-el-fastpris-481-0": {
+          "component": "supply",
           "name": "OK El Fastpris",
           "revisions": {
             "1": {
               "checksum": "sha256:3a871142fd891a077b6104878f5e85a88c702d220d7382603d00ef40acafd9bb",
               "effective_from": "2026-11-23",
               "effective_to": "2026-11-30"
+            },
+            "2": {
+              "checksum": "sha256:e80453656cac9a54dad1402233ed8fa509a6027ac53c390513e8177b6decd88e",
+              "effective_from": "2026-11-30",
+              "effective_to": "2026-12-07"
             }
           }
         }
@@ -852,22 +910,29 @@
       "name": "SEFEnergi",
       "tariffs": {
         "aarstidsel-fastpris-3-mdr-595-0": {
+          "component": "supply",
           "name": "ÅrstidsEl Fastpris 3 mdr.",
           "revisions": {
             "1": {
-              "checksum": "sha256:2aa55233472f99836e18ba7d021144270ecaefbe2c1754b0e45530ac03bea90b",
+              "checksum": "sha256:2932a2d04a0ac2fcb96640c4c21b76a385f28a749cb4a4d173a6c0fa0128f0ec",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "helaarsel-fastpris-12-mdr-597-0": {
+          "component": "supply",
           "name": "HelårsEl Fastpris 12 mdr",
           "revisions": {
             "1": {
               "checksum": "sha256:11afabd0f1a409764fe213db74a6f7418cea6a42dc8c22645e6bc67d29f68444",
               "effective_from": "2026-10-28",
               "effective_to": "2026-11-30"
+            },
+            "2": {
+              "checksum": "sha256:6c5c448bfc4726f9bb46ab1afae9322e7ce80855968fe34919b0af59019b60b3",
+              "effective_from": "2026-12-02",
+              "effective_to": "2026-12-31"
             }
           }
         }
@@ -952,20 +1017,22 @@
       "name": "Ungstrom",
       "tariffs": {
         "fastpris-privat-320-0": {
+          "component": "supply",
           "name": "Fastpris Privat",
           "revisions": {
             "1": {
-              "checksum": "sha256:c8190b925282f230f84e18df8839dd4dd8b3f71eaaf5a0fb88d19992e30c5833",
+              "checksum": "sha256:eb96687e207ad548d39ee8441c825e38a7a1b6859759100af81c373f9f958a8c",
               "effective_from": "2023-08-02",
               "effective_to": "2028-02-11"
             }
           }
         },
         "studie-fast-663-0": {
+          "component": "supply",
           "name": "Studie fast",
           "revisions": {
             "1": {
-              "checksum": "sha256:10549d089392f5321dee567572ab4ca04d85dcdea4db48a3f9a8f01c0e3772b5",
+              "checksum": "sha256:13374d546a9b20a1827721c4b97eb1ea4ef5e81dc7520c4f373fd5cc76a632a2",
               "effective_from": "2025-02-01",
               "effective_to": "2027-11-19"
             }
@@ -1012,20 +1079,22 @@
       "name": "Verdo Go Green",
       "tariffs": {
         "fast-kvartalspris-541-0": {
+          "component": "supply",
           "name": "Fast kvartalspris",
           "revisions": {
             "1": {
-              "checksum": "sha256:65b60af4dfd6f2804a270242dd53cedef90342a35e2db61fdd36b66b7d04a734",
+              "checksum": "sha256:3f23d05d60e293590df6d05a15c529ed97804d5fb2891915062f7970a1550e8a",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "fast-kvartalspris-bolig2-646-0": {
+          "component": "supply",
           "name": "Fast kvartalspris Bolig2",
           "revisions": {
             "1": {
-              "checksum": "sha256:d3237e912d6c9075f51c2e53089e238a57c8be5ddb321134cdacb4c83e18d2c9",
+              "checksum": "sha256:680d3d17280e56c3180252b7efa938bacc2d1dd7559408a4fc790089c5164c11",
               "effective_from": "2026-10-01",
               "effective_to": "2026-12-31"
             }

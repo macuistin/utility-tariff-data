@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "HelårsEl Fastpris 12 mdr",
+  "provider": "SEFEnergi",
+  "component": "supply",
+  "effective_from": "2026-12-02",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "dk-elpris",
+    "url": "https://elpris.dk/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.56"
+      },
+      "standing": "0.499726"
+    }
+  }
+}
