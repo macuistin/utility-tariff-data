@@ -691,7 +691,7 @@
     },
     "SE": {
       "availability": "partial",
-      "checksum": "sha256:a8b3b0c2f84db4f10ea176936f2f5fe5de7f0436d8d4e5eba4047fdacea92c8f",
+      "checksum": "sha256:b45346f870bc815a2953df1557fdecf3945cda4848f5e547d1c7deaf875fca22",
       "path": "se/index.json",
       "providers": 7,
       "reason": "Only the grid charge of eight grid companies (Göteborg Energi Nät, Tekniska verken, Kraftringen, Skånska Energi, Falu Elnät, Nätkraft Borås, Norrtälje Energi, Halmstads Energi och Miljö), read from their Eltariff APIs (RISE's common format): fixed fees, a transfer fee per kWh, the electricity tax and, where there is one, a monthly power charge. Tariffs with a power price by hour or season, a day and night price or a spot price are not held, and no supplier price: many Swedish contracts are spot price plus a markup, which the format cannot express. A plan is a bill without the energy price. More grid companies are added as they publish.",
