@@ -5,7 +5,7 @@ Last updated: 2026-12-02
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 84 tariffs. 64 current, 0 upcoming, 20 ended, as of the date above.
+- Held: 11 providers and 88 tariffs. 68 current, 0 upcoming, 20 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,10 @@ Last updated: 2026-12-02
 | EDF | Simply Fixed Nov27v6 | import | Ended | 2026-11-25 | 2026-11-28 | 1 | 2026-11-25 | kraken-import-gb |
 | EDF | Simply Fixed Nov27v7 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | kraken-import-gb |
 | EDF | Standard Variable | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | kraken-import-gb |
+| EDF | Export 12m V2 (fixed 12 months, EDF electricity customers) | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | seg-edf-gb |
+| EDF | Export Exclusive 12m V3 (fixed 12 months, with solar or battery bought from EDF) | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | seg-edf-gb |
+| EDF | SEG Export Variable (variable, anyone) | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | seg-edf-gb |
+| EDF | SEG Export Variable Value (variable, EDF electricity customers) | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | seg-edf-gb |
 | E.ON Next | Next Direct Fixed 18m v2 | import | Ended | 2026-11-24 | 2026-11-25 | 1 | 2026-11-24 | kraken-import-gb |
 | E.ON Next | Next Direct Fixed 18m v3 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | kraken-import-gb |
 | E.ON Next | Next Export Exclusive v3 | export | Current | 2025-10-31 | open | 1 | 2025-10-31 | kraken-export-gb |

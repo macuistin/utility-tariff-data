@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Export Exclusive 12m V3 (fixed 12 months, with solar or battery bought from EDF)",
+  "provider": "EDF",
+  "direction": "export",
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "seg-edf-gb",
+    "url": "https://www.edfenergy.com/node/20365"
+  },
+  "bands": [
+    {
+      "name": "Flat"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Flat": "0.18"
+      }
+    }
+  }
+}

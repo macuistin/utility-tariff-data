@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "SEG Export Variable Value (variable, EDF electricity customers)",
+  "provider": "EDF",
+  "direction": "export",
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "seg-edf-gb",
+    "url": "https://www.edfenergy.com/node/20365"
+  },
+  "bands": [
+    {
+      "name": "Flat"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Flat": "0.056"
+      }
+    }
+  }
+}
