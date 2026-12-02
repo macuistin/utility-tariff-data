@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "name": "Network 4, network charge only",
+  "provider": "Elektrilevi",
+  "component": "network",
+  "effective_from": "2026-06-01",
+  "source": {
+    "id": "ee-elektrilevi-network",
+    "url": "https://elektrilevi.ee/et/hinnakirjad/vorguteenuste-hinnakiri"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Night"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "07:00-22:00",
+      "name": "Day"
+    }
+  ],
+  "areas": {
+    "16a": {
+      "label": "Main fuse up to 16 A",
+      "rates": {
+        "Day": "0.0369",
+        "Night": "0.021"
+      },
+      "standing": "0.555945"
+    },
+    "20a": {
+      "label": "Main fuse 20 A",
+      "rates": {
+        "Day": "0.0369",
+        "Night": "0.021"
+      },
+      "standing": "0.678575"
+    },
+    "25a": {
+      "label": "Main fuse 25 A",
+      "rates": {
+        "Day": "0.0369",
+        "Night": "0.021"
+      },
+      "standing": "0.820603"
+    },
+    "32a": {
+      "label": "Main fuse 32 A",
+      "rates": {
+        "Day": "0.0369",
+        "Night": "0.021"
+      },
+      "standing": "1.019507"
+    },
+    "40a": {
+      "label": "Main fuse 40 A",
+      "rates": {
+        "Day": "0.0369",
+        "Night": "0.021"
+      },
+      "standing": "1.246685"
+    },
+    "50a": {
+      "label": "Main fuse 50 A",
+      "rates": {
+        "Day": "0.0369",
+        "Night": "0.021"
+      },
+      "standing": "1.53074"
+    },
+    "63a": {
+      "label": "Main fuse 63 A",
+      "rates": {
+        "Day": "0.0369",
+        "Night": "0.021"
+      },
+      "standing": "1.899945"
+    },
+    "apartment": {
+      "label": "Apartment fee",
+      "rates": {
+        "Day": "0.0369",
+        "Night": "0.021"
+      },
+      "standing": "0.25874"
+    }
+  }
+}

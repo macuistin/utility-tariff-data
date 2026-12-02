@@ -99,5 +99,55 @@
       ]
     }
   },
-  "providers": {}
+  "providers": {
+    "elektrilevi": {
+      "name": "Elektrilevi",
+      "tariffs": {
+        "network-1": {
+          "component": "network",
+          "name": "Network 1, network charge only",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d20278f5c85284126c2a0b2a549c8307ea7bde51b4204e3b80829dc69da05051",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        },
+        "network-2": {
+          "component": "network",
+          "name": "Network 2, network charge only",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b3d9d1ed65817524c38110366513e6f5c5de0a2264d4a259830254ef5e6e3a03",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        },
+        "network-4": {
+          "component": "network",
+          "name": "Network 4, network charge only",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3af388173b32ba0fbe54cf9c688fefebfb7e564ba37a00c16a065cf59864c90b",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        },
+        "network-5": {
+          "component": "network",
+          "name": "Network 5, network charge only",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:62652763fa4b40d6c31d675cf7d235f12380f39aa689e4a49bcc56157529914e",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }
