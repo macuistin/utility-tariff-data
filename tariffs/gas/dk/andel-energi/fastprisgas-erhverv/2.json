@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "FastPrisGas Erhverv",
+  "provider": "Andel Energi",
+  "service": "gas",
+  "customer_class": "commercial",
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "dk-gasprisguiden",
+    "url": "https://gasprisguiden.dk/151.html"
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.483919"
+      },
+      "standing": "6.245041"
+    }
+  }
+}
