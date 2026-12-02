@@ -1,4 +1,4 @@
-Last updated: 2026-11-27
+Last updated: 2026-12-02
 
 # Portugal: gas tariff status
 
@@ -7,9 +7,9 @@ Last updated: 2026-11-27
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Audax Renovables | TOP T1 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers-gas |
-| Audax Renovables | TOP T2 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers-gas |
-| Audax Renovables | TOP T3 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers-gas |
+| Audax Renovables | TOP T1 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers-gas |
+| Audax Renovables | TOP T2 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers-gas |
+| Audax Renovables | TOP T3 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers-gas |
 | Dourogás | Gás Natural - MAIS POUPANÇA | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | pt-erse-offers-gas |
 | Dourogás | TARIFARIO_MAISLEVE | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | pt-erse-offers-gas |
 | Dourogás | TARIFARIO_SIMPLES | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | pt-erse-offers-gas |
