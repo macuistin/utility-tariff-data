@@ -1,0 +1,200 @@
+{
+ "entries": [
+  {
+   "provider_id": "tepco-energy-partner",
+   "provider": "TEPCO Energy Partner (東京電力エナジーパートナー)",
+   "regions": [
+    "JP-08",
+    "JP-09",
+    "JP-10",
+    "JP-11",
+    "JP-12",
+    "JP-13",
+    "JP-14",
+    "JP-19",
+    "JP-22"
+   ],
+   "page": "https://www.tepco.co.jp/ep/private/plan/chargelist01.html",
+   "basic": {
+    "10": "392.06",
+    "15": "588.10",
+    "20": "784.12",
+    "30": "1176.18",
+    "40": "1568.24",
+    "50": "1960.30",
+    "60": "2352.36"
+   },
+   "blocks": [
+    [
+     0,
+     120,
+     "29.85"
+    ],
+    [
+     120,
+     300,
+     "36.45"
+    ],
+    [
+     300,
+     null,
+     "40.54"
+    ]
+   ],
+   "fuel": "-5.33",
+   "fuel_month": "2026-11",
+   "fuel_page": "https://www.tepco.co.jp/ep/private/fuelcost2/backnumber/2611.html",
+   "skipped": "Shizuoka is served only east of the Fuji River, so JP-22 is listed for the whole prefecture",
+   "read_on": "2026-12-02",
+   "check_by": "2027-01-05",
+   "effective_from": "2026-11-01",
+   "levy": "4.18",
+   "levy_until": "2027-04-30"
+  },
+  {
+   "provider_id": "chubu-miraiz",
+   "provider": "Chubu Electric Power Miraiz (中部電力ミライズ)",
+   "regions": [
+    "JP-20",
+    "JP-21",
+    "JP-22",
+    "JP-23",
+    "JP-24"
+   ],
+   "page": "https://miraiz.chuden.co.jp/home/electric/menu/basic/meterrate_hba/",
+   "basic": {
+    "10": "447.92",
+    "15": "671.88",
+    "20": "895.84",
+    "30": "1343.76",
+    "40": "1791.68",
+    "50": "2239.60",
+    "60": "2687.52"
+   },
+   "blocks": [
+    [
+     0,
+     120,
+     "21.25"
+    ],
+    [
+     120,
+     300,
+     "25.73"
+    ],
+    [
+     300,
+     null,
+     "28.68"
+    ]
+   ],
+   "fuel": "5.36",
+   "fuel_month": "2026-12",
+   "fuel_page": "https://miraiz.chuden.co.jp/home/electric/contract/fuelcost/unitprice/index.html",
+   "skipped": "A refund for a past cost error is paid from December 2026 bills and is not a price",
+   "read_on": "2026-12-02",
+   "check_by": "2027-01-05",
+   "effective_from": "2026-11-01",
+   "levy": "4.18",
+   "levy_until": "2027-04-30"
+  },
+  {
+   "provider_id": "tohoku-electric",
+   "provider": "Tohoku Electric Power (東北電力)",
+   "regions": [
+    "JP-02",
+    "JP-03",
+    "JP-04",
+    "JP-05",
+    "JP-06",
+    "JP-07",
+    "JP-15"
+   ],
+   "page": "https://www.tohoku-epco.co.jp/dprivate/plan/home/lightb/",
+   "basic": {
+    "10": "410.71",
+    "15": "616.07",
+    "20": "821.42",
+    "30": "1232.13",
+    "40": "1642.84",
+    "50": "2053.55",
+    "60": "2464.26"
+   },
+   "blocks": [
+    [
+     0,
+     120,
+     "31.01"
+    ],
+    [
+     120,
+     300,
+     "37.76"
+    ],
+    [
+     300,
+     null,
+     "41.71"
+    ]
+   ],
+   "fuel": "-5.84",
+   "fuel_month": "2026-12",
+   "fuel_page": "https://www.tohoku-epco.co.jp/news/fuel/1249254_2557.html",
+   "skipped": "The page carries no date. The 1 November 2026 start is taken from the company's notice of 28 September 2026 and the old table was not read to confirm it",
+   "read_on": "2026-12-02",
+   "check_by": "2027-01-05",
+   "effective_from": "2026-11-01",
+   "levy": "4.18",
+   "levy_until": "2027-04-30"
+  },
+  {
+   "provider_id": "kyushu-electric",
+   "provider": "Kyushu Electric Power (九州電力)",
+   "regions": [
+    "JP-40",
+    "JP-41",
+    "JP-42",
+    "JP-43",
+    "JP-44",
+    "JP-45",
+    "JP-46"
+   ],
+   "page": "https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html",
+   "basic": {
+    "10": "441.69",
+    "15": "662.54",
+    "20": "883.38",
+    "30": "1325.07",
+    "40": "1766.76",
+    "50": "2208.45",
+    "60": "2650.14"
+   },
+   "blocks": [
+    [
+     0,
+     120,
+     "18.33"
+    ],
+    [
+     120,
+     300,
+     "23.93"
+    ],
+    [
+     300,
+     null,
+     "26.93"
+    ]
+   ],
+   "fuel": "1.96",
+   "fuel_month": "2026-11",
+   "fuel_page": "https://www.kyuden.co.jp/press/2026/h260929-1.html",
+   "skipped": "The page does not say whether it is the regulated contract or the supply-conditions version. The regulated fuel adjustment (1.86 plus 0.10 island adjustment) is used",
+   "read_on": "2026-12-02",
+   "check_by": "2027-01-05",
+   "effective_from": "2026-11-01",
+   "levy": "4.18",
+   "levy_until": "2027-04-30"
+  }
+ ]
+}
