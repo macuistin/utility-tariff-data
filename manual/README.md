@@ -11,6 +11,8 @@ tariff files under `tariffs/`.
 | `pln-tariff-2026-q4.txt` | `id_pln` | PLN's tariff adjustment notice for October to December 2026 |
 | `pge-dystrybucja-G11-2026.txt` | `pl_pge` | PGE Dystrybucja's 2026 tariff in the URE bulletin, group G11 |
 | `vsd-cennik-D-2026.txt` | `sk_vsd` | Východoslovenská distribučná's 2026 price list for households |
+| `zrre-fshu-tariff-2026-05.txt` | `xk_zrre` | ZRRE decision V_3216_2026 (Kosovo), retail tariffs of the Universal Service Supplier |
+| `eps-guaranteed-supply-2025-10.txt` | `rs_eps` | EPS decision of 25 August 2025 on the guaranteed-supply price (Serbia) |
 | `au-sa-water.json` | `au_sa_water` | SA Water's residential water prices page, 2026-27 |
 | `sg-pub-water.json` | `sg_pub_water` | PUB's water price page |
 | `equipment-prices.json` | `typed_prices` | Official pages and reports of equipment prices (Croatia ceilings, Poland average) |
