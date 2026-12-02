@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Fixed-term Basic Electricity, 1 year, energy and basic fee (supply)",
+  "provider": "Helen",
+  "component": "supply",
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "fi-helen-plans",
+    "url": "https://www.helen.fi/en/electricity/electricity-products-and-prices"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0961753"
+      },
+      "standing": "0.156918"
+    }
+  }
+}

@@ -77,6 +77,55 @@
           }
         }
       }
+    },
+    "helen": {
+      "name": "Helen",
+      "tariffs": {
+        "basic-electricity": {
+          "component": "supply",
+          "name": "Basic Electricity, continuous, energy and basic fee (supply)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:540179c60cd431793eab14c398fe6932981d63a802f7ea1e7efc0e7276a3d2d6",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "fixed-term-basic-electricity-1-year": {
+          "component": "supply",
+          "name": "Fixed-term Basic Electricity, 1 year, energy and basic fee (supply)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:48134e0714ad547c29a3cae0b888e315c21edbdeb6c7a1351a80440614089907",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "fixed-term-basic-electricity-2-years": {
+          "component": "supply",
+          "name": "Fixed-term Basic Electricity, 2 years, energy and basic fee (supply)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bf9aa9e809d3edad3c46719a62f2a57de63077a99fa5c8b1ca5eeeca21ba5872",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "fixed-term-basic-electricity-6-months": {
+          "component": "supply",
+          "name": "Fixed-term Basic Electricity, 6 months, energy and basic fee (supply)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:789a5317d1c299033fbbdfc8e517144068c306920c80c33395421954905d4e2c",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        }
+      }
     }
   }
 }
