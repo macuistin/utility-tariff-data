@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "name": "Tarifa 1 residential with a subsidy, by category of monthly use",
+  "provider": "Edesur",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "ar-enre-cuadro-tarifario",
+    "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/B47DFEB7A1D1149003258EBF006AA67F?opendocument"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "cases": {
+        "r1": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "70.131",
+                "kind": "per_kwh"
+              },
+              "fixed": {
+                "amount": "1865.40",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          },
+          "upto_kwh": "150"
+        },
+        "r2": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "blocks": {
+                  "base": {
+                    "from_kwh": "0",
+                    "price": "70.738",
+                    "upto_kwh": "300"
+                  },
+                  "excess": {
+                    "from_kwh": "300",
+                    "price": "168.411"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month",
+                "pricing": "marginal"
+              },
+              "fixed": {
+                "amount": "3915.51",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          },
+          "upto_kwh": "400"
+        },
+        "r3": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "blocks": {
+                  "base": {
+                    "from_kwh": "0",
+                    "price": "83.619",
+                    "upto_kwh": "300"
+                  },
+                  "excess": {
+                    "from_kwh": "300",
+                    "price": "181.292"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month",
+                "pricing": "marginal"
+              },
+              "fixed": {
+                "amount": "12816.73",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          },
+          "upto_kwh": "500"
+        },
+        "r4": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "blocks": {
+                  "base": {
+                    "from_kwh": "0",
+                    "price": "87.973",
+                    "upto_kwh": "300"
+                  },
+                  "excess": {
+                    "from_kwh": "300",
+                    "price": "185.646"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month",
+                "pricing": "marginal"
+              },
+              "fixed": {
+                "amount": "20900.79",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          },
+          "upto_kwh": "600"
+        },
+        "r5": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "blocks": {
+                  "base": {
+                    "from_kwh": "0",
+                    "price": "101.178",
+                    "upto_kwh": "300"
+                  },
+                  "excess": {
+                    "from_kwh": "300",
+                    "price": "198.851"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month",
+                "pricing": "marginal"
+              },
+              "fixed": {
+                "amount": "45191.17",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          },
+          "upto_kwh": "700"
+        },
+        "r6": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "blocks": {
+                  "base": {
+                    "from_kwh": "0",
+                    "price": "119.096",
+                    "upto_kwh": "300"
+                  },
+                  "excess": {
+                    "from_kwh": "300",
+                    "price": "216.769"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month",
+                "pricing": "marginal"
+              },
+              "fixed": {
+                "amount": "68574.74",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          }
+        }
+      },
+      "kind": "by_total",
+      "limits": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "70.131"
+      },
+      "standing": "0"
+    }
+  }
+}

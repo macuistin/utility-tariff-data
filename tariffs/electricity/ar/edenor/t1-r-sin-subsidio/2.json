@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "name": "Tarifa 1 residential without a subsidy, by category of monthly use",
+  "provider": "Edenor",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "ar-enre-cuadro-tarifario",
+    "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/B47DFEB7A1D1149003258EBF006AA67F?opendocument"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "cases": {
+        "r1": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "168.768",
+                "kind": "per_kwh"
+              },
+              "fixed": {
+                "amount": "1911.82",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          },
+          "upto_kwh": "150"
+        },
+        "r2": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "169.465",
+                "kind": "per_kwh"
+              },
+              "fixed": {
+                "amount": "4077.62",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          },
+          "upto_kwh": "400"
+        },
+        "r3": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "182.353",
+                "kind": "per_kwh"
+              },
+              "fixed": {
+                "amount": "13390.00",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          },
+          "upto_kwh": "500"
+        },
+        "r4": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "186.547",
+                "kind": "per_kwh"
+              },
+              "fixed": {
+                "amount": "21420.99",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          },
+          "upto_kwh": "600"
+        },
+        "r5": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "186.862",
+                "kind": "per_kwh"
+              },
+              "fixed": {
+                "amount": "45149.38",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          },
+          "upto_kwh": "700"
+        },
+        "r6": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "203.681",
+                "kind": "per_kwh"
+              },
+              "fixed": {
+                "amount": "70422.26",
+                "kind": "per_period",
+                "per": "month"
+              }
+            }
+          }
+        }
+      },
+      "kind": "by_total",
+      "limits": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "168.768"
+      },
+      "standing": "0"
+    }
+  }
+}
