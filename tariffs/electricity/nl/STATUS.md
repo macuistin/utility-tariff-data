@@ -1,10 +1,10 @@
-Last updated: 2026-11-29
+Last updated: 2026-12-02
 
 # Netherlands: electricity tariff status
 
 [All countries](../STATUS.md)
 
-- Coverage: partial. Only the network charges of the three largest grid operators, Liander, Stedin and Enexis, for a metered connection of up to 1 x 10 A, up to 3 x 25 A, 3 x 35 or 3 x 40 A, 3 x 50 A, 3 x 63 A and 3 x 80 A: the yearly connection, fixed transport, capacity and meter fees, as a daily standing charge, from each operator's 2026 tariff sheet. There is no energy price and no energy tax, because Dutch suppliers publish no machine-readable list of their plans. A plan is a bill without the energy, for comparing operators, and must not be shown as a full bill. Prices are before 21% VAT, which the country bill adds. Other operators, unmetered connections and connections above 3 x 80 A are not held.
+- Coverage: partial. Network charges of the three largest grid operators, Liander, Stedin and Enexis, for a metered connection of up to 1 x 10 A, up to 3 x 25 A, 3 x 35 or 3 x 40 A, 3 x 50 A, 3 x 63 A and 3 x 80 A, from each operator's 2026 tariff sheet, plus supply plans on their own: the Greenchoice variable model contract, and the dynamic contracts of Tibber, ANWB Energie, easyEnergy and SamSam, which add the supplier's purchasing fee to the day-ahead market price. A supply plan carries the energy tax and the yearly tax reduction. A network plan alone is a bill without the energy and must not be shown as a full bill; pair a supply plan with a network plan. Prices are before 21% VAT, which the country bill adds. Other suppliers, other operators, unmetered connections and connections above 3 x 80 A are not held.
 - Held: 4 providers and 4 tariffs. 4 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |

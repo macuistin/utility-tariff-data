@@ -67,7 +67,7 @@ Last updated: 2026-12-02
 | Sunds Net A.m.b.a | Nettarif C (SEF-NT-05), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | Tarm Elværk Net A/S | Nettarif C (TEV-NT-01T), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | TREFOR El-net A/S | Nettarif C (C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
-| TREFOR El-net Øst A/S | Nettarif C (46), grid charge only | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | dk-energinet-datahub-pricelist |
+| TREFOR El-net Øst A/S | Nettarif C (46), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-01 | dk-energinet-datahub-pricelist |
 | Ungstrom | Fastpris Privat | import | Current | 2023-08-02 | 2028-02-11 | 1 | 2023-08-02 | dk-elpris |
 | Ungstrom | Studie fast | import | Current | 2025-02-01 | 2027-11-19 | 1 | 2025-02-01 | dk-elpris |
 | Veksel A/S | Nettarif C (NT-01), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |

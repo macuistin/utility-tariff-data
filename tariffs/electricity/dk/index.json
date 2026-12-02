@@ -1028,11 +1028,17 @@
       "name": "TREFOR El-net Øst A/S",
       "tariffs": {
         "trefor-el-net-oest-a-s-46": {
-          "name": "Nettarif C (46), grid charge only",
+          "component": "network",
+          "name": "Nettarif C (46), with Energinet charges, tax and subscriptions",
           "revisions": {
             "1": {
               "checksum": "sha256:a7b0210ea06b14be116e0cf6ca0de289cb8400572ba364e877e7275914e8d1a8",
               "effective_from": "2026-10-01",
+              "effective_to": "2026-12-01"
+            },
+            "2": {
+              "checksum": "sha256:8eedaf63c6115fa5fbf06cf65da4967e7b666190344e0e5b9c9cc28b20e4e798",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }

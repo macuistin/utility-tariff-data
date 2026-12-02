@@ -222,7 +222,7 @@
     },
     "DK": {
       "availability": "partial",
-      "checksum": "sha256:94c3637fa96aa725aeaf4f137ad0a1ecfbe5b583ae3f50f8567f14980ae1785f",
+      "checksum": "sha256:bc726cba0b27631d73c8ac4abb24dfde3f2fcdf587d11923a2db16538477d4a3",
       "path": "dk/index.json",
       "providers": 45,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.",
@@ -576,13 +576,13 @@
     },
     "NL": {
       "availability": "partial",
-      "checksum": "sha256:022253b39be754d0bef903eb99867a236ca13446e2b7d269e8bbdd4d6a90de98",
+      "checksum": "sha256:01e1e8e5fc462e9bc925fa5ee28cb6250a8a8c6539e348c878188d1160cdde4d",
       "path": "nl/index.json",
       "providers": 4,
-      "reason": "Only the network charges of the three largest grid operators, Liander, Stedin and Enexis, for a metered connection of up to 1 x 10 A, up to 3 x 25 A, 3 x 35 or 3 x 40 A, 3 x 50 A, 3 x 63 A and 3 x 80 A: the yearly connection, fixed transport, capacity and meter fees, as a daily standing charge, from each operator's 2026 tariff sheet. There is no energy price and no energy tax, because Dutch suppliers publish no machine-readable list of their plans. A plan is a bill without the energy, for comparing operators, and must not be shown as a full bill. Prices are before 21% VAT, which the country bill adds. Other operators, unmetered connections and connections above 3 x 80 A are not held.",
+      "reason": "Network charges of the three largest grid operators, Liander, Stedin and Enexis, for a metered connection of up to 1 x 10 A, up to 3 x 25 A, 3 x 35 or 3 x 40 A, 3 x 50 A, 3 x 63 A and 3 x 80 A, from each operator's 2026 tariff sheet, plus supply plans on their own: the Greenchoice variable model contract, and the dynamic contracts of Tibber, ANWB Energie, easyEnergy and SamSam, which add the supplier's purchasing fee to the day-ahead market price. A supply plan carries the energy tax and the yearly tax reduction. A network plan alone is a bill without the energy and must not be shown as a full bill; pair a supply plan with a network plan. Prices are before 21% VAT, which the country bill adds. Other suppliers, other operators, unmetered connections and connections above 3 x 80 A are not held.",
       "reason_local": {
         "language": "nl",
-        "text": "Alleen de netwerkkosten van de drie grootste netbeheerders, Liander, Stedin en Enexis, voor een bemeten aansluiting van t/m 1 x 10 A, t/m 3 x 25 A, 3 x 35 of 3 x 40 A, 3 x 50 A, 3 x 63 A en 3 x 80 A: de jaarlijkse aansluit-, vastrecht-, capaciteits- en meetkosten, als vast bedrag per dag, uit het tarievenblad 2026 van elke netbeheerder. Er is geen energieprijs en geen energiebelasting, omdat Nederlandse leveranciers geen machineleesbare lijst van hun contracten publiceren. Een plan is een rekening zonder de energie, om netbeheerders te vergelijken, en mag niet als volledige rekening worden getoond. Prijzen zijn exclusief 21% btw, die de landelijke rekening toevoegt. Andere netbeheerders, onbemeten aansluitingen en aansluitingen boven 3 x 80 A zijn niet opgenomen."
+        "text": "Netwerkkosten van de drie grootste netbeheerders, Liander, Stedin en Enexis, voor een bemeten aansluiting van t/m 1 x 10 A, t/m 3 x 25 A, 3 x 35 of 3 x 40 A, 3 x 50 A, 3 x 63 A en 3 x 80 A, uit het tarievenblad 2026 van elke netbeheerder, en daarnaast leveringsplannen: het variabele modelcontract van Greenchoice en de dynamische contracten van Tibber, ANWB Energie, easyEnergy en SamSam, die de inkoopvergoeding van de leverancier bij de beursprijs van de dag ervoor optellen. Een leveringsplan bevat de energiebelasting en de vermindering energiebelasting. Een netwerkplan alleen is een rekening zonder de energie en mag niet als volledige rekening worden getoond; combineer een leveringsplan met een netwerkplan. Prijzen zijn exclusief 21% btw, die de landelijke rekening toevoegt. Andere leveranciers en netbeheerders, onbemeten aansluitingen en aansluitingen boven 3 x 80 A zijn niet opgenomen."
       },
       "tariffs": 4
     },
