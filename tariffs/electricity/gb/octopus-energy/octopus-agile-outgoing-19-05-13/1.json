@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Agile Outgoing Octopus May 2019",
+  "provider": "Octopus Energy",
+  "direction": "export",
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "octopus-energy-gb",
+    "url": "https://api.octopus.energy/v1/products/AGILE-OUTGOING-19-05-13/"
+  },
+  "export_series": {
+    "series": "octopus_agile_outgoing"
+  },
+  "bands": [
+    {
+      "name": "Agile"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Agile": "0"
+      }
+    }
+  }
+}

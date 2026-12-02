@@ -5,7 +5,7 @@ Last updated: 2026-12-02
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 81 tariffs. 61 current, 0 upcoming, 20 ended, as of the date above.
+- Held: 11 providers and 82 tariffs. 62 current, 0 upcoming, 20 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,6 +59,7 @@ Last updated: 2026-12-02
 | Good Energy | Zapmap Exclusive EV Bundle Dec26 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | good-energy-gb |
 | Good Energy | Zapmap Exclusive EV Bundle Nov26 | import | Ended | 2026-10-30 | 2026-11-25 | 1 | 2026-10-30 | good-energy-gb |
 | Octopus Energy | Agile Octopus October 2024 v1 | import | Current | 2026-11-17 | open | 2 | 2026-11-21 | octopus-energy-gb |
+| Octopus Energy | Agile Outgoing Octopus May 2019 | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | octopus-energy-gb |
 | Octopus Energy | Octopus 12M Fixed November 2026 v2 | import | Current | 2026-11-09 | open | 2 | 2026-11-20 | octopus-energy-gb |
 | Octopus Energy | Octopus 18M Fixed November 2026 v2 | import | Current | 2026-11-09 | open | 2 | 2026-11-20 | octopus-energy-gb |
 | Octopus Energy | Prime Outgoing Octopus 12M Fixed June 2026 v1 | export | Current | 2026-06-23 | open | 1 | 2026-06-23 | octopus-energy-gb |
