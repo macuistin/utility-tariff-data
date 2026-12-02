@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "country": "PH",
+  "currency": "PHP",
+  "timezone": "Asia/Manila",
+  "vat_percent": "12",
+  "availability": "partial",
+  "reason": "Only the residential rates of Meralco (Metro Manila and the surrounding provinces, about a third of the country's electricity), from its monthly schedule of rates, checked against Meralco's own residential bills table. The bill is whole: generation, transmission, ancillary, system loss, distribution by block of monthly use, supply, metering, the refunds and adjustments, the universal charge, FIT-All, energy tax, value added tax and the local franchise tax. The franchise tax is the council's, so it is assumed at the 0.50 per cent Meralco's own table assumes. Lifeline customers, commercial and industrial rates, time of use, and the other distributors and cooperatives are not held.",
+  "complete_bill": true,
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

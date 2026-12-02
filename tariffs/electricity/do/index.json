@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "country": "DO",
+  "currency": "DOP",
+  "timezone": "America/Santo_Domingo",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "Only the household tariff (BTS1, low voltage simple) of the monthly price list that the Superintendencia de Electricidad sets and Edesur Dominicana republishes: a fixed charge that steps at 100 kWh, and one energy price for the whole month set by the band of monthly use (0 to 200, 201 to 300, 301 to 700, and above 700 kWh). Household electricity supply carries no ITBIS (the tax authority's ruling of 31 May 2024), so the bill adds no tax. Whether Edenorte and Edeeste use the same list is not confirmed, so only Edesur is held. BTS2, demand and time of use classes and the electric vehicle tariff are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

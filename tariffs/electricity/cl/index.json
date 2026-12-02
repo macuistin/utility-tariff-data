@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "country": "CL",
+  "currency": "CLP",
+  "timezone": "America/Santiago",
+  "vat_percent": "19",
+  "availability": "partial",
+  "reason": "Only the BT1 residential tariff of Empresa Eléctrica Puente Alto (the Puente Alto area of Santiago), from its monthly supply tariff notice: the fixed monthly charge, transmission, the public service charge by band of monthly use (it carries the tariff stabilisation fund surcharge), energy, power purchase and the distribution component of power, with IVA added at 19%. The other distributors publish the same layout and are not held yet. The winter limit price, the other tariffs (time of use, demand, medium and high voltage) and the injection tariffs are not held.",
+  "complete_bill": true,
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

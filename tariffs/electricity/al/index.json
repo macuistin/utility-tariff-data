@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "country": "AL",
+  "currency": "ALL",
+  "timezone": "Europe/Tirane",
+  "vat_percent": "20",
+  "availability": "partial",
+  "reason": "Only the household price of the Universal Service Supplier (FSHU), from the Energy Regulatory Entity's price list for 2026: one price per kWh, and above 700 kWh a month the higher price applies to the whole month. The list states no VAT, so the bill adds the standard rate of 20%, which is not confirmed from a tax authority page or a household bill. It holds no fixed charge. Business, place of worship and electric vehicle charging prices are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {
+    "fshu": {
+      "name": "Universal Service Supplier (FSHU)",
+      "tariffs": {
+        "household": {
+          "name": "Household",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:266a956bceab231f1a2b04469127afa91f73720a67e23829321f22cfc192a661",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

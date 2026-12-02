@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "country": "PK",
+  "currency": "PKR",
+  "timezone": "Asia/Karachi",
+  "vat_percent": "18",
+  "availability": "partial",
+  "reason": "Only the residential tariff for homes with a sanctioned load up to 5 kW, protected or unprotected, from the notified uniform tariff that every distribution company applies (read from the table IESCO publishes, as the notification is a scanned image). Prices are rupees per kWh by the slab of the month's use, plus 18% general sales tax. The fixed charge per kW of sanctioned load, the quarterly and monthly fuel adjustments, electricity duty, the television fee, lifeline, time of use and prepaid tariffs, and K-Electric's own area are not held, so a bill is lower than the real one.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

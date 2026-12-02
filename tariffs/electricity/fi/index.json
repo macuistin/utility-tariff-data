@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "country": "FI",
+  "currency": "EUR",
+  "timezone": "Europe/Helsinki",
+  "vat_percent": "25.5",
+  "availability": "partial",
+  "reason": "Two kinds of plan are held, and a bill needs one of each. Elenia's plans (a network company, one of many in Finland) hold the network transfer price, the fee by main fuse size and the electricity tax, but no energy price. Helen's plans (a supplier) hold only the energy price and the basic fee of its fixed-price contracts, with no network charge and no tax other than VAT. Pair one of each for a whole bill, and only for a customer on Elenia's network. Other network companies (Caruna, Helen Sähköverkko and the rest), other suppliers, spot-price, package and consumption-effect contracts, and large customers are not held.",
+  "complete_bill": "paired",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {}
+}

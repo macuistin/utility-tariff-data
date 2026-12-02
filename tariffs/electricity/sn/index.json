@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "country": "SN",
+  "currency": "XOF",
+  "timezone": "Africa/Dakar",
+  "vat_percent": "18",
+  "availability": "partial",
+  "reason": "Only the household low voltage tariffs of Senelec, the national utility, from the regulator's grid: the small power (DPP) and medium power (DMP) options, each as a postpaid plan and a prepaid (Woyofal) plan, priced per kWh in three tranches of the month's use. The grid excludes VAT and states no VAT rule. A regulator announcement as reported by a news agency applies VAT only above 250 kWh a month for the small power option, so those plans tax none of the first 250 kWh. The medium power plans carry full VAT of 18% because no report of their rule was found. Professional, large power, medium and high voltage tariffs and the rural concessionaires are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

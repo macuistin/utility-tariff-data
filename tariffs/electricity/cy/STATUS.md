@@ -1,0 +1,11 @@
+Last updated: 2026-12-02
+
+# Cyprus: electricity tariff status
+
+[All countries](../STATUS.md)
+
+- Coverage: partial. Only the Electricity Authority of Cyprus (EAC) domestic single rate (code 01) and two rate (code 02) tariffs, from its tariff PDF: energy and network in cent per kWh, the meter data and supply charges per bi-monthly bill, and the monthly low voltage fuel adjustment from the EAC fuel page. The bill adds VAT at 9%, the reduced rate on household electricity, which comes from press reports and was not read from the Tax Department. The renewable energy and public service obligation charges are not held, and nor are the vulnerable customer tariff (code 08), storage heater tariffs and medium or high voltage supplies.
+- Held: 0 providers and 0 tariffs. 0 current, 0 upcoming, 0 ended, as of the date above.
+
+| Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |

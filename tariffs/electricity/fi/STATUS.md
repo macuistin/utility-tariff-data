@@ -1,0 +1,12 @@
+Last updated: 2026-12-02
+
+# Finland: electricity tariff status
+
+[All countries](../STATUS.md)
+
+- Coverage: partial. Two kinds of plan are held, and a bill needs one of each. Elenia's plans (a network company, one of many in Finland) hold the network transfer price, the fee by main fuse size and the electricity tax, but no energy price. Helen's plans (a supplier) hold only the energy price and the basic fee of its fixed-price contracts, with no network charge and no tax other than VAT. Pair one of each for a whole bill, and only for a customer on Elenia's network. Other network companies (Caruna, Helen Sähköverkko and the rest), other suppliers, spot-price, package and consumption-effect contracts, and large customers are not held.
+- Bill: complete when paired. A network plan and a supply plan together price a whole bill, and only coverage is partial.
+- Held: 0 providers and 0 tariffs. 0 current, 0 upcoming, 0 ended, as of the date above.
+
+| Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |

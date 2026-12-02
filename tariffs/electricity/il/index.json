@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "country": "IL",
+  "currency": "ILS",
+  "timezone": "Asia/Jerusalem",
+  "vat_percent": "18",
+  "availability": "partial",
+  "reason": "Only the household uniform tariff of the Electricity Authority's tariff book, the price every household pays whichever supplier it buys from, for a single-phase or a three-phase meter below 3 x 100 amp: agorot per kWh, the monthly distribution and supply charges, and a capacity charge per kVA of connection a year. The book excludes VAT, and the bill adds 18%, the rate the Israel Electric Corporation's own household page shows (53.83 agorot is 63.52 with VAT). The capacity charge needs the connection size in kVA. East Jerusalem's prices, the time of use options, larger connections and the income support discount are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

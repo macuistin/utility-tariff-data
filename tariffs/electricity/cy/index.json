@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "country": "CY",
+  "currency": "EUR",
+  "timezone": "Asia/Nicosia",
+  "vat_percent": "9",
+  "availability": "partial",
+  "reason": "Only the Electricity Authority of Cyprus (EAC) domestic single rate (code 01) and two rate (code 02) tariffs, from its tariff PDF: energy and network in cent per kWh, the meter data and supply charges per bi-monthly bill, and the monthly low voltage fuel adjustment from the EAC fuel page. The bill adds VAT at 9%, the reduced rate on household electricity, which comes from press reports and was not read from the Tax Department. The renewable energy and public service obligation charges are not held, and nor are the vulnerable customer tariff (code 08), storage heater tariffs and medium or high voltage supplies.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    },
+    "bill_start_month": {
+      "default": 1,
+      "max": 12,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "months": 2,
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day",
+      "start_month": "$input.bill_start_month"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

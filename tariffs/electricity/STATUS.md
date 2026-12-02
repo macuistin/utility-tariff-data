@@ -4,6 +4,7 @@ Last updated: 2026-11-27
 
 | Country | Code | Coverage | Added | Details |
 | --- | --- | --- | --- | --- |
+| Albania | AL | partial | 2026-12-01 | [AL](al/STATUS.md) |
 | Andorra | AD | partial | 2026-11-27 | [AD](ad/STATUS.md) |
 | Argentina | AR | partial | 2026-11-27 | [AR](ar/STATUS.md) |
 | Australia | AU | partial | 2026-11-11 | [AU](au/STATUS.md) |
@@ -15,10 +16,15 @@ Last updated: 2026-11-27
 | Bulgaria | BG | partial | 2026-11-26 | [BG](bg/STATUS.md) |
 | Cameroon | CM | partial | 2026-11-18 | [CM](cm/STATUS.md) |
 | Canada | CA | partial | 2026-11-17 | [CA](ca/STATUS.md) |
+| Chile | CL | partial | 2026-12-01 | [CL](cl/STATUS.md) |
 | Colombia | CO | partial | 2026-11-27 | [CO](co/STATUS.md) |
+| Croatia | HR | partial | 2026-12-01 | [HR](hr/STATUS.md) |
+| Cyprus | CY | partial | 2026-12-01 | [CY](cy/STATUS.md) |
 | Czechia | CZ | partial | 2026-11-27 | [CZ](cz/STATUS.md) |
 | Denmark | DK | partial | 2026-11-17 | [DK](dk/STATUS.md) |
+| Dominican Republic | DO | partial | 2026-12-01 | [DO](do/STATUS.md) |
 | Ethiopia | ET | partial | 2026-11-27 | [ET](et/STATUS.md) |
+| Finland | FI | partial | 2026-12-01 | [FI](fi/STATUS.md) |
 | France | FR | partial | 2026-11-11 | [FR](fr/STATUS.md) |
 | Germany | DE | partial | 2026-11-24 | [DE](de/STATUS.md) |
 | Ghana | GH | partial | 2026-11-27 | [GH](gh/STATUS.md) |
@@ -27,6 +33,7 @@ Last updated: 2026-11-27
 | India | IN | partial | 2026-11-18 | [IN](in/STATUS.md) |
 | Indonesia | ID | partial | 2026-11-27 | [ID](id/STATUS.md) |
 | Ireland | IE | available | 2026-11-11 | [IE](ie/STATUS.md) |
+| Israel | IL | partial | 2026-12-01 | [IL](il/STATUS.md) |
 | Italy | IT | partial | 2026-11-26 | [IT](it/STATUS.md) |
 | Japan | JP | partial | 2026-11-26 | [JP](jp/STATUS.md) |
 | Kenya | KE | partial | 2026-11-27 | [KE](ke/STATUS.md) |
@@ -39,9 +46,13 @@ Last updated: 2026-11-27
 | Mexico | MX | unavailable | 2026-11-24 (checked) | The household tariffs (1 to 1F and DAC) are published only on CFE's tariff pages, which answer automated requests with a bot challenge, from cloud and GitHub runner addresses alike. No official open data or API was found. The Diario Oficial holds only the unsubsidised supply cost, not the tariff a household is billed. |
 | North Macedonia | MK | partial | 2026-11-20 | [MK](mk/STATUS.md) |
 | Norway | NO | partial | 2026-11-24 | [NO](no/STATUS.md) |
+| Oman | OM | partial | 2026-12-01 | [OM](om/STATUS.md) |
+| Pakistan | PK | partial | 2026-12-01 | [PK](pk/STATUS.md) |
 | Peru | PE | partial | 2026-11-27 | [PE](pe/STATUS.md) |
+| Philippines | PH | partial | 2026-12-01 | [PH](ph/STATUS.md) |
 | Poland | PL | partial | 2026-11-26 | [PL](pl/STATUS.md) |
 | Portugal | PT | partial | 2026-11-17 | [PT](pt/STATUS.md) |
+| Senegal | SN | partial | 2026-12-01 | [SN](sn/STATUS.md) |
 | Singapore | SG | available | 2026-11-17 | [SG](sg/STATUS.md) |
 | Slovakia | SK | partial | 2026-11-20 | [SK](sk/STATUS.md) |
 | Slovenia | SI | partial | 2026-11-18 | [SI](si/STATUS.md) |

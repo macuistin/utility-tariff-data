@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "name": "Household",
+  "provider": "Universal Service Supplier (FSHU)",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "al-ere",
+    "url": "https://ere.gov.al/media/files/2025/12/24/Tarifat_dhe_%C3%87mimet_e_energjis%C3%AB_Elektrike_dhe_Gazit_natyror_p%C3%ABr_VITIN_2026.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "blocks": {
+          "over_limit": {
+            "from_kwh": "700",
+            "price": "9.5"
+          },
+          "up_to_limit": {
+            "from_kwh": "0",
+            "price": "8.5",
+            "upto_kwh": "700"
+          }
+        },
+        "kind": "tiered_energy",
+        "limits": "month",
+        "pricing": "whole"
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "8.5"
+      },
+      "standing": "0"
+    }
+  }
+}
