@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "name": "Standard, 4 time zones",
+  "provider": "Ignitis (public supply)",
+  "effective_from": "2026-07-01",
+  "effective_to": "2027-01-01",
+  "source": {
+    "id": "lt-ignitis-public-supply",
+    "url": "https://ignitis.lt/lt/elektra-namams"
+  },
+  "bands": [
+    {
+      "name": "Night"
+    },
+    {
+      "hours": "07:00-22:00",
+      "name": "Day"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "05:00-07:00",
+      "name": "Morning"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "17:00-22:00",
+      "name": "Evening"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "0.242",
+        "Evening": "0.289",
+        "Morning": "0.186",
+        "Night": "0.162"
+      },
+      "standing": "0"
+    }
+  }
+}

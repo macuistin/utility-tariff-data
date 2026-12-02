@@ -96,5 +96,86 @@
       ]
     }
   },
-  "providers": {}
+  "providers": {
+    "ignitis": {
+      "name": "Ignitis (public supply)",
+      "tariffs": {
+        "public-efficient-1z": {
+          "name": "Efficient, 1 time zone",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eb78dc980a590c3ecb0c437349755fdbf3704477a453c0d91095ddedaf790f08",
+              "effective_from": "2026-07-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:75fed4d1b148eaaac0a5847a53b753619198015fd00984e37973d6da4fa9c93a",
+              "effective_from": "2027-01-01",
+              "effective_to": "2027-07-01"
+            }
+          }
+        },
+        "public-efficient-4z": {
+          "name": "Efficient, 4 time zones",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9c48dfac5887b1f47ff03f479759e8ac8b98a70a82cfaa336a84864f49130e24",
+              "effective_from": "2026-07-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:3e8f09c3fb16aa426278e4f0ae818273cfbae7e4becb06b79a9a4b39e88e3824",
+              "effective_from": "2027-01-01",
+              "effective_to": "2027-07-01"
+            }
+          }
+        },
+        "public-home-1z": {
+          "name": "Home, 1 time zone",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9094b609a875a048406998626733efa05cb2585cea16584b044a796862fdcecf",
+              "effective_from": "2026-07-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:81addbe0de31b7c8c730081570cb175e55788af34fa38bdfa374cfc5682c2e99",
+              "effective_from": "2027-01-01",
+              "effective_to": "2027-07-01"
+            }
+          }
+        },
+        "public-standard-1z": {
+          "name": "Standard, 1 time zone",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e81bde91de57250c134d15b55569b91785794ba7646963d0eae6bcb6a7f741bc",
+              "effective_from": "2026-07-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e6541dfa38cb920f59b9477ace44f9d8f053ca8029841762ae47642ab2a47746",
+              "effective_from": "2027-01-01",
+              "effective_to": "2027-07-01"
+            }
+          }
+        },
+        "public-standard-4z": {
+          "name": "Standard, 4 time zones",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b62a69a95b8bdcd81323aa26d6a4240e6e9ef914632f2520497c553694b271ea",
+              "effective_from": "2026-07-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a09b77b56a95de642940dcbcf9a4089e49f84bcc66d31c5bbf3af71a1c7f64a4",
+              "effective_from": "2027-01-01",
+              "effective_to": "2027-07-01"
+            }
+          }
+        }
+      }
+    }
+  }
 }

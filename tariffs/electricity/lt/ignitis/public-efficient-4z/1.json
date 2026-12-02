@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "name": "Efficient, 4 time zones",
+  "provider": "Ignitis (public supply)",
+  "effective_from": "2026-07-01",
+  "effective_to": "2027-01-01",
+  "source": {
+    "id": "lt-ignitis-public-supply",
+    "url": "https://ignitis.lt/lt/elektra-namams"
+  },
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "power": {
+            "bands": {
+              "all": {
+                "price": "1"
+              }
+            },
+            "kind": "connected_load",
+            "load": "contracted_power",
+            "per": "month"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Night"
+    },
+    {
+      "hours": "07:00-22:00",
+      "name": "Day"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "05:00-07:00",
+      "name": "Morning"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "17:00-22:00",
+      "name": "Evening"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "0.22",
+        "Evening": "0.256",
+        "Morning": "0.168",
+        "Night": "0.15"
+      },
+      "standing": "0"
+    }
+  }
+}
