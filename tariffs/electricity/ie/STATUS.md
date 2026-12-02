@@ -1,4 +1,4 @@
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 # Ireland: electricity tariff status
 
@@ -59,7 +59,7 @@ Last updated: 2026-11-30
 | Energia | Energia Microgen Export | export | Current | 2026-11-01 | open | 1 | 2026-11-01 | selectra-ie |
 | Energia | Microgeneration | export | Current | 2026-10-12 | open | 1 | 2026-10-12 | energia |
 | Energia | Smart 24 Hour Variable price | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | selectra-ie |
-| Energia | Smart Data | import | Current | 2026-10-12 | open | 1 | 2026-10-12 | energia |
+| Energia | Smart Data | import | Current | 2026-10-12 | open | 2 | 2026-12-01 | energia |
 | Energia | Smart Data Variable price | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | selectra-ie |
 | Energia | Smart Day Night Variable price | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | selectra-ie |
 | Energia | Standard Smart | import | Current | 2026-10-12 | open | 1 | 2026-10-12 | energia |
