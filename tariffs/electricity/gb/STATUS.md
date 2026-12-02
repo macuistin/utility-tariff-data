@@ -5,7 +5,7 @@ Last updated: 2026-12-02
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 88 tariffs. 68 current, 0 upcoming, 20 ended, as of the date above.
+- Held: 11 providers and 92 tariffs. 68 current, 0 upcoming, 24 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -85,13 +85,17 @@ Last updated: 2026-12-02
 | Utility Warehouse | EV Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | utility-warehouse-gb |
 | Utility Warehouse | EV Value | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | utility-warehouse-gb |
 | Utility Warehouse | Fixed 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | utility-warehouse-gb |
-| Utility Warehouse | Fixed 105 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | utility-warehouse-gb |
+| Utility Warehouse | Fixed 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | utility-warehouse-gb |
+| Utility Warehouse | Fixed 106 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | utility-warehouse-gb |
 | Utility Warehouse | Fixed Essentials 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | utility-warehouse-gb |
-| Utility Warehouse | Fixed Essentials 105 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | utility-warehouse-gb |
+| Utility Warehouse | Fixed Essentials 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | utility-warehouse-gb |
+| Utility Warehouse | Fixed Essentials 106 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | utility-warehouse-gb |
 | Utility Warehouse | Fixed Saver 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | utility-warehouse-gb |
-| Utility Warehouse | Fixed Saver 105 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | utility-warehouse-gb |
+| Utility Warehouse | Fixed Saver 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | utility-warehouse-gb |
+| Utility Warehouse | Fixed Saver 106 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | utility-warehouse-gb |
 | Utility Warehouse | Fixed Start 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | utility-warehouse-gb |
-| Utility Warehouse | Fixed Start 105 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | utility-warehouse-gb |
+| Utility Warehouse | Fixed Start 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | utility-warehouse-gb |
+| Utility Warehouse | Fixed Start 106 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | utility-warehouse-gb |
 | Utility Warehouse | Smart Export Guarantee Bundle (UW energy plus two or more services) | export | Current | 2024-10-01 | open | 1 | 2024-10-01 | seg-uw-gb |
 | Utility Warehouse | Smart Export Guarantee Standard (anyone) | export | Current | 2022-05-01 | open | 1 | 2022-05-01 | seg-uw-gb |
 | Utility Warehouse | Variable Double Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | utility-warehouse-gb |
