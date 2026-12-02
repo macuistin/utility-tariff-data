@@ -1,4 +1,4 @@
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 # Canada: electricity tariff status
 
@@ -14,8 +14,8 @@ Last updated: 2026-11-30
 | Hydro-Québec | Domestic Rate D | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | hq-rate-d |
 | Manitoba Hydro | Residential standard, up to 200 amp | import | Current | 2026-01-01 | open | 2 | 2026-11-29 | ca-manitoba-hydro |
 | Manitoba Hydro | Residential standard, over 200 amp | import | Current | 2026-01-01 | open | 2 | 2026-11-29 | ca-manitoba-hydro |
-| NB Power | Residential, rural or seasonal | import | Current | 2026-04-14 | open | 1 | 2026-04-14 | ca-nb-power |
-| NB Power | Residential, urban | import | Current | 2026-04-14 | open | 1 | 2026-04-14 | ca-nb-power |
+| NB Power | Residential, rural or seasonal | import | Current | 2026-04-14 | open | 2 | 2026-12-02 | ca-nb-power |
+| NB Power | Residential, urban | import | Current | 2026-04-14 | open | 2 | 2026-12-02 | ca-nb-power |
 | Toronto Hydro | Residential tiered (Regulated Price Plan) | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | ca-toronto-hydro |
 | Toronto Hydro | Residential time-of-use (Regulated Price Plan) | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | ca-toronto-hydro |
 | Toronto Hydro | Residential ultra-low overnight (Regulated Price Plan) | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | ca-toronto-hydro |

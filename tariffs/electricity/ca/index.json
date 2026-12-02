@@ -203,20 +203,36 @@
       "tariffs": {
         "residential-rural-seasonal": {
           "name": "Residential, rural or seasonal",
+          "regions": [
+            "CA-NB"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:8f0c7d2a430729d21be55b2ac33e8f3ee883d290996e69af2af29dfcbe9f7534",
               "effective_from": "2026-04-14",
+              "effective_to": "2026-12-02"
+            },
+            "2": {
+              "checksum": "sha256:ffd772d87f1a5b4a46b8770216b3ed2bb7b22377216c7509d567eb94b7dbaf0c",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
         },
         "residential-urban": {
           "name": "Residential, urban",
+          "regions": [
+            "CA-NB"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:19736a8a88af4873abaf68c27f2486673d1d580919de1ea438769cd9102b7c56",
               "effective_from": "2026-04-14",
+              "effective_to": "2026-12-02"
+            },
+            "2": {
+              "checksum": "sha256:a32511a0164f78845a9ce6097be194ae1be2838ba0862dfb701a800bf085b994",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
