@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "name": "Yellow One Home",
+  "provider": "HERON",
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "gr-heron",
+    "url": "https://www.heron.gr/energy/electricity/gia-to-spiti/yellow-one-home/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "distribution": {
+          "amount": "0.00349",
+          "kind": "per_kwh"
+        },
+        "distribution_fixed": {
+          "bands": {
+            "all": {
+              "price": "6.766"
+            }
+          },
+          "kind": "connected_load",
+          "load": "agreed_power",
+          "per": "year"
+        },
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "public_service": {
+          "blocks": {
+            "first": {
+              "from_kwh": "0",
+              "price": "0.0069",
+              "upto_kwh": "400"
+            },
+            "rest": {
+              "from_kwh": "500",
+              "price": "0.085"
+            },
+            "second": {
+              "from_kwh": "400",
+              "price": "0.05",
+              "upto_kwh": "500"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month",
+          "pricing": "marginal"
+        },
+        "renewables_levy": {
+          "amount": "0.017",
+          "kind": "per_kwh"
+        },
+        "standing": {
+          "kind": "per_day"
+        },
+        "transmission": {
+          "amount": "0.01151",
+          "kind": "per_kwh"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.33728"
+      },
+      "standing": "0.164384"
+    }
+  }
+}

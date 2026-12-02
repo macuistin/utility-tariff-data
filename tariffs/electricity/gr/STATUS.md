@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-02
 
 # Greece: electricity tariff status
 
@@ -9,5 +9,5 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| HERON | Basic Home | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | gr-heron |
-| HERON | Yellow One Home | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | gr-heron |
+| HERON | Basic Home | import | Current | 2026-11-28 | open | 2 | 2026-12-02 | gr-heron |
+| HERON | Yellow One Home | import | Current | 2026-11-28 | open | 2 | 2026-12-02 | gr-heron |
