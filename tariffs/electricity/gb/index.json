@@ -323,6 +323,16 @@
     "edf": {
       "name": "EDF",
       "tariffs": {
+        "edf-simply-fixed-2yr-jan2029": {
+          "name": "Simply Fixed 2Yr Jan29",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3226c30c6a80a0d70a42274c02f78b5ef12a4b9ac40106ae172acb6c50f8c258",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
         "edf-simply-fixed-2yr-nov2028-v5": {
           "name": "Simply Fixed 2Yr Nov28v5",
           "replaced_by": "edf/edf-simply-fixed-2yr-nov2028-v6",
@@ -375,6 +385,16 @@
             "1": {
               "checksum": "sha256:72ef6c7c857a39767dccf1c2f2e8a40be963d6ac85c2be37cf0df5da399bc560",
               "effective_from": "2026-11-26",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-simply-fixed-jan2028": {
+          "name": "Simply Fixed Jan28",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6f5d4c83f129503814758742fc047dac5f0478e3ae11a4580dd6b497174b3612",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
