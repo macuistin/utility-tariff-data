@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "name": "Arkansas Residential / General Service",
+  "provider": "Ozarks Electric Cooperative",
+  "regions": [
+    "US-AR"
+  ],
+  "effective_from": "2026-06-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.ozarksecc.com/storyblok-asset/x/29feef2a58/2026-oecc-member-handbook-ar-aug-2026.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.08986",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "from_kwh": "1000",
+              "price": "0.08486"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.09986"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "27",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.08986",
+        "Summer": "0.09986"
+      },
+      "standing": "0"
+    }
+  }
+}

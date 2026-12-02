@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Unitil Massachusetts delivery, Standard Residential Rate R1",
+  "provider": "Unitil (Fitchburg Gas and Electric Light)",
+  "component": "network",
+  "regions": [
+    "US-MA"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://unitil.com/rates/resident-massachusetts-electric"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "8.5",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.27798"
+      },
+      "standing": "0"
+    }
+  }
+}

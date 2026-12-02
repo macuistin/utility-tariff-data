@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Liberty Utilities New Hampshire delivery, Domestic Rate D",
+  "provider": "Liberty Utilities New Hampshire",
+  "component": "network",
+  "regions": [
+    "US-NH"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://new-hampshire.libertyutilities.com/uploads/2026-10%20Summary%20of%20Rates%20for%20Electricity%20Delivery%20Service.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "14.74",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.12531"
+      },
+      "standing": "0"
+    }
+  }
+}

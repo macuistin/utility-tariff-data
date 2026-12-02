@@ -1,48 +1,119 @@
-Last updated: 2026-11-25
+Last updated: 2026-12-02
 
 # United States: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.
-- Held: 36 providers and 58 tariffs. 58 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 121 providers and 152 tariffs. 152 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AES Ohio (Dayton Power and Light) | AES Ohio territory, Default supply, Electric Generation Service Standard Offer Rate Residential Sheet G10 | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | us-utility-rate-sheets |
+| AES Ohio (Dayton Power and Light) | AES Ohio territory, Delivery, Electric Distribution Service Residential Sheet D17 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Aiken Electric Coop Inc | SINGLE-PHASE SERVICE AP | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Alabama Power Co | Large Farm Service | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Alabama Power Co | Rate RTA Energy | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
+| Ameren Missouri | Service Classification 1(M) Residential Anytime Service | import | Current | 2025-06-01 | open | 1 | 2025-06-01 | us-utility-rate-sheets |
 | Anchorage Municipal Light and Power | Residential | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | openei-urdb-us |
+| Austin Energy | Residential Service (inside city limits) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Austin Utilities | Residential Service (110) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Avista Utilities | Schedule 1 Residential Service | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Avista Utilities | Schedule 1 Residential Service | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | us-utility-rate-sheets |
+| Black Hills Power | Rate R Residential Service | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
 | Blue Ridge Elec Member Corp | Residential All Electric - Single Phase | import | Current | 2024-10-02 | open | 1 | 2024-10-02 | openei-urdb-us |
 | Blue Ridge Elec Member Corp | Residential - Single Phase | import | Current | 2024-10-02 | open | 1 | 2024-10-02 | openei-urdb-us |
 | Blue Ridge Elec Member Corp | Residential TOU Pilot - Single Phase | import | Current | 2024-10-02 | open | 1 | 2024-10-02 | openei-urdb-us |
 | Bluebonnet Electric Coop, Inc | Residential General Service | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
+| Blue Grass Energy | GS-1 Residential and Farm | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | us-utility-rate-sheets |
+| Burbank Water and Power | Residential Rates | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Burlington Electric Department | Residential Service (RS) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | us-utility-rate-sheets |
+| Cedar Falls Utilities | Residential Service EL-100 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Central Electric Membership Corporation | Residential All Electric Service Single Phase | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | openei-urdb-us |
+| Chugach Electric Association (South District) | Residential Service, South District | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | City of Colorado Springs, Colorado (Utility Company) | Energy Wise Standard Time of Day (ETR) | import | Current | 2025-10-01 | open | 1 | 2025-10-01 | openei-urdb-us |
+| City of Dover Electric | Residential Service Classification R | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | us-utility-rate-sheets |
 | City of La Grange, Georgia (Utility Company) | RESIDENTIAL | import | Current | 2024-07-01 | open | 1 | 2024-07-01 | openei-urdb-us |
 | City of Riverside, California (Utility Company) | Domestic TOU Service - Medium Residence | import | Current | 2024-01-01 | open | 1 | 2024-01-01 | openei-urdb-us |
 | City of Santa Clara, California (Utility Company) | DOMESTIC SERVICE | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
+| Cleco Power | Rate Schedule RS Residential Electric Service | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | us-utility-rate-sheets |
 | Cleco Power LLC | TOUCH Program Residential (TOU) | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | openei-urdb-us |
+| Cobb Electric Membership Corporation | Residential Service Schedule R-12 (Rate 10) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Colorado Springs Utilities | Fixed Seasonal Option (ETR-F) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Colorado Springs Utilities | Energy Wise Standard Time-of-Day Option (ETR) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Connexus Energy | Section III Residential and Single Phase | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Cuivre River Electric Coop Inc | Residential | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
+| Cullman Electric Cooperative | Residential Rate Class | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | us-utility-rate-sheets |
+| Dakota Electric Association | Residential member rates, final rates | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | us-utility-rate-sheets |
+| Dominion Energy South Carolina | Rate 8 Residential Service | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | us-utility-rate-sheets |
+| Duke Energy Florida | Rate Schedule RS-1 Residential Service (Sheet 6.120) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | us-utility-rate-sheets |
+| Duke Energy Kentucky | Rate RS Residential Service (Sheet 30) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | us-utility-rate-sheets |
 | Entergy Mississippi Inc | Residential Service Single Phase (RS-40C) | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | openei-urdb-us |
 | Entergy Mississippi Inc | Residential Service Three Phase (RS-40C) | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | openei-urdb-us |
+| Evergy Kansas Central | Schedule RS Residential Standard Service | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | us-utility-rate-sheets |
+| Evergy Kansas Metro | Schedule R Residential Service, general use one meter (2RS1A) | import | Current | 2023-12-21 | open | 1 | 2023-12-21 | us-utility-rate-sheets |
+| Evergy Missouri West | Residential Standard Tier Service | import | Current | 2026-02-04 | open | 1 | 2026-02-04 | us-utility-rate-sheets |
+| Fayetteville Public Works Commission | Electric Rate Schedule RL Residential Service | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | us-utility-rate-sheets |
 | Florida Keys El Coop Assn, Inc | Rate Code 1 - Residential Service | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | openei-urdb-us |
+| Georgia Power | Residential Service R-31 | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | us-utility-rate-sheets |
+| Green Mountain Power | Residential Service Rate 1 | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Hawaii Electric Light Company, Inc. | Schedule R Residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
+| Hawaiian Electric Company, Inc. | Schedule R Residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
+| Holyoke Gas & Electric Department | Residential Electric Schedule (Mass. DPU 239E) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Huntsville Utilities | Schedule RS | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
+| Idaho Power Company | Schedule 1 Residential Service, Standard Plan | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Interstate Power and Light | Electric Residential Service, rate code 400 | import | Current | 2024-10-01 | open | 1 | 2024-10-01 | us-utility-rate-sheets |
 | Kauai Island Utility Cooperative | D Residential Service | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | openei-urdb-us |
+| Kentucky Utilities | Standard Rate RS Residential Service | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | us-utility-rate-sheets |
+| Knoxville Utilities Board | Residential Power Rate Schedule RS | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | us-utility-rate-sheets |
+| Lakeland Electric | Rate Schedule RS Residential Service | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Lansing Board of Water & Light | Standard Residential Electric Service RES1 | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Liberty Utilities New Hampshire | Liberty Utilities New Hampshire Energy Service, Domestic Rate D | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Liberty Utilities New Hampshire | Liberty Utilities New Hampshire delivery, Domestic Rate D | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Long Island Power Authority | Service Classification No. 1 Residential, Rate Code 180 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Long Island Power Authority | Service Classification No. 1 Residential, Rate Code 194 Time of Day | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Louisville Gas and Electric | Standard Rate RS Residential Service | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | us-utility-rate-sheets |
+| Matanuska Electric Association | Single-Phase Service | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Maui Electric Company, Limited (Maui Division) | Schedule R Residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
+| Memphis Light, Gas and Water | Schedule RS (E-1) Standard Residential Rate | import | Current | 2026-01-05 | open | 1 | 2026-01-05 | us-utility-rate-sheets |
+| Memphis Light, Gas and Water | Schedule RS-TOU Time-of-Use Residential Rate | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Middle Tennessee Electric | Residential RS | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
 | Minnesota Power Inc | Residential Electric Vehicle Service | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | openei-urdb-us |
 | Minnesota Power Inc | Residential Electric Vehicle Service (Renewable Energy Option) | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | openei-urdb-us |
+| Mississippi Power | Rate Schedule R-62 Residential Electric Service | import | Current | 2026-06-18 | open | 1 | 2026-06-18 | us-utility-rate-sheets |
+| Monongahela Power | Residential Service Rate Schedule A | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | us-utility-rate-sheets |
+| Montana-Dakota Utilities Co. | Residential Electric Service Rate 10 | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | us-utility-rate-sheets |
 | Mountain Parks Electric, Inc | General Service Small (Residential) (Under 50 kW) | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Mountain Parks Electric, Inc | General Service Whole House Time of Use (Residential) | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
+| Nevada Power Company dba NV Energy | RS Residential Service | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| New Hampshire Electric Cooperative | Residential Basic Single Phase, Rate B (up to 400 amps) | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | us-utility-rate-sheets |
 | Niagara Mohawk Power Corp. | SC1- Zone B | import | Current | 2025-01-30 | open | 1 | 2025-01-30 | openei-urdb-us |
 | Niagara Mohawk Power Corp. | SC1- Zone C | import | Current | 2025-01-30 | open | 1 | 2025-01-30 | openei-urdb-us |
+| Northern Indiana Public Service Company | Rate 611 Rate for Electric Service Residential | import | Current | 2026-03-01 | open | 1 | 2026-03-01 | us-utility-rate-sheets |
+| Northern States Power (Xcel Energy) North Dakota | Residential Services rate codes D01 and D03 | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | us-utility-rate-sheets |
+| Northern States Power (Xcel Energy) South Dakota | Residential Service rate codes E01 and E03 | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | us-utility-rate-sheets |
 | Northern Virginia Elec Coop | Schedule R1-EV, Residential Electric Vehicle | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | NorthWestern Energy | Rate 10: Residential Electric | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
 | NorthWestern Energy | Rate 11: Residential Service with Space Heating | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
 | NorthWestern Energy | Rate 14: Residential Space Heating and Cooling | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
 | NorthWestern Energy | Rate 15: Residential Dual Fuel and Controlled Service. | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
+| Norwich Public Utilities | Residential Electric Service Rate ERES | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | us-utility-rate-sheets |
 | Ohio Power Co | Residential Time-of-Day Bundled Ohio Power Rate Zone (RS-TOD) | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Ohio Power Co | Residential Time-of-Day  Ohio Power Rate Zone (RS-TOD) | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
+| Omaha Public Power District | Rate Schedule 110 Standard Residential Service | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Orcas Power & Light Coop | TARIFF R-14 RESIDENTIAL SERVICE | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
+| Otter Tail Power | Residential Service S101 | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | us-utility-rate-sheets |
+| Ozarks Electric Cooperative | Arkansas Residential / General Service | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | us-utility-rate-sheets |
+| Pacific Power (PacifiCorp) | Schedule 4 Residential, single family (Oregon) | import | Current | 2026-10-31 | open | 1 | 2026-10-31 | us-utility-rate-sheets |
+| Pacific Power (PacifiCorp) | Schedule 16 Residential Service | import | Current | 2026-11-07 | open | 1 | 2026-11-07 | us-utility-rate-sheets |
+| Pacific Power (PacifiCorp) | Schedule 19 Optional Residential Service Time of Use Pilot Program | import | Current | 2026-11-07 | open | 1 | 2026-11-07 | us-utility-rate-sheets |
 | Peninsula Light Company | Residential | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | openei-urdb-us |
+| Piedmont Electric Membership Corporation | Residential Service Schedule RS | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | us-utility-rate-sheets |
+| Potomac Edison Maryland | Potomac Edison Maryland Residential SOS, Schedule R electric supply charge | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | us-utility-rate-sheets |
+| Potomac Edison Maryland | Potomac Edison Maryland delivery, Residential Service Schedule R | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | us-utility-rate-sheets |
+| The Potomac Edison Company | Residential Service Rate Schedule R | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | us-utility-rate-sheets |
+| PPL Electric Utilities | PPL Electric default service (price to compare), Residential RS | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
+| PPL Electric Utilities | PPL Electric Utilities delivery, Residential Service RS | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Public Service Co of NM | 1A (Residential Service) | import | Current | 2025-11-15 | open | 1 | 2025-11-15 | openei-urdb-us |
 | Public Service Co of NM | 1A (Residential Whole House Electric Vehicle Rate Pilot) | import | Current | 2025-11-15 | open | 1 | 2025-11-15 | openei-urdb-us |
 | Public Service Co of NM | 1B (Residential Service Time-Of-Use) | import | Current | 2025-11-15 | open | 1 | 2025-11-15 | openei-urdb-us |
@@ -56,14 +127,37 @@ Last updated: 2026-11-25
 | Rochester Gas & Electric Corp | SERVICE CLASSIFICATION NO. 4 RESIDENTIAL SERVICE - TIME-OF-USE RATE RSS - Schedule II | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
 | Rochester Gas & Electric Corp | SERVICE CLASSIFICATION NO. 4 RESIDENTIAL SERVICE - TIME-OF-USE RATE RSS (Non-Retail Access Rate Choice) Schedule II | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
 | Rochester Gas & Electric Corp | SERVICE CLASSIFICATION NO. 4 RESIDENTIAL SERVICE - TIME-OF-USE RATE RSS - Schedule I | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
+| Rochester Public Utilities | Residential Service | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Rocky Mountain Power (PacifiCorp) | Schedule 1 Residential Service (Idaho) | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | us-utility-rate-sheets |
+| Rocky Mountain Power (PacifiCorp) | Schedule 1 Residential Service (Utah) | import | Current | 2026-08-10 | open | 1 | 2026-08-10 | us-utility-rate-sheets |
+| Rocky Mountain Power (PacifiCorp) | Schedule 1 Residential Service, Time-of-Use Option (Utah) | import | Current | 2026-08-10 | open | 1 | 2026-08-10 | us-utility-rate-sheets |
+| Rocky Mountain Power (PacifiCorp) | Schedule 2 Residential Service (Wyoming) | import | Current | 2025-11-17 | open | 1 | 2025-11-17 | us-utility-rate-sheets |
+| Sacramento Municipal Utility District | Residential Service Rate Schedule R, Fixed Rate (RF01) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Sacramento Municipal Utility District | Residential Time-of-Day (5-8 p.m.) Rate Schedule R-TOD (RT02) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Sawnee Electric Membership Corporation | Residential Service Schedule H-26 | import | Current | 2026-01-02 | open | 1 | 2026-01-02 | us-utility-rate-sheets |
+| Shrewsbury Electric and Cable Operations (SELCO) | Residential bill code 1R | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | us-utility-rate-sheets |
+| Sierra Pacific Power Company d/b/a NV Energy | Domestic Service (D-1) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Sierra Pacific Power Co (Nevada) | OD-REVRR- Residential Electric Vehicle Recharge Rider - Bundled | import | Current | 2025-09-30 | open | 1 | 2025-09-30 | openei-urdb-us |
 | South Carolina Pub Serv Auth | RESIDENTIAL TIME-OF-USE RATE SCHEDULE RT-25 | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | openei-urdb-us |
+| South Kentucky RECC | Schedule A Residential, Farm and Non-Farm Service | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | us-utility-rate-sheets |
+| Southern Pine Electric Power Association | Residential Service Rate Schedule A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | St Croix Electric Coop | Residential | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Superior Water, Light and Power Co | Residential Service Time-of-Day (Single-Phase) ERTD | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
+| Tampa Electric | Schedule RS Residential Service (Sheet 6.030) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Town of Belmont, Massachusetts (Utility Company) | RESIDENTIAL TIME OF USE RATE A TOU | import | Current | 2025-06-01 | open | 1 | 2025-06-01 | openei-urdb-us |
 | Tri-County Elec Member Corp | Residential Prepay - Single Phase | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | openei-urdb-us |
 | Tri-County Elec Member Corp | Residential Service - Single Phase | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | openei-urdb-us |
+| Tucson Electric Power Company | Residential Service Basic (TRRES) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
+| Tupelo Water and Light Department | Residential Electric Rates | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | us-utility-rate-sheets |
+| Unitil (Fitchburg Gas and Electric Light) | Unitil Massachusetts Basic Service, Standard Residential Rate R1 fixed price | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | us-utility-rate-sheets |
+| Unitil (Fitchburg Gas and Electric Light) | Unitil Massachusetts delivery, Standard Residential Rate R1 | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | us-utility-rate-sheets |
 | Valley Electric Assn, Inc (Nevada) | Residential Service | import | Current | 2024-01-01 | open | 1 | 2024-01-01 | openei-urdb-us |
+| Vermont Electric Cooperative | Service Classification #1.1 Residential Time of Use | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Vermont Electric Cooperative | Service Classification #1 Residential Rate | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Village of Waunakee, Wisconsin (Utility Company) | Residential | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Village of Waunakee, Wisconsin (Utility Company) | Residential - Nighttime EV Charging Service | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
+| Wallingford Electric Division | Rate No. 1 Residential | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | us-utility-rate-sheets |
 | Washington Electric Coop Inc | Farm & Residential Revenue Classes 1 and 2 | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
+| We Energies | Residential and Farm Rg1, Fg1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Wisconsin Power and Light | Schedule Rg-1 Residential Service | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Wisconsin Public Service | Schedule Rg-1 Residential Service | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |

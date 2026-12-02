@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "name": "Residential Service Schedule R-12 (Rate 10)",
+  "provider": "Cobb Electric Membership Corporation",
+  "regions": [
+    "US-GA"
+  ],
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.cobbemc.com/sites/default/files/documents/rates/residential/2026/0126_Standard_Rate_Schedule.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "Winter"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.083",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "from_kwh": "1000",
+              "price": "0.09"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.083",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "from_kwh": "1000",
+              "price": "0.125"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "33",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "Winter"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.083",
+        "Summer": "0.083",
+        "Winter": "0.083"
+      },
+      "standing": "0"
+    }
+  }
+}

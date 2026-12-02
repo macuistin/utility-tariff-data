@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "Schedule A Residential, Farm and Non-Farm Service",
+  "provider": "South Kentucky RECC",
+  "regions": [
+    "US-KY"
+  ],
+  "effective_from": "2026-05-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://psc.ky.gov/tariffs/Electric/South%20Kentucky%20RECC/Tariff.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "24.04",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.10822"
+      },
+      "standing": "0"
+    }
+  }
+}

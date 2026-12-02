@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "name": "Rate Schedule R-62 Residential Electric Service",
+  "provider": "Mississippi Power",
+  "regions": [
+    "US-MS"
+  ],
+  "effective_from": "2026-06-18",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.mississippipower.com/content/dam/mississippi-power/business/pricing-and-rates/2026/residential/1_Sch%201%20R-62_ESB.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.04996",
+              "upto_kwh": "650"
+            },
+            "block2": {
+              "from_kwh": "650",
+              "price": "0.07073",
+              "upto_kwh": "1000"
+            },
+            "block3": {
+              "from_kwh": "1000",
+              "price": "0.08436"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Shoulder"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.04996",
+              "upto_kwh": "650"
+            },
+            "block2": {
+              "from_kwh": "650",
+              "price": "0.06593"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_3": {
+          "bands": [
+            "Winter"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.04996",
+              "upto_kwh": "650"
+            },
+            "block2": {
+              "from_kwh": "650",
+              "price": "0.06956"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        4,
+        5,
+        10,
+        11
+      ],
+      "name": "Shoulder"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "name": "Winter"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.04996",
+        "Shoulder": "0.04996",
+        "Summer": "0.04996",
+        "Winter": "0.04996"
+      },
+      "standing": "1.6"
+    }
+  }
+}

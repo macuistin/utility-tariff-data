@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "name": "Rate 8 Residential Service",
+  "provider": "Dominion Energy South Carolina",
+  "regions": [
+    "US-SC"
+  ],
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/south-carolina/electric/rates/rate8.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.15878",
+              "upto_kwh": "800"
+            },
+            "block2": {
+              "from_kwh": "800",
+              "price": "0.15253"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.15878",
+              "upto_kwh": "800"
+            },
+            "block2": {
+              "from_kwh": "800",
+              "price": "0.17442"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.15878",
+        "Summer": "0.15878"
+      },
+      "standing": "0.36164"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "name": "Schedule RS Residential Service (Sheet 6.030)",
+  "provider": "Tampa Electric",
+  "regions": [
+    "US-FL"
+  ],
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.tampaelectric.com/49c6cd/siteassets/files/tariff/tariffsection6.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.08948",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "from_kwh": "1000",
+              "price": "0.09948"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.08948"
+      },
+      "standing": "0.45"
+    }
+  }
+}

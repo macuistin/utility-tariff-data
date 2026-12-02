@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "Single-Phase Service",
+  "provider": "Matanuska Electric Association",
+  "regions": [
+    "US-AK"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://cdn.prod.website-files.com/5fb09132bb96e90cc49a17eb/6abea2fe8f4dea369aa7312f_4Q%2020206%20Rate%20Sheet.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.15025",
+              "upto_kwh": "1300"
+            },
+            "block2": {
+              "from_kwh": "1300",
+              "price": "0.13511"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "13",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.15025"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "name": "Residential Service Schedule H-26",
+  "provider": "Sawnee Electric Membership Corporation",
+  "regions": [
+    "US-GA"
+  ],
+  "effective_from": "2026-01-02",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://file.sawnee.coop/web-docs/rates/Residential-Service-Rate-Schedule-H26.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.0767",
+              "upto_kwh": "500"
+            },
+            "block2": {
+              "from_kwh": "500",
+              "price": "0.0736",
+              "upto_kwh": "1000"
+            },
+            "block3": {
+              "from_kwh": "1000",
+              "price": "0.054"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.0767",
+              "upto_kwh": "500"
+            },
+            "block2": {
+              "from_kwh": "500",
+              "price": "0.0736",
+              "upto_kwh": "1000"
+            },
+            "block3": {
+              "from_kwh": "1000",
+              "price": "0.086"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "28.85",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0767",
+        "Summer": "0.0767"
+      },
+      "standing": "0"
+    }
+  }
+}

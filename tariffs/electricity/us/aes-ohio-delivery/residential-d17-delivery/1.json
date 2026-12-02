@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "AES Ohio territory, Delivery, Electric Distribution Service Residential Sheet D17",
+  "provider": "AES Ohio (Dayton Power and Light)",
+  "component": "network",
+  "regions": [
+    "US-OH"
+  ],
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://vault.aes.com/sites/aesvault.com/files/2026-01/D17-Residential-1-1-2026.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "9.75",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.049318"
+      },
+      "standing": "0"
+    }
+  }
+}

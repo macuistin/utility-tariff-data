@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "Rate RS Residential Service (Sheet 30)",
+  "provider": "Duke Energy Kentucky",
+  "regions": [
+    "US-KY"
+  ],
+  "effective_from": "2026-09-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://psc.ky.gov/tariffs/Electric/Duke%20Energy%20Kentucky/Tariff.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "14.75",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.128121"
+      },
+      "standing": "0"
+    }
+  }
+}

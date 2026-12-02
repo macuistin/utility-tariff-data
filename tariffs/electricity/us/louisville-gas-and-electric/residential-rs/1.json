@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "Standard Rate RS Residential Service",
+  "provider": "Louisville Gas and Electric",
+  "regions": [
+    "US-KY"
+  ],
+  "effective_from": "2026-09-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.11499"
+      },
+      "standing": "0.48"
+    }
+  }
+}

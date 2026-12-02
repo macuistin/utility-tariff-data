@@ -197,6 +197,44 @@
     }
   },
   "providers": {
+    "aes-ohio-default-supply": {
+      "name": "AES Ohio (Dayton Power and Light)",
+      "tariffs": {
+        "residential-standard-offer-g10-supply": {
+          "component": "supply",
+          "name": "AES Ohio territory, Default supply, Electric Generation Service Standard Offer Rate Residential Sheet G10",
+          "regions": [
+            "US-OH"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:af3e47e0fac8fdca2e891a14ff0b13f4b4d6b3f2b29e0d077ec5fa2b846114ef",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "aes-ohio-delivery": {
+      "name": "AES Ohio (Dayton Power and Light)",
+      "tariffs": {
+        "residential-d17-delivery": {
+          "component": "network",
+          "name": "AES Ohio territory, Delivery, Electric Distribution Service Residential Sheet D17",
+          "regions": [
+            "US-OH"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:35cf97955e060de96d813960da373800f6e6a60c090cd4e88d7ca05d365db6fe",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "aiken-electric-coop-inc": {
       "name": "Aiken Electric Coop Inc",
       "tariffs": {
@@ -246,6 +284,24 @@
         }
       }
     },
+    "ameren-missouri": {
+      "name": "Ameren Missouri",
+      "tariffs": {
+        "residential-1m": {
+          "name": "Service Classification 1(M) Residential Anytime Service",
+          "regions": [
+            "US-MO"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2127b36cdfb1eec1d9765f591b250bc27c9a0f53e7aeebb77174af0e75fc9dd4",
+              "effective_from": "2025-06-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "anchorage-municipal-light-and-power": {
       "name": "Anchorage Municipal Light and Power",
       "tariffs": {
@@ -255,6 +311,96 @@
             "1": {
               "checksum": "sha256:968ceaa2808c27a89dfb375746d47d7427526bd3840c7027775abedd4ee61315",
               "effective_from": "2025-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "austin-energy": {
+      "name": "Austin Energy",
+      "tariffs": {
+        "residential-service-inside-city": {
+          "name": "Residential Service (inside city limits)",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f7e487a6966b1a11008a42b7a29b523196cd4b0333f7f103c1fef8e2b31769c2",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "austin-utilities": {
+      "name": "Austin Utilities",
+      "tariffs": {
+        "residential-110": {
+          "name": "Residential Service (110)",
+          "regions": [
+            "US-MN"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1cb27f1c6f9a84ec20fded59965de60a5827eb38e4c36dcb65cf2cb2a86f1d21",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "avista-utilities-idaho": {
+      "name": "Avista Utilities",
+      "tariffs": {
+        "schedule-1-residential-service": {
+          "name": "Schedule 1 Residential Service",
+          "regions": [
+            "US-ID"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a98a50b49611e4b0d4ecd6cc921f308a7befc61084a5cc33d74864acd7df6de0",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "avista-utilities-washington": {
+      "name": "Avista Utilities",
+      "tariffs": {
+        "schedule-1-residential-service": {
+          "name": "Schedule 1 Residential Service",
+          "regions": [
+            "US-WA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5b3bc525dcc4f9d7cc858d4d69fa27c938e0fd26412ad230cdf227ed3294ecd1",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "black-hills-power-south-dakota": {
+      "name": "Black Hills Power",
+      "tariffs": {
+        "residential-r": {
+          "name": "Rate R Residential Service",
+          "regions": [
+            "US-SD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e88dd643ef0756715c2f58f365b06a15a1915175ba28fec937e1647862611a67",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
@@ -323,6 +469,78 @@
         }
       }
     },
+    "bluegrass-energy": {
+      "name": "Blue Grass Energy",
+      "tariffs": {
+        "residential-gs-1": {
+          "name": "GS-1 Residential and Farm",
+          "regions": [
+            "US-KY"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cd2cb1594f5b031ded9709dab4665346066e0eae3cac0f271fa7dfd89a2fb039",
+              "effective_from": "2026-05-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "burbank-water-and-power": {
+      "name": "Burbank Water and Power",
+      "tariffs": {
+        "residential-electric-service": {
+          "name": "Residential Rates",
+          "regions": [
+            "US-CA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d24fbee4ab093ed90168d6b553c2faa5a7b55aad5f7f5b95c7edb9b553eef622",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "burlington-electric-department": {
+      "name": "Burlington Electric Department",
+      "tariffs": {
+        "residential-service-rs": {
+          "name": "Residential Service (RS)",
+          "regions": [
+            "US-VT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c20ca6bb3877aa0e46a2ff52da8e8421a1ece16988fd1a9533205e897435fb35",
+              "effective_from": "2026-09-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "cedar-falls-utilities": {
+      "name": "Cedar Falls Utilities",
+      "tariffs": {
+        "residential-el-100": {
+          "name": "Residential Service EL-100",
+          "regions": [
+            "US-IA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:82eff9f5588a12c957a1b886446184e3b792ad187a27d4c27a74d7dbd77bb9b6",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "central-electric-membership-corporation": {
       "name": "Central Electric Membership Corporation",
       "tariffs": {
@@ -341,6 +559,24 @@
         }
       }
     },
+    "chugach-electric-association": {
+      "name": "Chugach Electric Association (South District)",
+      "tariffs": {
+        "residential-service-south-district": {
+          "name": "Residential Service, South District",
+          "regions": [
+            "US-AK"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:af602b0787c22bea6e55e93f9466f293057d6771572a3e9e17114e68e0ce3460",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "city-of-colorado-springs-colorado-utility-company": {
       "name": "City of Colorado Springs, Colorado (Utility Company)",
       "tariffs": {
@@ -353,6 +589,24 @@
             "1": {
               "checksum": "sha256:c4f50e935d30dfa7b59e12e8a1220ceb2e942ae4e4be16fa03019c36bc37debd",
               "effective_from": "2025-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "city-of-dover-electric": {
+      "name": "City of Dover Electric",
+      "tariffs": {
+        "residential-r": {
+          "name": "Residential Service Classification R",
+          "regions": [
+            "US-DE"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:581afedb4bb7eb5cb13d3a44d12027289d5bcbebb26917507b4e8c0a3a43fb57",
+              "effective_from": "2026-07-01",
               "effective_to": null
             }
           }
@@ -413,6 +667,24 @@
         }
       }
     },
+    "cleco-power": {
+      "name": "Cleco Power",
+      "tariffs": {
+        "residential-rs": {
+          "name": "Rate Schedule RS Residential Electric Service",
+          "regions": [
+            "US-LA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:afb54a6eef1fc4caa2de1cd06da3429e2e86f1e728aff0c98e8d4d12453a33be",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "cleco-power-llc": {
       "name": "Cleco Power LLC",
       "tariffs": {
@@ -431,6 +703,73 @@
         }
       }
     },
+    "cobb-emc": {
+      "name": "Cobb Electric Membership Corporation",
+      "tariffs": {
+        "residential-r-12": {
+          "name": "Residential Service Schedule R-12 (Rate 10)",
+          "regions": [
+            "US-GA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8ecbfd0fe6cec2ab07a9a5e3fdf5433bab339d953397708c0f130a84d61280c4",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "colorado-springs-utilities": {
+      "name": "Colorado Springs Utilities",
+      "tariffs": {
+        "energy-wise-fixed-seasonal-etr-f": {
+          "name": "Fixed Seasonal Option (ETR-F)",
+          "regions": [
+            "US-CO"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9517ac84944210c8e30793e8bb5fc1c9c422d9df892d80b8e4eec15aa0ff5219",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "energy-wise-standard-etr": {
+          "name": "Energy Wise Standard Time-of-Day Option (ETR)",
+          "regions": [
+            "US-CO"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c517d2518376eb91a29d045014eff13596d190a0e317db9b09ec03d0f0aa1222",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "connexus-energy": {
+      "name": "Connexus Energy",
+      "tariffs": {
+        "residential-single-phase": {
+          "name": "Section III Residential and Single Phase",
+          "regions": [
+            "US-MN"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8da23df7d893d2a670cd1f8fa870a846ed79bec346daeabab765552953ec200a",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "cuivre-river-electric-coop-inc": {
       "name": "Cuivre River Electric Coop Inc",
       "tariffs": {
@@ -443,6 +782,96 @@
             "1": {
               "checksum": "sha256:7e6a8f38f3d9c452408eb76d18babb5de958e28c28235e6356c82ec9f29e609f",
               "effective_from": "2025-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "cullman-electric-cooperative": {
+      "name": "Cullman Electric Cooperative",
+      "tariffs": {
+        "residential-rate-class": {
+          "name": "Residential Rate Class",
+          "regions": [
+            "US-AL"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7f200c16d9cf4a968a690ce126199a3f30a7c6c376fe2adda02ef5145abcf416",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "dakota-electric-association": {
+      "name": "Dakota Electric Association",
+      "tariffs": {
+        "residential": {
+          "name": "Residential member rates, final rates",
+          "regions": [
+            "US-MN"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3f6933c35c266e4fc6f55014a9c1b648409a62a47ede51ebd26cd327ea2b65b0",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "dominion-energy-south-carolina": {
+      "name": "Dominion Energy South Carolina",
+      "tariffs": {
+        "residential-rate-8": {
+          "name": "Rate 8 Residential Service",
+          "regions": [
+            "US-SC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:62bb800b3c758ba620208bfe07fc4d97732bf53637b9cbf4bd4581f69bd140fc",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "duke-energy-florida": {
+      "name": "Duke Energy Florida",
+      "tariffs": {
+        "residential-rs-1": {
+          "name": "Rate Schedule RS-1 Residential Service (Sheet 6.120)",
+          "regions": [
+            "US-FL"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5c9d41bca720cd82315def28b293499d918ce1eea5acf7b3d4d978e1f815dad2",
+              "effective_from": "2026-09-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "duke-energy-kentucky": {
+      "name": "Duke Energy Kentucky",
+      "tariffs": {
+        "residential-rs": {
+          "name": "Rate RS Residential Service (Sheet 30)",
+          "regions": [
+            "US-KY"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:67c951ee1b877cf362e9234ea5d952dabcb94fd02ec92d3905b7f174affc86de",
+              "effective_from": "2026-09-01",
               "effective_to": null
             }
           }
@@ -480,6 +909,78 @@
         }
       }
     },
+    "evergy-kansas-central": {
+      "name": "Evergy Kansas Central",
+      "tariffs": {
+        "residential-rs": {
+          "name": "Schedule RS Residential Standard Service",
+          "regions": [
+            "US-KS"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5d187d528c17f5d3ffee20e0eff0e47be10cc71f13af6d88f64e4796bc6bedce",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "evergy-kansas-metro": {
+      "name": "Evergy Kansas Metro",
+      "tariffs": {
+        "residential-r-general": {
+          "name": "Schedule R Residential Service, general use one meter (2RS1A)",
+          "regions": [
+            "US-KS"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fa90d0ea6b8ce63713809c2b60dafb224c2552d6b665c3703086f29d5bb77dc4",
+              "effective_from": "2023-12-21",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "evergy-missouri-west": {
+      "name": "Evergy Missouri West",
+      "tariffs": {
+        "residential-standard-tier": {
+          "name": "Residential Standard Tier Service",
+          "regions": [
+            "US-MO"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:31b809031f68ddf7e32e72fcae0f77042f40f4e12d3a99fdd2cf42689f3a46e9",
+              "effective_from": "2026-02-04",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "fayetteville-public-works-commission": {
+      "name": "Fayetteville Public Works Commission",
+      "tariffs": {
+        "residential-rl": {
+          "name": "Electric Rate Schedule RL Residential Service",
+          "regions": [
+            "US-NC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2ba6124dd84352f7c200da37cb901cb02a1f8646b9f5d8d446f822e88398b89b",
+              "effective_from": "2026-05-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "florida-keys-el-coop-assn-inc": {
       "name": "Florida Keys El Coop Assn, Inc",
       "tariffs": {
@@ -498,6 +999,150 @@
         }
       }
     },
+    "georgia-power": {
+      "name": "Georgia Power",
+      "tariffs": {
+        "residential-r-31": {
+          "name": "Residential Service R-31",
+          "regions": [
+            "US-GA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1ea32d8b7eb6e1e6bdf2b8fc0c18fb0ae10453eb0a7d6e63e5646f020bdd5cb4",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "green-mountain-power": {
+      "name": "Green Mountain Power",
+      "tariffs": {
+        "residential-rate-1": {
+          "name": "Residential Service Rate 1",
+          "regions": [
+            "US-VT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:995b1064311ff9f8ecc34e5ff7f0cf0eac64999744dec62bc7fd7b437e6974a8",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "hawaii-electric-light": {
+      "name": "Hawaii Electric Light Company, Inc.",
+      "tariffs": {
+        "residential-r": {
+          "name": "Schedule R Residential",
+          "regions": [
+            "US-HI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:16a64dc4a23088174d69f809980a5dd5c4c3ddbbd30db809026280f2c7f2a58f",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "hawaiian-electric": {
+      "name": "Hawaiian Electric Company, Inc.",
+      "tariffs": {
+        "residential-r": {
+          "name": "Schedule R Residential",
+          "regions": [
+            "US-HI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7a7473e8a56db74f0bb8d9d3b62b08260a5bf8966a0196d84cd2a66119806096",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "holyoke-gas-and-electric": {
+      "name": "Holyoke Gas & Electric Department",
+      "tariffs": {
+        "residential-dpu-239e": {
+          "name": "Residential Electric Schedule (Mass. DPU 239E)",
+          "regions": [
+            "US-MA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:62bcf1a221d10ac67fc430888e9081bbb51dd6fcf6cdaba7e31b015974d40984",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "huntsville-utilities": {
+      "name": "Huntsville Utilities",
+      "tariffs": {
+        "residential-rs": {
+          "name": "Schedule RS",
+          "regions": [
+            "US-AL"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0d9d329a2f600a6674293b38e63cf948279c6276f7b4f97d49cc99e8cf580f53",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "idaho-power": {
+      "name": "Idaho Power Company",
+      "tariffs": {
+        "schedule-1-residential-standard": {
+          "name": "Schedule 1 Residential Service, Standard Plan",
+          "regions": [
+            "US-ID"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:80034af910e0f382030fe452d156ac187cf9b01e1681da53a2aa82c08b0560d0",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "interstate-power-and-light": {
+      "name": "Interstate Power and Light",
+      "tariffs": {
+        "residential-400": {
+          "name": "Electric Residential Service, rate code 400",
+          "regions": [
+            "US-IA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:56fe9f4b702d3a39c710ae25e18ec3feb5511069c005d87a78041db7443aa5b6",
+              "effective_from": "2024-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "kauai-island-utility-cooperative": {
       "name": "Kauai Island Utility Cooperative",
       "tariffs": {
@@ -510,6 +1155,250 @@
             "1": {
               "checksum": "sha256:c805a7eabd0f7b68fcb4bd42e421acaf84faff4d332af2a99c206451c64c7431",
               "effective_from": "2025-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kentucky-utilities": {
+      "name": "Kentucky Utilities",
+      "tariffs": {
+        "residential-rs": {
+          "name": "Standard Rate RS Residential Service",
+          "regions": [
+            "US-KY"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0bfaef04f73177039607973168115314f9de0ab19b3670acd50f79ed49671088",
+              "effective_from": "2026-09-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "knoxville-utilities-board": {
+      "name": "Knoxville Utilities Board",
+      "tariffs": {
+        "residential-rs": {
+          "name": "Residential Power Rate Schedule RS",
+          "regions": [
+            "US-TN"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f050bfbacba01e499aeaec66d8811a1c2b11aa6b5a347adaba7b2112f4561a30",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lakeland-electric": {
+      "name": "Lakeland Electric",
+      "tariffs": {
+        "residential-rs": {
+          "name": "Rate Schedule RS Residential Service",
+          "regions": [
+            "US-FL"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a54b8c795209a6b0a2a88a0a76c7c838d0f51128585c8d5d7e7b3ceefad7dc68",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lansing-board-of-water-and-light": {
+      "name": "Lansing Board of Water & Light",
+      "tariffs": {
+        "residential-res1": {
+          "name": "Standard Residential Electric Service RES1",
+          "regions": [
+            "US-MI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e28228d25c7cb045a8a7b151d82aa81456771b72a316b5462ec34d4f721f940b",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "liberty-new-hampshire-default-supply": {
+      "name": "Liberty Utilities New Hampshire",
+      "tariffs": {
+        "residential-rate-d-energy-service": {
+          "component": "supply",
+          "name": "Liberty Utilities New Hampshire Energy Service, Domestic Rate D",
+          "regions": [
+            "US-NH"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:89178538dca551227b76d719155bec0b576c30e11eef3a518dd43425e778e137",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "liberty-new-hampshire-delivery": {
+      "name": "Liberty Utilities New Hampshire",
+      "tariffs": {
+        "residential-rate-d-delivery": {
+          "component": "network",
+          "name": "Liberty Utilities New Hampshire delivery, Domestic Rate D",
+          "regions": [
+            "US-NH"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b4dbea0d7045548f60f998b405d3e578c53e3b8435812b8e3e522d6399d53035",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "long-island-power-authority": {
+      "name": "Long Island Power Authority",
+      "tariffs": {
+        "sc-1-rate-code-180": {
+          "name": "Service Classification No. 1 Residential, Rate Code 180",
+          "regions": [
+            "US-NY"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7204720aec2fff495cbaad8ff94d5a68dca8092edf1df6be9f71b53ccd4a950d",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "sc-1-rate-code-194": {
+          "name": "Service Classification No. 1 Residential, Rate Code 194 Time of Day",
+          "regions": [
+            "US-NY"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4d18f9fda13d7fe2017afa67d8fc61b9dc6bc63cbc23667c27e8829061b7f65c",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "louisville-gas-and-electric": {
+      "name": "Louisville Gas and Electric",
+      "tariffs": {
+        "residential-rs": {
+          "name": "Standard Rate RS Residential Service",
+          "regions": [
+            "US-KY"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8a38fda70858f409f4490917b303b4997ad9dae2dc1cc91c563a7fe38a5dc078",
+              "effective_from": "2026-09-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "matanuska-electric-association": {
+      "name": "Matanuska Electric Association",
+      "tariffs": {
+        "single-phase-service": {
+          "name": "Single-Phase Service",
+          "regions": [
+            "US-AK"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7319fc367b6d163dd71c05a35f171ccee789fe636e849c72bd6b24faec4bb7bd",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "maui-electric": {
+      "name": "Maui Electric Company, Limited (Maui Division)",
+      "tariffs": {
+        "residential-r": {
+          "name": "Schedule R Residential",
+          "regions": [
+            "US-HI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4ee07147f237f6dfcff1cc600232f4b554b88cb1ba72ee253efd504a92ec4eff",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "memphis-light-gas-and-water": {
+      "name": "Memphis Light, Gas and Water",
+      "tariffs": {
+        "residential-rs": {
+          "name": "Schedule RS (E-1) Standard Residential Rate",
+          "regions": [
+            "US-TN"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8c68f241234e1efd7dd9b83c6a3b8f5d09f017b4888bc78dba663c3e7cb01359",
+              "effective_from": "2026-01-05",
+              "effective_to": null
+            }
+          }
+        },
+        "residential-rs-tou": {
+          "name": "Schedule RS-TOU Time-of-Use Residential Rate",
+          "regions": [
+            "US-TN"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fe78e926f582460a33eb1954f524799a33bf8e75246683820376450fe9f2354e",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "middle-tennessee-emc": {
+      "name": "Middle Tennessee Electric",
+      "tariffs": {
+        "residential-rs": {
+          "name": "Residential RS",
+          "regions": [
+            "US-TN"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3564597f32921311a532c7373896604f963f2d9586f64ab49fe1ab4b361b244f",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
@@ -547,6 +1436,60 @@
         }
       }
     },
+    "mississippi-power": {
+      "name": "Mississippi Power",
+      "tariffs": {
+        "residential-r-62": {
+          "name": "Rate Schedule R-62 Residential Electric Service",
+          "regions": [
+            "US-MS"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2e06a42de945091cb8769a66deecf5dbb0c42fb9d600ca997aac285ed2118dea",
+              "effective_from": "2026-06-18",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "monongahela-power": {
+      "name": "Monongahela Power",
+      "tariffs": {
+        "residential-schedule-a": {
+          "name": "Residential Service Rate Schedule A",
+          "regions": [
+            "US-WV"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:40bcbc9ab7453f1e2c2cd56c250c4f507b7aef5b99dc48891a9aea0bf8f2bdcd",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "montana-dakota-utilities-wyoming": {
+      "name": "Montana-Dakota Utilities Co.",
+      "tariffs": {
+        "rate-10-residential-electric-service": {
+          "name": "Residential Electric Service Rate 10",
+          "regions": [
+            "US-WY"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:42e9b66d5f1ccf95197c983773edff01fc28b806b4d37ec3478e6059a73e1dd1",
+              "effective_from": "2026-05-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "mountain-parks-electric-inc": {
       "name": "Mountain Parks Electric, Inc",
       "tariffs": {
@@ -578,6 +1521,42 @@
         }
       }
     },
+    "nevada-power": {
+      "name": "Nevada Power Company dba NV Energy",
+      "tariffs": {
+        "rs-residential-service": {
+          "name": "RS Residential Service",
+          "regions": [
+            "US-NV"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:25265271b50c41e0201dbafb77df456a0a0fd2292c9264fc8fdaea4823b783d4",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "new-hampshire-electric-cooperative": {
+      "name": "New Hampshire Electric Cooperative",
+      "tariffs": {
+        "residential-rate-b": {
+          "name": "Residential Basic Single Phase, Rate B (up to 400 amps)",
+          "regions": [
+            "US-NH"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:abab409c82390d0b6d13ea61259cfac5fe42a4a36a4af38f36419b5bc6eba5ce",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "niagara-mohawk-power-corp": {
       "name": "Niagara Mohawk Power Corp.",
       "tariffs": {
@@ -603,6 +1582,60 @@
             "1": {
               "checksum": "sha256:6a25e75c495b778f7373dc2bb54854b174b0c61915ebd4f4d7f1ebfa051edbcd",
               "effective_from": "2025-01-30",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "nipsco": {
+      "name": "Northern Indiana Public Service Company",
+      "tariffs": {
+        "residential-611": {
+          "name": "Rate 611 Rate for Electric Service Residential",
+          "regions": [
+            "US-IN"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d0f28f3e92e6bb6bbaf294b873cc75aa307157df5512b3b8071031f5b4bce734",
+              "effective_from": "2026-03-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "northern-states-power-north-dakota": {
+      "name": "Northern States Power (Xcel Energy) North Dakota",
+      "tariffs": {
+        "residential-d01-d03": {
+          "name": "Residential Services rate codes D01 and D03",
+          "regions": [
+            "US-ND"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e1f723f70331f3ba443c21a2bbcf3ba06f35e9ed41358d8db0116c888bc5297b",
+              "effective_from": "2026-05-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "northern-states-power-south-dakota": {
+      "name": "Northern States Power (Xcel Energy) South Dakota",
+      "tariffs": {
+        "residential-e01-e03": {
+          "name": "Residential Service rate codes E01 and E03",
+          "regions": [
+            "US-SD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3e6cc0ed41b3a74b3a282386967601b33470e2f00847e7bdf5ab0643e07eebec",
+              "effective_from": "2026-07-01",
               "effective_to": null
             }
           }
@@ -684,6 +1717,24 @@
         }
       }
     },
+    "norwich-public-utilities": {
+      "name": "Norwich Public Utilities",
+      "tariffs": {
+        "residential-eres": {
+          "name": "Residential Electric Service Rate ERES",
+          "regions": [
+            "US-CT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c653f3a3ce2469ad169abffd8957c4a6fd1a503419fc4657134edff873853c93",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "ohio-power-co": {
       "name": "Ohio Power Co",
       "tariffs": {
@@ -715,6 +1766,24 @@
         }
       }
     },
+    "omaha-public-power-district": {
+      "name": "Omaha Public Power District",
+      "tariffs": {
+        "residential-110": {
+          "name": "Rate Schedule 110 Standard Residential Service",
+          "regions": [
+            "US-NE"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8257ae4db3610ac9afa015633ae463483e17f758d0a43564be21fc1c11b42d1e",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "orcas-power-light-coop": {
       "name": "Orcas Power & Light Coop",
       "tariffs": {
@@ -733,6 +1802,91 @@
         }
       }
     },
+    "otter-tail-power-south-dakota": {
+      "name": "Otter Tail Power",
+      "tariffs": {
+        "residential-s101": {
+          "name": "Residential Service S101",
+          "regions": [
+            "US-SD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:477e92a1aeeb896c517675c68c32d784e5e5eb3d18d7eabc3008e9646c4ef4d7",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ozarks-electric-cooperative": {
+      "name": "Ozarks Electric Cooperative",
+      "tariffs": {
+        "residential-arkansas": {
+          "name": "Arkansas Residential / General Service",
+          "regions": [
+            "US-AR"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:38fada4b18fc01256ab9b252cd11f427ed87a82f637399f208f76ec32b519b22",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "pacific-power": {
+      "name": "Pacific Power (PacifiCorp)",
+      "tariffs": {
+        "schedule-4-residential-single-family": {
+          "name": "Schedule 4 Residential, single family (Oregon)",
+          "regions": [
+            "US-OR"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9b3f90c4345d61e19563664d8207d2cac6782dd7f74e1fae5dfa234be10c36dd",
+              "effective_from": "2026-10-31",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "pacific-power-washington": {
+      "name": "Pacific Power (PacifiCorp)",
+      "tariffs": {
+        "schedule-16-residential-service": {
+          "name": "Schedule 16 Residential Service",
+          "regions": [
+            "US-WA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ff9c43e606546c8a86703793ab9b3aa32e8574931b877c5a23c7dd78f0190bc9",
+              "effective_from": "2026-11-07",
+              "effective_to": null
+            }
+          }
+        },
+        "schedule-19-optional-time-of-use-pilot": {
+          "name": "Schedule 19 Optional Residential Service Time of Use Pilot Program",
+          "regions": [
+            "US-WA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5ab1f7f88223bc16bde8b3f2881b59d540b9612477782a222799c853ac0e20f1",
+              "effective_from": "2026-11-07",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "peninsula-light-company": {
       "name": "Peninsula Light Company",
       "tariffs": {
@@ -745,6 +1899,118 @@
             "1": {
               "checksum": "sha256:772a027ca1bf81181bde3a9f2486ddd402b37b0d46d3675408444ebfff67c027",
               "effective_from": "2025-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "piedmont-emc": {
+      "name": "Piedmont Electric Membership Corporation",
+      "tariffs": {
+        "residential-rs": {
+          "name": "Residential Service Schedule RS",
+          "regions": [
+            "US-NC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6c8c7b744becbe3f75bd64579f1097a1f7395fbe492825ad062f6fe1cbcf1208",
+              "effective_from": "2026-05-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "potomac-edison-maryland-default-supply": {
+      "name": "Potomac Edison Maryland",
+      "tariffs": {
+        "residential-schedule-r-sos": {
+          "component": "supply",
+          "name": "Potomac Edison Maryland Residential SOS, Schedule R electric supply charge",
+          "regions": [
+            "US-MD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2b126ec682ff9165805e705ffce8fb457a18e6218ded565e4e5b8248739e039f",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "potomac-edison-maryland-delivery": {
+      "name": "Potomac Edison Maryland",
+      "tariffs": {
+        "residential-schedule-r-delivery": {
+          "component": "network",
+          "name": "Potomac Edison Maryland delivery, Residential Service Schedule R",
+          "regions": [
+            "US-MD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c04e4eea80aedc87f35daf0b014ae85b042670a8d3c5f65983ccd1876dabd466",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "potomac-edison-west-virginia": {
+      "name": "The Potomac Edison Company",
+      "tariffs": {
+        "residential-schedule-r": {
+          "name": "Residential Service Rate Schedule R",
+          "regions": [
+            "US-WV"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6faaf7b9da8b34687cd1e2cac1fb27f352c569c5d9a2d7aa489b4f7e3ca26366",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ppl-electric-default-supply": {
+      "name": "PPL Electric Utilities",
+      "tariffs": {
+        "residential-rs-price-to-compare": {
+          "component": "supply",
+          "name": "PPL Electric default service (price to compare), Residential RS",
+          "regions": [
+            "US-PA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:202cf387ab6f0c1109c26bfcb6eb47ac7c5c743b143f2aa97bbe4bd969da1874",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ppl-electric-delivery": {
+      "name": "PPL Electric Utilities",
+      "tariffs": {
+        "residential-rs-delivery": {
+          "component": "network",
+          "name": "PPL Electric Utilities delivery, Residential Service RS",
+          "regions": [
+            "US-PA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bff2d1186bce4f07043e1950b666c25307b23823c189c8696552e854fab1751c",
+              "effective_from": "2026-10-01",
               "effective_to": null
             }
           }
@@ -940,6 +2206,166 @@
         }
       }
     },
+    "rochester-public-utilities": {
+      "name": "Rochester Public Utilities",
+      "tariffs": {
+        "residential-service": {
+          "name": "Residential Service",
+          "regions": [
+            "US-MN"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b3173442196860a2816713d598ab5311b3f84be6b746f8432fe1ac81cc2a59a2",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "rocky-mountain-power": {
+      "name": "Rocky Mountain Power (PacifiCorp)",
+      "tariffs": {
+        "schedule-1-residential-idaho": {
+          "name": "Schedule 1 Residential Service (Idaho)",
+          "regions": [
+            "US-ID"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:73be69384840762bfb556d31f6dab97ad42a241264384a8dad0b7cce4fd40be2",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        },
+        "schedule-1-residential-utah": {
+          "name": "Schedule 1 Residential Service (Utah)",
+          "regions": [
+            "US-UT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4a0118e2a639c385dfd54da65cbe5bd50131eb6bcb9e17a6e7c432bb16848355",
+              "effective_from": "2026-08-10",
+              "effective_to": null
+            }
+          }
+        },
+        "schedule-1-residential-utah-tou": {
+          "name": "Schedule 1 Residential Service, Time-of-Use Option (Utah)",
+          "regions": [
+            "US-UT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4e83c963b923b9ecb5c9e26b2e9b140ecd51f238585ab4be0a7e6a7d11f60bbe",
+              "effective_from": "2026-08-10",
+              "effective_to": null
+            }
+          }
+        },
+        "schedule-2-residential-wyoming": {
+          "name": "Schedule 2 Residential Service (Wyoming)",
+          "regions": [
+            "US-WY"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:46d14f09c072eaf98d6996f9c2c3d66bbe1e850974f1d6a4f628f13d56c4fe72",
+              "effective_from": "2025-11-17",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "sacramento-municipal-utility-district": {
+      "name": "Sacramento Municipal Utility District",
+      "tariffs": {
+        "r-residential-fixed-rate": {
+          "name": "Residential Service Rate Schedule R, Fixed Rate (RF01)",
+          "regions": [
+            "US-CA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:01f84f2f3534dc169889c5187f127514fd93c98ccd41c365cc4aa5c00ae9856e",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "r-tod-residential-time-of-day": {
+          "name": "Residential Time-of-Day (5-8 p.m.) Rate Schedule R-TOD (RT02)",
+          "regions": [
+            "US-CA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:908db7bb22224bd960c1dc8630b0a040a68e2f60de870a92ebd515d788b67745",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "sawnee-emc": {
+      "name": "Sawnee Electric Membership Corporation",
+      "tariffs": {
+        "residential-h-26": {
+          "name": "Residential Service Schedule H-26",
+          "regions": [
+            "US-GA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:185ea9497f21f589f28625c5a6074867dd7342ac3340bde21ad57121bec058d8",
+              "effective_from": "2026-01-02",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "shrewsbury-electric-and-cable-operations": {
+      "name": "Shrewsbury Electric and Cable Operations (SELCO)",
+      "tariffs": {
+        "residential-1r": {
+          "name": "Residential bill code 1R",
+          "regions": [
+            "US-MA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fcd2605b4a3c4d2ecbcb04c74ce7282356d21018054b7d749e911f8b9ee6c764",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "sierra-pacific-power": {
+      "name": "Sierra Pacific Power Company d/b/a NV Energy",
+      "tariffs": {
+        "d-1-domestic-service": {
+          "name": "Domestic Service (D-1)",
+          "regions": [
+            "US-NV"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e82ba2ad715a0d1089c2eca751775c455f29ef08c4e448b75a3076766435bcb1",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "sierra-pacific-power-co-nevada": {
       "name": "Sierra Pacific Power Co (Nevada)",
       "tariffs": {
@@ -976,6 +2402,42 @@
         }
       }
     },
+    "south-kentucky-recc": {
+      "name": "South Kentucky RECC",
+      "tariffs": {
+        "residential-schedule-a": {
+          "name": "Schedule A Residential, Farm and Non-Farm Service",
+          "regions": [
+            "US-KY"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1ce440917f6a5d18f76ea5f5e4ed2a1dd21be2c91d2fcddeeaaf4ccbbaf02fdd",
+              "effective_from": "2026-05-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "southern-pine-electric-power-association": {
+      "name": "Southern Pine Electric Power Association",
+      "tariffs": {
+        "residential-rate-a": {
+          "name": "Residential Service Rate Schedule A",
+          "regions": [
+            "US-MS"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:34c6845f8d63845bc010e631b47081e472f6b5b25a10835b4222092008577a51",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "st-croix-electric-coop": {
       "name": "St Croix Electric Coop",
       "tariffs": {
@@ -1006,6 +2468,24 @@
             "1": {
               "checksum": "sha256:21e9784962bdfc8bc5f93a42c08de893090175dff87d2d6f4ec992d05d6a7abe",
               "effective_from": "2025-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tampa-electric": {
+      "name": "Tampa Electric",
+      "tariffs": {
+        "residential-rs": {
+          "name": "Schedule RS Residential Service (Sheet 6.030)",
+          "regions": [
+            "US-FL"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d91bb732d2c567f4f81fa38beb1f5b5eddd382068e72119c56b9e29d1f1f8605",
+              "effective_from": "2026-01-01",
               "effective_to": null
             }
           }
@@ -1061,6 +2541,80 @@
         }
       }
     },
+    "tucson-electric-power": {
+      "name": "Tucson Electric Power Company",
+      "tariffs": {
+        "residential-trres": {
+          "name": "Residential Service Basic (TRRES)",
+          "regions": [
+            "US-AZ"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4197a9f187bca1114ba68375b9420d4750a5f0502d4d442f8468685f34d6acc9",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tupelo-water-and-light": {
+      "name": "Tupelo Water and Light Department",
+      "tariffs": {
+        "residential-electric": {
+          "name": "Residential Electric Rates",
+          "regions": [
+            "US-MS"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cd6f17c1f03a6e15528fad589dbb79346586aa44fe0db10f3faafaec429e79b7",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "unitil-massachusetts-default-supply": {
+      "name": "Unitil (Fitchburg Gas and Electric Light)",
+      "tariffs": {
+        "residential-r1-basic-service": {
+          "component": "supply",
+          "name": "Unitil Massachusetts Basic Service, Standard Residential Rate R1 fixed price",
+          "regions": [
+            "US-MA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4fd144ba563c32f4032e887770a5ecefa52c2c285e119c628e652ea623c713c9",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "unitil-massachusetts-delivery": {
+      "name": "Unitil (Fitchburg Gas and Electric Light)",
+      "tariffs": {
+        "residential-r1-delivery": {
+          "component": "network",
+          "name": "Unitil Massachusetts delivery, Standard Residential Rate R1",
+          "regions": [
+            "US-MA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2d0c6897b81e29e29cbe14250e24a9b6ff908fbdf05b0d600cb2004647e92cbb",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "valley-electric-assn-inc-nevada": {
       "name": "Valley Electric Assn, Inc (Nevada)",
       "tariffs": {
@@ -1074,6 +2628,37 @@
             "1": {
               "checksum": "sha256:8171894f9fa31389b12ffc6c62dba46bfd2c4c2bccd999341fab94cc6ea5fd23",
               "effective_from": "2024-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vermont-electric-cooperative": {
+      "name": "Vermont Electric Cooperative",
+      "tariffs": {
+        "sc-1-1-residential-time-of-use": {
+          "name": "Service Classification #1.1 Residential Time of Use",
+          "regions": [
+            "US-VT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c88131f7702c3809caccf57a8d01f2e553ee2eba7c4ced953fa3276cf5b7212f",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "sc-1-residential": {
+          "name": "Service Classification #1 Residential Rate",
+          "regions": [
+            "US-VT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f521b390cea243108a8ae621859c73f852f55a8baf16484941c5bd5b7bca7e88",
+              "effective_from": "2026-01-01",
               "effective_to": null
             }
           }
@@ -1111,6 +2696,24 @@
         }
       }
     },
+    "wallingford-electric-division": {
+      "name": "Wallingford Electric Division",
+      "tariffs": {
+        "residential-rate-1": {
+          "name": "Rate No. 1 Residential",
+          "regions": [
+            "US-CT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dca1e518e4556600cb0c92fd24e7079964ad07c5931e805a561f379e76a64067",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "washington-electric-coop-inc": {
       "name": "Washington Electric Coop Inc",
       "tariffs": {
@@ -1123,6 +2726,60 @@
             "1": {
               "checksum": "sha256:ca6b13d2ce5a22437ce15a313308fab1b8571ffb5a65a4be53266d48260a68f6",
               "effective_from": "2025-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "we-energies": {
+      "name": "We Energies",
+      "tariffs": {
+        "residential-rg1": {
+          "name": "Residential and Farm Rg1, Fg1",
+          "regions": [
+            "US-WI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:15112d0a17c9472299acd36482a7190725e8195839100f12a47f1cb50e393382",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "wisconsin-power-and-light": {
+      "name": "Wisconsin Power and Light",
+      "tariffs": {
+        "residential-rg1": {
+          "name": "Schedule Rg-1 Residential Service",
+          "regions": [
+            "US-WI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:22873687e9f7077081c70ae125c933309b576f00619d6674b70ea1046ebfaab8",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "wisconsin-public-service": {
+      "name": "Wisconsin Public Service",
+      "tariffs": {
+        "residential-rg1": {
+          "name": "Schedule Rg-1 Residential Service",
+          "regions": [
+            "US-WI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:408aadeea46d28b8e6b738a641e67277f643edbff2bfc6e6b53eec3090f997b3",
+              "effective_from": "2026-01-01",
               "effective_to": null
             }
           }

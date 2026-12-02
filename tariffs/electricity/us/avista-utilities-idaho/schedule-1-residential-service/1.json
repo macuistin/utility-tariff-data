@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "Schedule 1 Residential Service",
+  "provider": "Avista Utilities",
+  "regions": [
+    "US-ID"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.myavista.com/-/media/myavista/content-documents/our-rates-and-tariffs/id/ideshortcuts10126.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.11424",
+              "upto_kwh": "600"
+            },
+            "block2": {
+              "from_kwh": "600",
+              "price": "0.12712"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "20",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.11424"
+      },
+      "standing": "0"
+    }
+  }
+}

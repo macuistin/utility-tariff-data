@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "name": "Residential Time-of-Day (5-8 p.m.) Rate Schedule R-TOD (RT02)",
+  "provider": "Sacramento Municipal Utility District",
+  "timezone": "America/Los_Angeles",
+  "regions": [
+    "US-CA"
+  ],
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://smud.org/-/media/Documents/Rate-Information/Rates/1-R-TOD.ashx"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "27",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "17:00-20:00",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        11,
+        12
+      ],
+      "name": "Non-summer peak"
+    },
+    {
+      "hours": "00:00-12:00",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer off-peak first half"
+    },
+    {
+      "hours": "12:00-00:00",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer off-peak second half"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "12:00-00:00",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer mid-peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "17:00-20:00",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.1285",
+        "Non-summer peak": "0.1776",
+        "Summer mid-peak": "0.2139",
+        "Summer off-peak first half": "0.155",
+        "Summer off-peak second half": "0.155",
+        "Summer peak": "0.3765"
+      },
+      "standing": "0"
+    }
+  }
+}

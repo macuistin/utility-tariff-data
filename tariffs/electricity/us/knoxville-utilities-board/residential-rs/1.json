@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "Residential Power Rate Schedule RS",
+  "provider": "Knoxville Utilities Board",
+  "regions": [
+    "US-TN"
+  ],
+  "effective_from": "2026-08-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.kub.org/uploads/RS_1202.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "20.5",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.12567",
+        "Summer": "0.12608"
+      },
+      "standing": "0"
+    }
+  }
+}

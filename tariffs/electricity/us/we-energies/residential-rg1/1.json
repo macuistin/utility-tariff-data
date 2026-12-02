@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "Residential and Farm Rg1, Fg1",
+  "provider": "We Energies",
+  "regions": [
+    "US-WI"
+  ],
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.we-energies.com/olb/26/2026-01-we-electric-rates.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.19342"
+      },
+      "standing": "0.49315"
+    }
+  }
+}

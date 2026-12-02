@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "Rate Schedule RS Residential Service",
+  "provider": "Lakeland Electric",
+  "regions": [
+    "US-FL"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://cdn.kubra.com/a_published/lakelandelectric/assets-docs/le%20tariff%20effective%20oct%201.%202026.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.05673",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "from_kwh": "1000",
+              "price": "0.06699",
+              "upto_kwh": "1500"
+            },
+            "block3": {
+              "from_kwh": "1500",
+              "price": "0.07412"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "15.25",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.05673"
+      },
+      "standing": "0"
+    }
+  }
+}

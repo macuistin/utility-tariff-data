@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "Schedule 4 Residential, single family (Oregon)",
+  "provider": "Pacific Power (PacifiCorp)",
+  "regions": [
+    "US-OR"
+  ],
+  "effective_from": "2026-10-31",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.pacificpower.net/content/dam/pcorp/documents/en/pacificpower/rates-regulation/oregon/tariffs/Oregon_Price_Summary.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "14",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.14128"
+      },
+      "standing": "0"
+    }
+  }
+}

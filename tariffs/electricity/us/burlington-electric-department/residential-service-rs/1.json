@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "Residential Service (RS)",
+  "provider": "Burlington Electric Department",
+  "regions": [
+    "US-VT"
+  ],
+  "effective_from": "2026-09-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.burlingtonelectric.com/wp-content/uploads/Tariff-Sheet-RS.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.144424",
+              "upto_kwh": "100"
+            },
+            "block2": {
+              "from_kwh": "100",
+              "price": "0.197435"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "10.97",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.144424"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "Residential Service Basic (TRRES)",
+  "provider": "Tucson Electric Power Company",
+  "regions": [
+    "US-AZ"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://docs.tep.com/wp-content/uploads/101-TRRES.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.10307",
+              "upto_kwh": "500"
+            },
+            "block2": {
+              "from_kwh": "500",
+              "price": "0.126441",
+              "upto_kwh": "1000"
+            },
+            "block3": {
+              "from_kwh": "1000",
+              "price": "0.13501"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "17.5",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.10307"
+      },
+      "standing": "0"
+    }
+  }
+}

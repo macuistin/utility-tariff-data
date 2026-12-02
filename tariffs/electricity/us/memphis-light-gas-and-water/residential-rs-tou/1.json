@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "name": "Schedule RS-TOU Time-of-Use Residential Rate",
+  "provider": "Memphis Light, Gas and Water",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TN"
+  ],
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.mlgw.com/images/content/files/pdf_rates/RS%20TOU%20Jan26.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "16.64",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "13:00-19:00",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "04:00-10:00",
+      "months": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "name": "Winter peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.08126",
+        "Summer peak": "0.18019",
+        "Winter peak": "0.12206"
+      },
+      "standing": "0"
+    }
+  }
+}

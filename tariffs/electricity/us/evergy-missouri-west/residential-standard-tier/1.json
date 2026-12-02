@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "name": "Residential Standard Tier Service",
+  "provider": "Evergy Missouri West",
+  "regions": [
+    "US-MO"
+  ],
+  "effective_from": "2026-02-04",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.evergy.com/-/media/documents/billing/missouri/detailed_tariffs_mo/mo-west/residential-service.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.11254",
+              "upto_kwh": "600"
+            },
+            "block2": {
+              "from_kwh": "600",
+              "price": "0.08877",
+              "upto_kwh": "1000"
+            },
+            "block3": {
+              "from_kwh": "1000",
+              "price": "0.08877"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.1245",
+              "upto_kwh": "600"
+            },
+            "block2": {
+              "from_kwh": "600",
+              "price": "0.1245",
+              "upto_kwh": "1000"
+            },
+            "block3": {
+              "from_kwh": "1000",
+              "price": "0.13575"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "12.9",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.11254",
+        "Summer": "0.1245"
+      },
+      "standing": "0"
+    }
+  }
+}

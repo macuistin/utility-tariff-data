@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "Residential Rates",
+  "provider": "Burbank Water and Power",
+  "regions": [
+    "US-CA"
+  ],
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://burbankwaterandpower.com/electric/rates-and-charges"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.18",
+              "upto_kwh": "300"
+            },
+            "block2": {
+              "from_kwh": "300",
+              "price": "0.2782"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "19.5",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.18"
+      },
+      "standing": "0"
+    }
+  }
+}

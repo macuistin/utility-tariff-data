@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "Residential RS",
+  "provider": "Middle Tennessee Electric",
+  "regions": [
+    "US-TN"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://mte.com/sites/default/files/Documents/Finance/MTE_Rate_Schedule.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "21.81",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.08226"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "name": "Residential Service (inside city limits)",
+  "provider": "Austin Energy",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://austinenergy.com/-/media/Project/Websites/shared/PDFs/Rates/City-of-Austin-Electric-Tariff-FY-2026-2027.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.04872",
+              "upto_kwh": "300"
+            },
+            "block2": {
+              "from_kwh": "300",
+              "price": "0.05395",
+              "upto_kwh": "900"
+            },
+            "block3": {
+              "from_kwh": "900",
+              "price": "0.07901",
+              "upto_kwh": "2000"
+            },
+            "block4": {
+              "from_kwh": "2000",
+              "price": "0.11428"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "17.35",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.04872"
+      },
+      "standing": "0"
+    }
+  }
+}

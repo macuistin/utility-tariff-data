@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "Residential Service",
+  "provider": "Rochester Public Utilities",
+  "regions": [
+    "US-MN"
+  ],
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.rpu.org/media/oasgqxox/2026-2027-rpu-rate-schedule-ada.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "24.44",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.12619",
+        "Summer": "0.15074"
+      },
+      "standing": "0"
+    }
+  }
+}

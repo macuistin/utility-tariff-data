@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "Schedule RS",
+  "provider": "Huntsville Utilities",
+  "regions": [
+    "US-AL"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://huntsvilleutility.revize.com/revize/huntsvilleutilitiesal/residential_services/residential_rates.php"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.08378",
+              "upto_kwh": "1400"
+            },
+            "block2": {
+              "from_kwh": "1400",
+              "price": "0.08882"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "17.23",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.08378"
+      },
+      "standing": "0"
+    }
+  }
+}

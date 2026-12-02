@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "name": "Schedule 1 Residential Service (Idaho)",
+  "provider": "Rocky Mountain Power (PacifiCorp)",
+  "timezone": "America/Boise",
+  "regions": [
+    "US-ID"
+  ],
+  "effective_from": "2026-06-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.rockymountainpower.net/content/dam/pcorp/documents/en/rockymountainpower/rates-regulation/idaho/ID_Price_Summary.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.102638",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "from_kwh": "1000",
+              "price": "0.117577"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Summer first half",
+            "Summer second half"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.120214",
+              "upto_kwh": "700"
+            },
+            "block2": {
+              "from_kwh": "700",
+              "price": "0.13814"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "25",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-12:00",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Summer first half"
+    },
+    {
+      "hours": "12:00-00:00",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Summer second half"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.102638",
+        "Summer first half": "0.120214",
+        "Summer second half": "0.120214"
+      },
+      "standing": "0"
+    }
+  }
+}

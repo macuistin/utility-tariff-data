@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "Schedule R Residential",
+  "provider": "Maui Electric Company, Limited (Maui Division)",
+  "regions": [
+    "US-HI"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.hawaiianelectric.com/documents/billing_and_payment/rates/effective_rate_summary/2026/efs_2026_12.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.473536",
+              "upto_kwh": "350"
+            },
+            "block2": {
+              "from_kwh": "350",
+              "price": "0.500152",
+              "upto_kwh": "1200"
+            },
+            "block3": {
+              "from_kwh": "1200",
+              "price": "0.507689"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "13.54",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.473536"
+      },
+      "standing": "0"
+    }
+  }
+}

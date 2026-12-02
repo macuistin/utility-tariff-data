@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "Rate Schedule 110 Standard Residential Service",
+  "provider": "Omaha Public Power District",
+  "regions": [
+    "US-NE"
+  ],
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://oppd.com/media/172612/oppd-rate-manual.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "30",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.09503",
+        "Summer": "0.11937"
+      },
+      "standing": "0"
+    }
+  }
+}

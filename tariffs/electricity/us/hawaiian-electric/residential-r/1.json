@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "Schedule R Residential",
+  "provider": "Hawaiian Electric Company, Inc.",
+  "regions": [
+    "US-HI"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.hawaiianelectric.com/documents/billing_and_payment/rates/effective_rate_summary/2026/efs_2026_12.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.490888",
+              "upto_kwh": "350"
+            },
+            "block2": {
+              "from_kwh": "350",
+              "price": "0.504833",
+              "upto_kwh": "1200"
+            },
+            "block3": {
+              "from_kwh": "1200",
+              "price": "0.527529"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "13.9",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.490888"
+      },
+      "standing": "0"
+    }
+  }
+}

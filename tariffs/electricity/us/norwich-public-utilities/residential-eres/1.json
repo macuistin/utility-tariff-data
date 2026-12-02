@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "Residential Electric Service Rate ERES",
+  "provider": "Norwich Public Utilities",
+  "regions": [
+    "US-CT"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://norwichpublicutilities.com/DocumentCenter/View/762/Electric-Service-Rates-Effective-11-01-26"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "26.21",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.16612"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "Schedule R Residential Service, general use one meter (2RS1A)",
+  "provider": "Evergy Kansas Metro",
+  "regions": [
+    "US-KS"
+  ],
+  "effective_from": "2023-12-21",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.evergy.com/-/media/documents/billing/kansas-metro/detailed-tariffs/residential-service.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "14.25",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.07735",
+        "Summer": "0.10021"
+      },
+      "standing": "0"
+    }
+  }
+}

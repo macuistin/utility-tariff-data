@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "name": "Schedule 1 Residential Service, Time-of-Use Option (Utah)",
+  "provider": "Rocky Mountain Power (PacifiCorp)",
+  "timezone": "America/Denver",
+  "regions": [
+    "US-UT"
+  ],
+  "effective_from": "2026-08-10",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.rockymountainpower.net/content/dam/pcorp/documents/en/rockymountainpower/rates-regulation/utah/rates/001_Residential_Service.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "12",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-12:00",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer off-peak first half"
+    },
+    {
+      "hours": "12:00-00:00",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer off-peak second half"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "18:00-22:00",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        11,
+        12
+      ],
+      "name": "Winter on-peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "18:00-22:00",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer on-peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.066111",
+        "Summer off-peak first half": "0.074705",
+        "Summer off-peak second half": "0.074705",
+        "Summer on-peak": "0.336173",
+        "Winter on-peak": "0.297498"
+      },
+      "standing": "0"
+    }
+  }
+}

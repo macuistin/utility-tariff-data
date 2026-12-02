@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "name": "Electric Rate Schedule RL Residential Service",
+  "provider": "Fayetteville Public Works Commission",
+  "timezone": "America/New_York",
+  "regions": [
+    "US-NC"
+  ],
+  "effective_from": "2026-05-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.faypwc.com/wp-content/uploads/2026/02/R.B.1-Residential-Svc-Final-5.1.26.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "26",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "15:00-18:00",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Summer peak"
+    },
+    {
+      "hours": "06:00-09:00",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "name": "Winter peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.09765",
+        "Summer peak": "0.1498",
+        "Winter peak": "0.1498"
+      },
+      "standing": "0"
+    }
+  }
+}

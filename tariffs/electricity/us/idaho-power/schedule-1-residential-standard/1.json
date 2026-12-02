@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "name": "Schedule 1 Residential Service, Standard Plan",
+  "provider": "Idaho Power Company",
+  "timezone": "America/Boise",
+  "regions": [
+    "US-ID"
+  ],
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://docs.idahopower.com/pdfs/aboutus/ratesregulatory/tariffs/156.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.099332",
+              "upto_kwh": "800"
+            },
+            "block2": {
+              "from_kwh": "800",
+              "price": "0.104305",
+              "upto_kwh": "2000"
+            },
+            "block3": {
+              "from_kwh": "2000",
+              "price": "0.110052"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Summer first half",
+            "Summer second half"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.121195",
+              "upto_kwh": "800"
+            },
+            "block2": {
+              "from_kwh": "800",
+              "price": "0.132995",
+              "upto_kwh": "2000"
+            },
+            "block3": {
+              "from_kwh": "2000",
+              "price": "0.146185"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "15",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-12:00",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer first half"
+    },
+    {
+      "hours": "12:00-00:00",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer second half"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.099332",
+        "Summer first half": "0.121195",
+        "Summer second half": "0.121195"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "Residential bill code 1R",
+  "provider": "Shrewsbury Electric and Cable Operations (SELCO)",
+  "regions": [
+    "US-MA"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://selco.shrewsburyma.gov/electric-rates/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "13.17",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.1709"
+      },
+      "standing": "0"
+    }
+  }
+}

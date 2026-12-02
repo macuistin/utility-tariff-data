@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "name": "Schedule RS (E-1) Standard Residential Rate",
+  "provider": "Memphis Light, Gas and Water",
+  "regions": [
+    "US-TN"
+  ],
+  "effective_from": "2026-01-05",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.mlgw.com/images/content/files/pdf_rates/RS%20Jan26.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.09494",
+              "upto_kwh": "500"
+            },
+            "block2": {
+              "from_kwh": "500",
+              "price": "0.09377"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.10154",
+              "upto_kwh": "500"
+            },
+            "block2": {
+              "from_kwh": "500",
+              "price": "0.10035"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_3": {
+          "bands": [
+            "Winter"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.09742",
+              "upto_kwh": "500"
+            },
+            "block2": {
+              "from_kwh": "500",
+              "price": "0.09625"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "16.64",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "name": "Winter"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.09494",
+        "Summer": "0.10154",
+        "Winter": "0.09742"
+      },
+      "standing": "0"
+    }
+  }
+}

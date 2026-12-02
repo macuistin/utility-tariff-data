@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "Residential Service Rate 1",
+  "provider": "Green Mountain Power",
+  "regions": [
+    "US-VT"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://static.greenmountainpower.com/tariffs/rates/Rate-1-Residential.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.22639"
+      },
+      "standing": "0.66"
+    }
+  }
+}

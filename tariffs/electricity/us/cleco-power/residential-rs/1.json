@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "name": "Rate Schedule RS Residential Electric Service",
+  "provider": "Cleco Power",
+  "regions": [
+    "US-LA"
+  ],
+  "effective_from": "2026-06-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.cleco.com/docs/default-source/rates-and-fees/rate-schedule/2026/01-residential-electric-service-06-01-2026-clean.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.0823",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "from_kwh": "1000",
+              "price": "0.09875",
+              "upto_kwh": "1500"
+            },
+            "block3": {
+              "from_kwh": "1500",
+              "price": "0.11851"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "12",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0823",
+        "Summer": "0.0823"
+      },
+      "standing": "0"
+    }
+  }
+}

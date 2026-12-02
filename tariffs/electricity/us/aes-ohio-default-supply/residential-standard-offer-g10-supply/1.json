@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "name": "AES Ohio territory, Default supply, Electric Generation Service Standard Offer Rate Residential Sheet G10",
+  "provider": "AES Ohio (Dayton Power and Light)",
+  "component": "supply",
+  "regions": [
+    "US-OH"
+  ],
+  "effective_from": "2026-06-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://vault.aes.com/sites/aesvault.com/files/2026-06/G10-Standard-Offer-Rate-6-1-2026.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.10856"
+      },
+      "standing": "0"
+    }
+  }
+}

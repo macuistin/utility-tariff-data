@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "Domestic Service (D-1)",
+  "provider": "Sierra Pacific Power Company d/b/a NV Energy",
+  "regions": [
+    "US-NV"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/bill_inserts/2026/10_oct/spp_nv_resrates-10_1_30.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "18.5",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.11386"
+      },
+      "standing": "0"
+    }
+  }
+}
