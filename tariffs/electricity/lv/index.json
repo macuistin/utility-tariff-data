@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "country": "LV",
+  "currency": "EUR",
+  "timezone": "Europe/Riga",
+  "vat_percent": "21",
+  "availability": "partial",
+  "reason": "Only the network tariffs of Sadales tikls, the one distribution operator, for 0.4 kV connections: the fee per kWh and the fee per ampere of the main fuse a month, for the plans Basic, Special and (from 1 January 2027) Powerful. They hold no energy price, so pair one with a supplier's plan, and none is held yet. The national grid operator's transmission charge is billed on top and is not held. The VAT rate of 21% is the standard rate and is not read from a tax authority page. Tariffs for busbars, 6-20 kV, micro connections and producers are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {}
+}

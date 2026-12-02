@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "name": "Network 1, network and state charges",
+  "provider": "Elektrilevi",
+  "component": "network",
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "ee-elektrilevi-network",
+    "url": "https://elektrilevi.ee/et/hinnakirjad/vorguteenuste-hinnakiri"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "16a": {
+      "label": "Main fuse up to 16 A",
+      "rates": {
+        "All day": "0.09528"
+      },
+      "standing": "0.159452"
+    },
+    "20a": {
+      "label": "Main fuse 20 A",
+      "rates": {
+        "All day": "0.09528"
+      },
+      "standing": "0.186082"
+    },
+    "25a": {
+      "label": "Main fuse 25 A",
+      "rates": {
+        "All day": "0.09528"
+      },
+      "standing": "0.213041"
+    },
+    "32a": {
+      "label": "Main fuse 32 A",
+      "rates": {
+        "All day": "0.09528"
+      },
+      "standing": "0.250849"
+    },
+    "40a": {
+      "label": "Main fuse 40 A",
+      "rates": {
+        "All day": "0.09528"
+      },
+      "standing": "0.293918"
+    },
+    "50a": {
+      "label": "Main fuse 50 A",
+      "rates": {
+        "All day": "0.09528"
+      },
+      "standing": "0.347836"
+    },
+    "63a": {
+      "label": "Main fuse 63 A",
+      "rates": {
+        "All day": "0.09528"
+      },
+      "standing": "0.417863"
+    },
+    "apartment": {
+      "label": "Apartment fee",
+      "rates": {
+        "All day": "0.09528"
+      },
+      "standing": "0.092384"
+    }
+  }
+}

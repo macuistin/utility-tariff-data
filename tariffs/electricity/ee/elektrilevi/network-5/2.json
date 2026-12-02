@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "name": "Network 5, network and state charges",
+  "provider": "Elektrilevi",
+  "component": "network",
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "ee-elektrilevi-network",
+    "url": "https://elektrilevi.ee/et/hinnakirjad/vorguteenuste-hinnakiri"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Night"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "07:00-22:00",
+      "name": "Day"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "09:00-12:00",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "name": "Day peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "16:00-20:00",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "name": "Day peak 2"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "holidays": "weekend",
+      "hours": "16:00-20:00",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "name": "Weekend peak"
+    }
+  ],
+  "areas": {
+    "16a": {
+      "label": "Main fuse up to 16 A",
+      "rates": {
+        "Day": "0.07098",
+        "Day peak": "0.09988",
+        "Day peak 2": "0.09988",
+        "Night": "0.04838",
+        "Weekend peak": "0.06548"
+      },
+      "standing": "0.240658"
+    },
+    "20a": {
+      "label": "Main fuse 20 A",
+      "rates": {
+        "Day": "0.07098",
+        "Day peak": "0.09988",
+        "Day peak 2": "0.09988",
+        "Night": "0.04838",
+        "Weekend peak": "0.06548"
+      },
+      "standing": "0.295562"
+    },
+    "25a": {
+      "label": "Main fuse 25 A",
+      "rates": {
+        "Day": "0.07098",
+        "Day peak": "0.09988",
+        "Day peak 2": "0.09988",
+        "Night": "0.04838",
+        "Weekend peak": "0.06548"
+      },
+      "standing": "0.348493"
+    },
+    "32a": {
+      "label": "Main fuse 32 A",
+      "rates": {
+        "Day": "0.07098",
+        "Day peak": "0.09988",
+        "Day peak 2": "0.09988",
+        "Night": "0.04838",
+        "Weekend peak": "0.06548"
+      },
+      "standing": "0.422466"
+    },
+    "40a": {
+      "label": "Main fuse 40 A",
+      "rates": {
+        "Day": "0.07098",
+        "Day peak": "0.09988",
+        "Day peak 2": "0.09988",
+        "Night": "0.04838",
+        "Weekend peak": "0.06548"
+      },
+      "standing": "0.506959"
+    },
+    "50a": {
+      "label": "Main fuse 50 A",
+      "rates": {
+        "Day": "0.07098",
+        "Day peak": "0.09988",
+        "Day peak 2": "0.09988",
+        "Night": "0.04838",
+        "Weekend peak": "0.06548"
+      },
+      "standing": "0.612822"
+    },
+    "63a": {
+      "label": "Main fuse 63 A",
+      "rates": {
+        "Day": "0.07098",
+        "Day peak": "0.09988",
+        "Day peak 2": "0.09988",
+        "Night": "0.04838",
+        "Weekend peak": "0.06548"
+      },
+      "standing": "0.750575"
+    },
+    "apartment": {
+      "label": "Apartment fee",
+      "rates": {
+        "Day": "0.07098",
+        "Day peak": "0.09988",
+        "Day peak 2": "0.09988",
+        "Night": "0.04838",
+        "Weekend peak": "0.06548"
+      },
+      "standing": "0.128877"
+    }
+  }
+}

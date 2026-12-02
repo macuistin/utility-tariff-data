@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "country": "LU",
+  "currency": "EUR",
+  "timezone": "Europe/Luxembourg",
+  "vat_percent": "8",
+  "availability": "partial",
+  "reason": "Only the network tariff for households with a smart meter, which the regulator sets for the whole country (Creos, Diekirch, Ettelbruck and Sudstroum apply it alike): the fixed fee by reference power (3 to 100 kW) and the volumetric fee. It holds no energy price, so pair it with a supplier's plan, and none is held yet. The supplement on the kWh above the reference power needs the load in each quarter hour, so it is not held and the plan understates the bill of a customer who often draws more than the reference power. The VAT rate of 8% is not confirmed from the tax authority. The storage heating variant, analogue meters and generation sites are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {}
+}

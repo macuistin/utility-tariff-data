@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "country": "HU",
+  "currency": "HUF",
+  "timezone": "Europe/Budapest",
+  "vat_percent": "27",
+  "availability": "partial",
+  "reason": "Only the household A1 price of the universal service (MVM Next), for each of the four distribution areas: the reduced price on the first 2,523 kWh a year at a metering point and the market price above it, plus the network charge and base fee. The limit is priced pro rata by day. The sheet is stamped 2025 and no 2026 revision was found. Other tariffs (A2, B, H, D), the free-market suppliers and non-household customers are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

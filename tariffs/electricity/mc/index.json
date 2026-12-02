@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "country": "MC",
+  "currency": "EUR",
+  "timezone": "Europe/Monaco",
+  "vat_percent": "20",
+  "availability": "partial",
+  "reason": "Only the household and small-business Tarif GO of SMEG, the supplier, base option, for each subscribed power from 3 to 36 kVA: a fixed part by month and one price per kWh, as in the August 2026 price booklet. The prices include VAT at 20 per cent. The off-peak option is not held because the booklet does not give its hours. Customers above 36 kVA, the monthly invoice and other offers are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

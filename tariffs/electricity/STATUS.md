@@ -1,4 +1,4 @@
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 # Electricity tariffs: status of every country
 
@@ -26,15 +26,18 @@ Last updated: 2026-12-01
 | Czechia | CZ | partial | 2026-11-27 | [CZ](cz/STATUS.md) |
 | Denmark | DK | partial | 2026-11-17 | [DK](dk/STATUS.md) |
 | Dominican Republic | DO | partial | 2026-12-01 | [DO](do/STATUS.md) |
+| Ecuador | EC | partial | 2026-12-02 | [EC](ec/STATUS.md) |
 | Estonia | EE | partial | 2026-12-01 | [EE](ee/STATUS.md) |
 | Ethiopia | ET | partial | 2026-11-27 | [ET](et/STATUS.md) |
 | Finland | FI | partial | 2026-12-01 | [FI](fi/STATUS.md) |
 | France | FR | partial | 2026-11-11 | [FR](fr/STATUS.md) |
+| Georgia | GE | partial | 2026-12-02 | [GE](ge/STATUS.md) |
 | Germany | DE | partial | 2026-11-24 | [DE](de/STATUS.md) |
 | Ghana | GH | partial | 2026-11-27 | [GH](gh/STATUS.md) |
 | Greece | GR | partial | 2026-11-27 | [GR](gr/STATUS.md) |
 | Iceland | IS | partial | 2026-11-18 | [IS](is/STATUS.md) |
 | India | IN | partial | 2026-11-18 | [IN](in/STATUS.md) |
+| Hungary | HU | partial | 2026-12-02 | [HU](hu/STATUS.md) |
 | Indonesia | ID | partial | 2026-11-27 | [ID](id/STATUS.md) |
 | Ireland | IE | available | 2026-11-11 | [IE](ie/STATUS.md) |
 | Israel | IL | partial | 2026-12-01 | [IL](il/STATUS.md) |
@@ -42,13 +45,17 @@ Last updated: 2026-12-01
 | Japan | JP | partial | 2026-11-26 | [JP](jp/STATUS.md) |
 | Kenya | KE | partial | 2026-11-27 | [KE](ke/STATUS.md) |
 | Kosovo | XK | partial | 2026-12-02 | [XK](xk/STATUS.md) |
+| Latvia | LV | partial | 2026-12-02 | [LV](lv/STATUS.md) |
+| Liechtenstein | LI | partial | 2026-12-02 | [LI](li/STATUS.md) |
 | Lithuania | LT | partial | 2026-12-01 | [LT](lt/STATUS.md) |
+| Luxembourg | LU | partial | 2026-12-02 | [LU](lu/STATUS.md) |
 | South Korea | KR | partial | 2026-11-27 | [KR](kr/STATUS.md) |
 | Malta | MT | partial | 2026-11-18 | [MT](mt/STATUS.md) |
 | Malaysia | MY | partial | 2026-11-27 | [MY](my/STATUS.md) |
 | Mauritius | MU | partial | 2026-11-27 | [MU](mu/STATUS.md) |
 | Moldova | MD | partial | 2026-12-01 | [MD](md/STATUS.md) |
 | Montenegro | ME | partial | 2026-12-02 | [ME](me/STATUS.md) |
+| Monaco | MC | partial | 2026-12-02 | [MC](mc/STATUS.md) |
 | Namibia | NA | partial | 2026-11-24 | [NA](na/STATUS.md) |
 | Netherlands | NL | partial | 2026-11-27 | [NL](nl/STATUS.md) |
 | Mexico | MX | unavailable | 2026-11-24 (checked) | The household tariffs (1 to 1F and DAC) are published only on CFE's tariff pages, which answer automated requests with a bot challenge, from cloud and GitHub runner addresses alike. No official open data or API was found. The Diario Oficial holds only the unsubsidised supply cost, not the tariff a household is billed. |
@@ -63,6 +70,7 @@ Last updated: 2026-12-01
 | Romania | RO | partial | 2026-12-02 | [RO](ro/STATUS.md) |
 | Senegal | SN | partial | 2026-12-01 | [SN](sn/STATUS.md) |
 | Serbia | RS | partial | 2026-12-02 | [RS](rs/STATUS.md) |
+| San Marino | SM | partial | 2026-12-02 | [SM](sm/STATUS.md) |
 | Singapore | SG | available | 2026-11-17 | [SG](sg/STATUS.md) |
 | Slovakia | SK | partial | 2026-11-20 | [SK](sk/STATUS.md) |
 | Slovenia | SI | partial | 2026-11-18 | [SI](si/STATUS.md) |

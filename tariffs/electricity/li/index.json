@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "country": "LI",
+  "currency": "CHF",
+  "timezone": "Europe/Vaduz",
+  "vat_percent": "8.1",
+  "availability": "partial",
+  "reason": "Only the 2026 household price of LKW (Liechtensteinische Kraftwerke): the LKWclassic single tariff energy price plus network use for a household under 10,000 kWh a year without feed-in, with summer and winter half-year prices, a fixed meter and base charge a month, the Swissgrid levies and the renewable levy. Prices exclude VAT and the block adds 8.1 per cent, the Swiss rate, which is not confirmed. The 2027 network structure (a charge per kW) is not held. Larger users, customers with feed-in, dynamic tariffs and other suppliers are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

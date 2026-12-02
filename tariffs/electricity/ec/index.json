@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "country": "EC",
+  "currency": "USD",
+  "timezone": "America/Guayaquil",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "Only the residential tariff of the electricity regulator ARCONEL for 2026 (resolution 029/25) as it applies to one distributor, Centro Sur (Azuay, Cañar and Morona Santiago): a monthly commercialisation charge and 14 ranges of a month's use, each priced on the kWh inside it. The same table applies to seven other distributors (Ambato, Azogues, CNEL Bolivar, Cotopaxi, Norte, Riobamba and Sur), which are not held until a primary page names the provinces each serves. The tables state no tax, and VAT on residential electricity was not read from a primary source, so a bill carries no tax line. The coastal distributors with a seasonal table and the general category are not held. The figures are a transcription held in the repository.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "regions": {
+    "EC-A": {
+      "name": "Azuay"
+    },
+    "EC-F": {
+      "name": "Cañar"
+    },
+    "EC-S": {
+      "name": "Morona Santiago"
+    }
+  },
+  "providers": {}
+}
