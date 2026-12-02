@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "name": "Household, single-rate meter",
+  "provider": "EPS Snabdevanje (guaranteed supply)",
+  "effective_from": "2025-10-01",
+  "source": {
+    "id": "rs-eps",
+    "url": "https://www.eps.rs/cir/snabdevanje/Documents/20250825_Odluka%20Skup%c5%a1tine%20EPS%20AD_regulisana%20cena%20EE_01.10.2025.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "blue": {
+                "from_kwh": "350",
+                "price": "12.6178",
+                "upto_kwh": "1200"
+              },
+              "green": {
+                "from_kwh": "0",
+                "price": "8.4119",
+                "upto_kwh": "350"
+              },
+              "red": {
+                "from_kwh": "1200",
+                "price": "25.2356"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month",
+            "pricing": "marginal"
+          },
+          "power": {
+            "bands": {
+              "all": {
+                "price": "60.8947"
+              }
+            },
+            "kind": "connected_load",
+            "load": "approved_power",
+            "per": "month"
+          },
+          "supplier": {
+            "amount": "160.6695",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "8.4119"
+      },
+      "standing": "0"
+    }
+  }
+}

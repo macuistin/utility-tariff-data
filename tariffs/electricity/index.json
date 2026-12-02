@@ -457,11 +457,11 @@
     },
     "ME": {
       "availability": "partial",
-      "checksum": "sha256:79faa35f8eee562ff9280067d604bfcf9ca48639e2a5e49603af30986c6fabff",
+      "checksum": "sha256:908c33231cb0ae10e9a8d66bc46b1b21c5992b1ece20caf4b3334a611f7b4622",
       "path": "me/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the household prices of EPCG Snabdijevanje, the universal supplier, for the basic model with a single-rate meter, typed from the two table images on its price page (from 1 January 2026): energy, network use, network losses and the renewable support fee added into one price per kWh, and a network capacity charge, one plan for each of three power bands. The period of the capacity charge is not stated and is taken as monthly. The page states no VAT, so the bill adds 21%, from memory and unconfirmed. The two-rate meter (no hours given), the blue, red and green models and other customers are not held.",
-      "tariffs": 0
+      "tariffs": 3
     },
     "MK": {
       "availability": "partial",
@@ -614,11 +614,11 @@
     },
     "RS": {
       "availability": "partial",
-      "checksum": "sha256:a54b8f45ae9e7fcfba4b3a46d2a9a15ee9c9fb07948449e3734c89b90aba2322",
+      "checksum": "sha256:7fe7c33ec05d1d4a2bb168e7947568d91da6fc8a14d850b434f6a4f1b041c298",
       "path": "rs/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the guaranteed-supply price of Elektroprivreda Srbije for a household with a single-rate meter, typed from the page images of its decision of 25 August 2025 (from 1 October 2025): three marginal zones of a month's use (green to 350 kWh, blue to 1,200 kWh, red above), a charge per kW of approved connection power given as the load approved_power, and a monthly supplier cost. The prices exclude duties and taxes, and the bill adds VAT at 20%, which is not confirmed. Excise and the renewable energy fee are not held. The two-rate meter, free-market suppliers and other customer groups are not held.",
-      "tariffs": 0
+      "tariffs": 1
     },
     "RW": {
       "availability": "partial",

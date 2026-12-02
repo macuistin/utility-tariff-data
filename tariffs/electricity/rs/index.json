@@ -32,5 +32,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "eps-snabdevanje": {
+      "name": "EPS Snabdevanje (guaranteed supply)",
+      "tariffs": {
+        "household-single-rate": {
+          "name": "Household, single-rate meter",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:600a495154e559af2104aa3104b38b3bafd01452c1823e0e747af9d8c078c77e",
+              "effective_from": "2025-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

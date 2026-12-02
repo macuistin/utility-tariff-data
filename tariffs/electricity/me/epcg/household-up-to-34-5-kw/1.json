@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "Household, basic model, single-rate meter, 16 to 34.5 kW approved power",
+  "provider": "EPCG Snabdijevanje (universal supplier)",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "me-epcg",
+    "url": "https://epcg.com/cijene"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "amount": "2.9824",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.095229"
+      },
+      "standing": "0"
+    }
+  }
+}
