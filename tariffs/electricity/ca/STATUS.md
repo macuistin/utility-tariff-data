@@ -11,7 +11,7 @@ Last updated: 2026-12-02
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | BC Hydro | Residential flat (schedule 1151) | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | ca-bc-hydro |
 | BC Hydro | Residential tiered (schedule 1101) | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | ca-bc-hydro |
-| Hydro-Québec | Domestic Rate D | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | hq-rate-d |
+| Hydro-Québec | Domestic Rate D | import | Current | 2026-04-01 | open | 2 | 2026-12-02 | hq-rate-d |
 | Manitoba Hydro | Residential standard, up to 200 amp | import | Current | 2026-01-01 | open | 2 | 2026-11-29 | ca-manitoba-hydro |
 | Manitoba Hydro | Residential standard, over 200 amp | import | Current | 2026-01-01 | open | 2 | 2026-11-29 | ca-manitoba-hydro |
 | NB Power | Residential, rural or seasonal | import | Current | 2026-04-14 | open | 2 | 2026-12-02 | ca-nb-power |

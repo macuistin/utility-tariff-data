@@ -147,10 +147,18 @@
       "tariffs": {
         "rate-d": {
           "name": "Domestic Rate D",
+          "regions": [
+            "CA-QC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:98a669f61eeec5fb1c4f89383f3af8fb2c95f5532c9788e0e48507858e762ee2",
               "effective_from": "2026-04-01",
+              "effective_to": "2026-12-02"
+            },
+            "2": {
+              "checksum": "sha256:902d4892a16479f2b2b57d554097b413f7a6a3e8364fc02a09dc41f45e286f19",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
