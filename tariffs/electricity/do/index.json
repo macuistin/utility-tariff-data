@@ -32,5 +32,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "edesur": {
+      "name": "Edesur Dominicana",
+      "tariffs": {
+        "household-bts1": {
+          "name": "Household BTS1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9e33f4ca5a68c991b25aa5612a4608b74baabff391bc145ce06f34b47a871cb6",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

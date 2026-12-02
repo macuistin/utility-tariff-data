@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "name": "Household, two rates (White)",
+  "provider": "HEP",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "hr-hep",
+    "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_09_101_1209.html"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "metering_point": {
+            "amount": "1.983",
+            "kind": "per_period",
+            "per": "month"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Higher tariff"
+    },
+    {
+      "hours": "21:00-07:00",
+      "name": "Lower tariff"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Higher tariff": "0.162891",
+        "Lower tariff": "0.076377"
+      },
+      "standing": "0"
+    }
+  }
+}

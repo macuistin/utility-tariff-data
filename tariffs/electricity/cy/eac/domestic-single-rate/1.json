@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "name": "Domestic single rate (code 01)",
+  "provider": "Electricity Authority of Cyprus",
+  "effective_from": "2026-05-01",
+  "source": {
+    "id": "cy-eac",
+    "url": "https://www.eac.com.cy/app/uploads/2026/07/Domestic-Tariffs_20-03-2026.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "fuel_adjustment": {
+            "amount": "0.096314",
+            "kind": "per_kwh"
+          },
+          "meter_data": {
+            "amount": "0.94",
+            "kind": "per_period",
+            "per": "period"
+          },
+          "supply": {
+            "amount": "8.00",
+            "kind": "per_period",
+            "per": "period"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.2182"
+      },
+      "standing": "0"
+    }
+  }
+}

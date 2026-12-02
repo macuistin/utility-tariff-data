@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "name": "Household BTS1",
+  "provider": "Edesur Dominicana",
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "do-edesur",
+    "url": "https://www.edesur.com.do//media/ui5fimkp/tarifa-noviembre-2026.xlsx"
+  },
+  "bill": {
+    "total": {
+      "blocks": {
+        "block_1": {
+          "fixed": "42.1",
+          "from_kwh": "0",
+          "price": "6.05",
+          "upto_kwh": "100"
+        },
+        "block_2": {
+          "fixed": "128.59",
+          "from_kwh": "100",
+          "price": "6.05",
+          "upto_kwh": "200"
+        },
+        "block_3": {
+          "fixed": "128.59",
+          "from_kwh": "200",
+          "price": "8.59",
+          "upto_kwh": "300"
+        },
+        "block_4": {
+          "fixed": "128.59",
+          "from_kwh": "300",
+          "price": "12.89",
+          "upto_kwh": "700"
+        },
+        "block_5": {
+          "fixed": "128.59",
+          "from_kwh": "700",
+          "price": "13.09"
+        }
+      },
+      "kind": "tiered_energy",
+      "limits": "month",
+      "pricing": "whole"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "6.05"
+      },
+      "standing": "0"
+    }
+  }
+}

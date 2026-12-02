@@ -161,11 +161,11 @@
     },
     "CY": {
       "availability": "partial",
-      "checksum": "sha256:f410a4e5ffa6adb3574a2a0504646a957fb16a34db74e9226edd97504d9307aa",
+      "checksum": "sha256:1ba0651831e5e9987aca4fac590b39e38cc8336458886dc6136cc0e5ffe84fd7",
       "path": "cy/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the Electricity Authority of Cyprus (EAC) domestic single rate (code 01) and two rate (code 02) tariffs, from its tariff PDF: energy and network in cent per kWh, the meter data and supply charges per bi-monthly bill, and the monthly low voltage fuel adjustment from the EAC fuel page. The bill adds VAT at 9%, the reduced rate on household electricity, which comes from press reports and was not read from the Tax Department. The renewable energy and public service obligation charges are not held, and nor are the vulnerable customer tariff (code 08), storage heater tariffs and medium or high voltage supplies.",
-      "tariffs": 0
+      "tariffs": 2
     },
     "CZ": {
       "availability": "partial",
@@ -206,11 +206,11 @@
     },
     "DO": {
       "availability": "partial",
-      "checksum": "sha256:49a070290d46e0eeb02c3cb4215e7fa8ffddc309f121d7148eb5376d19ec3657",
+      "checksum": "sha256:40f8156ea4a99c3ce240196f6d6a06882822200fba5444720fa64a2297636e36",
       "path": "do/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the household tariff (BTS1, low voltage simple) of the monthly price list that the Superintendencia de Electricidad sets and Edesur Dominicana republishes: a fixed charge that steps at 100 kWh, and one energy price for the whole month set by the band of monthly use (0 to 200, 201 to 300, 301 to 700, and above 700 kWh). Household electricity supply carries no ITBIS (the tax authority's ruling of 31 May 2024), so the bill adds no tax. Whether Edenorte and Edeeste use the same list is not confirmed, so only Edesur is held. BTS2, demand and time of use classes and the electric vehicle tariff are not held.",
-      "tariffs": 0
+      "tariffs": 1
     },
     "ES": {
       "availability": "partial",
@@ -288,11 +288,11 @@
     },
     "HR": {
       "availability": "partial",
-      "checksum": "sha256:69114266fab75f80b3a8540b049dffda808997e3276e61134efc62b3a33313f4",
+      "checksum": "sha256:47d656e3ffc51543aa8a73873149ff72cfbf5b54929b0936b51093046753bcbd",
       "path": "hr/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the household energy price and network charges of HEP: the energy price fixed by the Government's energy market decree for households (one rate, or a higher and a lower tariff), added to HEP ODS's distribution and transmission charges per kWh and its monthly metering point fee, with value added tax at 13 per cent. The decree does not say whether its price includes tax, so it is read as excluding it, as HEP's earlier price list showed. The renewable energy fee, the supplier's own monthly fee, the 35 per cent surcharge above 3,000 kWh in six months, the Red and Black tariff models, guaranteed supply and other suppliers are not held.",
-      "tariffs": 0
+      "tariffs": 2
     },
     "ID": {
       "availability": "partial",

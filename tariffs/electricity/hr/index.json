@@ -32,5 +32,31 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "hep": {
+      "name": "HEP",
+      "tariffs": {
+        "household-blue": {
+          "name": "Household, one rate (Blue)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eab9f4c72b449a8a99ab49f87911c5c5b166bc5b4abe996d54a60427069a9b4a",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "household-white": {
+          "name": "Household, two rates (White)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6a31a0337e78399f1e2b7e9c308a3b9c3b20789f1fcb4a2180d7cbac7da958af",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

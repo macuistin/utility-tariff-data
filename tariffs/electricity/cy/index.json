@@ -40,5 +40,31 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "eac": {
+      "name": "Electricity Authority of Cyprus",
+      "tariffs": {
+        "domestic-single-rate": {
+          "name": "Domestic single rate (code 01)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ed77a8f36da7923a726049ddebca7ce698bf25170f98cefb43867b1dcc5386a2",
+              "effective_from": "2026-05-01",
+              "effective_to": null
+            }
+          }
+        },
+        "domestic-two-rate": {
+          "name": "Domestic two rate (code 02)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c1d290f902ae29af36e5b3b90a404e80c298e7b10ef5acd8861de18d4bbf5766",
+              "effective_from": "2026-05-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }
