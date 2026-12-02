@@ -32,5 +32,31 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "apsr": {
+      "name": "Authority for Public Services Regulation",
+      "tariffs": {
+        "residential-additional": {
+          "name": "Additional residential account",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a8ce7f64660c88c05ca4183e0abc938467fc3f8c7736b76a301316b83cf9a82a",
+              "effective_from": "2025-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residential-primary": {
+          "name": "Primary residential account",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:aa1cde6f5b8e66a65fc9cd8957520002b64f2325cd83c3af443eaa3782a675af",
+              "effective_from": "2025-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "name": "Additional residential account",
+  "provider": "Authority for Public Services Regulation",
+  "effective_from": "2025-01-01",
+  "source": {
+    "id": "om-apsr",
+    "url": "https://qanoon.om/p/2024/apsr20240044/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "blocks": {
+          "band_1": {
+            "from_kwh": "0",
+            "price": "0.022",
+            "upto_kwh": "4000"
+          },
+          "band_2": {
+            "from_kwh": "4000",
+            "price": "0.026",
+            "upto_kwh": "6000"
+          },
+          "band_3": {
+            "from_kwh": "6000",
+            "price": "0.032"
+          }
+        },
+        "kind": "tiered_energy",
+        "limits": "month"
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.022"
+      },
+      "standing": "0"
+    }
+  }
+}
