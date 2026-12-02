@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "NRGi Kvartal med klima",
+  "provider": "NRGi Elhandel",
+  "component": "supply",
+  "effective_from": "2026-12-02",
+  "effective_to": "2027-04-09",
+  "source": {
+    "id": "dk-elpris",
+    "url": "https://elpris.dk/"
+  },
+  "prices_include_tax": false,
+  "reprices": 1,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "2.2959"
+      },
+      "standing": "0.76274"
+    }
+  }
+}

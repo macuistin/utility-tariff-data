@@ -31,8 +31,8 @@ Last updated: 2026-12-02
 | Energi Viborg | Saml El Klima | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | dk-elpris |
 | Energidrift | Fastpris | import | Ended | 2026-09-01 | 2026-11-30 | 1 | 2026-09-01 | dk-elpris |
 | EnergiX | Fast X+ | import | Current | 2025-09-29 | 2027-09-30 | 1 | 2025-09-29 | dk-elpris |
-| ENLY | Grøn Fast | import | Current | 2025-09-19 | 2039-08-01 | 1 | 2025-09-19 | dk-elpris |
-| EWII Energi | Fastpris | import | Current | 2026-09-01 | 2027-01-06 | 1 | 2026-09-01 | dk-elpris |
+| ENLY | Grøn Fast | import | Current | 2025-09-19 | 2039-08-01 | 2 | 2026-12-02 | dk-elpris |
+| EWII Energi | Fastpris | import | Current | 2026-09-01 | 2027-01-06 | 2 | 2026-12-01 | dk-elpris |
 | Fair Strøm | Fair fast | import | Current | 2026-02-10 | 2030-02-01 | 1 | 2026-02-10 | dk-elpris |
 | FLOW Elnet A/S | Nettarif C (FE1 NT-01), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2026-12-01 | dk-energinet-datahub-pricelist |
 | Hammel Elforsyning Net A/S | Nettarif C (C-Tarif), grid charge only | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | dk-energinet-datahub-pricelist |
@@ -55,7 +55,7 @@ Last updated: 2026-12-02
 | Norlys Energi | MånedsEl | import | Current | 2026-11-01 | 2026-12-31 | 2 | 2026-12-01 | dk-elpris |
 | NRGi Elhandel | NRGi Fast | import | Current | 2025-02-01 | 2027-07-31 | 1 | 2025-02-01 | dk-elpris |
 | NRGi Elhandel | NRGi Kvartal | import | Current | 2025-11-08 | 2027-11-12 | 1 | 2025-11-08 | dk-elpris |
-| NRGi Elhandel | NRGi Kvartal med klima | import | Current | 2025-11-07 | 2027-04-09 | 1 | 2025-11-07 | dk-elpris |
+| NRGi Elhandel | NRGi Kvartal med klima | import | Current | 2025-11-07 | 2027-04-09 | 2 | 2026-12-02 | dk-elpris |
 | Ørsted Erhverv | Fast MånedsEl +Vind | import | Current | 2026-11-01 | 2026-12-31 | 2 | 2026-12-01 | dk-elpris |
 | Ørsted Erhverv | Flexpris | import | Current | 2026-11-01 | 2026-12-31 | 2 | 2026-12-01 | dk-elpris |
 | OK | OK El Fastpris | import | Current | 2026-11-23 | 2026-12-07 | 2 | 2026-11-30 | dk-elpris |
