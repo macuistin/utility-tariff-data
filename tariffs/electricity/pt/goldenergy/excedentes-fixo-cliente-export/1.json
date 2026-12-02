@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Surplus, fixed price (Goldenergy electricity customers, up to 10 kW)",
+  "provider": "Goldenergy",
+  "direction": "export",
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "pt-goldenergy-export",
+    "url": "https://goldenergy.pt/excedentes/"
+  },
+  "bands": [
+    {
+      "name": "Flat"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Flat": "0.025"
+      }
+    }
+  }
+}

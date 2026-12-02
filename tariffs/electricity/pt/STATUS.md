@@ -1,11 +1,11 @@
-Last updated: 2026-11-29
+Last updated: 2026-12-02
 
 # Portugal: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. The regulated simple tariff of the last resort supplier for mainland supplies up to 20.7 kVA, from the regulator's workbook, and the household offers of every supplier from the regulator's price simulator, simple and two-rate on the daily cycle. Offers indexed to the wholesale price, offers with a paid service, dual fuel bundles, three-rate options and prices the simulator lists to more than six decimal places are not held. VAT is added at the standard 23%, with the first 200 kWh of every 30 days at 6% (Lei 38/2024, for a contracted power up to 6.9 kVA, which is assumed). A supply above 6.9 kVA pays 23% on all of it, and a supply up to 3.45 kVA also pays 6% on the fixed access charge, which is not split out here. The electricity duty (IEC, 0.001 EUR per kWh, with VAT at 23%) and the audiovisual contribution (CAV, 2.85 EUR a month, with VAT at 6%) are added from the regulator's simulator manual of June 2026. The social tariff, which is exempt from the duty and pays a lower contribution, is not held, and neither is the DGEG fee, so a bill is a few cents low.
-- Held: 15 providers and 142 tariffs. 142 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 15 providers and 144 tariffs. 144 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -85,6 +85,8 @@ Last updated: 2026-11-29
 | EZU Energia | Tarifa EZU26 Multibanco (pagamento MB), two-rate, daily cycle | import | Current | 2026-08-17 | open | 1 | 2026-08-17 | pt-erse-offers |
 | EZU Energia | Tarifa EZU Premium (pagamento débito direto e fatura eletrónica), simple | import | Current | 2026-08-17 | open | 1 | 2026-08-17 | pt-erse-offers |
 | EZU Energia | Tarifa EZU Premium (pagamento débito direto e fatura eletrónica), two-rate, daily cycle | import | Current | 2026-08-17 | open | 1 | 2026-08-17 | pt-erse-offers |
+| Goldenergy | Surplus, fixed price (Goldenergy electricity customers, up to 10 kW) | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | pt-goldenergy-export |
+| Goldenergy | Surplus, fixed price (other producers, up to 10 kW) | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | pt-goldenergy-export |
 | Goldenergy | Preço Fixo a Prazo, simple | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | pt-erse-offers |
 | Goldenergy | Preço Fixo a Prazo, two-rate, daily cycle | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | pt-erse-offers |
 | Ibelectra | Solução Conforto (Não requer adesão às modalidades pagamento DD ou envio FE.), simple | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | pt-erse-offers |

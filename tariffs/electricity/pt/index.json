@@ -862,6 +862,28 @@
     "goldenergy": {
       "name": "Goldenergy",
       "tariffs": {
+        "excedentes-fixo-cliente-export": {
+          "direction": "export",
+          "name": "Surplus, fixed price (Goldenergy electricity customers, up to 10 kW)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bd56c61d9e1c245e2c7a94d80132dda18b00b9675a22c9d7570e61157f5f26fc",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "excedentes-fixo-export": {
+          "direction": "export",
+          "name": "Surplus, fixed price (other producers, up to 10 kW)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:930db4942aba209d82dcfd62439692024f7a07241c9438e7f2af344b962e17b1",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
         "gold-106-simple": {
           "name": "Preço Fixo a Prazo, simple",
           "revisions": {
