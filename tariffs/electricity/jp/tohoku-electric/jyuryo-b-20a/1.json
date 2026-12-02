@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "name": "Jūryō dentō B, 20 A (従量電灯B)",
+  "provider": "Tohoku Electric Power (東北電力)",
+  "regions": [
+    "JP-02",
+    "JP-03",
+    "JP-04",
+    "JP-05",
+    "JP-06",
+    "JP-07",
+    "JP-15"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "jp-utilities",
+    "url": "https://www.tohoku-epco.co.jp/dprivate/plan/home/lightb/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "bill": {
+          "kind": "tax",
+          "mode": "included",
+          "name": "消費税",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "basic": {
+                "amount": "821.42",
+                "kind": "per_period",
+                "per": "month",
+                "share": "days_in_period"
+              },
+              "energy": {
+                "blocks": {
+                  "block_1": {
+                    "from_kwh": "0",
+                    "price": "31.01",
+                    "upto_kwh": "120"
+                  },
+                  "block_2": {
+                    "from_kwh": "120",
+                    "price": "37.76",
+                    "upto_kwh": "300"
+                  },
+                  "block_3": {
+                    "from_kwh": "300",
+                    "price": "41.71"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month"
+              },
+              "fuel_adjustment": {
+                "amount": "-5.84",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        },
+        "renewable_levy": {
+          "amount": "4.18",
+          "kind": "per_kwh"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "31.01"
+      },
+      "standing": "0"
+    }
+  }
+}

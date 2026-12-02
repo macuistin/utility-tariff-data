@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "name": "Jūryō dentō B, 40 A (従量電灯B)",
+  "provider": "Kyushu Electric Power (九州電力)",
+  "regions": [
+    "JP-40",
+    "JP-41",
+    "JP-42",
+    "JP-43",
+    "JP-44",
+    "JP-45",
+    "JP-46"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "jp-utilities",
+    "url": "https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "bill": {
+          "kind": "tax",
+          "mode": "included",
+          "name": "消費税",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "basic": {
+                "amount": "1766.76",
+                "kind": "per_period",
+                "per": "month",
+                "share": "days_in_period"
+              },
+              "energy": {
+                "blocks": {
+                  "block_1": {
+                    "from_kwh": "0",
+                    "price": "18.33",
+                    "upto_kwh": "120"
+                  },
+                  "block_2": {
+                    "from_kwh": "120",
+                    "price": "23.93",
+                    "upto_kwh": "300"
+                  },
+                  "block_3": {
+                    "from_kwh": "300",
+                    "price": "26.93"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month"
+              },
+              "fuel_adjustment": {
+                "amount": "1.96",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        },
+        "renewable_levy": {
+          "amount": "4.18",
+          "kind": "per_kwh"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "18.33"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "name": "Jūryō dentō B, 30 A (従量電灯B)",
+  "provider": "Chubu Electric Power Miraiz (中部電力ミライズ)",
+  "regions": [
+    "JP-20",
+    "JP-21",
+    "JP-22",
+    "JP-23",
+    "JP-24"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "jp-utilities",
+    "url": "https://miraiz.chuden.co.jp/home/electric/menu/basic/meterrate_hba/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "bill": {
+          "kind": "tax",
+          "mode": "included",
+          "name": "消費税",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "basic": {
+                "amount": "1343.76",
+                "kind": "per_period",
+                "per": "month",
+                "share": "days_in_period"
+              },
+              "energy": {
+                "blocks": {
+                  "block_1": {
+                    "from_kwh": "0",
+                    "price": "21.25",
+                    "upto_kwh": "120"
+                  },
+                  "block_2": {
+                    "from_kwh": "120",
+                    "price": "25.73",
+                    "upto_kwh": "300"
+                  },
+                  "block_3": {
+                    "from_kwh": "300",
+                    "price": "28.68"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month"
+              },
+              "fuel_adjustment": {
+                "amount": "5.36",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        },
+        "renewable_levy": {
+          "amount": "4.18",
+          "kind": "per_kwh"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "21.25"
+      },
+      "standing": "0"
+    }
+  }
+}

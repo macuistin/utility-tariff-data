@@ -186,6 +186,130 @@
     }
   },
   "providers": {
+    "chubu-miraiz": {
+      "name": "Chubu Electric Power Miraiz (中部電力ミライズ)",
+      "tariffs": {
+        "jyuryo-b-10a": {
+          "name": "Jūryō dentō B, 10 A (従量電灯B)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e088cea5bb0fa713b3c9b8d0885869b821c14c451c22c7830997ad011040b703",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-15a": {
+          "name": "Jūryō dentō B, 15 A (従量電灯B)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f678b60c9f7b3a8c66164c9e28567df406cc34dacf6cfe52ada798a0016db158",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-20a": {
+          "name": "Jūryō dentō B, 20 A (従量電灯B)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7d80dc14973083c43ad69bd17ce81d9798a565f679f991ab71ea7fce1e2556a1",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-30a": {
+          "name": "Jūryō dentō B, 30 A (従量電灯B)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d4b4e5af44ec624a4a56d390b070eab79a6dd1c97a9c2c0f0822699150e0fdb0",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-40a": {
+          "name": "Jūryō dentō B, 40 A (従量電灯B)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bfafea277421c514500fd330036de8d26321ebe14bbfe85dbb7762a5c12bde28",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-50a": {
+          "name": "Jūryō dentō B, 50 A (従量電灯B)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0996c676cb247db8fd3186bde2502c0894ba069a531a5afa8ae114e5f699e63c",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-60a": {
+          "name": "Jūryō dentō B, 60 A (従量電灯B)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b6046ccf8c9532193cb8def0e23b48f1cf2861eab34b4b1f16b359b1c4ebcc9e",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "hokuriku-electric": {
       "name": "Hokuriku Electric Power (北陸電力)",
       "tariffs": {
@@ -451,6 +575,434 @@
             "2": {
               "checksum": "sha256:c48a16e11dd4c22f3d3e9e0ed80bb0f6f61003063c9daf7cfce17f6654e4faff",
               "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kyushu-electric": {
+      "name": "Kyushu Electric Power (九州電力)",
+      "tariffs": {
+        "jyuryo-b-10a": {
+          "name": "Jūryō dentō B, 10 A (従量電灯B)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bfab55fc9bb6c843a35fd94fee7a1b4b0acdf6d4d2f261f02a8d451582a3a531",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-15a": {
+          "name": "Jūryō dentō B, 15 A (従量電灯B)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fbc95a18ac79f30ab33df31085482c61654ecb4f712b1197a378e17c4eacf321",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-20a": {
+          "name": "Jūryō dentō B, 20 A (従量電灯B)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0217a2f23ae25e907c49bb44cff386168d487aa9fb7c44f407ec99dbcf0565b1",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-30a": {
+          "name": "Jūryō dentō B, 30 A (従量電灯B)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0cae236551b8e2296dfb559228b0fe51a994c1bd87bcdd6a1d7dfb5a9de60387",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-40a": {
+          "name": "Jūryō dentō B, 40 A (従量電灯B)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c7a712218bf95a66398de86325cc9f6ffcab39a45e86450ab07abf5758b7709c",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-50a": {
+          "name": "Jūryō dentō B, 50 A (従量電灯B)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bca027416957b7f3c9dba3fdcf4bfe3c31a22e51a51792c7ad30b00a70f2d4b1",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-60a": {
+          "name": "Jūryō dentō B, 60 A (従量電灯B)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cda099177a359807a60a22ffeb30b7656f7a6e01a0e6612aeb6aa24a4053f5b9",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tepco-energy-partner": {
+      "name": "TEPCO Energy Partner (東京電力エナジーパートナー)",
+      "tariffs": {
+        "jyuryo-b-10a": {
+          "name": "Jūryō dentō B, 10 A (従量電灯B)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0eb82477dd36faf22d8bad04aefecd331cacbeba885df4c35d29bac2e086114d",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-15a": {
+          "name": "Jūryō dentō B, 15 A (従量電灯B)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5da171acb49936124cf8e309f3fd308d7254c32d1cdc9d1be1ba6d42c5d20c2c",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-20a": {
+          "name": "Jūryō dentō B, 20 A (従量電灯B)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:18f56b8d780a9e2c5e8a4c5fcebd68242494c8e5dce7e10d3c65f181e6e93fbf",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-30a": {
+          "name": "Jūryō dentō B, 30 A (従量電灯B)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:31897200956f0596c427f228288bcc08cf39e102149cb87da6473adea751e971",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-40a": {
+          "name": "Jūryō dentō B, 40 A (従量電灯B)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c5d08bd69dcf0d0631ed69c7c3bf9790d2a8304b6a7441156ff630a9b05a2020",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-50a": {
+          "name": "Jūryō dentō B, 50 A (従量電灯B)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e107018c87f58c2c63f9e54e4bac414632e660171bb3f18a8f39f51453de9808",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-60a": {
+          "name": "Jūryō dentō B, 60 A (従量電灯B)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c45a4973ec523d3f3715e5dffe40f01279f592d82a6deac078f9f7516bfbde91",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tohoku-electric": {
+      "name": "Tohoku Electric Power (東北電力)",
+      "tariffs": {
+        "jyuryo-b-10a": {
+          "name": "Jūryō dentō B, 10 A (従量電灯B)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:679a8a1967d87ffd9a84956d473f56815137412e4f9fa7611e8de7bf2cf097c8",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-15a": {
+          "name": "Jūryō dentō B, 15 A (従量電灯B)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0f94aa0f79391e84b8d2bc934da289dcd913d3509c465cc8b1ba869388524e7f",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-20a": {
+          "name": "Jūryō dentō B, 20 A (従量電灯B)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:53bf9799bd166a534ccbd7c23950d37bdaa747d2a13aed861f4b5d5c3654a0df",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-30a": {
+          "name": "Jūryō dentō B, 30 A (従量電灯B)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:412db8aa4770174194f607df9cb247e43022cd0c07137937ca0311c6ee29be96",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-40a": {
+          "name": "Jūryō dentō B, 40 A (従量電灯B)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f072722624e42b82ab33b45703707fa3a93b4ea9b615cc750fec2e759d606f23",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-50a": {
+          "name": "Jūryō dentō B, 50 A (従量電灯B)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0bcd175b029c8750ed0821f66b99e023f1059c5fb4dd3348472b86081fbbe6e8",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jyuryo-b-60a": {
+          "name": "Jūryō dentō B, 60 A (従量電灯B)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0d376d4856c988e5f4b5e5c695def7aafe2e04c9fad8abdb0880668af2345a66",
+              "effective_from": "2026-11-01",
               "effective_to": null
             }
           }
