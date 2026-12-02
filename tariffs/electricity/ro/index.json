@@ -33,5 +33,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "electrica-furnizare": {
+      "name": "Electrica Furnizare",
+      "tariffs": {
+        "universal-service": {
+          "name": "Universal service, households",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:64e1dc8c5376675b9622c7213c5d508674e800e7964cacfe7fb47355449e5ff7",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

@@ -32,5 +32,31 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "premier-energy": {
+      "name": "Premier Energy",
+      "tariffs": {
+        "universal-day-night": {
+          "name": "Universal service, day and night (interval meter)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:87dd485f5295777b7c120e27e61da9caaabc520604f5e894fa45c972e2c94f11",
+              "effective_from": "2026-11-27",
+              "effective_to": null
+            }
+          }
+        },
+        "universal-single": {
+          "name": "Universal service, one price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:86f10a22bbc22e12a0874506e8fcb4515851f5e9092ebb2d626d1a13ab674315",
+              "effective_from": "2026-11-27",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

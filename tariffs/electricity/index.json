@@ -449,11 +449,11 @@
     },
     "MD": {
       "availability": "partial",
-      "checksum": "sha256:66df539766f68a6dae1ec7652aae1d1eb338f9c51743e42b67fb269248f4b300",
+      "checksum": "sha256:9c4218f8b37102c82b625f935bbd2c915ad56e5e98f950f954d030b921482e14",
       "path": "md/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the household price of Premier Energy, the universal service supplier for most of the country, from its notice of the ANRE decision of 25 November 2026: one price per kWh, and a day and night pair for customers with an interval meter. The price covers energy, transport and distribution and has no standing charge. The bill adds no VAT, because household electricity carries none today, which comes from press reports and an NGO study and was not read from the Tax Code. From 1 April 2027 the first 150 kWh a month stay free of VAT and the rest carries 20%, which is not modelled yet. The supplier of the north (FEE Nord) and the last resort supplier are not held.",
-      "tariffs": 0
+      "tariffs": 2
     },
     "MK": {
       "availability": "partial",
@@ -597,12 +597,12 @@
     },
     "RO": {
       "availability": "partial",
-      "checksum": "sha256:9b26f1362bea06be9afcad3d6b0ba7144f9ec67ae97f2706ab2285b990cf32a1",
+      "checksum": "sha256:cb7920f22416a23e340afc9be11afd7a2d7e7586d06b06b1ac9f528e107f6755",
       "complete_bill": true,
       "path": "ro/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the universal service offer of Electrica Furnizare, the last resort supplier, for households that are not prosumers: a fixed active energy price for the quarter plus the transport, system services and low voltage distribution tariffs of each of the four distribution areas, the contract for difference, green certificate, cogeneration and excise per kWh, and VAT, summed and checked against the final price the offer prints. The 21% VAT rate is read from the offer and not from the tax authority. The market offers of Electrica and of other suppliers (Hidroelectrica, PPC, E.ON), prosumer offers and time-of-use offers are not held. A county is not mapped to its area, so the area is picked by its distribution operator.",
-      "tariffs": 0
+      "tariffs": 1
     },
     "RW": {
       "availability": "partial",

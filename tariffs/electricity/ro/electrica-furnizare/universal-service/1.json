@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "name": "Universal service, households",
+  "provider": "Electrica Furnizare",
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "ro-electrica-su",
+    "url": "https://www.electricafurnizare.ro/app/uploads/2026/11/Oferta-EE-SU-clienti-casnici-01.11.2026-nepr.-act.-cogenerare.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "energy_by_band",
+        "round_bands": false
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "deer": {
+      "label": "Distribuție Energie Electrică România",
+      "rates": {
+        "All day": "1.301134"
+      },
+      "standing": "0"
+    },
+    "delgaz": {
+      "label": "Delgaz Grid",
+      "rates": {
+        "All day": "1.333704"
+      },
+      "standing": "0"
+    },
+    "deo": {
+      "label": "Distribuție Energie Oltenia",
+      "rates": {
+        "All day": "1.279044"
+      },
+      "standing": "0"
+    },
+    "rer": {
+      "label": "Rețele Electrice România",
+      "rates": {
+        "All day": "1.263184"
+      },
+      "standing": "0"
+    }
+  }
+}

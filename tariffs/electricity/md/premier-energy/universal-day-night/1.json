@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "Universal service, day and night (interval meter)",
+  "provider": "Premier Energy",
+  "effective_from": "2026-11-27",
+  "source": {
+    "id": "md-premier-energy",
+    "url": "https://premierenergy.md/2026/11/27/pe-27-noiembrie-au-intrat-in-vigoare-noile-preturi-reglementate-de-furnizare-a-energiei-electrice-de-catre-ics-premier-energy-srl/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "energy_by_band",
+        "round_bands": false
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Day"
+    },
+    {
+      "hours": "23:00-07:00",
+      "name": "Night"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "4.77",
+        "Night": "3.96"
+      },
+      "standing": "0"
+    }
+  }
+}
