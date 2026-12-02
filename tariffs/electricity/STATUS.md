@@ -86,7 +86,7 @@ Last updated: 2026-12-02
 | Uganda | UG | partial | 2026-11-19 | [UG](ug/STATUS.md) |
 | Ukraine | UA | partial | 2026-11-18 | [UA](ua/STATUS.md) |
 | United Kingdom | GB | available | 2026-11-11 | [GB](gb/STATUS.md) |
-| Türkiye | TR | partial | 2026-11-27 | [TR](tr/STATUS.md) |
+| Turkey | TR | partial | 2026-11-27 | [TR](tr/STATUS.md) |
 | United States | US | partial | 2026-11-16 | [US](us/STATUS.md) |
 | Uruguay | UY | partial | 2026-11-21 | [UY](uy/STATUS.md) |
 | Thailand | TH | partial | 2026-11-27 | [TH](th/STATUS.md) |
