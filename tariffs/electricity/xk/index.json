@@ -32,5 +32,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "kesco": {
+      "name": "KESCO (Universal Service Supplier)",
+      "tariffs": {
+        "household-single-rate": {
+          "name": "Household, single-rate meter",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:554b9f781ecac0416701161f2d0d6039d797b1bffa52799566ab2fb65055f1cf",
+              "effective_from": "2026-05-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

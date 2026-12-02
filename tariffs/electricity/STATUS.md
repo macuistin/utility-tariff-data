@@ -48,6 +48,7 @@ Last updated: 2026-12-01
 | Malaysia | MY | partial | 2026-11-27 | [MY](my/STATUS.md) |
 | Mauritius | MU | partial | 2026-11-27 | [MU](mu/STATUS.md) |
 | Moldova | MD | partial | 2026-12-01 | [MD](md/STATUS.md) |
+| Montenegro | ME | partial | 2026-12-02 | [ME](me/STATUS.md) |
 | Namibia | NA | partial | 2026-11-24 | [NA](na/STATUS.md) |
 | Netherlands | NL | partial | 2026-11-27 | [NL](nl/STATUS.md) |
 | Mexico | MX | unavailable | 2026-11-24 (checked) | The household tariffs (1 to 1F and DAC) are published only on CFE's tariff pages, which answer automated requests with a bot challenge, from cloud and GitHub runner addresses alike. No official open data or API was found. The Diario Oficial holds only the unsubsidised supply cost, not the tariff a household is billed. |
@@ -61,6 +62,7 @@ Last updated: 2026-12-01
 | Portugal | PT | partial | 2026-11-17 | [PT](pt/STATUS.md) |
 | Romania | RO | partial | 2026-12-02 | [RO](ro/STATUS.md) |
 | Senegal | SN | partial | 2026-12-01 | [SN](sn/STATUS.md) |
+| Serbia | RS | partial | 2026-12-02 | [RS](rs/STATUS.md) |
 | Singapore | SG | available | 2026-11-17 | [SG](sg/STATUS.md) |
 | Slovakia | SK | partial | 2026-11-20 | [SK](sk/STATUS.md) |
 | Slovenia | SI | partial | 2026-11-18 | [SI](si/STATUS.md) |

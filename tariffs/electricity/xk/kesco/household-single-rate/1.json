@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "name": "Household, single-rate meter",
+  "provider": "KESCO (Universal Service Supplier)",
+  "effective_from": "2026-05-01",
+  "source": {
+    "id": "xk-zrre",
+    "url": "https://www.kesco-energy.com/Uploads/Data/Docs/V_3216_2026_bmAGCGXCfU.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "first_800": {
+                "from_kwh": "0",
+                "price": "0.0712",
+                "upto_kwh": "800"
+              },
+              "over_800": {
+                "from_kwh": "800",
+                "price": "0.1239"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month",
+            "pricing": "marginal"
+          },
+          "service": {
+            "amount": "2.32",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0712"
+      },
+      "standing": "0"
+    }
+  }
+}

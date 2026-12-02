@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "country": "RS",
+  "currency": "RSD",
+  "timezone": "Europe/Belgrade",
+  "vat_percent": "20",
+  "availability": "partial",
+  "reason": "Only the guaranteed-supply price of Elektroprivreda Srbije for a household with a single-rate meter, typed from the page images of its decision of 25 August 2025 (from 1 October 2025): three marginal zones of a month's use (green to 350 kWh, blue to 1,200 kWh, red above), a charge per kW of approved connection power given as the load approved_power, and a monthly supplier cost. The prices exclude duties and taxes, and the bill adds VAT at 20%, which is not confirmed. Excise and the renewable energy fee are not held. The two-rate meter, free-market suppliers and other customer groups are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

@@ -124,7 +124,7 @@
     },
     "BR": {
       "availability": "partial",
-      "checksum": "sha256:246240194965e45dbedb3e58a3df315a071047f8a4dbe285ea2629b3cf2a9e95",
+      "checksum": "sha256:1cebc1d8194b932f5cdc8af84681a44ac061c250f2fa6ca98bcd4f39fd7c6fa6",
       "path": "br/index.json",
       "providers": 42,
       "reason": "Each distributor's residential conventional tariff. Taxes (ICMS, PIS and COFINS) and the monthly tariff flag surcharge are not in the prices, so a bill priced from them is below a real bill, except for Enel SP, whose plan adds ICMS by consumption and the mean PIS and COFINS rate from its own tax page. The white tariff, low-income and pre-paid tariffs are not held.",
@@ -455,6 +455,14 @@
       "reason": "Only the household price of Premier Energy, the universal service supplier for most of the country, from its notice of the ANRE decision of 25 November 2026: one price per kWh, and a day and night pair for customers with an interval meter. The price covers energy, transport and distribution and has no standing charge. The bill adds no VAT, because household electricity carries none today, which comes from press reports and an NGO study and was not read from the Tax Code. From 1 April 2027 the first 150 kWh a month stay free of VAT and the rest carries 20%, which is not modelled yet. The supplier of the north (FEE Nord) and the last resort supplier are not held.",
       "tariffs": 2
     },
+    "ME": {
+      "availability": "partial",
+      "checksum": "sha256:79faa35f8eee562ff9280067d604bfcf9ca48639e2a5e49603af30986c6fabff",
+      "path": "me/index.json",
+      "providers": 0,
+      "reason": "Only the household prices of EPCG Snabdijevanje, the universal supplier, for the basic model with a single-rate meter, typed from the two table images on its price page (from 1 January 2026): energy, network use, network losses and the renewable support fee added into one price per kWh, and a network capacity charge, one plan for each of three power bands. The period of the capacity charge is not stated and is taken as monthly. The page states no VAT, so the bill adds 21%, from memory and unconfirmed. The two-rate meter (no hours given), the blue, red and green models and other customers are not held.",
+      "tariffs": 0
+    },
     "MK": {
       "availability": "partial",
       "checksum": "sha256:472f6cf59d59e00c68247eabaa4631fc166b6952b21922bf564d91844769e38e",
@@ -603,6 +611,14 @@
       "providers": 1,
       "reason": "Only the universal service offer of Electrica Furnizare, the last resort supplier, for households that are not prosumers: a fixed active energy price for the quarter plus the transport, system services and low voltage distribution tariffs of each of the four distribution areas, the contract for difference, green certificate, cogeneration and excise per kWh, and VAT, summed and checked against the final price the offer prints. The 21% VAT rate is read from the offer and not from the tax authority. The market offers of Electrica and of other suppliers (Hidroelectrica, PPC, E.ON), prosumer offers and time-of-use offers are not held. A county is not mapped to its area, so the area is picked by its distribution operator.",
       "tariffs": 1
+    },
+    "RS": {
+      "availability": "partial",
+      "checksum": "sha256:a54b8f45ae9e7fcfba4b3a46d2a9a15ee9c9fb07948449e3734c89b90aba2322",
+      "path": "rs/index.json",
+      "providers": 0,
+      "reason": "Only the guaranteed-supply price of Elektroprivreda Srbije for a household with a single-rate meter, typed from the page images of its decision of 25 August 2025 (from 1 October 2025): three marginal zones of a month's use (green to 350 kWh, blue to 1,200 kWh, red above), a charge per kW of approved connection power given as the load approved_power, and a monthly supplier cost. The prices exclude duties and taxes, and the bill adds VAT at 20%, which is not confirmed. Excise and the renewable energy fee are not held. The two-rate meter, free-market suppliers and other customer groups are not held.",
+      "tariffs": 0
     },
     "RW": {
       "availability": "partial",
@@ -762,11 +778,11 @@
     },
     "XK": {
       "availability": "partial",
-      "checksum": "sha256:102ef1d38f0745aae84c153c4980340a57c559460d411a9cddf0c6c5fe860e47",
+      "checksum": "sha256:d17800b8b5e454a714b9a4ae5a094325dd615016e62b27dd3c1e2ed3f15db34c",
       "path": "xk/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the household tariff with a single-rate meter of the Universal Service Supplier (run by KESCO), from the Energy Regulatory Office's decision of 7 May 2026, typed from the page images: two marginal blocks of a month (up to 800 kWh, above 800 kWh) and a fixed charge a month. The decision states no VAT, so the bill adds the standard rate of 18%, which is not confirmed from a tax authority page or a bill. The two-rate household meter (the decision does not say how the 800 kWh splits between high and low rate use), households without a meter and commercial groups are not held.",
-      "tariffs": 0
+      "tariffs": 1
     },
     "ZA": {
       "availability": "partial",
