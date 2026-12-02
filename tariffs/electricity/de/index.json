@@ -99,9 +99,12 @@
       "tariffs": {
         "oekostrom-pur": {
           "name": "Ökostrom PUR",
+          "regions": [
+            "DE-BW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:e5db75d54fa6316d64fb63a187870d3cd643eda958244ded0534daf2190f11b5",
+              "checksum": "sha256:b9d841f389f28708cbfb9ae9d43ff4fe111e34b1cf68ecc55567b6d8b4086692",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -114,9 +117,12 @@
       "tariffs": {
         "grundversorgung-haushalt": {
           "name": "Grundversorgung Haushalt",
+          "regions": [
+            "DE-NI"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:2b5df25b782c87a90328ae3bd8c3ffed2ea382801686db6c80eb603006eb7dc4",
+              "checksum": "sha256:4b4f88c7c3f83e8e6f0680519b24db5196b0ac47d8ce57fc92b3df67ad221a83",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -129,9 +135,12 @@
       "tariffs": {
         "unser-strom-standard": {
           "name": "Unser Strom.standard",
+          "regions": [
+            "DE-NW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:e0a634eb31ffd33ba58a9f72ca026a326ea18abdb2b8b321ae667efe4cd97951",
+              "checksum": "sha256:89499a164113a561af74b3a869eaf99682936c99c0f3575ad84dc3c60aa42dd8",
               "effective_from": "2026-04-01",
               "effective_to": null
             }
@@ -144,9 +153,12 @@
       "tariffs": {
         "e-on-grundversorgung-strom-hh": {
           "name": "E.ON Grundversorgung Strom HH",
+          "regions": [
+            "DE-NW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:4174ed005ae8180d5218b602fc3f97280adb268ac60f6ecd19e223c7106cb9fe",
+              "checksum": "sha256:7eba2dc5a4a8aebf516be51224ce2d695f1ba8f56aa84b491e8a89d3249de5e0",
               "effective_from": "2026-02-01",
               "effective_to": null
             }
@@ -395,9 +407,12 @@
       "tariffs": {
         "einsstrom-basis-hh": {
           "name": "einsstrom Basis HH",
+          "regions": [
+            "DE-SN"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:e766ae272bfbbb3b875c9e06ddbca8a704e625a7021ba212d393b959266a8bbd",
+              "checksum": "sha256:8c0960316354572947d2c4bc19264900c6e07b5af7c4c199caa98f06cc251895",
               "effective_from": "2026-03-01",
               "effective_to": null
             }
@@ -410,9 +425,12 @@
       "tariffs": {
         "enbw-komfort-hh": {
           "name": "EnBW Komfort HH",
+          "regions": [
+            "DE-BW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:54a83d30bfc50a93efd86df06da1c46cac46add856a93254f839ccdc8d68d3d0",
+              "checksum": "sha256:c05f7438ce2c19c6a01d4682eec565e2a8c2d1880394019c9537847166877d83",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -425,9 +443,12 @@
       "tariffs": {
         "enercity-strom-natuerlich-versorgt": {
           "name": "enercity Strom natürlich versorgt",
+          "regions": [
+            "DE-NI"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:c34a49c6e700bb06770971e7a778374c1a8116724d2f90fabf32648ff34a434f",
+              "checksum": "sha256:d0ae1c0f7a5f7d2e9ffbf87eb644d51d6598ff0d24fa186070459f9ba3122e7d",
               "effective_from": "2026-04-01",
               "effective_to": null
             }
@@ -440,9 +461,12 @@
       "tariffs": {
         "grundversorgungstarif-hh": {
           "name": "Grundversorgungstarif HH",
+          "regions": [
+            "DE-SL"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:2e23dd3d308a47c1a0ac4ce7eb97d8f28f29aa7ae34ba0c987d45d3399055b09",
+              "checksum": "sha256:61a8f48e85a597d26c7479e6f1262f3f8f630ee585b9c5ba72c41f44b06be85f",
               "effective_from": "2026-04-01",
               "effective_to": null
             }
@@ -450,9 +474,12 @@
         },
         "grundversorgungstarif-hh-regiofonds": {
           "name": "Grundversorgungstarif HH RegioFonds",
+          "regions": [
+            "DE-SL"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:01dd9b80b91c9e459e63d28fbe529e03a1c726dcf0e270e470cf57328c1cac6e",
+              "checksum": "sha256:314d87beb86657df718df1c52eb311f11000962017417f8ddedf34c3ea91eade",
               "effective_from": "2026-04-01",
               "effective_to": null
             }
@@ -465,9 +492,12 @@
       "tariffs": {
         "ewp-strom-grundversorgung-hh": {
           "name": "EWP Strom Grundversorgung HH",
+          "regions": [
+            "DE-BB"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:09e63472400af6a9cc43fc4d2367b9c6859d2a8bf2b6db3b71dad0060554fb4d",
+              "checksum": "sha256:7e1d4e2be13d39192968f916a3bbf78ef5c1b52dc70a567ad79219d6942d5794",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -480,9 +510,12 @@
       "tariffs": {
         "bonnbasis": {
           "name": "BonnBasis",
+          "regions": [
+            "DE-NW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:a28840bb04877ab97f2413cb70d92da661aad8ce9e0cb0509a2333f818d27cbb",
+              "checksum": "sha256:31b6319c4355d3148299e89b9ef4ad13ebbbaa343c1f9c1b9836e10fbb50e515",
               "effective_from": "2026-04-01",
               "effective_to": null
             }
@@ -495,9 +528,12 @@
       "tariffs": {
         "entega-basis-strom-mainz-hh": {
           "name": "ENTEGA Basis Strom Mainz HH",
+          "regions": [
+            "DE-RP"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:80c5ae602f80c1af81cd10e643e516a7a8940b700bb651ff2a015fca649cbe1e",
+              "checksum": "sha256:92b32b49be283449509efc34a3929b74ff9683bda49fd6624414b9aaa02afd6a",
               "effective_from": "2024-01-01",
               "effective_to": "2026-12-31"
             }
@@ -510,9 +546,12 @@
       "tariffs": {
         "eswe-komfort-strom-hh": {
           "name": "ESWE Komfort STROM HH",
+          "regions": [
+            "DE-HE"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:51d0299b1d1f9e007890da1deae0439dffb1ca6b790c4902d2a89ce72307b669",
+              "checksum": "sha256:8c7d70f5ffd5b906b8e0bf644b6243555e9d51cc06c2534ad8637954f266806b",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -525,9 +564,12 @@
       "tariffs": {
         "grundversorgung-hh": {
           "name": "Grundversorgung HH",
+          "regions": [
+            "DE-ST"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:76d9198606b70045482f699b18f6471c041b7490a8b4ee42bf3c0d3a394afd85",
+              "checksum": "sha256:70a6729c2f35dcb18543b331b31c4b9d04dbce455fa5c19352071c608a2ee31b",
               "effective_from": "2025-03-01",
               "effective_to": "2026-12-31"
             }
@@ -540,9 +582,12 @@
       "tariffs": {
         "mainova-strom-classic-hh": {
           "name": "Mainova Strom Classic HH",
+          "regions": [
+            "DE-HE"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:24d04eaa63ca8c0c74274c5ab7b418a7ee3a2f1a6393984e5f96462b9e5c3894",
+              "checksum": "sha256:6f99005264342e4c42804771d5a1efe958ad1f17a8266e47740d74582ad56724",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -550,9 +595,12 @@
         },
         "mainova-strom-classic-hh-oekopremium": {
           "name": "Mainova Strom Classic HH ÖkoPremium",
+          "regions": [
+            "DE-HE"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:b548a1e9f995b15480e043310595caa1598273644d28e321690ab9d6febab6a3",
+              "checksum": "sha256:0988dac4f3dde7fe9af90572b2afbf5a530c20303c3a70ceaf7b8fab1065150d",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -560,9 +608,12 @@
         },
         "mainova-strom-kombi-hh": {
           "name": "Mainova Strom Kombi HH",
+          "regions": [
+            "DE-HE"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:c1204f9424076290c45851673d6dbb26c56aad207cd224cf40b13869e49251e2",
+              "checksum": "sha256:79dc42ef5489814f6c24448a080524b4190fd96e654c01b279b9da4e815b9611",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -570,9 +621,12 @@
         },
         "mainova-strom-kombi-hh-oekopremium": {
           "name": "Mainova Strom Kombi HH ÖkoPremium",
+          "regions": [
+            "DE-HE"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:41de4d8f05cf7581f17ff246203d9ab551de2973040ac60096e221c414096624",
+              "checksum": "sha256:f3625de387ff97f9285f64da0980bdd267091d55918a00074a58146a4742c7fe",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -585,9 +639,12 @@
       "tariffs": {
         "classica-strom": {
           "name": "CLASSICA Strom",
+          "regions": [
+            "DE-BW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:791ce3606588410bcc3abc65ddd887adac6ad42562ce8ed9861d72db09eb487f",
+              "checksum": "sha256:a58e01bbe806474be89956b9a7d6b46d9a16f180ef11ba1b9dd0a70e9365e786",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -600,9 +657,12 @@
       "tariffs": {
         "strom-extra-hh": {
           "name": "Strom Extra HH",
+          "regions": [
+            "DE-BY"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:98ff17ff7fbd949c0ecea21ac9935acf852c1b574a384388bdb89c41a53aa78c",
+              "checksum": "sha256:b8b3955f457dddc8f8d511199b55852195bdb9d6cf2aad24e35f3b13d8be935f",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -610,9 +670,12 @@
         },
         "strom-standard-hh": {
           "name": "Strom Standard HH",
+          "regions": [
+            "DE-BY"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:2f8765f9f703c504d42aa73f2d4c5404d2a2dafc218c588c82a8df3f174f3411",
+              "checksum": "sha256:f30e75744533ca75efe7a1e2646464cefd2e722d34f19d8c0df47914d673ac14",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -625,11 +688,19 @@
       "tariffs": {
         "new-grundversorgung-strom-hh": {
           "name": "NEW Grundversorgung Strom HH",
+          "regions": [
+            "DE-NW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:3fcf54721f968a6c04717e5e5995285b7e1105681eb5ff0f88b9983a8d6b0c17",
               "effective_from": "2026-03-01",
               "effective_to": "2026-11-30"
+            },
+            "2": {
+              "checksum": "sha256:6505da0e6e14c2ae079f51f3c9ca2596786ed540634445e074dcb4098e109171",
+              "effective_from": "2026-12-01",
+              "effective_to": null
             }
           }
         }
@@ -640,9 +711,12 @@
       "tariffs": {
         "fairregio-strom-basis": {
           "name": "FairRegio Strom basis",
+          "regions": [
+            "DE-NW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:168307f6265f3414b4584ee5b5ceb1458abf925e98447556dc4c32e9ee188397",
+              "checksum": "sha256:3650211dc608cc8c837c2a69f20e271e4a757e0816d51cb752e428d4a33fc730",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -655,9 +729,12 @@
       "tariffs": {
         "strom-klassik": {
           "name": "Strom Klassik",
+          "regions": [
+            "DE-SN"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:686e81ff32d1418da941ced7c898461513bdd6bfc833cf447d0f0bac8767302b",
+              "checksum": "sha256:a3ec5123591c88936c28d9b9fe66db747a40a56fad6d06a52ad790c60fffb139",
               "effective_from": "2026-07-01",
               "effective_to": null
             }
@@ -670,9 +747,12 @@
       "tariffs": {
         "swa-strom-basis-hh": {
           "name": "swa Strom Basis HH",
+          "regions": [
+            "DE-BY"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:1a4b96f48c0d66b480653f8970f4e83ecb617bac61904175699d08ebe3878612",
+              "checksum": "sha256:6075692edeed9946c0b2b3055f18a9dafd84d31682800ae1d01f13b261d9d99f",
               "effective_from": "2026-07-01",
               "effective_to": null
             }
@@ -685,9 +765,12 @@
       "tariffs": {
         "meinbeststrom": {
           "name": "meinBestStrom",
+          "regions": [
+            "DE-NW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:20fa5a74d5fcfa78548fed9b2a7acdcf711e2471b828f79b53f8b6cc6f4d033a",
+              "checksum": "sha256:1203903cc7c195d6c21a06b282c4a675b1d96254b4af108f8a9641fe7ca8d2a9",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -700,9 +783,12 @@
       "tariffs": {
         "stadtwerkebasis-strom-hh": {
           "name": "StadtwerkeBasis Strom HH",
+          "regions": [
+            "DE-NW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:83a2bd1bc4470152dc2e48112eeb44e9f5de969dc4c13df0d10fa1d2d3cf68a3",
+              "checksum": "sha256:bc0e82a81c0651fb62b6cfa82a7227c1c38c5bb9c182436327e52514d23d86f0",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -715,9 +801,12 @@
       "tariffs": {
         "duesselstrom-klassik": {
           "name": "Düsselstrom Klassik",
+          "regions": [
+            "DE-NW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:eac3997c8ed4db3a19c64e8c57a8c177ab007e03f1814e34feba9546f8058c6f",
+              "checksum": "sha256:d389ad3aed9b633b4abb867387691120d4b7bd5c1e2eaaceaab98614e515f722",
               "effective_from": "2026-06-01",
               "effective_to": null
             }
@@ -730,9 +819,12 @@
       "tariffs": {
         "partnerstrom-classic": {
           "name": "PartnerStrom Classic",
+          "regions": [
+            "DE-NW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:98221b73044377654f175e9cf3d4fb2dd08729faca419cf08badf662a0f00d3e",
+              "checksum": "sha256:de93fe3f368acd58ec555df0e5cca7f93208ab5d461d6aaa6fda34175e79fc8e",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -745,9 +837,12 @@
       "tariffs": {
         "basis-strom-grundversorgung": {
           "name": "Basis Strom Grundversorgung",
+          "regions": [
+            "DE-BW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:9f1e54223c22400048ea4e4c215653978c922d99808a8cce96e524481c071509",
+              "checksum": "sha256:e5e8d3f22c7dc3a920d4865411cb047ce29f29666077473c8aea114f88ddb3d1",
               "effective_from": "2026-03-01",
               "effective_to": null
             }
@@ -760,9 +855,12 @@
       "tariffs": {
         "strom-basis": {
           "name": "Strom Basis",
+          "regions": [
+            "DE-SH"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:f7b45835008ad85a241c32bdcc675b21dde842ec717673a14e30aa5499147f37",
+              "checksum": "sha256:95695c3917394784d6336ca26272cbcc946f027753b631227b0f0c4e8ef0537c",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -775,9 +873,12 @@
       "tariffs": {
         "l-strom-basis-grundversorgung": {
           "name": "L-Strom basis (Grundversorgung)",
+          "regions": [
+            "DE-SN"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:fcd1555a74c6de90b5b2ae64abbe2af001bd7527ce2fe42202b002614d1c3fb6",
+              "checksum": "sha256:baed546d5634657dca952cd593cf50a402e0238a7584dc2e13f3f566f26f1027",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -790,9 +891,12 @@
       "tariffs": {
         "travestrom-komfort-hh": {
           "name": "TraveStrom Komfort HH",
+          "regions": [
+            "DE-SH"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:75f0a44ffb71cb4c3a4108346a4f3bd7fa8169f36eae3bb4942aea0725d16c4f",
+              "checksum": "sha256:ee623fcc4dd6bc3268898f48ab28cae80cc47725ab68051973fdf70a71e7e147",
               "effective_from": "2026-04-01",
               "effective_to": "2026-12-31"
             }
@@ -805,9 +909,12 @@
       "tariffs": {
         "muenster-ideal-grundversorgung": {
           "name": "Münster:ideal (Grundversorgung)",
+          "regions": [
+            "DE-NW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:1907ae4b6c52631bcc2345b92bfd1b201308485dd437121d53c68856fca65c4a",
+              "checksum": "sha256:b691f3e059b5c0dcd173c89e2c34a10e67544d8264150dce4baf7c6346dde259",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -820,9 +927,12 @@
       "tariffs": {
         "strom-basis-hh": {
           "name": "STROM BASIS HH",
+          "regions": [
+            "DE-MV"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:407c3b7e3c1e8b7eca5a22620b350c57666f8f8c5c3f51f5f7e9aedbbb899792",
+              "checksum": "sha256:7817a6e59e5964f799b0a11d0a006e963459afc02617e34b2500dfee81d01331",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -835,9 +945,12 @@
       "tariffs": {
         "grundversorgung-hh": {
           "name": "Grundversorgung HH",
+          "regions": [
+            "DE-MV"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:9de1c762b9065e89751db8a0a8785dbc004def9c41e7a4df75830971f05d4b1e",
+              "checksum": "sha256:8da812e0b5090dc977724b7d7bfb10ee8ffe9ef3e1fb4a3793b0b0558bd1f90c",
               "effective_from": "2026-02-01",
               "effective_to": "2026-12-31"
             }
@@ -850,9 +963,12 @@
       "tariffs": {
         "kassel-strom-basis-haushalt": {
           "name": "Kassel Strom basis Haushalt",
+          "regions": [
+            "DE-HE"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:5ebebd664a124fff376261554fc84722c8dd97b3dc196baa40c8de71c5aa9b2d",
+              "checksum": "sha256:76dce7376f38ea095991fd080ce5536d582cb336ffe7bed7481b01162255bdd4",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -865,9 +981,12 @@
       "tariffs": {
         "swm-basis-strom-grundversorgung-hh": {
           "name": "SWM Basis Strom Grundversorgung HH",
+          "regions": [
+            "DE-ST"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:aa8606cc03ea1659e1e6fe1668d113e7be1cf30ea2d56c342e291ebe2284ecb9",
+              "checksum": "sha256:e2944c0aca931ec4b40ee4d5f5b261242d3f9ef1821c6e434e910901ede09c64",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -880,9 +999,12 @@
       "tariffs": {
         "stawag-strom-basis": {
           "name": "STAWAG Strom Basis",
+          "regions": [
+            "DE-NW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:afd9d569921773f0de27420f984f168521a8223fa8eaeff398775d000365a111",
+              "checksum": "sha256:16d34e048986e42b3f33e438fac101a37ba1a9023c6a7a8222d25e97da94aef5",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -895,9 +1017,12 @@
       "tariffs": {
         "swb-strom-basis-extra-hh": {
           "name": "swb Strom basis extra HH",
+          "regions": [
+            "DE-HB"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:e7879d9e834610796c0112beb905e5b999c6dd66338167ef6cfc0769afca3dd7",
+              "checksum": "sha256:dcb4b0fee8e768387226b988bf1e0bfc484da52a00d106c5c710dd459468509a",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -905,9 +1030,12 @@
         },
         "swb-strom-basis-hh": {
           "name": "swb Strom basis HH",
+          "regions": [
+            "DE-HB"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:be36a3bc804a323f1cb86475975e6aee94869c9d604d8d601b2eb2c6e5823beb",
+              "checksum": "sha256:91a6833c6229eb6947ade80a48a901161fa829b81e329d750289f6e949a61e33",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -920,9 +1048,12 @@
       "tariffs": {
         "grund-und-ersatzversorgung-hh": {
           "name": "Grund- und Ersatzversorgung HH",
+          "regions": [
+            "DE-TH"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:e46e86deb2f666770b7cd54ece552f53adc7a1a5e588c6d4e2ab647a7badfe5a",
+              "checksum": "sha256:67d617b7a747e5b9c46f9167e60176adefa690f5fb47d5b883d8bdb7800a5d07",
               "effective_from": "2026-03-01",
               "effective_to": null
             }
@@ -935,9 +1066,12 @@
       "tariffs": {
         "grund-und-ersatzversorgung-hh": {
           "name": "Grund- und Ersatzversorgung HH",
+          "regions": [
+            "DE-BY"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:97c5b8ae20e1debab898171afdecc22b4618b31c851670d652f0ff5cc1a5a5b1",
+              "checksum": "sha256:04c24ee2ff66a1bbd7a44ea59debb68e371f4f559281aecd1a0e0f55b0193bb3",
               "effective_from": "2026-02-01",
               "effective_to": null
             }
@@ -950,9 +1084,12 @@
       "tariffs": {
         "berlin-basis-privatstrom": {
           "name": "Berlin Basis Privatstrom",
+          "regions": [
+            "DE-BE"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:20e0317f763d4f32d7678da5e551a2cfd7a69e3defde0bf5f7857407e8b3c491",
+              "checksum": "sha256:81651538e8ae65842d005a09329e6526e7ed57108983239183221f8e7b660a4e",
               "effective_from": "2026-04-01",
               "effective_to": null
             }
@@ -960,9 +1097,12 @@
         },
         "hamburg-basis-privatstrom": {
           "name": "Hamburg Basis Privatstrom",
+          "regions": [
+            "DE-HH"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:eeab6a0878a89d9a7e7b894e8fd95d6c1305d7021fd5e74497e6ce4261c4dfac",
+              "checksum": "sha256:51a4a08170fb33029d46727e2437dad2f867fcab9b4fc0186e045181b0babbb8",
               "effective_from": "2026-04-01",
               "effective_to": null
             }
@@ -975,9 +1115,12 @@
       "tariffs": {
         "wsw-strom-classic": {
           "name": "WSW STROM CLASSIC",
+          "regions": [
+            "DE-NW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:f307fb8525dca0233f551553f17b776da464a408211ad213d3f7f58288157492",
+              "checksum": "sha256:537cdbc56c1bbbae377206fe09ac115640bc88490659d48d440867efeee05715",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
