@@ -5,7 +5,7 @@ Last updated: 2026-12-02
 [All countries](../STATUS.md)
 
 - Coverage: partial. Two kinds of plan are held, and a bill needs one of each. The suppliers' plans hold the energy price and monthly fee of fixed, variable and hourly spot price contracts, from Forbrukerrådet's price comparison. The grid companies' plans (NVE) hold the grid charge for households: energy by hour on a weekday and at the weekend, a monthly fixed part by the household's own peak in kW (the bill needs the peaks of the month), the electricity tax and VAT, but not another season's price or public holidays. An hourly spot contract is priced on the hourly spot price of its price area plus the supplier's markup. A supplier's plan alone leaves out the grid tariff and the electricity tax, so a bill priced from it is below a real bill. Monthly spot price contracts, Norgespris and surplus buy-back are not held. Prices include 25% VAT; the VAT-free prices of Nordland, Troms and Finnmark are not held.
-- Held: 129 providers and 417 tariffs. 417 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 129 providers and 417 tariffs. 415 current, 0 upcoming, 2 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -404,7 +404,7 @@ Last updated: 2026-12-02
 | Vibb AS | Å Digitalspot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Vibb AS | Å Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Vibb AS | Innkjøpspris time | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
-| Vibb AS | Variabel strøm | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | no-forbrukerradet |
+| Vibb AS | Variabel strøm | import | Ended | 2026-11-24 | 2026-12-02 | 1 | 2026-11-24 | no-forbrukerradet |
 | Vibb AS | Vibb | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Vibb AS | Vibb Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Vibb AS | Vibb Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
@@ -424,5 +424,5 @@ Last updated: 2026-12-02
 | Wattn AS | Spot fritid Hemsedal | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Wattn AS | Spot Hemsedal | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Wattn AS | Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
-| Wattn AS | Spotpris - inngått før 29.09.2026 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Wattn AS | Spotpris - inngått før 29.09.2026 | import | Ended | 2026-11-28 | 2026-12-02 | 1 | 2026-11-28 | no-forbrukerradet |
 | Wattn AS | Webspot - inngått før 16.12.2021 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
