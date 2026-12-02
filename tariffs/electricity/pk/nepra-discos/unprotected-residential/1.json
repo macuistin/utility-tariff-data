@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "name": "Unprotected residential (A-1, up to 5 kW)",
+  "provider": "NEPRA uniform tariff (distribution companies)",
+  "effective_from": "2026-02-01",
+  "source": {
+    "id": "pk-nepra-discos",
+    "url": "https://iesco.com.pk/tariff-guide"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "General sales tax",
+      "of": {
+        "blocks": {
+          "block_1": {
+            "from_kwh": "0",
+            "price": "22.44",
+            "upto_kwh": "100"
+          },
+          "block_2": {
+            "from_kwh": "100",
+            "price": "28.91",
+            "upto_kwh": "200"
+          },
+          "block_3": {
+            "from_kwh": "200",
+            "price": "33.1",
+            "upto_kwh": "300"
+          },
+          "block_4": {
+            "from_kwh": "300",
+            "price": "36.46",
+            "upto_kwh": "400"
+          },
+          "block_5": {
+            "from_kwh": "400",
+            "price": "38.95",
+            "upto_kwh": "500"
+          },
+          "block_6": {
+            "from_kwh": "500",
+            "price": "40.22",
+            "upto_kwh": "600"
+          },
+          "block_7": {
+            "from_kwh": "600",
+            "price": "41.85",
+            "upto_kwh": "700"
+          },
+          "block_8": {
+            "from_kwh": "700",
+            "price": "47.2"
+          }
+        },
+        "kind": "tiered_energy",
+        "limits": "month",
+        "pricing": "whole"
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "22.44"
+      },
+      "standing": "0"
+    }
+  }
+}

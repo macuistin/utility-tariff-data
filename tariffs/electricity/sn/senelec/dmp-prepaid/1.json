@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "Household prepaid (Woyofal), medium power (DMP)",
+  "provider": "Senelec",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "sn-crse",
+    "url": "https://www.crse.sn/wp-content/uploads/2026/05/Grille-tarifaire.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "blocks": {
+          "tranche_1": {
+            "from_kwh": "0",
+            "price": "111.23",
+            "upto_kwh": "50"
+          },
+          "tranche_2": {
+            "from_kwh": "50",
+            "price": "143.54",
+            "upto_kwh": "300"
+          },
+          "tranche_3": {
+            "from_kwh": "300",
+            "price": "143.54"
+          }
+        },
+        "kind": "tiered_energy",
+        "limits": "month",
+        "pricing": "marginal"
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "111.23"
+      },
+      "standing": "0"
+    }
+  }
+}

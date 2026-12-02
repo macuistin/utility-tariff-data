@@ -32,5 +32,31 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "nepra-discos": {
+      "name": "NEPRA uniform tariff (distribution companies)",
+      "tariffs": {
+        "protected-residential": {
+          "name": "Protected residential (A-1, up to 5 kW)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e2d3e2c574a8f7ad93b5934daa6560338dd1edcc03e181757aa4160b2615fe6d",
+              "effective_from": "2026-02-01",
+              "effective_to": null
+            }
+          }
+        },
+        "unprotected-residential": {
+          "name": "Unprotected residential (A-1, up to 5 kW)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f3f17dc6fb712d859f911f009b0d5300e1fd10c15c866211b2283505dea87be5",
+              "effective_from": "2026-02-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

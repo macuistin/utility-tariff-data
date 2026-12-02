@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "Household prepaid (Woyofal), small power (DPP)",
+  "provider": "Senelec",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "sn-crse",
+    "url": "https://www.crse.sn/wp-content/uploads/2026/05/Grille-tarifaire.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "first_kwh": "250",
+      "first_percent": "0",
+      "kind": "tax",
+      "limits": "month",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "blocks": {
+          "tranche_1": {
+            "from_kwh": "0",
+            "price": "82",
+            "upto_kwh": "150"
+          },
+          "tranche_2": {
+            "from_kwh": "150",
+            "price": "136.49",
+            "upto_kwh": "250"
+          },
+          "tranche_3": {
+            "from_kwh": "250",
+            "price": "136.49"
+          }
+        },
+        "kind": "tiered_energy",
+        "limits": "month",
+        "pricing": "marginal"
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "82"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -5,7 +5,9 @@ Last updated: 2026-12-02
 [All countries](../STATUS.md)
 
 - Coverage: partial. Only the residential tariff for homes with a sanctioned load up to 5 kW, protected or unprotected, from the notified uniform tariff that every distribution company applies (read from the table IESCO publishes, as the notification is a scanned image). Prices are rupees per kWh by the slab of the month's use, plus 18% general sales tax. The fixed charge per kW of sanctioned load, the quarterly and monthly fuel adjustments, electricity duty, the television fee, lifeline, time of use and prepaid tariffs, and K-Electric's own area are not held, so a bill is lower than the real one.
-- Held: 0 providers and 0 tariffs. 0 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 1 providers and 2 tariffs. 2 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| NEPRA uniform tariff (distribution companies) | Protected residential (A-1, up to 5 kW) | import | Current | 2026-02-01 | open | 1 | 2026-02-01 | pk-nepra-discos |
+| NEPRA uniform tariff (distribution companies) | Unprotected residential (A-1, up to 5 kW) | import | Current | 2026-02-01 | open | 1 | 2026-02-01 | pk-nepra-discos |

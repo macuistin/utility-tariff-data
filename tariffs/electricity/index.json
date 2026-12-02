@@ -512,11 +512,11 @@
     },
     "PK": {
       "availability": "partial",
-      "checksum": "sha256:a4bee4f1eac86e30fa159a6853e0b96d864b076974037fdd2100dcc39271ca97",
+      "checksum": "sha256:ee70f19e4104c550a9718b596668914a590759ba233473c4a9df2d92d8ee02a8",
       "path": "pk/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the residential tariff for homes with a sanctioned load up to 5 kW, protected or unprotected, from the notified uniform tariff that every distribution company applies (read from the table IESCO publishes, as the notification is a scanned image). Prices are rupees per kWh by the slab of the month's use, plus 18% general sales tax. The fixed charge per kW of sanctioned load, the quarterly and monthly fuel adjustments, electricity duty, the television fee, lifeline, time of use and prepaid tariffs, and K-Electric's own area are not held, so a bill is lower than the real one.",
-      "tariffs": 0
+      "tariffs": 2
     },
     "PL": {
       "availability": "partial",
@@ -592,11 +592,11 @@
     },
     "SN": {
       "availability": "partial",
-      "checksum": "sha256:e938d0035a1f83316ddf0969b386bcfca66bf90e785c16284cec5f62f1e4a9cc",
+      "checksum": "sha256:5e3c975ddc12f9f59b9d635d60efc7c2af2fde9a3da9c46b01ada88bb6a4582a",
       "path": "sn/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the household low voltage tariffs of Senelec, the national utility, from the regulator's grid: the small power (DPP) and medium power (DMP) options, each as a postpaid plan and a prepaid (Woyofal) plan, priced per kWh in three tranches of the month's use. The grid excludes VAT and states no VAT rule. A regulator announcement as reported by a news agency applies VAT only above 250 kWh a month for the small power option, so those plans tax none of the first 250 kWh. The medium power plans carry full VAT of 18% because no report of their rule was found. Professional, large power, medium and high voltage tariffs and the rural concessionaires are not held.",
-      "tariffs": 0
+      "tariffs": 4
     },
     "TH": {
       "availability": "partial",
