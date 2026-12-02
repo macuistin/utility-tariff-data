@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "name": "Residential Service rate codes E01 and E03",
+  "provider": "Northern States Power (Xcel Energy) South Dakota",
+  "regions": [
+    "US-SD"
+  ],
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://puc.sd.gov/commission/Tariffs/Electric/Xcel/section5/1.1.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.12096",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "from_kwh": "1000",
+              "price": "0.11838"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.13655"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "10",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.12096",
+        "Summer": "0.13655"
+      },
+      "standing": "0"
+    }
+  }
+}

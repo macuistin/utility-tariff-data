@@ -222,8 +222,7 @@
     },
     "DK": {
       "availability": "partial",
-      "checksum": "sha256:7ab9d24eb4834f42c436447b4568cac439b5052a16ef3d6e9584f0b974b14975",
-      "complete_bill": "paired",
+      "checksum": "sha256:b3c102caf4306cf222ebef4ffaec4a97001d788d5c048483a176efd55f9dfb66",
       "path": "dk/index.json",
       "providers": 45,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.",
@@ -577,8 +576,7 @@
     },
     "NL": {
       "availability": "partial",
-      "checksum": "sha256:53ccf7e5081347f3c26e550000fd01f7e204391eb24ec6e41d551485cc162d00",
-      "complete_bill": "paired",
+      "checksum": "sha256:cdbc7cc596c77d8c5e72f522f6f4c16de16f941b67f10ba06b67e477e6bab682",
       "path": "nl/index.json",
       "providers": 8,
       "reason": "Network charges of the three largest grid operators, Liander, Stedin and Enexis, for a metered connection of up to 1 x 10 A, up to 3 x 25 A, 3 x 35 or 3 x 40 A, 3 x 50 A, 3 x 63 A and 3 x 80 A, from each operator's 2026 tariff sheet, plus supply plans on their own: the Greenchoice variable model contract, and the dynamic contracts of Tibber, ANWB Energie, easyEnergy and SamSam, which add the supplier's purchasing fee to the day-ahead market price. A supply plan carries the energy tax and the yearly tax reduction. A network plan alone is a bill without the energy and must not be shown as a full bill; pair a supply plan with a network plan. Prices are before 21% VAT, which the country bill adds. Other suppliers, other operators, unmetered connections and connections above 3 x 80 A are not held.",
@@ -590,8 +588,7 @@
     },
     "NO": {
       "availability": "partial",
-      "checksum": "sha256:d75f8326a3a29c3c924cd2af46a9d1106c0d030bf2055153b87d3707f0c59017",
-      "complete_bill": "paired",
+      "checksum": "sha256:0a0c41c0df1fc13fcfab30a85e57fe8068bdc46f0110b1f81e809b5619af76b0",
       "path": "no/index.json",
       "providers": 129,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The suppliers' plans hold the energy price and monthly fee of fixed, variable and hourly spot price contracts, from Forbrukerrådet's price comparison. The grid companies' plans (NVE) hold the grid charge for households: energy by hour on a weekday and at the weekend, a monthly fixed part by the household's own peak in kW (the bill needs the peaks of the month), the electricity tax and VAT, but not another season's price or public holidays. An hourly spot contract is priced on the hourly spot price of its price area plus the supplier's markup. A supplier's plan alone leaves out the grid tariff and the electricity tax, so a bill priced from it is below a real bill. Monthly spot price contracts, Norgespris and surplus buy-back are not held. Prices include 25% VAT; the VAT-free prices of Nordland, Troms and Finnmark are not held.",
@@ -812,11 +809,11 @@
     },
     "US": {
       "availability": "partial",
-      "checksum": "sha256:0d1982eff4375ac979af8e4f8508158188d231b869d1c65b74b8e0e30501214d",
+      "checksum": "sha256:6e64f7d5e4d343cb906d0fa59d7ab432d52463154888abfadaafc79be4c3c690",
       "path": "us/index.json",
-      "providers": 121,
+      "providers": 124,
       "reason": "Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.",
-      "tariffs": 152
+      "tariffs": 155
     },
     "UY": {
       "availability": "partial",

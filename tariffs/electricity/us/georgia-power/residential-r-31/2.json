@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "name": "Residential Service R-31",
+  "provider": "Georgia Power",
+  "regions": [
+    "US-GA"
+  ],
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.georgiapower.com/content/dam/georgia-power/pdfs/tariffs/r.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.087738",
+              "upto_kwh": "650"
+            },
+            "block2": {
+              "from_kwh": "650",
+              "price": "0.145738",
+              "upto_kwh": "1000"
+            },
+            "block3": {
+              "from_kwh": "1000",
+              "price": "0.150828"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.082116"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.082116",
+        "Summer": "0.087738"
+      },
+      "standing": "0.4603"
+    }
+  }
+}

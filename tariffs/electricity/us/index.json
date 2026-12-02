@@ -296,6 +296,11 @@
             "1": {
               "checksum": "sha256:2127b36cdfb1eec1d9765f591b250bc27c9a0f53e7aeebb77174af0e75fc9dd4",
               "effective_from": "2025-06-01",
+              "effective_to": "2026-12-02"
+            },
+            "2": {
+              "checksum": "sha256:6b58043381f91a014a4903487edccc810d0ae6af9b37ec954710db2da9d091cb",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
@@ -311,6 +316,24 @@
             "1": {
               "checksum": "sha256:968ceaa2808c27a89dfb375746d47d7427526bd3840c7027775abedd4ee61315",
               "effective_from": "2025-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "appalachian-power-virginia": {
+      "name": "Appalachian Power Company (Virginia)",
+      "tariffs": {
+        "residential-schedule-15": {
+          "name": "Residential Standard Schedule 15 (R.S.)",
+          "regions": [
+            "US-VA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:50e7e93ecead9c2659a5d1d98020851a6960f12cc143079bc6a1087557264149",
+              "effective_from": "2026-11-01",
               "effective_to": null
             }
           }
@@ -535,6 +558,11 @@
             "1": {
               "checksum": "sha256:82eff9f5588a12c957a1b886446184e3b792ad187a27d4c27a74d7dbd77bb9b6",
               "effective_from": "2026-01-01",
+              "effective_to": "2026-12-02"
+            },
+            "2": {
+              "checksum": "sha256:38e0b31fce446593e37935f178f7ded3d779f040a7322133c5806e08211960ee",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
@@ -679,6 +707,11 @@
             "1": {
               "checksum": "sha256:afb54a6eef1fc4caa2de1cd06da3429e2e86f1e728aff0c98e8d4d12453a33be",
               "effective_from": "2026-06-01",
+              "effective_to": "2026-12-02"
+            },
+            "2": {
+              "checksum": "sha256:fbb5a4b57bdc8bb607c91af3a965a9f543b9148a0e414685d5884cfba50c7838",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
@@ -1011,6 +1044,11 @@
             "1": {
               "checksum": "sha256:1ea32d8b7eb6e1e6bdf2b8fc0c18fb0ae10453eb0a7d6e63e5646f020bdd5cb4",
               "effective_from": "2026-06-01",
+              "effective_to": "2026-12-02"
+            },
+            "2": {
+              "checksum": "sha256:489e3c98a7a88aceecfc9ebb2c812062a785acc9e9a6c4fb94728dcbf980c3c7",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
@@ -1283,6 +1321,11 @@
             "1": {
               "checksum": "sha256:7204720aec2fff495cbaad8ff94d5a68dca8092edf1df6be9f71b53ccd4a950d",
               "effective_from": "2026-01-01",
+              "effective_to": "2026-12-02"
+            },
+            "2": {
+              "checksum": "sha256:9065a19f91d30dc686cdd31ccda00144cb383272f2c07ef50b25ef1d0af9c650",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
@@ -1472,6 +1515,24 @@
         }
       }
     },
+    "monongahela-power-wv": {
+      "name": "Monongahela Power (Mon Power)",
+      "tariffs": {
+        "residential-schedule-a": {
+          "name": "Residential Service Rate Schedule A",
+          "regions": [
+            "US-WV"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e6f922bae96562e8961ce56ffb2eb1bfe668ae5e82115078ae8a0e9bfee57002",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "montana-dakota-utilities-wyoming": {
       "name": "Montana-Dakota Utilities Co.",
       "tariffs": {
@@ -1636,6 +1697,11 @@
             "1": {
               "checksum": "sha256:3e6cc0ed41b3a74b3a282386967601b33470e2f00847e7bdf5ab0643e07eebec",
               "effective_from": "2026-07-01",
+              "effective_to": "2026-12-02"
+            },
+            "2": {
+              "checksum": "sha256:2bbc6da4b56452efd1cc7a138bba9827e3ce0411f1b157b931810a09652bdc6a",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
@@ -1972,6 +2038,24 @@
           "revisions": {
             "1": {
               "checksum": "sha256:6faaf7b9da8b34687cd1e2cac1fb27f352c569c5d9a2d7aa489b4f7e3ca26366",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "potomac-edison-wv": {
+      "name": "The Potomac Edison Company (West Virginia)",
+      "tariffs": {
+        "residential-schedule-r": {
+          "name": "Residential Service Rate Schedule R",
+          "regions": [
+            "US-WV"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5922eed3b802c9538db62ff27b19b500e839398a21e7d5cf9e0afca4886bccee",
               "effective_from": "2026-08-01",
               "effective_to": null
             }

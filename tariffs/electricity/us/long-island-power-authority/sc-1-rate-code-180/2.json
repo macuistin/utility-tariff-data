@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "name": "Service Classification No. 1 Residential, Rate Code 180",
+  "provider": "Long Island Power Authority",
+  "regions": [
+    "US-NY"
+  ],
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.lipower.org/wp-content/uploads/2026/06/LIPA-Tariff-June-2026.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.1064",
+              "upto_kwh": "250"
+            },
+            "block2": {
+              "from_kwh": "250",
+              "price": "0.1348"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.1064"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.1064",
+        "Summer": "0.1064"
+      },
+      "standing": "0.56"
+    }
+  }
+}

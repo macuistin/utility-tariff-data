@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "name": "Service Classification 1(M) Residential Anytime Service",
+  "provider": "Ameren Missouri",
+  "regions": [
+    "US-MO"
+  ],
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.ameren.com/-/media/rates/files/missouri/uecsheet54rate1mres.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.1062",
+              "upto_kwh": "750"
+            },
+            "block2": {
+              "from_kwh": "750",
+              "price": "0.0714"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.156"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "9",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.1062",
+        "Summer": "0.156"
+      },
+      "standing": "0"
+    }
+  }
+}

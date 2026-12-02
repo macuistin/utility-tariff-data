@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "name": "Residential Service EL-100",
+  "provider": "Cedar Falls Utilities",
+  "regions": [
+    "US-IA"
+  ],
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.cfu.net/filesimages/Utilities%20PDFs/2026%20Electric%20Rate%20Schedules.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.0648",
+              "upto_kwh": "800"
+            },
+            "block2": {
+              "from_kwh": "800",
+              "price": "0.059"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.0648"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "23.75",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0648",
+        "Summer": "0.0648"
+      },
+      "standing": "0"
+    }
+  }
+}
