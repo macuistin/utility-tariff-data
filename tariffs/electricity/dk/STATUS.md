@@ -35,7 +35,7 @@ Last updated: 2026-12-02
 | EWII Energi | Fastpris | import | Current | 2026-09-01 | 2027-01-06 | 2 | 2026-12-01 | dk-elpris |
 | Fair Strøm | Fair fast | import | Current | 2026-02-10 | 2030-02-01 | 1 | 2026-02-10 | dk-elpris |
 | FLOW Elnet A/S | Nettarif C (FE1 NT-01), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2026-12-01 | dk-energinet-datahub-pricelist |
-| Hammel Elforsyning Net A/S | Nettarif C (C-Tarif), grid charge only | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | dk-energinet-datahub-pricelist |
+| Hammel Elforsyning Net A/S | Nettarif C (C-Tarif), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | dk-energinet-datahub-pricelist |
 | Jysk Energi | Fast Grøn Strøm | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | dk-elpris |
 | Jysk Energi | Fast Strøm | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | dk-elpris |
 | Jysk Energi | Tryg Vedvarende Strøm | import | Current | 2026-11-04 | 2026-12-31 | 1 | 2026-11-04 | dk-elpris |
@@ -44,11 +44,11 @@ Last updated: 2026-12-02
 | L-Net A/S | Nettarif C (3000), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | Midtfyns Elforsyning  A.m.b.A | Nettarif C (TNT15000), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | Midtfyns Elforsyning  A.m.b.A | Nettarif C (TNT15001), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
-| N1 A/S - 016 | Nettarif C (C-Tarif), grid charge only | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | dk-energinet-datahub-pricelist |
+| N1 A/S - 016 | Nettarif C (C-Tarif), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | dk-energinet-datahub-pricelist |
 | N1 A/S - 131 | Nettarif C (CD), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | N1 A/S - 344 | Nettarif C (T-C-F-F-TD), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | N1 A/S - 344 | Nettarif C (T-C-F-T-TD), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
-| Netselskabet Elværk A/S | Nettarif C (5NCFF), grid charge only | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | dk-energinet-datahub-pricelist |
+| Netselskabet Elværk A/S | Nettarif C (5NCFF), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | dk-energinet-datahub-pricelist |
 | NOE Net A/S | Nettarif C (30030), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | Nord Energi Net A/S | Nettarif C (TAC), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | Norlys Energi | FastEl 1 år | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | dk-elpris |
@@ -61,7 +61,7 @@ Last updated: 2026-12-02
 | OK | OK El Fastpris | import | Current | 2026-11-23 | 2026-12-07 | 2 | 2026-11-30 | dk-elpris |
 | Radius Elnet A/S | Nettarif C (DT_C_01), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | RAH Net A/S | Nettarif C (RAH-C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
-| Ravdex A/S | Nettarif C (NT-C), grid charge only | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | dk-energinet-datahub-pricelist |
+| Ravdex A/S | Nettarif C (NT-C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | dk-energinet-datahub-pricelist |
 | SEFEnergi | ÅrstidsEl Fastpris 3 mdr. | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | dk-elpris |
 | SEFEnergi | HelårsEl Fastpris 12 mdr | import | Current | 2026-10-28 | 2026-12-31 | 2 | 2026-12-02 | dk-elpris |
 | Sunds Net A.m.b.a | Nettarif C (SEF-NT-05), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
@@ -74,6 +74,6 @@ Last updated: 2026-12-02
 | Veksel A/S | Nettarif C (NT-10), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | Verdo Go Green | Fast kvartalspris | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | dk-elpris |
 | Verdo Go Green | Fast kvartalspris Bolig2 | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | dk-elpris |
-| Vores Elnet A/S | Nettarif C (TNT1009), grid charge only | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | dk-energinet-datahub-pricelist |
-| Vores Elnet A/S | Nettarif C (TNT1011), grid charge only | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | dk-energinet-datahub-pricelist |
+| Vores Elnet A/S | Nettarif C (TNT1009), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | dk-energinet-datahub-pricelist |
+| Vores Elnet A/S | Nettarif C (TNT1011), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | dk-energinet-datahub-pricelist |
 | Zeanet A/S | Nettarif C (43110), with Energinet charges, tax and subscriptions | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | dk-energinet-datahub-pricelist |

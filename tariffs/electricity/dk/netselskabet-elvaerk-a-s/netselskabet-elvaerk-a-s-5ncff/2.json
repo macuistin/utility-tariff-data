@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "name": "Nettarif C (5NCFF), with Energinet charges, tax and subscriptions",
+  "provider": "Netselskabet Elværk A/S",
+  "component": "network",
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "dk-energinet-datahub-pricelist",
+    "url": "https://www.energidataservice.dk/tso-electricity/DatahubPricelist"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "hours": "17:00-21:00",
+      "name": "17:00-21:00"
+    },
+    {
+      "hours": "00:00-06:00",
+      "name": "00:00-06:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "00:00-06:00": "0.227",
+        "17:00-21:00": "1.0588",
+        "Base": "0.4349"
+      },
+      "standing": "1.889005"
+    }
+  }
+}
