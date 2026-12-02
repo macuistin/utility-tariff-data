@@ -1,17 +1,63 @@
 {
   "entries": [
-    {"provider_id": "tibber", "provider": "Tibber", "plan_id": "dynamic-electricity", "plan_name": "Dynamic electricity contract (supply, energy tax and VAT)",
-     "page": "https://tibber.com/nl/energiecontract", "read_on": "2026-12-02", "effective_from": "2026-09-01", "check_by": "2027-01-15",
-     "fee_with_vat": "0.0180", "monthly_with_vat": "6.99", "tax_year": "2026"},
-    {"provider_id": "anwb-energie", "provider": "ANWB Energie", "plan_id": "dynamic-electricity", "plan_name": "Dynamic electricity contract (supply, energy tax and VAT)",
-     "page": "https://www.anwb.nl/energie/hoe-werkt-anwb-energie", "read_on": "2026-12-02", "effective_from": "2026-12-02", "check_by": "2026-12-31",
-     "fee_with_vat": "0.018", "monthly_with_vat": "8.50", "tax_year": "2026", "dated": false,
-     "skipped": "the page states a lower fee from 1 January 2027 (0.015 without and 0.017 with export), to be typed when it applies"},
-    {"provider_id": "easyenergy", "provider": "easyEnergy", "plan_id": "dynamic-electricity", "plan_name": "Dynamic electricity contract (supply, energy tax and VAT)",
-     "page": "https://www.easyenergy.com/klantenservice/onze-tarieven", "read_on": "2026-12-02", "effective_from": "2026-12-02", "check_by": "2027-01-15",
-     "fee_with_vat": "0.02178", "monthly_with_vat": "7.00", "tax_year": "2026", "dated": false},
-    {"provider_id": "samsam", "provider": "SamSam", "plan_id": "dynamic-electricity", "plan_name": "Dynamic electricity contract (supply, energy tax and VAT)",
-     "page": "https://samsam.nu/groene-energie", "read_on": "2026-12-02", "effective_from": "2026-12-02", "check_by": "2027-01-15",
-     "fee_with_vat": "0.021118", "monthly_with_vat": "7.99", "tax_year": "2026", "dated": false}
+    {
+      "provider_id": "tibber",
+      "provider": "Tibber",
+      "plan_id": "dynamic-electricity",
+      "plan_name": "Dynamic electricity contract (supply, energy tax and VAT)",
+      "page": "https://tibber.com/nl/energiecontract",
+      "read_on": "2026-12-02",
+      "effective_from": "2026-09-01",
+      "check_by": "2027-01-15",
+      "fee_with_vat": "0.0180",
+      "monthly_with_vat": "6.99",
+      "tax_year": "2026"
+    },
+    {
+      "provider_id": "anwb-energie",
+      "provider": "ANWB Energie",
+      "plan_id": "dynamic-electricity",
+      "plan_name": "Dynamic electricity contract (supply, energy tax and VAT)",
+      "page": "https://www.anwb.nl/energie/hoe-werkt-anwb-energie",
+      "read_on": "2026-12-02",
+      "effective_from": "2026-12-02",
+      "check_by": "2026-12-31",
+      "fee_with_vat": "0.018",
+      "monthly_with_vat": "8.50",
+      "tax_year": "2026",
+      "dated": false,
+      "skipped": "the page states a lower fee from 1 January 2027 (0.015 without and 0.017 with export), to be typed when it applies"
+    },
+    {
+      "provider_id": "easyenergy",
+      "provider": "easyEnergy",
+      "plan_id": "dynamic-electricity",
+      "plan_name": "Dynamic electricity contract (supply, energy tax and VAT)",
+      "page": "https://www.easyenergy.com/klantenservice/onze-tarieven",
+      "read_on": "2026-12-02",
+      "effective_from": "2026-12-02",
+      "check_by": "2027-01-15",
+      "fee_with_vat": "0.02178",
+      "monthly_with_vat": "7.00",
+      "tax_year": "2026",
+      "dated": false,
+      "export_page": "https://www.easyenergy.com/klantenservice/stroom-terugleveren",
+      "export_factor": "1",
+      "export_adder": "0"
+    },
+    {
+      "provider_id": "samsam",
+      "provider": "SamSam",
+      "plan_id": "dynamic-electricity",
+      "plan_name": "Dynamic electricity contract (supply, energy tax and VAT)",
+      "page": "https://samsam.nu/groene-energie",
+      "read_on": "2026-12-02",
+      "effective_from": "2026-12-02",
+      "check_by": "2027-01-15",
+      "fee_with_vat": "0.021118",
+      "monthly_with_vat": "7.99",
+      "tax_year": "2026",
+      "dated": false
+    }
   ]
 }
