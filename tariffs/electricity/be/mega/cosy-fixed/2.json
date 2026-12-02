@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "Cosy Fixed",
+  "provider": "Mega",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "be-mega",
+    "url": "https://www.mega.be/nl/tariefkaarten"
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "brussels": {
+      "label": "Brussels",
+      "rates": {
+        "All day": "0.233"
+      },
+      "region": "BE-BRU",
+      "standing": "0.39726"
+    },
+    "flanders": {
+      "label": "Flanders",
+      "rates": {
+        "All day": "0.2373"
+      },
+      "region": "BE-VLG",
+      "standing": "0.39726"
+    },
+    "wallonia": {
+      "label": "Wallonia",
+      "rates": {
+        "All day": "0.2344"
+      },
+      "region": "BE-WAL",
+      "standing": "0.39726"
+    }
+  }
+}

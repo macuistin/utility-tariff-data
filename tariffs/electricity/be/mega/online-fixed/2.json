@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "Online Fixed",
+  "provider": "Mega",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "be-mega",
+    "url": "https://www.mega.be/nl/tariefkaarten"
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "brussels": {
+      "label": "Brussels",
+      "rates": {
+        "All day": "0.2674"
+      },
+      "region": "BE-BRU",
+      "standing": "0.164384"
+    },
+    "flanders": {
+      "label": "Flanders",
+      "rates": {
+        "All day": "0.2728"
+      },
+      "region": "BE-VLG",
+      "standing": "0.164384"
+    },
+    "wallonia": {
+      "label": "Wallonia",
+      "rates": {
+        "All day": "0.2691"
+      },
+      "region": "BE-WAL",
+      "standing": "0.164384"
+    }
+  }
+}

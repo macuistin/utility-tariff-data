@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-02
 
 # Belgium: electricity tariff status
 
@@ -27,10 +27,10 @@ Last updated: 2026-11-28
 | Fluvius West (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | be-vreg-distribution |
 | Fluvius Zenne-Dijle (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | be-vreg-distribution |
 | Fluvius Zenne-Dijle (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | be-vreg-distribution |
-| Mega | Cosy Fixed | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | be-mega |
-| Mega | Online Fixed | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | be-mega |
-| Mega | Smart Fixed | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | be-mega |
-| Mega | Zen Fixed | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | be-mega |
+| Mega | Cosy Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | be-mega |
+| Mega | Online Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | be-mega |
+| Mega | Smart Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | be-mega |
+| Mega | Zen Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | be-mega |
 | TotalEnergies | Elektriciteit Vast | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | be-totalenergies |
 | TotalEnergies | myComfort Vast | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | be-totalenergies |
 | TotalEnergies | myEssential Vast | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | be-totalenergies |
