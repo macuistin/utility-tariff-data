@@ -83,7 +83,7 @@
     },
     "BE": {
       "availability": "partial",
-      "checksum": "sha256:f606d3b41cce864beb1b4e5fd91d00aa0b3899ea74e92b5086d3bd54a34c6523",
+      "checksum": "sha256:fc62cc736cd90f6118e6b49f5b8f73383ef16ac6ffeb00309649f3f2ed27c807",
       "path": "be/index.json",
       "providers": 12,
       "reason": "Only the fixed-price single-rate plans of Mega, TotalEnergies, Eneco and Elegant are held, from their monthly tariff cards. A bill also has network costs, levies and the green-power contribution, and a product may carry a sign-up discount, none of which are in these plans, so a bill priced from them is below a real bill. The one exception is TotalEnergies, whose card price already includes the green-power contribution. Indexed and dynamic products are not held. Flanders' network operators are held as their own plans (a capacity tariff on the monthly peak for a digital meter, a fixed term for an analogue meter), not added to the supplier plans.",
@@ -222,7 +222,7 @@
     },
     "DK": {
       "availability": "partial",
-      "checksum": "sha256:85f58b49a8d9748622c0987f9ac53dde818b7bceef3d80cda877f5a15c139821",
+      "checksum": "sha256:2ef3010c43b750b777567fde8407b88d394fcfd00faec0ce8ee703554bea1f53",
       "path": "dk/index.json",
       "providers": 45,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.",
@@ -588,7 +588,7 @@
     },
     "NO": {
       "availability": "partial",
-      "checksum": "sha256:309e90b745b466fe16f36ef4b8ca67d6fda34e0c568ea14bb8ff24c26dd9c8f9",
+      "checksum": "sha256:2b53793b6fa75e8bbd943950d9b1adde8c1555d735411a0b0bd03e4943d8ca65",
       "path": "no/index.json",
       "providers": 129,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The suppliers' plans hold the energy price and monthly fee of fixed, variable and hourly spot price contracts, from Forbrukerrådet's price comparison. The grid companies' plans (NVE) hold the grid charge for households: energy by hour on a weekday and at the weekend, a monthly fixed part by the household's own peak in kW (the bill needs the peaks of the month), the electricity tax and VAT, but not another season's price or public holidays. An hourly spot contract is priced on the hourly spot price of its price area plus the supplier's markup. A supplier's plan alone leaves out the grid tariff and the electricity tax, so a bill priced from it is below a real bill. Monthly spot price contracts, Norgespris and surplus buy-back are not held. Prices include 25% VAT; the VAT-free prices of Nordland, Troms and Finnmark are not held.",
@@ -718,7 +718,7 @@
     },
     "SK": {
       "availability": "partial",
-      "checksum": "sha256:d25d3fd42fa528ade4c76ddec386ee8618f886a0ad4bfdfd50f4414dadc06cdc",
+      "checksum": "sha256:3fc5ec849be846cc9bc22146e92c2bea860764ebe34715a1823b1843fdaea7d0",
       "path": "sk/index.json",
       "providers": 1,
       "reason": "Only ZSE's two single-rate household products are held, at the price for supplying the energy. The network charges, the monthly payments, the two-rate products and the targeted energy aid are not, so a bill priced from them differs from a real bill.",

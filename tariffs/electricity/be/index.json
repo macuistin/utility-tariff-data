@@ -47,15 +47,16 @@
       "name": "Elegant",
       "tariffs": {
         "zeker-vast": {
+          "component": "supply",
           "name": "Zeker & Vast",
           "revisions": {
             "1": {
-              "checksum": "sha256:f7644d723f10f922da88e39b54ef5b68473c05a81979c4471ef31bc4a9894de0",
+              "checksum": "sha256:ff9675513bf317b0e65720f0fa40f28a59e9acf4c8411fae1247eef4267cba33",
               "effective_from": "2026-11-01",
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:475ff26e6303e1c3ba0bdb58864c0cf4e0540ec9b154f7c0e433f0225a88d919",
+              "checksum": "sha256:6936ed26e7c30c4e230b2bde796e3250d173e35a8fb89dd1a27dcb792ffdca93",
               "effective_from": "2026-12-01",
               "effective_to": null
             }
@@ -67,10 +68,11 @@
       "name": "Eneco",
       "tariffs": {
         "zon-wind-fix-one": {
+          "component": "supply",
           "name": "Zon & Wind Fix One",
           "revisions": {
             "1": {
-              "checksum": "sha256:94f676dbee9c66d5aeb978e2c9341a632471eda295e0b1b71a1f5f3eda8f2f41",
+              "checksum": "sha256:75fecf1e85f33a11ab842cc9ad66535b821f57fa47095f62d284a91f21bc02f2",
               "effective_from": "2026-11-01",
               "effective_to": null
             }
@@ -82,20 +84,22 @@
       "name": "Fluvius Antwerpen (network operator)",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:325e8ed05c0bc0afa9d3a15594fd09bfc8f00990ce74c9145e09f53903f7c2df",
+              "checksum": "sha256:955b9c6d2c304bc0fd59fe83ec0a89d427496ea405dbf69e2686edd4f1983fb6",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:a752db4c8a6a5abb86aa88471708fc30b13ec6f07c93867f960a2181703e245f",
+              "checksum": "sha256:37ecc09309f38f20656c5a8f86eba043a25b142967377d07c93e38a453b9b3ad",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -107,20 +111,22 @@
       "name": "Fluvius Halle-Vilvoorde (network operator)",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:5e080178945738371021a893a8fbaa87aab67d088badbd7d2094540466d5efcb",
+              "checksum": "sha256:540d60c6896eb82e7604a061769c71dbcfc3406e4e88cf3bb20f7f5ed71c1626",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:a7c2585518fd0fd56c900c79eeeafa2a6e0c6914ff39e48f25d98324f1a81371",
+              "checksum": "sha256:cb8d1fbaed917c82922e61507ac8f97190b201d6f69738536156bf27b0b8af53",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -132,20 +138,22 @@
       "name": "Fluvius Imewo (network operator)",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:e00611a07a8036c2337cde801265e7cf6c47c04a140614b1d0ab81c912818a7d",
+              "checksum": "sha256:971d6962e69fe55c4fac7a92f33c968eb2bdb488eaccb0bb432c2231ab44068e",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:4bdc428b92238d58f0fdc6b04d8636075f08a2a6025abc3b5e41f3fb63fd9809",
+              "checksum": "sha256:bdc6a2fc89fbbf74187a4f3d4b4baf438cebbb07a21d01c4aaa578accc907e7a",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -157,20 +165,22 @@
       "name": "Fluvius Kempen (network operator)",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:0c126482e62f609d672f0473d97b24fe52ca692c3035872554b4504c3cfa99ed",
+              "checksum": "sha256:9521a98977a9903fc4bfc6912e68f128e4d3790d64af95922a1baf8b18d909ae",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:941ce504ed5197c1ea62d7c6808eb52b66fbb77e22a75b8351f507ff9f809dbb",
+              "checksum": "sha256:bbdf1a395304cd2184fce7b750b948fa0bfeeef5e608f4dcf1007392c4b3e366",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -182,20 +192,22 @@
       "name": "Fluvius Limburg (network operator)",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:75c5ab05e015a58770d1b9805579d5988f70188bd2f70527d55700f4d763609d",
+              "checksum": "sha256:600de9124a0abef5a352b20bdc4fab1e955647a2f950c7295750794cb38a42a0",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:a08d3d1a157f24b90c4ba5f19818b3f31c405a952679ab2d939c579ad0128550",
+              "checksum": "sha256:66bd2c22d627bc0a67c9f44f5c699179b8a279f3b42703e2d12677da6687a527",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -207,20 +219,22 @@
       "name": "Fluvius Midden-Vlaanderen (network operator)",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:acf884a3d3526c48f366ee887bca9bcbbc31d51d798fc81d6bdac9eb4a37f669",
+              "checksum": "sha256:91ae131e8674b238164388daa8d64e6ba7adb4a70f93aea8eb3113b9fed3db06",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:70359c3464b5cc3650122d2b2d432910fef9962ef217c5cd7db7793fa115986a",
+              "checksum": "sha256:ba60bbc661e517fc759ed31edb57d257a49c4c939a8595f01b10ee21849816df",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -232,20 +246,22 @@
       "name": "Fluvius West (network operator)",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:7aef8ce9d61c19d5c7c3b0cf454863901ae341ca1ab4a7d39bd6f21838be9e00",
+              "checksum": "sha256:9cefc47864975642ea8bc85c42f05360571e322bd948f3ca73d49bc5b43012c5",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:b35e3a27e443dc385e00dedd7358b65591376a6fb0663e4c92370ef412d5e925",
+              "checksum": "sha256:43c75d155bc924bf3767957a47ac56a0df4a2369bf03e5ca97b7f8042d8f63a1",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -257,20 +273,22 @@
       "name": "Fluvius Zenne-Dijle (network operator)",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:04b6b19af6b95300be8fb83e4ca2f0e7ee2ac288859a4b75b4af10a2b8b536de",
+              "checksum": "sha256:ea55bfcfcc9a5cbf41493571ecbc6dc7eb0fb873022f5bde967a2cd6d300eeb0",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
           "revisions": {
             "1": {
-              "checksum": "sha256:17f063eb4f8ca0225444ebaa94065dd4bc67becc71f9e8641e00bf8bc6d681dc",
+              "checksum": "sha256:19c864f4ab675a200dacf939222c26422824ac716c7c2d2c069fed7310c00423",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -282,60 +300,64 @@
       "name": "Mega",
       "tariffs": {
         "cosy-fixed": {
+          "component": "supply",
           "name": "Cosy Fixed",
           "revisions": {
             "1": {
-              "checksum": "sha256:d7c8dd898be54c3920b5d789d8d8707aa0473d5237387f95679a002d4972122a",
+              "checksum": "sha256:cc8b291b62a7a58cbb714226881f6846268477fcdae1c5994102e17ccbbf8cd1",
               "effective_from": "2026-11-01",
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:cadfb2e89da9e71eecad856dd3290b9b7e200259b2a9bbacbd3b7160f846e1aa",
+              "checksum": "sha256:3b65cda208f2da4ac5eca0762ff14e6618e505ce0dc8673c7780fd93c9b7cd89",
               "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
         },
         "online-fixed": {
+          "component": "supply",
           "name": "Online Fixed",
           "revisions": {
             "1": {
-              "checksum": "sha256:8902dc9832f218a92fb7732d50ac861be0f16b18fb8cc81ee1b460e34ae4c572",
+              "checksum": "sha256:75a7094b806273458e8bf4169a0cd3ecefc22c390a7866e39d807bb2a98a9b90",
               "effective_from": "2026-11-01",
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:36618fdd729af2245d5e4e353800e5fb64c81a14f28a4ef21b538438cd399b68",
+              "checksum": "sha256:11ac47a77e5b0a5a7e7ac8426e7c912d355fbc648f0a18f0bafabf5be75a32d4",
               "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
         },
         "smart-fixed": {
+          "component": "supply",
           "name": "Smart Fixed",
           "revisions": {
             "1": {
-              "checksum": "sha256:c770bdbe403772ede30b4f29a19af136dc88d7c3513023ec1b0c9ff1860487f8",
+              "checksum": "sha256:07abd24351635109a95c994bd22cad6ded3c6fe8d1a707d54065b870a5079d42",
               "effective_from": "2026-11-01",
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:5988d16bd65ec3e7cd266f40745a587d182f6a492ad1c543b5eb16e6a2394fbd",
+              "checksum": "sha256:46affebdf3cd3df3a2a455111a4fff6a980a25f005678078f36357ffc7b605e3",
               "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
         },
         "zen-fixed": {
+          "component": "supply",
           "name": "Zen Fixed",
           "revisions": {
             "1": {
-              "checksum": "sha256:7e70985d4e8fe640b64f56ac016ae29f2430c351b165967ac21a2b0da7862c30",
+              "checksum": "sha256:786c16627787b94d381ac6e44d542296fa5bb453ad0883b912849787e9ef8f7e",
               "effective_from": "2026-11-01",
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:d557e26a5eda441453aec4d8929620f0f7dd6b0f71fcd818081bee8ac60ab3db",
+              "checksum": "sha256:90fac66cbaa180551f8c7fa56c6a979f9ca1b0530a37a99cf0d62dc3fa1c6e0e",
               "effective_from": "2026-12-01",
               "effective_to": null
             }
@@ -347,45 +369,48 @@
       "name": "TotalEnergies",
       "tariffs": {
         "elektriciteit-vast": {
+          "component": "supply",
           "name": "Elektriciteit Vast",
           "revisions": {
             "1": {
-              "checksum": "sha256:323897f26af6eb38f78a3373747ba114997ebf4357ba18ab70d0cc0927fa62a7",
+              "checksum": "sha256:e2d9b41232bdf28c0d6ac7505ab0216268884b1176e03ae97a50d78ef8072d68",
               "effective_from": "2026-11-01",
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:b5542395a89d577f5cd29c0b12925cc3efd61a0244d167741e2dde0991e7dae0",
+              "checksum": "sha256:9f79693bca4e08d85d97508e22b7e3fc29253d7d1ed39de663ae46105541fef5",
               "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
         },
         "mycomfort-vast": {
+          "component": "supply",
           "name": "myComfort Vast",
           "revisions": {
             "1": {
-              "checksum": "sha256:9e24ae9a6999158af884629718340efd1d558e810298c282ae20ef09145749cc",
+              "checksum": "sha256:3dc6a3211a9743fd377574dc4aff2ccc3bbfef5fdd6585ad84fa2bbd06de5e8c",
               "effective_from": "2026-11-01",
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:6eb661a3789bfb8e90df9ea58302be613eb943fe8f920027c25dfa605f9cac48",
+              "checksum": "sha256:c89b413630cb9e3851802a7721514c0a4954b4adb684ae999c661b8304db9571",
               "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
         },
         "myessential-vast": {
+          "component": "supply",
           "name": "myEssential Vast",
           "revisions": {
             "1": {
-              "checksum": "sha256:01bfc6b9f96e5e3b912546a3912c60b7fcb8d3aa9f82ba292cfdfdac9dd8e5c2",
+              "checksum": "sha256:2aea53843bfd3a1790c83a964b20c5605382453ae6e6573f1c81a605a7877073",
               "effective_from": "2026-11-01",
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:270b1aa8b4b7dba5b8ca8d5e13370c35037981dcd61f48605433653851860d1b",
+              "checksum": "sha256:9aff66c197a0e649b62797c72f96eff3f2ff0d55decf2772f36c24cb653863c3",
               "effective_from": "2026-12-01",
               "effective_to": null
             }

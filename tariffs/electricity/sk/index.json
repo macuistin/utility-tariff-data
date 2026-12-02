@@ -37,10 +37,11 @@
       "name": "ZSE",
       "tariffs": {
         "domov-klasik": {
+          "component": "supply",
           "name": "DomovKlasik (DD2)",
           "revisions": {
             "1": {
-              "checksum": "sha256:652493219875ba8349d51e969424f4fc352f19238c79cfa714e4a5787b8ec206",
+              "checksum": "sha256:e92312c61c6e1bb5c9095ea0f3d82325c7e98888e4e928410d2724afaaff1bbe",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -107,10 +108,11 @@
           }
         },
         "domov-mini": {
+          "component": "supply",
           "name": "DomovMini (DD1)",
           "revisions": {
             "1": {
-              "checksum": "sha256:1b7619dd70b6a16aa461dde809937559f05ce7e06f2e309ef2604c7dca0da2f7",
+              "checksum": "sha256:e8cf0eecaf7a193005ad72874b828afbad7f0411beb204c4a422b87da25489e7",
               "effective_from": "2026-01-01",
               "effective_to": null
             }

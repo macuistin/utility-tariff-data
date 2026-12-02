@@ -479,10 +479,11 @@
       "name": "Hammel Elforsyning Net A/S",
       "tariffs": {
         "hammel-elforsyning-net-a-s-c-tarif": {
+          "component": "network",
           "name": "Nettarif C (C-Tarif), grid charge only",
           "revisions": {
             "1": {
-              "checksum": "sha256:8e6f72ecb0833be6355b4f0fbf3076866a0b395d64225da2b5089a10c56e9ba6",
+              "checksum": "sha256:392759b57224e2a23e40fdf8283a4636ee97075ae0091a1cf3143ab30ad3936f",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -632,10 +633,11 @@
       "name": "N1 A/S - 016",
       "tariffs": {
         "n1-a-s-016-c-tarif": {
+          "component": "network",
           "name": "Nettarif C (C-Tarif), grid charge only",
           "revisions": {
             "1": {
-              "checksum": "sha256:4bb3f1fbcc285ebd5d3e23fd32299724bd1d44c9631deb1baf7fb0d73c509646",
+              "checksum": "sha256:67067fa6824bf23965a71915f84dd01e8d1741c37533f696237b699d5b1a926b",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -705,10 +707,11 @@
       "name": "Netselskabet Elværk A/S",
       "tariffs": {
         "netselskabet-elvaerk-a-s-5ncff": {
+          "component": "network",
           "name": "Nettarif C (5NCFF), grid charge only",
           "revisions": {
             "1": {
-              "checksum": "sha256:d901daf424afc7dbed65bb497c467c985b9c0d0a75890d863f3b32096bf841c3",
+              "checksum": "sha256:df2332ff3a7060768850357c7a2263fb2a8c2be4ffd598172b97df8d862cf552",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -938,10 +941,11 @@
       "name": "Ravdex A/S",
       "tariffs": {
         "ravdex-a-s-nt-c": {
+          "component": "network",
           "name": "Nettarif C (NT-C), grid charge only",
           "revisions": {
             "1": {
-              "checksum": "sha256:77623134eeded8cf58f68eacb05a1eb929cfe6957adaa0e4ee82274e99bb35bb",
+              "checksum": "sha256:1e77feec3d6aec2a8467f84753186477b78e659cdc9140487f83316f1256264c",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1160,20 +1164,22 @@
       "name": "Vores Elnet A/S",
       "tariffs": {
         "vores-elnet-a-s-tnt1009": {
+          "component": "network",
           "name": "Nettarif C (TNT1009), grid charge only",
           "revisions": {
             "1": {
-              "checksum": "sha256:abc51fb59e5ccfcc16f58fcc02ae55d8a3737865f0f997cc8cb2560a72fe7d52",
+              "checksum": "sha256:895ebc0e75fe34e69a14d4af0f09b0e1470a41d24c51c8e3ceb15a6e75d00518",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
           }
         },
         "vores-elnet-a-s-tnt1011": {
+          "component": "network",
           "name": "Nettarif C (TNT1011), grid charge only",
           "revisions": {
             "1": {
-              "checksum": "sha256:7fcdc8f340622f24118580b2526fcf68a9bc7672157e8ee471dbedbdb9f64fa7",
+              "checksum": "sha256:925ddde2561d73bf9479d5a20d4ab29d344f0a1b5f68809bd7d8d412c7e2b34e",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
