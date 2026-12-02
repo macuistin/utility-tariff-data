@@ -31,6 +31,6 @@ Last updated: 2026-12-02
 | Mega | Online Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | be-mega |
 | Mega | Smart Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | be-mega |
 | Mega | Zen Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | be-mega |
-| TotalEnergies | Elektriciteit Vast | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | be-totalenergies |
-| TotalEnergies | myComfort Vast | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | be-totalenergies |
-| TotalEnergies | myEssential Vast | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | be-totalenergies |
+| TotalEnergies | Elektriciteit Vast | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | be-totalenergies |
+| TotalEnergies | myComfort Vast | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | be-totalenergies |
+| TotalEnergies | myEssential Vast | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | be-totalenergies |

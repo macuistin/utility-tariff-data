@@ -83,7 +83,7 @@
     },
     "BE": {
       "availability": "partial",
-      "checksum": "sha256:7c2781489f7244150192821cd45c455411da49d355c24e4e5dc0b6e2aaa809ec",
+      "checksum": "sha256:0b38c21455be7e8c9ff8e9f24d7782c3bdbad483357d336392e050337bbfa4f8",
       "path": "be/index.json",
       "providers": 12,
       "reason": "Only the fixed-price single-rate plans of Mega, TotalEnergies, Eneco and Elegant are held, from their monthly tariff cards. A bill also has network costs, levies and the green-power contribution, and a product may carry a sign-up discount, none of which are in these plans, so a bill priced from them is below a real bill. The one exception is TotalEnergies, whose card price already includes the green-power contribution. Indexed and dynamic products are not held. Flanders' network operators are held as their own plans (a capacity tariff on the monthly peak for a digital meter, a fixed term for an analogue meter), not added to the supplier plans.",
@@ -305,10 +305,10 @@
     },
     "GB": {
       "availability": "available",
-      "checksum": "sha256:0abbb6c471dff22f2315dfc8788dd9904005d60a38c6e5157cf34f702e2afa87",
+      "checksum": "sha256:160431afc7b10ca6accc21cef25fc8917ec77fd3ebe8ecfef1c1ed090e9d14f9",
       "path": "gb/index.json",
       "providers": 11,
-      "tariffs": 80
+      "tariffs": 81
     },
     "GE": {
       "availability": "partial",

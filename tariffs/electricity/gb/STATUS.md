@@ -5,7 +5,7 @@ Last updated: 2026-12-02
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 80 tariffs. 60 current, 0 upcoming, 20 ended, as of the date above.
+- Held: 11 providers and 81 tariffs. 61 current, 0 upcoming, 20 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -52,6 +52,7 @@ Last updated: 2026-12-02
 | Good Energy | Good Energy EV Charge Fix 18m Dec26 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | good-energy-gb |
 | Good Energy | Export Only | export | Current | 2026-11-24 | open | 1 | 2026-11-24 | good-energy-gb |
 | Good Energy | Good Energy Heat Pump Fix 12m Nov26 | import | Current | 2026-10-23 | open | 1 | 2026-10-23 | good-energy-gb |
+| Good Energy | Good Energy Heat Pump Fix 18m Dec26 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | good-energy-gb |
 | Good Energy | Solar Savings Exclusive | export | Current | 2025-05-06 | open | 1 | 2025-05-06 | good-energy-gb |
 | Good Energy | Solar Savings | export | Current | 2026-11-24 | open | 1 | 2026-11-24 | good-energy-gb |
 | Good Energy | Good Energy Standard | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | good-energy-gb |
