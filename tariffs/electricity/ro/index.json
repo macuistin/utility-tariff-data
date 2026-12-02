@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "country": "RO",
+  "currency": "RON",
+  "timezone": "Europe/Bucharest",
+  "vat_percent": "21",
+  "availability": "partial",
+  "reason": "Only the universal service offer of Electrica Furnizare, the last resort supplier, for households that are not prosumers: a fixed active energy price for the quarter plus the transport, system services and low voltage distribution tariffs of each of the four distribution areas, the contract for difference, green certificate, cogeneration and excise per kWh, and VAT, summed and checked against the final price the offer prints. The 21% VAT rate is read from the offer and not from the tax authority. The market offers of Electrica and of other suppliers (Hidroelectrica, PPC, E.ON), prosumer offers and time-of-use offers are not held. A county is not mapped to its area, so the area is picked by its distribution operator.",
+  "complete_bill": true,
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

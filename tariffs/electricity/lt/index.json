@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "country": "LT",
+  "currency": "EUR",
+  "timezone": "Europe/Vilnius",
+  "vat_percent": "21",
+  "availability": "partial",
+  "reason": "Only the public supply plans of Ignitis for households (the regulated retail supply for households that use up to 1,000 kWh a year), with one time zone and four time zones. Each price includes transmission, distribution, the public interest services charge and VAT, so a plan is a whole bill. The two-time-zone plans (their hours move with the clock change), the lower prices for vulnerable customers, independent suppliers' offers and the guaranteed supply price are not held.",
+  "complete_bill": true,
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "holidays": {
+    "source": "https://ignitis.lt/lt/elektra-namams",
+    "years": {
+      "2026": [
+        "2026-01-01",
+        "2026-02-16",
+        "2026-03-11",
+        "2026-05-01",
+        "2026-06-24",
+        "2026-07-06",
+        "2026-08-15",
+        "2026-11-01",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "2027": [
+        "2027-01-01",
+        "2027-02-16",
+        "2027-03-11",
+        "2027-05-01",
+        "2027-06-24",
+        "2027-07-06",
+        "2027-08-15",
+        "2027-11-01",
+        "2027-12-24",
+        "2027-12-25",
+        "2027-12-26"
+      ],
+      "2028": [
+        "2028-01-01",
+        "2028-02-16",
+        "2028-03-11",
+        "2028-05-01",
+        "2028-06-24",
+        "2028-07-06",
+        "2028-08-15",
+        "2028-11-01",
+        "2028-12-24",
+        "2028-12-25",
+        "2028-12-26"
+      ],
+      "2029": [
+        "2029-01-01",
+        "2029-02-16",
+        "2029-03-11",
+        "2029-05-01",
+        "2029-06-24",
+        "2029-07-06",
+        "2029-08-15",
+        "2029-11-01",
+        "2029-12-24",
+        "2029-12-25",
+        "2029-12-26"
+      ]
+    }
+  },
+  "providers": {}
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "country": "XK",
+  "currency": "EUR",
+  "timezone": "Europe/Belgrade",
+  "vat_percent": "18",
+  "availability": "partial",
+  "reason": "Only the household tariff with a single-rate meter of the Universal Service Supplier (run by KESCO), from the Energy Regulatory Office's decision of 7 May 2026, typed from the page images: two marginal blocks of a month (up to 800 kWh, above 800 kWh) and a fixed charge a month. The decision states no VAT, so the bill adds the standard rate of 18%, which is not confirmed from a tax authority page or a bill. The two-rate household meter (the decision does not say how the 800 kWh splits between high and low rate use), households without a meter and commercial groups are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "country": "BA",
+  "currency": "BAM",
+  "timezone": "Europe/Sarajevo",
+  "vat_percent": "17",
+  "availability": "partial",
+  "reason": "Only the household single rate price of the public supplier Elektroprivreda BiH (EPBiH) in the Federation, from its bill calculator and the regulator's decision in the official gazette 57/25 (from 1 September 2025): three monthly blocks of 0 to 350, 350 to 1,000 and over 1,000 kWh with energy and network in each price, a metering point charge, the renewable energy fee and the public service levy. The bill adds VAT at 17%, the rate EPBiH's calculator applies, which was not read from the tax authority. The two rate household meter, EP HZHB, Republika Srpska and Brcko District are not held.",
+  "reason_local": {
+    "language": "bs",
+    "text": "Samo cijena javnog snabdijevanja Elektroprivrede BiH (EPBiH) u Federaciji za domaćinstva s jednotarifnim brojilom, sa kalkulatora računa i iz odluke regulatora u Službenim novinama FBiH 57/25 (od 1. septembra 2025.): tri mjesečna bloka od 0 do 350, od 350 do 1.000 i preko 1.000 kWh, s cijenom energije i mreže u svakom, mjerno mjesto, naknada za obnovljive izvore i taksa iz Zakona o javnom servisu. Račun dodaje PDV od 17%, stopu koju primjenjuje kalkulator EPBiH, a nije pročitana kod porezne uprave. Dvotarifno brojilo, EP HZHB, Republika Srpska i Brčko Distrikt nisu uključeni."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {
+    "epbih": {
+      "name": "Elektroprivreda BiH (EPBiH)",
+      "tariffs": {
+        "household-single": {
+          "name": "Household, one rate (public supply)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:47cc47bb1d9079acfc5fa37d3209fbf6fcb61a084f77dceb9068a3f00698e6a3",
+              "effective_from": "2025-09-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

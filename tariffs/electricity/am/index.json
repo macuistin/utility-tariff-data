@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "country": "AM",
+  "currency": "AMD",
+  "timezone": "Asia/Yerevan",
+  "vat_percent": "20",
+  "availability": "partial",
+  "reason": "Only the household tariffs of Electric Networks of Armenia, the one supplier, from the Public Services Regulatory Commission's table: an ordinary household by the size of its month (up to 200 kWh, 201 to 400 kWh, above 400 kWh, every kWh at its group's price) with a day and a night price, and the vulnerable-family tariff. The table says the prices include VAT. The night hours (23:00 to 07:00) are not on the table and are not confirmed. Other voltage levels and non-household customers are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {
+    "ena": {
+      "name": "Electric Networks of Armenia (ENA)",
+      "tariffs": {
+        "household": {
+          "name": "Household, by the size of the month",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b7b5717dcb920920d4945875d6fe2b5ef555b5e15191cf76e4b7f7224af3b42a",
+              "effective_from": "2026-02-01",
+              "effective_to": null
+            }
+          }
+        },
+        "household-vulnerable": {
+          "name": "Household in the register of vulnerable families",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e7dab8f696f7fbd70d24e5ae325023a543ba25a024d69e2fc197e6b70f7cd778",
+              "effective_from": "2026-02-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

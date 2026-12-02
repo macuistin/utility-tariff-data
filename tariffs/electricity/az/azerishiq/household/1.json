@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "Household",
+  "provider": "Azerishiq",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "az-aera",
+    "url": "https://regulator.gov.az/en/elektrik/elektrik-enerjisinin-olkedaxili-tarifleri"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "blocks": {
+            "block_1": {
+              "from_kwh": "0",
+              "price": "0.084",
+              "upto_kwh": "200"
+            },
+            "block_2": {
+              "from_kwh": "200",
+              "price": "0.1",
+              "upto_kwh": "300"
+            },
+            "block_3": {
+              "from_kwh": "300",
+              "price": "0.15"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month",
+          "pricing": "marginal"
+        },
+        "fixed": {
+          "amount": "1",
+          "kind": "per_period",
+          "per": "month",
+          "share": "days_in_period"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.084"
+      },
+      "standing": "0"
+    }
+  }
+}

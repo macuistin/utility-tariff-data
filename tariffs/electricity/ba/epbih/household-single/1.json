@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "name": "Household, one rate (public supply)",
+  "provider": "Elektroprivreda BiH (EPBiH)",
+  "effective_from": "2025-09-01",
+  "source": {
+    "id": "ba-epbih",
+    "url": "https://mojaenergija.epbih.ba/javno-snabdijevanje/cijene-elektricne-energije/kalkulator/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "public_service_levy": {
+          "amount": "7.5",
+          "kind": "per_period",
+          "per": "month"
+        },
+        "taxed": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "VAT",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "blocks": {
+                  "blue": {
+                    "from_kwh": "350",
+                    "price": "0.162",
+                    "upto_kwh": "1000"
+                  },
+                  "green": {
+                    "from_kwh": "0",
+                    "price": "0.159",
+                    "upto_kwh": "350"
+                  },
+                  "red": {
+                    "from_kwh": "1000",
+                    "price": "0.165"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month"
+              },
+              "metering_point": {
+                "amount": "4.8",
+                "kind": "per_period",
+                "per": "month"
+              },
+              "renewable_fee": {
+                "amount": "0.002896",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.159"
+      },
+      "standing": "0"
+    }
+  }
+}

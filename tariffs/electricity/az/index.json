@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "country": "AZ",
+  "currency": "AZN",
+  "timezone": "Asia/Baku",
+  "vat_percent": "18",
+  "availability": "partial",
+  "reason": "Only the national household tariff of the Tariff (Price) Council, billed by Azerishiq, from the Energy Regulatory Agency's tariff page: three blocks of a month's use and, from 1 January 2026, a fixed 1 manat a month. The prices include VAT. Non-residential tariffs are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {
+    "azerishiq": {
+      "name": "Azerishiq",
+      "tariffs": {
+        "household": {
+          "name": "Household",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:26af3c44e4fbd0ee04e9ef52a60708ae8f10175d886a963393a35101949af8e7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}
