@@ -1,4 +1,4 @@
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 # Malaysia: electricity tariff status
 
@@ -10,4 +10,4 @@ Last updated: 2026-11-30
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tenaga Nasional Berhad | Domestic, general tariff | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | my-tnb |
+| Tenaga Nasional Berhad | Domestic, general tariff | import | Current | 2025-07-01 | open | 2 | 2026-12-02 | my-tnb |
