@@ -3,9 +3,9 @@
   "service": "equipment-incentive",
   "source": "nl-rvo-isde-heat-pumps",
   "period": "2026",
-  "fetched": "2026-11-29",
-  "source_url": "https://rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2026",
-  "credit": "Source: RVO (Netherlands Enterprise Agency), ISDE, what changes in 2026.",
+  "fetched": "2026-12-02",
+  "source_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+  "credit": "Source: RVO (Netherlands Enterprise Agency), ISDE, what changes in 2026 and 2027.",
   "rows": [
     {
       "kind": "grant-fixed",
@@ -28,12 +28,51 @@
         "country": "NL"
       },
       "currency": "EUR",
+      "means_tested": false,
+      "amount": "1025",
+      "size": "air-to-water, start amount for the first unit",
+      "valid_from": "2027-01-01",
+      "note": "ISDE start amount in 2027, the same as in 2026 (the page's worked example for 2027 uses 1,025 euro)."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
       "amount": "200",
       "size": "energy label bonus",
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
       "note": "Bonus for a heat pump with the top energy label, as in the page's example of an A+++ unit.",
       "means_tested": false
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "means_tested": false,
+      "amount": "250",
+      "size": "energy label bonus",
+      "valid_from": "2027-01-01",
+      "note": "Bonus for a heat pump with the top energy label (A+++), up from 200 euro. Not paid on a heat pump bought in 2026."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "means_tested": false,
+      "amount": "200",
+      "size": "smart control bonus",
+      "valid_from": "2027-01-01",
+      "note": "New in 2027: a one-off bonus for a heat pump that communicates over EEBus, S2 or Matter. Not paid again for a second unit, and not on a heat pump bought in 2026."
     },
     {
       "kind": "grant-per-unit",
@@ -49,6 +88,20 @@
       "valid_to": "2026-12-31",
       "note": "Paid from the first kW in 2026. A second or later air-to-water unit gets only this amount per kW, with no start amount.",
       "means_tested": false
+    },
+    {
+      "kind": "grant-per-unit",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "means_tested": false,
+      "amount": "120",
+      "unit": "per-kw",
+      "size": "air-to-water, first unit",
+      "valid_from": "2027-01-01",
+      "note": "Lowered from 225 euro per kW. A heat pump bought on or before 31 December 2026 and installed in 2027 keeps the 2026 amount, with proof of purchase. A second or later unit gets only this amount per kW, with no start amount."
     }
   ]
 }
