@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "Household uniform tariff, three-phase meter",
+  "provider": "Israel Electric Corporation",
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "il-electricity-authority",
+    "url": "https://www.gov.il/BlobFolder/generalpage/tarriffbook/he/sefer_tariff_07_2026.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "connection": {
+            "bands": {
+              "all": {
+                "price": "6.18"
+              }
+            },
+            "kind": "connected_load",
+            "load": "connection_kva",
+            "per": "year"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "monthly_charges": {
+            "amount": "27.09",
+            "kind": "per_period",
+            "per": "month"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.5383"
+      },
+      "standing": "0"
+    }
+  }
+}
