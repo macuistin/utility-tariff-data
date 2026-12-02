@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Smart Export Guarantee Bundle (UW energy plus two or more services)",
+  "provider": "Utility Warehouse",
+  "direction": "export",
+  "effective_from": "2024-10-01",
+  "source": {
+    "id": "seg-uw-gb",
+    "url": "https://uw.co.uk/legal/energy-information/smart-export-guarantee"
+  },
+  "bands": [
+    {
+      "name": "Flat"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Flat": "0.08"
+      }
+    }
+  }
+}

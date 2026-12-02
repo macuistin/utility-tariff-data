@@ -1171,6 +1171,28 @@
             }
           }
         },
+        "smart-export-guarantee-bundle-export": {
+          "direction": "export",
+          "name": "Smart Export Guarantee Bundle (UW energy plus two or more services)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1cbc2ca41792df888fa77433fcdd4cd4b86ab7544c97bca517f5f7cb2f0a5aca",
+              "effective_from": "2024-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-export-guarantee-standard-export": {
+          "direction": "export",
+          "name": "Smart Export Guarantee Standard (anyone)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:95633714e4734f40e6419fa8c6f8ab318a39bb313c0de8331696771416b4212c",
+              "effective_from": "2022-05-01",
+              "effective_to": null
+            }
+          }
+        },
         "variable-double-gold": {
           "name": "Variable Double Gold",
           "revisions": {

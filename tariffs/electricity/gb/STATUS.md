@@ -5,7 +5,7 @@ Last updated: 2026-12-02
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 82 tariffs. 62 current, 0 upcoming, 20 ended, as of the date above.
+- Held: 11 providers and 84 tariffs. 64 current, 0 upcoming, 20 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -88,6 +88,8 @@ Last updated: 2026-12-02
 | Utility Warehouse | Fixed Saver 105 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | utility-warehouse-gb |
 | Utility Warehouse | Fixed Start 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | utility-warehouse-gb |
 | Utility Warehouse | Fixed Start 105 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | utility-warehouse-gb |
+| Utility Warehouse | Smart Export Guarantee Bundle (UW energy plus two or more services) | export | Current | 2024-10-01 | open | 1 | 2024-10-01 | seg-uw-gb |
+| Utility Warehouse | Smart Export Guarantee Standard (anyone) | export | Current | 2022-05-01 | open | 1 | 2022-05-01 | seg-uw-gb |
 | Utility Warehouse | Variable Double Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | utility-warehouse-gb |
 | Utility Warehouse | Variable Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | utility-warehouse-gb |
 | Utility Warehouse | Variable Value | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | utility-warehouse-gb |

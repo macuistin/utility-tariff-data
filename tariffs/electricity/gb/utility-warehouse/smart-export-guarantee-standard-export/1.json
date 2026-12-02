@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Smart Export Guarantee Standard (anyone)",
+  "provider": "Utility Warehouse",
+  "direction": "export",
+  "effective_from": "2022-05-01",
+  "source": {
+    "id": "seg-uw-gb",
+    "url": "https://uw.co.uk/legal/energy-information/smart-export-guarantee"
+  },
+  "bands": [
+    {
+      "name": "Flat"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Flat": "0.02"
+      }
+    }
+  }
+}
