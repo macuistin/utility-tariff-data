@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "name": "Residential",
+  "provider": "Meralco",
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "ph-meralco",
+    "url": "https://www.meralco.com.ph/residential/rates-and-charges"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "ancillary": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "VAT and local franchise tax",
+          "of": {
+            "amount": "0.4379",
+            "kind": "per_kwh"
+          },
+          "percent": "9.86"
+        },
+        "distribution_and_services": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "VAT and local franchise tax",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "awat_1": {
+                "amount": "-0.4278",
+                "kind": "per_kwh"
+              },
+              "awat_2": {
+                "amount": "-0.5861",
+                "kind": "per_kwh"
+              },
+              "awat_3": {
+                "amount": "-0.1733",
+                "kind": "per_kwh"
+              },
+              "customer_charges": {
+                "amount": "23",
+                "kind": "per_period",
+                "per": "month"
+              },
+              "distribution": {
+                "blocks": {
+                  "block_1": {
+                    "from_kwh": "0",
+                    "price": "1.0404",
+                    "upto_kwh": "50"
+                  },
+                  "block_2": {
+                    "from_kwh": "50",
+                    "price": "1.0404",
+                    "upto_kwh": "70"
+                  },
+                  "block_3": {
+                    "from_kwh": "70",
+                    "price": "1.0404",
+                    "upto_kwh": "100"
+                  },
+                  "block_4": {
+                    "from_kwh": "100",
+                    "price": "1.0404",
+                    "upto_kwh": "200"
+                  },
+                  "block_5": {
+                    "from_kwh": "200",
+                    "price": "1.3532",
+                    "upto_kwh": "300"
+                  },
+                  "block_6": {
+                    "from_kwh": "300",
+                    "price": "1.6484",
+                    "upto_kwh": "400"
+                  },
+                  "block_7": {
+                    "from_kwh": "400",
+                    "price": "2.1627"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month",
+                "pricing": "whole"
+              },
+              "metering": {
+                "amount": "0.3126",
+                "kind": "per_kwh"
+              },
+              "regulatory_reset": {
+                "amount": "0",
+                "kind": "per_kwh"
+              },
+              "senior_subsidy": {
+                "amount": "0.0001",
+                "kind": "per_kwh"
+              },
+              "supply": {
+                "amount": "0.4617",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "percent": "12.5"
+        },
+        "energy_tax": {
+          "blocks": {
+            "step_1": {
+              "from_kwh": "0",
+              "price": "0",
+              "upto_kwh": "650"
+            },
+            "step_2": {
+              "from_kwh": "650",
+              "price": "0.1",
+              "upto_kwh": "1000"
+            },
+            "step_3": {
+              "from_kwh": "1000",
+              "price": "0.2",
+              "upto_kwh": "1500"
+            },
+            "step_4": {
+              "from_kwh": "1500",
+              "price": "0.35"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fit_all": {
+          "amount": "0.3359",
+          "kind": "per_kwh"
+        },
+        "franchise_tax_adjustment": {
+          "amount": "-0.0002",
+          "kind": "per_kwh"
+        },
+        "gea_all": {
+          "amount": "0",
+          "kind": "per_kwh"
+        },
+        "generation": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "VAT and local franchise tax",
+          "of": {
+            "amount": "10.6349",
+            "kind": "per_kwh"
+          },
+          "percent": "10.15"
+        },
+        "lifeline_subsidy": {
+          "amount": "0.01",
+          "kind": "per_kwh"
+        },
+        "real_property_tax": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "Local franchise tax",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "rpt": {
+                "amount": "0.009",
+                "kind": "per_kwh"
+              },
+              "rpt_adjustment": {
+                "amount": "0.0015",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "percent": "0.5"
+        },
+        "system_loss": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "Local franchise tax",
+          "of": {
+            "amount": "0.9705",
+            "kind": "per_kwh"
+          },
+          "percent": "0.5"
+        },
+        "transmission": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "VAT and local franchise tax",
+          "of": {
+            "amount": "0.7143",
+            "kind": "per_kwh"
+          },
+          "percent": "12.49"
+        },
+        "universal_charge": {
+          "amount": "0.385",
+          "kind": "per_kwh"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "10.6349"
+      },
+      "standing": "0"
+    }
+  }
+}

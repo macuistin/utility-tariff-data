@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "name": "BT1 residential",
+  "provider": "Empresa Eléctrica Puente Alto",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "cl-eepa",
+    "url": "https://eepa.cl/tarifas-de-suministro-electrico/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "IVA",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "electricity_consumed": {
+            "amount": "205.869",
+            "kind": "per_kwh"
+          },
+          "fixed_charge": {
+            "amount": "1643.376",
+            "kind": "per_period",
+            "per": "month"
+          },
+          "public_service": {
+            "blocks": {
+              "band_1": {
+                "from_kwh": "0",
+                "price": "0.911",
+                "upto_kwh": "350"
+              },
+              "band_2": {
+                "from_kwh": "350",
+                "price": "1.875",
+                "upto_kwh": "500"
+              },
+              "band_3": {
+                "from_kwh": "500",
+                "price": "3.081",
+                "upto_kwh": "1000"
+              },
+              "band_4": {
+                "from_kwh": "1000",
+                "price": "3.924",
+                "upto_kwh": "5000"
+              },
+              "band_5": {
+                "from_kwh": "5000",
+                "price": "4.286"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month",
+            "pricing": "whole"
+          },
+          "transmission": {
+            "amount": "17.218",
+            "kind": "per_kwh"
+          }
+        }
+      },
+      "percent": "19"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "223.998"
+      },
+      "standing": "0"
+    }
+  }
+}

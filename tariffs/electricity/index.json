@@ -132,12 +132,12 @@
     },
     "CL": {
       "availability": "partial",
-      "checksum": "sha256:42aa5093cb3c23ddadcf3e259b911efdbc0886fd8e8fc9a34db10cd29841e8ab",
+      "checksum": "sha256:ea2bd2265538fc94e2bbfa80c32b20b1dde7ea8b78dd25ae40d7b59d48290045",
       "complete_bill": true,
       "path": "cl/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the BT1 residential tariff of Empresa Eléctrica Puente Alto (the Puente Alto area of Santiago), from its monthly supply tariff notice: the fixed monthly charge, transmission, the public service charge by band of monthly use (it carries the tariff stabilisation fund surcharge), energy, power purchase and the distribution component of power, with IVA added at 19%. The other distributors publish the same layout and are not held yet. The winter limit price, the other tariffs (time of use, demand, medium and high voltage) and the injection tariffs are not held.",
-      "tariffs": 0
+      "tariffs": 1
     },
     "CM": {
       "availability": "partial",
@@ -503,12 +503,12 @@
     },
     "PH": {
       "availability": "partial",
-      "checksum": "sha256:202921d31d781eac7efea57516d8f2ff140ab0ddc66085d3f806585e6b6909e8",
+      "checksum": "sha256:e3db29927088104b4143e9bcb752a3587a16c68f99b2508ebe45b60bd3f5fdff",
       "complete_bill": true,
       "path": "ph/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the residential rates of Meralco (Metro Manila and the surrounding provinces, about a third of the country's electricity), from its monthly schedule of rates, checked against Meralco's own residential bills table. The bill is whole: generation, transmission, ancillary, system loss, distribution by block of monthly use, supply, metering, the refunds and adjustments, the universal charge, FIT-All, energy tax, value added tax and the local franchise tax. The franchise tax is the council's, so it is assumed at the 0.50 per cent Meralco's own table assumes. Lifeline customers, commercial and industrial rates, time of use, and the other distributors and cooperatives are not held.",
-      "tariffs": 0
+      "tariffs": 1
     },
     "PK": {
       "availability": "partial",
