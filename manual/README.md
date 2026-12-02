@@ -14,6 +14,7 @@ tariff files under `tariffs/`.
 | `zrre-fshu-tariff-2026-05.txt` | `xk_zrre` | ZRRE decision V_3216_2026 (Kosovo), retail tariffs of the Universal Service Supplier |
 | `eps-guaranteed-supply-2025-10.txt` | `rs_eps` | EPS decision of 25 August 2025 on the guaranteed-supply price (Serbia) |
 | `epcg-household-2026-01.txt` | `me_epcg` | EPCG Snabdijevanje's household price tables (images) at epcg.com/cijene, 2026 |
+| `smeg-go-2026-08.txt` | `mc_smeg` | SMEG (Monaco) Tarif GO price booklet of 1 August 2026 (images) at smeg.mc/tarif-go |
 | `au-sa-water.json` | `au_sa_water` | SA Water's residential water prices page, 2026-27 |
 | `sg-pub-water.json` | `sg_pub_water` | PUB's water price page |
 | `equipment-prices.json` | `typed_prices` | Official pages and reports of equipment prices (Croatia ceilings, Poland average) |
