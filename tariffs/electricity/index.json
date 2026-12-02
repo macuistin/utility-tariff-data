@@ -258,15 +258,15 @@
     },
     "ES": {
       "availability": "partial",
-      "checksum": "sha256:90cd05b1a1fa0161beb5adde17f7b5e93d09efcb6c294935bb6ce9dbeef9a42d",
+      "checksum": "sha256:712904ff28544b8ba641c2067b4212cb4755132386c35d481ed1e5d21ab60458",
       "path": "es/index.json",
-      "providers": 28,
+      "providers": 29,
       "reason": "Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Only the energy prices by period are held, with VAT and the electricity tax on them. The power term, priced per kW of contracted power per year and billed by the day, is not held, nor are the meter rental, the social bonus financing and promotions, so a bill is short of those. Indexed offers (PVPC), offers with the supplier's own hours, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.",
       "reason_local": {
         "language": "es",
         "text": "Se incluyen las ofertas de precio fijo para hogares (2.0TD) del comparador de la CNMC, para la Península y las Illes Balears. Solo se guardan los precios de la energía por periodo, con el IVA y el impuesto sobre la electricidad. No se guarda el término de potencia, que se fija por kW contratado y año y se factura por días, ni el alquiler del contador, la financiación del bono social y las promociones, así que la factura no los incluye. No se incluyen las ofertas indexadas (PVPC), las de horarios propios del comercializador, ni Canarias, Ceuta y Melilla. Los precios son los que figuran en el comparador, que pueden ir por detrás de la web del comercializador."
       },
-      "tariffs": 60
+      "tariffs": 62
     },
     "ET": {
       "availability": "partial",

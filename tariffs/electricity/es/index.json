@@ -155,6 +155,31 @@
         }
       }
     },
+    "axeoenergia": {
+      "name": "axeoenergia.es",
+      "tariffs": {
+        "calma": {
+          "name": "Calma",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2f8432c97945079cf3b42b9d5bc844ccb80f2b668731ccadd4e6d924662e8997",
+              "effective_from": "2026-11-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ritmo": {
+          "name": "ritmo",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:be56873d5e77279c667d255c41bff24b0d3359727e65e495216d82ada8eac082",
+              "effective_from": "2026-11-06",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "bonarea-energia": {
       "name": "bonarea-energia.com",
       "tariffs": {
@@ -904,13 +929,18 @@
             "1": {
               "checksum": "sha256:aaad4f006814cb07d16ce6fa813971e96dc5e24d8533716361ff86162592a1de",
               "effective_from": "2026-10-02",
-              "effective_to": null,
+              "effective_to": "2026-12-02",
               "superseded_by": 2
             },
             "2": {
               "checksum": "sha256:c9309c6db530b72e873ecbd976e9bb0e2276f0f6d41c0b5cc598042ac927dc0a",
               "corrects": 1,
               "effective_from": "2026-10-02",
+              "effective_to": "2026-12-02"
+            },
+            "3": {
+              "checksum": "sha256:cdd220b5fa2b331319b10e18e0b594b62b0e1113588964c0d6ad71ebfba9454d",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
@@ -921,13 +951,18 @@
             "1": {
               "checksum": "sha256:64faef1b6e2aba237137e68033a1371fa6e93da42692397fd740be934fefff01",
               "effective_from": "2026-06-16",
-              "effective_to": null,
+              "effective_to": "2026-12-02",
               "superseded_by": 2
             },
             "2": {
               "checksum": "sha256:44d6d0d6a2db4e0a0a27e269c90172a2c0b3c1ee563a0590242145645425d9b0",
               "corrects": 1,
               "effective_from": "2026-06-16",
+              "effective_to": "2026-12-02"
+            },
+            "3": {
+              "checksum": "sha256:f538b7e4487bbc1a1e4a9fc131fb5f24bdf538eefdabb71933ad5cd01af7751f",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
@@ -938,13 +973,18 @@
             "1": {
               "checksum": "sha256:a00bcfcf37c6514819562782ac481677d8df09b8154b25e9db257d35335773f0",
               "effective_from": "2026-07-27",
-              "effective_to": null,
+              "effective_to": "2026-12-02",
               "superseded_by": 2
             },
             "2": {
               "checksum": "sha256:dc79b0a45405ea762fec9263ae562ca7ea70ecf102bdbe1e43a0946f6ceb0a8e",
               "corrects": 1,
               "effective_from": "2026-07-27",
+              "effective_to": "2026-12-02"
+            },
+            "3": {
+              "checksum": "sha256:b9cd4629794ac2a3fc6085d058a4cc9bd4063d4f862063933d5e6d1817b03109",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
@@ -965,13 +1005,18 @@
             "1": {
               "checksum": "sha256:3274cd4e8f35b2023ca038b5580b212e21a2e82ce117f575a78fecdd2324e6dd",
               "effective_from": "2026-09-01",
-              "effective_to": null,
+              "effective_to": "2026-12-02",
               "superseded_by": 2
             },
             "2": {
               "checksum": "sha256:8afd50ddeb326c903c14982139282130d35965dcefe2c814329fb568047b2786",
               "corrects": 1,
               "effective_from": "2026-09-01",
+              "effective_to": "2026-12-02"
+            },
+            "3": {
+              "checksum": "sha256:b09b16c469863def23abc50a3b1615a25ebe9afdace8448a70ab18be5b080f35",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }

@@ -1,16 +1,18 @@
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 # Spain: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Only the energy prices by period are held, with VAT and the electricity tax on them. The power term, priced per kW of contracted power per year and billed by the day, is not held, nor are the meter rental, the social bonus financing and promotions, so a bill is short of those. Indexed offers (PVPC), offers with the supplier's own hours, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.
-- Held: 28 providers and 60 tariffs. 60 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 29 providers and 62 tariffs. 62 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | agrienergia.com | TARIFA 10 EFICIENT | import | Current | 2026-11-02 | open | 2 | 2026-11-29 | es-cnmc |
 | agrienergia.com | TARIFA 10 TRANQUILIDAD | import | Current | 2026-11-02 | open | 2 | 2026-11-29 | es-cnmc |
+| axeoenergia.es | Calma | import | Current | 2026-11-06 | open | 1 | 2026-11-06 | es-cnmc |
+| axeoenergia.es | ritmo | import | Current | 2026-11-06 | open | 1 | 2026-11-06 | es-cnmc |
 | bonarea-energia.com | TARIFA TRIPLE SOLAR | import | Current | 2026-11-01 | open | 2 | 2026-11-29 | es-cnmc |
 | catgas.cat | 2.0TDL | import | Current | 2026-10-30 | open | 2 | 2026-11-29 | es-cnmc |
 | contigoenergia.com | Tarifa luz Horas EKOenergía | import | Current | 2026-05-14 | open | 2 | 2026-11-29 | es-cnmc |
@@ -55,11 +57,11 @@ Last updated: 2026-12-01
 | nobe.es | Tarifa tipo 2.0 TD | import | Current | 2026-09-24 | open | 2 | 2026-11-29 | es-cnmc |
 | nordy.es | Tarifa 24 H | import | Current | 2026-07-17 | open | 2 | 2026-11-29 | es-cnmc |
 | nordy.es | Tarifa fija 3P Nordy | import | Current | 2026-06-12 | open | 2 | 2026-11-29 | es-cnmc |
-| octopusenergy.es | OCTOPUS 3 | import | Current | 2026-10-02 | open | 2 | 2026-10-02 | es-cnmc |
-| octopusenergy.es | OCTOPUS GO (Vehículo eléctrico) | import | Current | 2026-06-16 | open | 2 | 2026-06-16 | es-cnmc |
-| octopusenergy.es | OCTOPUS RELAX | import | Current | 2026-07-27 | open | 2 | 2026-07-27 | es-cnmc |
+| octopusenergy.es | OCTOPUS 3 | import | Current | 2026-10-02 | open | 3 | 2026-12-02 | es-cnmc |
+| octopusenergy.es | OCTOPUS GO (Vehículo eléctrico) | import | Current | 2026-06-16 | open | 3 | 2026-12-02 | es-cnmc |
+| octopusenergy.es | OCTOPUS RELAX | import | Current | 2026-07-27 | open | 3 | 2026-12-02 | es-cnmc |
 | octopusenergy.es | Octopus Relax Dúo | import | Current | 2026-11-22 | open | 1 | 2026-11-22 | es-cnmc |
-| octopusenergy.es | OCTOPUS SOLAR | import | Current | 2026-09-01 | open | 2 | 2026-09-01 | es-cnmc |
+| octopusenergy.es | OCTOPUS SOLAR | import | Current | 2026-09-01 | open | 3 | 2026-12-02 | es-cnmc |
 | papernest.es | Tarifa 24h | import | Current | 2026-09-01 | open | 2 | 2026-11-29 | es-cnmc |
 | qener.es | 2.0 TD Fija | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | es-cnmc |
 | urusenergy.com | URUS 3P | import | Current | 2026-11-01 | open | 2 | 2026-11-29 | es-cnmc |
