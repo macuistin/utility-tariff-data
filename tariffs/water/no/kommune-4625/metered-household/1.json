@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Metered household, water and wastewater",
+  "provider": "Austevoll kommune",
+  "service": "water",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "no-ssb-water",
+    "url": "https://www.ssb.no/en/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/kommunale-boliggebyrer"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "29.6"
+      },
+      "standing": "4.293151"
+    }
+  }
+}

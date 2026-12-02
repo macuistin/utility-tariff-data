@@ -1,0 +1,2943 @@
+{
+  "schema": 1,
+  "country": "NO",
+  "currency": "NOK",
+  "timezone": "Europe/Oslo",
+  "vat_percent": "15",
+  "availability": "partial",
+  "reason": "The metered household water and wastewater fees of the municipalities that publish both a fee per cubic metre and a meter rental to Statistics Norway, before VAT. The fixed subscription fee some municipalities add, stipulated consumption for homes without a meter, connection fees, waste collection and septic tank emptying are not held, so a bill priced from a plan is below a real bill.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "units": {
+    "water": {
+      "display": "m3"
+    }
+  },
+  "providers": {
+    "kommune-0301": {
+      "name": "Oslo - Oslove kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a4ff1a23d362cad5b77cb62c6bc2d35b99c72a8ba3816d26ef757454779f0762",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1101": {
+      "name": "Eigersund kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:393bb9e313b4cd8efff5e601e4db3dcc1fe253b6f6b3c6291b25df9042355f73",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1103": {
+      "name": "Stavanger kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:be1c553bfe9e2d9cfec99fa7c04a16e7d546e87bcc0ed1d084395f7a4aa84c7c",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1108": {
+      "name": "Sandnes kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1cb172cb6919ff85b26d42156e6703102bb9d7de020517efc9270b5dd795daa0",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1114": {
+      "name": "Bjerkreim kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1d85f499903d7cfe3da489ccac98eabc6c54058f2e6e33d2b6f99ea948ab3984",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1119": {
+      "name": "Hå kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6791465db0daf92904232f07abb5cb903da8a3c2c6de5d295a33dfe3c32b4ea7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1120": {
+      "name": "Klepp kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8ea302edbf9c7e49511e2c140de967340d54a6cad376753b6e2b5ec566a85677",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1121": {
+      "name": "Time kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e470658fee900e53a159035eb8875669fa137a4f36b2bc2ad7b53f4ec9b4d8ca",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1122": {
+      "name": "Gjesdal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dbd5bc956b2d62cc1d914dd2d8515eb9cd8ebc10d4b7edbf37c3a8f5700ec524",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1124": {
+      "name": "Sola kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:22af889033a036b2ea9e7563a76e4a750a470666d5a4af9fa6dcdfa72168b5f9",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1127": {
+      "name": "Randaberg kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e1c5a1f3c36337a691d442830f570426d0e1641e3fddd3fe5a15a94182a11455",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1130": {
+      "name": "Strand kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:19ed99c160f23fecb10a6618eda43869b286efe26953e6fd3097f3d3791fafbb",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1133": {
+      "name": "Hjelmeland kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bb2d63e65327d57a8bf3ee1dcdbe73c1a55f5d5b03e47e468f61a55412382208",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1134": {
+      "name": "Suldal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a2a4d6fb8b2075ab4e6b10520c63c0dfddd66805e25e9caf824670b825750372",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1135": {
+      "name": "Sauda kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8729a638b5d38bd3c0b064073d924cdb8c18a0f4d1f289121630bcbf1664d4e1",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1145": {
+      "name": "Bokn kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0d4efbfdbd10c3abceb3e963416d18c497e7bf54897e56aed6bb3a297254b51e",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1146": {
+      "name": "Tysvær kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:26c3f601ef53d742a843962030da41213f07141fd7ff798fd8be3bdda007d7bd",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1149": {
+      "name": "Karmøy kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:39a2d88480494f04ae32c7e20cd2a45fa1257e1d0080939fa339de51d304fdcc",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1160": {
+      "name": "Vindafjord kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8f4c62938f35329c737b13f362335f859a94813c82d5a551d199bd4e16322eae",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1505": {
+      "name": "Kristiansund kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:25b728ecf21fd321f8e95e1d3ecf3553023e11cad24f6fd03ba24f2a8f706fe7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1506": {
+      "name": "Molde kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4ae5256546ea1b0413a64aa621f22ac3ce8573fbcbeafabbb04ce767ff7e398a",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1515": {
+      "name": "Herøy (Møre og Romsdal) kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5aaecd2f846e0a0b376313e898e901a98f8b263cc7a72d0ae7b2aed589ec88de",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1516": {
+      "name": "Ulstein kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7713fa1516cbbfcf89b49356e24f20bafbbacf1eb25b579808db2519b0a53ee8",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1517": {
+      "name": "Hareid kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1385d476c409a44605d7e8b71e62848b491164c2cf6f637429f4e8bebcf79908",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1520": {
+      "name": "Ørsta kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b2137c52da5980df38d8ae0e5af5ae8e126ac9788a1d9afe25bd1d9b1faf9f7b",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1525": {
+      "name": "Stranda kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ea9771809baaf194b94cb84e5f0fad3f07f61cab1b4d42d610093cfe2bb7a01f",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1539": {
+      "name": "Rauma kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bae28eb8e91bdd718e20a61ff1a05a5a17ea5636ba7565f7833d0092db1c95e2",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1547": {
+      "name": "Aukra kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a548c39e7532ea973cd68e176ab153de4c6ab9f723a2848958933ecba4393181",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1554": {
+      "name": "Averøy kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9c66927352ded54f93a3b4e45b88bfd5fec4953f620ca3e78719e4e682e29918",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1557": {
+      "name": "Gjemnes kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e715c628de90a2265eccd75fea88ba70f2b1fff33048d3e1e619ee9a26dc8ed1",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1566": {
+      "name": "Surnadal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3bf4e49a3253e6b16dc59b2faefa60a05f1a355ea65228ed19f26ca59fcac196",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1573": {
+      "name": "Smøla kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:97a00c9c3c170f9667a6b557eec8413b940c8cddad9c1a99d57f39aa510bfe14",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1576": {
+      "name": "Aure kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:126521bfb8210d51ba7a327f8f39d2c0c4fc7053a533a398d764a17ce82483e7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1577": {
+      "name": "Volda kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9368ccf6266bc5d37ffd86ec8f74cffc5df5d8db0c1144485d11d2d831bd537a",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1578": {
+      "name": "Fjord kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:879a94f04addfd5664dc31b5b085f565f578453a144e0e374e894718746c4a60",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1579": {
+      "name": "Hustadvika kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:45867def84a5cd174c373e3b15804ea757da0a5878e618844be047a2973ebb01",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1580": {
+      "name": "Haram kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:22102660cd571669a47a75cb72305d0299b20c7e86c328f736e87ae83b9ac42b",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1804": {
+      "name": "Bodø kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0ea309dbd01c62de92d5547b469e6100db3dcfbc89bcb6715b87149f0dc3f80f",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1806": {
+      "name": "Narvik kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:db58ff5ad438c993f7aab7e82ec741acd216e842b0351376d06a02f6b6b11fb0",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1811": {
+      "name": "Bindal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:778b4337c3f4eac2cdca6dfa42a7bf1bf4864c438e7b35696ecbae100728041e",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1815": {
+      "name": "Vega kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bd89da435d613844178e5f2ec834825f7f5cd498b2cfdc3126e801ec086abd41",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1816": {
+      "name": "Vevelstad kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9a4adc0e6858e3e915dd949fbb74210ba1a99c46278ce38368440e8a83b2d3a7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1820": {
+      "name": "Alstahaug kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c279ea50b47daebe9898f5b2b4c55284fdc34856eb430cb91325bae71a5f5ae6",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1822": {
+      "name": "Leirfjord kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b7bdde31ef8f84737ce576d9de6d403a385bd933fbc6b49aea93764f757d6117",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1827": {
+      "name": "Dønna kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f117d56fc395bada2b11b0c84c57b3bfd4b4b79de00f89638952ecc528cf4673",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1835": {
+      "name": "Træna kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:037710e26ee33445ea6d0faf111a628330a58b919f67e05da46709fd307c4bcf",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1837": {
+      "name": "Meløy kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a39f13b5d44e6d3ca856066f407cef3ed9361a02eddccc51d7ff50fabd12b58c",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1838": {
+      "name": "Gildeskål kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7b8a129f2a9745346e3fd20c008eaa68ce7492abe4b1386e11e2cd620ccda5cf",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1839": {
+      "name": "Beiarn kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f136b163a0ddb1535aa8820bd76e32fe0552fbe76251e3919d150a7222e0c6c8",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1840": {
+      "name": "Saltdal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d2bf174a18ea5d36e1042e3931fa412a5da733892950cc2c18467c56e8f7fb1e",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1841": {
+      "name": "Fauske - Fuossko kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bc5921fbe18e083ba0758c1ea1d6c18527903aa51658998c3558db5e12682cb0",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1845": {
+      "name": "Sørfold kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f5264b69bf80feb50bed132ca14ba3c4ed19eee677f9e2ef3af395bddaad0a71",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1848": {
+      "name": "Steigen kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:56fb1a9d5b1e5c52261464a66daa758d228a78a14722ce84bd92698517df7b80",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1851": {
+      "name": "Lødingen kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a34b333872de545e6f2e48772b1a133c26f1a31f8a13e05403e80e9bfe13bc0f",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1853": {
+      "name": "Evenes - Evenássi kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a6a2bd6a9827dfb1024a26a0fc3c3066b9cc257437ad6046c70d1967079550bb",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1866": {
+      "name": "Hadsel kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3aa3b06f8970fefa5018793d715ce6eba9751f968daae695b66995bed901e34c",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1868": {
+      "name": "Øksnes kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3754baafddc4da722dca6e738675a5d466394c955d188ea56f0960d38302c2a7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1871": {
+      "name": "Andøy kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4dfa008ca8e1e2c05f7a1ba291a31c12c746bb54c6d5cbd0ab11f96a0bd9f989",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1874": {
+      "name": "Moskenes kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:75f4b1e20ca44231b4900be3b34bcbb7d1203c2e091f30f1d829fdbaece2f7cc",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-1875": {
+      "name": "Hamarøy - Hábmer kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e628d7afbd2c6e55c6219552e0041d5c7aad5d122bf0228e9e57865f870afda1",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3105": {
+      "name": "Sarpsborg kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:151baf87f00c10eb2f7920f6e8f6c80c6eef03dd41088706690705a44aa696a8",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3116": {
+      "name": "Skiptvet kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:10f55253e5d5e99fbfa8dfa8b5c9e93b5127a31c253630234343d4d51fca8072",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3118": {
+      "name": "Indre Østfold kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c67800d4acfafbfe3665e7f8456d5a897ec97cd76ca9f5d644060108930b722b",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3201": {
+      "name": "Bærum kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4a72103d2fb26638902bbb6a025f31b43af05bd3a92453f97752d15d11d64675",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3209": {
+      "name": "Ullensaker kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:59447837cc6b5105e815d021f035051b80153c5d3f07d2645a87c07676af9932",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3222": {
+      "name": "Lørenskog kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:53e6e14ff81361666a7d39a7cb4e10eb698e7e2125b3d6f968a03e0a6e6bd930",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3226": {
+      "name": "Aurskog-Høland kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9f0bca2971e714efa924ffcd044c445ede98f95c4f18ef448bc76b3ccd176b61",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3228": {
+      "name": "Nes kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:47739de14f62ed06f317a13e9a344fe4fa5556fa5315ae91396b056b6ec750d7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3230": {
+      "name": "Gjerdrum kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:90b26090bac8c2cc0f3e12398397c17102fe2604740f661e4c6f234aa0cf8c59",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3232": {
+      "name": "Nittedal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7b1615cf6cc5b331a9719a03dd0a2c9c97242735b78b8dce481e08ef465a4bc6",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3234": {
+      "name": "Lunner kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f1cbbec97de701dbd0f022685debaab9ea3fb34fef68bdffb11b6865f0e043ec",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3236": {
+      "name": "Jevnaker kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b7fe52d0309af7282141e3105d6d65bd575658bcd58383e06d2e05a44ebcc5f0",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3238": {
+      "name": "Nannestad kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:488fd1ea9c1f52d25ad64a86835dcf0f2cc10f5dd50e137092e3aabf4716bddd",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3240": {
+      "name": "Eidsvoll kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cae849fbd4c5f033cbf9054686ebe9fefe8d926abacc296520722dbb2f267a22",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3242": {
+      "name": "Hurdal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d0a81c2df8dc86fc153f12e962250bdb42d43bb9f715ad684af6615c225e8168",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3303": {
+      "name": "Kongsberg kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f8a84be8a8a868fd66fdfb31b84d52942c67afeaab66164e247c397454f3008f",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3310": {
+      "name": "Hole kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9d5fe20c9c91fda2dccb5d92f075823392793aafa50e149f31df525785c434d9",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3322": {
+      "name": "Nesbyen kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:89823925575089feaa59ee11af827e5ad03df62c544949e4dae57a0d42ed3eb4",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3324": {
+      "name": "Gol kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3a14bdc9d606c658a3a251ca29c9e9d4b9350fd916e9348d1440268b9978eddd",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3326": {
+      "name": "Hemsedal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:715dab26612475c50ef252fa6f15e2037a1b306eb69098554578a1ce79338cf7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3328": {
+      "name": "Ål kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a60974b65ed404923dfad2578f3d9d9631e165a13a926fd91d67c1118cd117c0",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3330": {
+      "name": "Hol kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c9e99aa850fa32b2c2853bb1196f2ba88b8c7295f4c5d097efb5acf283c48890",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3332": {
+      "name": "Sigdal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:66d6e2477e2b9a39061a4f7d5c61ab7b5e34f5fd492018e946427721bb8094c8",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3334": {
+      "name": "Flesberg kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5d2f00b3e40f3b12200569ab82a798cd22d9b4de20494fe6c61933546ff56c50",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3336": {
+      "name": "Rollag kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0f1b163be06bb264849fb636ee5e2d80ba77615b8cc007e2474abf25b22280be",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3338": {
+      "name": "Nore og Uvdal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4274cdac0db95d331a80b7241ea47b8177e82ee3ddf52c800a0f7dd654384f5c",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3401": {
+      "name": "Kongsvinger kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e27227601cc03fdb83f09bb8f8635f08d3ff53f4c3e17cd75ff72747737bd628",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3405": {
+      "name": "Lillehammer kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ecb36b7b57f818e35c381937052965c72f413069b5724d10a106c69993a9a6c5",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3407": {
+      "name": "Gjøvik kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:79d84e722fb3b6cc89cd46a825c8b26ed114db6781140e050bc9d119ae4de89c",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3415": {
+      "name": "Sør-Odal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bdf89dd9217331eeb2ed1a23599bc08ece43638c1504cd0f322bdcaa61a17d40",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3418": {
+      "name": "Åsnes kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e0ac53645651babcd2f4b92618304234ecd3c75b7d42956d356cd41bcbef4a47",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3419": {
+      "name": "Våler (Innlandet) kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0c04ce759b4c2937183026db274603e90794194092ba52499b478cdf3abbfd94",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3420": {
+      "name": "Elverum kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5e900a532927f4a8c9edaccf00ce0e3f0c40560e321abf294b01ddd3839aefd8",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3421": {
+      "name": "Trysil kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:194d8dd9356b9f3fddd5ff1e951dae9e6045aa4df49cc7c43f17bab40afc862b",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3423": {
+      "name": "Stor-Elvdal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5fdf6089cd7eb6707e80a5059cfa0f381a9fe79565c50741b58373749861de7a",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3425": {
+      "name": "Engerdal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f31ba5544c962fb96eaf84476f69ba8b393fd2cd42194b781cb9633d6912a61e",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3426": {
+      "name": "Tolga kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:89934e257536eb7bc5f6697fe7f52e04602a9a1341261e5670c62ef906f802b0",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3427": {
+      "name": "Tynset kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e7396340ed574ce5879c1417c4a8fb9a43204ef142d5fbca55842b5a4a130ccb",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3428": {
+      "name": "Alvdal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3f8cda6e43c6509eac0fbfd6fc4e64040b22e9a5000b4f1a2798860ccdb0e981",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3429": {
+      "name": "Folldal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fcdb192db6dc52bf78fedf48686799901d907499941013b99e12cb59296d3c7d",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3430": {
+      "name": "Os kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:038d6ce5b0734fb6d1a278811801f5bff59ecd3ce0bc5a7b10032d3baf173156",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3431": {
+      "name": "Dovre kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4c911475c43e0649e112a9022804b548f365354e15daa2090e34f4f5ffce466d",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3432": {
+      "name": "Lesja kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3ae169c73962c8a6b0aa827fbab401bdb0ca1d33e5a44b6edf7fc11a8e9ffbf4",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3433": {
+      "name": "Skjåk kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:368fde49881017af1d10a0185b3c16b35a0808c8a5b8b40fc2320a7fc9c98c37",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3434": {
+      "name": "Lom kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6d6066d9f14598f181378784abde3def0b43aa049ce7c483086b2ad09f6a8984",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3435": {
+      "name": "Vågå kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1e1bce014a16e2445dc66202fda7c3171fe79fcc7d6110fc689ea6833c8b1f3b",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3436": {
+      "name": "Nord-Fron kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ed47ea303cc8cb8967c54a313ea93deca9927eb7bd4e4dbee64d36a29e912567",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3438": {
+      "name": "Sør-Fron kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:794dd4c3f14548790490e01edc61dc3f0009f8f49cb938a8ef62f4b606bda976",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3439": {
+      "name": "Ringebu kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0388cefb7557e8752e9637af175290ce0b5d46ab9e30af03c67a227d0cc1f259",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3440": {
+      "name": "Øyer kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1171353e2e0ff625259c0566a474f1f31be6d7e967ae52468f4d22819d56ab11",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3442": {
+      "name": "Østre Toten kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:73443418cb3c78bc6adae36449c8477f299b33532f70859dba8b4b1d2955134e",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3446": {
+      "name": "Gran kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:976c1c7be962cb3057117f7dfb9a1297ed2eccb28185d596f1469af3a7498d8f",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3447": {
+      "name": "Søndre Land kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8b57b3db7e8a207284c3ede89906d230f9b0b4425a99cb7a52fcdf542374d9b9",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3454": {
+      "name": "Vang kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c62128b6141a7e4b24fe3b5653331ed0a6864055b4e10e6fb6ffdd3997c382c9",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-3911": {
+      "name": "Færder kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8e8fbffaeb9749277ec9eceda6af1c3c57eba66250300b869ea9558940e2c1af",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4005": {
+      "name": "Notodden kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8d3053757b7b95f45ca4af6983e1928f24d7d8c3d88819595e2914d804407921",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4018": {
+      "name": "Nome kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:057aa3ccf407fda1bad2e8bf350b91c398bbdbd28080bee359711680dc13cd0c",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4020": {
+      "name": "Midt-Telemark kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7a5e4bc60e644e5b317e3d93ba922838072046279408d814190a9219acdb3fba",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4022": {
+      "name": "Seljord kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0144e0794d88ddc89e1765a32716427e8c76ef3a0f15e68551efa90d12ed929d",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4024": {
+      "name": "Hjartdal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8eee2f1d07debb5105d9ef6849f1c697617caf7bc19f6a101c00936a7edcc586",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4026": {
+      "name": "Tinn kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e5eddc1a437d19152ba2f7e1cf3e5751088bcdcce427470ee6513eaa403f37a1",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4028": {
+      "name": "Kviteseid kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5c4fd83a33d76667d1ddbcbcd69aba27e8462a40af481178b45dae48f2066895",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4034": {
+      "name": "Tokke kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d9cb2f67f83f3777b926f1daf7b3dd6fa69f5d8313b7250a0e6b8ae18b51680b",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4036": {
+      "name": "Vinje kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d37abaf0fb96135cc552ddc6ab9b14a97a65d1ffb0431cdeaa4dba0e451791ed",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4201": {
+      "name": "Risør kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bc4226cd67283270a0410ad5d6ec125b4f926a56c6c5473012423533ff7bf131",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4202": {
+      "name": "Grimstad kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9f38a7abd9ea0304ea285db5c5c34e8bd7cbcf009284f7ec783892e339e897aa",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4203": {
+      "name": "Arendal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a7718376a69cdc979b864c6e65db094624dca76da24aee43b13f424cd7982937",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4204": {
+      "name": "Kristiansand kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d949ef8be17620fbab88bd373ab709891e9dcb7a839a41645462595bd1681424",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4205": {
+      "name": "Lindesnes kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c64ea7e691ed11fe31c8a87bfa627b92072e983f7f3579cfab142ed5259a5f76",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4206": {
+      "name": "Farsund kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b2d28c988a5ca809d817238251b190ca73e64cb92e3f543d74a9c37ddc3d8344",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4214": {
+      "name": "Froland kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:436c7e0cd35057e72c7894d293ee35c192cd78f43fb87bca21edfd11e91d7c91",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4215": {
+      "name": "Lillesand kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3a602869158fec7410cfecbd145082b2cb291af6efa57bb8cd7c34ee9f868f34",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4217": {
+      "name": "Åmli kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:caa49db0d40fff47f02a99d9e1aeb9dab96c58ddaaeb6820fe743d00bef9a012",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4220": {
+      "name": "Bygland kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0784dd0fd80ee9703250fa7cd5acd6883944a1026f6c56e3abd37945a4f90340",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4222": {
+      "name": "Bykle kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:29e423413a1d2f9aa66eb9909ad916ff243961dfbdb821b614f4c568504ba048",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4223": {
+      "name": "Vennesla kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:34d59bff2313d18ca17a6afabea79596f60bd9226dcc067bf9cac3f8e7e49950",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4224": {
+      "name": "Åseral kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8ea2553293908930ee36205fa597d667cb8f7a043fef73bb1ee5775d51c17869",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4228": {
+      "name": "Sirdal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:978aa4f3532fb45a84266375e8a99a5d65e0a4288052a7fe20780deeed4f7a04",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4601": {
+      "name": "Bergen kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a2e2b1f87d1e01bb48fc940b424a14458771846c713d70615e53fe9063e758fb",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4602": {
+      "name": "Kinn kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:163de0a8c9b98c7858334fdb1861a7ec13fd795036b8eb5eddf9a0a4cc02e6ae",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4611": {
+      "name": "Etne kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9fab812fbfc5a000fe88e10c4c3ad33394489425aabe41af894e54d32add0089",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4613": {
+      "name": "Bømlo kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1bc233ca03b1cec95aecebb83087eba0391151396bc3c131ef3088f432fd04b1",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4615": {
+      "name": "Fitjar kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:833d5a73dfb7ddf788a8fa2a1a8bb699b31e7e7094427730a5331ba85f46ae9e",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4617": {
+      "name": "Kvinnherad kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ec1b4b4734258f2e48341d6de51024753968c8508f72482ae9bb8a466def1491",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4618": {
+      "name": "Ullensvang kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:00b2bd6f7278f1452ae98e33f21c3e1034b850fd128778701ee01e620fd2077e",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4621": {
+      "name": "Voss kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bb0ba5a6ed92c69af67f1f28291e490a4e12384f130d83eeea6afbe47b9bb1de",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4624": {
+      "name": "Bjørnafjorden kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:907dfa618434a939091cdad96609e41a6b23c182ad4270f8117b097ac010c17d",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4625": {
+      "name": "Austevoll kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7d9a046246ca39996ac6b8eea1eb330883a02d07814b743bbdb098e110962c38",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4627": {
+      "name": "Askøy kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3d5650ddd129ef214e2a46c1eec2a3ef5e1ec1914ff943cbbdaf6739e710975f",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4628": {
+      "name": "Vaksdal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:aceb5e2e99b90557f9c964a85f22337d9286f7d6bb93b16dd80246c749bf3584",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4630": {
+      "name": "Osterøy kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2c1adcce5df76b521a679c199ec168d56a0ec98837120b1efba7d5c8a97c0985",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4631": {
+      "name": "Alver kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b789befb40c46bc2939fecd25af35fdbfa08d0b634f0ae7c9167b1777aee3a2f",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4632": {
+      "name": "Austrheim kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8c1c0451b9136c008b550c14119e714bc543d0b73f0f65a29d3062c88987db4e",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4637": {
+      "name": "Hyllestad kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d4df3eb534c0769f5c8ed1a0202998cdb314759c6968b2950c068d7853cc68ad",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4638": {
+      "name": "Høyanger kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eed8868a06e8a15cbbdae2ee615b5dd8c13cbd168960e620e2f8d291453f9656",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4640": {
+      "name": "Sogndal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e67c74cf9817f1f652a2fd635cf4c27933f763ad6516a3f0ce01489ba5683151",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4649": {
+      "name": "Stad kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7d80dca9be4cd3d8f3089ab986a0509a2dec24fb19114360e6337745af37d2e5",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4650": {
+      "name": "Gloppen kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a08d28e6cf4f22641cf35aaddb01fcb7ad71243e9cc81fdc0a3122b3ad140f42",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-4651": {
+      "name": "Stryn kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0518d4ac5481b97ff9ab40dd265066bd105b44334bc4c0810c8e9710c0a9be02",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5001": {
+      "name": "Trondheim - Tråante kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:36b8c99b3f0ae7fedd3c10d9d48dcf561d7b652a64fcee867065d3616f22c937",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5014": {
+      "name": "Frøya kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dc1a71c715b1bd60d87f896cce84361d0769ac8fa10f4e42112f3924f9d93a14",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5021": {
+      "name": "Oppdal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:78a913ac2b61a6cbc820e42871508240f7bde7c08d7f538b1257e0b1ee94a2ea",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5022": {
+      "name": "Rennebu kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e691647b97ae628baf3c7cf5d597da6ccc71552cf6785c1d19663ae17a20c03c",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5027": {
+      "name": "Midtre Gauldal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d1fecdb3e463b8fe7255ce45f21528eebfa0d05eb5ca345df310306983f279c6",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5028": {
+      "name": "Melhus kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:22ec04a09d87c74b6b8899a981276776784c7223c4723ff1e4ff47df79b50331",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5031": {
+      "name": "Malvik kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:336d85b99d6c20fa51093470b02918dff54f30b434dd4efb09fb234712d4cba2",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5032": {
+      "name": "Selbu kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8948511ed379efae57fa532706b548b26bc020ce57abd3c35e12e0559fcc4410",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5033": {
+      "name": "Tydal kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b821af8d919f715bc176cabda4e4dc5e1ca76a547d74425c6a1cd307729077ae",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5034": {
+      "name": "Meråker kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:de9192e4caab04818ee9c77fa224961a299693a739268a35d191523d18f4e0ea",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5041": {
+      "name": "Snåase - Snåsa kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:066c497a435c1f658dccbf6d877462ac5369c8777bc9b8b5ad9f393838a75dbe",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5045": {
+      "name": "Grong kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4142a1e9d4a857c97e7f13c9e2370a936803f7c9cac33f17ec5784eb08da9612",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5046": {
+      "name": "Høylandet kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e98a43b3c0e9b738d018d675bfff5e55eb8bbfb9e6fd453812542d90576afcac",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5054": {
+      "name": "Indre Fosen kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bd4a10328b883a976dd6f75cc13cc9ab06dd5fc3f898567ae7a0a47a5d5d4ce6",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5056": {
+      "name": "Hitra kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:371ffa149b2123996a8167bb5052a5f2179bfaa126fd3d86bd5615ac25827620",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5057": {
+      "name": "Ørland kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4f735704cbd70a374a96b5a2ba0daaad5530b30a0375f709d773e29a87b9ace7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5059": {
+      "name": "Orkland kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7e53b1df32ba80b075e42fe9c3d43344b85e3d37c1f1f7b57dfd02a0007615f7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5501": {
+      "name": "Tromsø kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2e25bed98768fc0ab3ec6dc83e7e998f6ea2ea0a9653782bfd8864b32c747508",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5503": {
+      "name": "Harstad - Hárstták kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:acc002d4250cd41a1beec98cd55ec11602a2186dc110b7dd26f0c7da58a702c0",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5510": {
+      "name": "Kvæfjord kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:563e4a588c53a07d13dd32b04b7685c193bb81e3d5fa977417f66b3a610d9bb3",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5512": {
+      "name": "Dielddanuorri - Tjeldsund kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f5aaa0835949a0445f25b85f68e9af437ccb051de77e62b15addcd4c52570890",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5520": {
+      "name": "Bardu kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:397a87c87977bd35d4d0d3c97bb38154da312bcf0537f8f2cfeb777a12aad742",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5536": {
+      "name": "Lyngen - Ivgu - Yykeä kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4594bd696d68fb8f88f8508a4d83202d473764895a792a39b0c49ac22c257d00",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5601": {
+      "name": "Alta kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:42b9cc3c20941b723a4a651740ce11eaf1b79818340978e31d2baf9d25734ec7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5605": {
+      "name": "Sør-Varanger kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3a1ec86a14fb245cd5695e0d585d05843ebd0d3c2f29ad3d80557c99bcbcfbbc",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5607": {
+      "name": "Vadsø kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5f0fa646f38917ce63fc32aef0cc91bcd7e38d709e7842ed2a46ae6c0c34a2ec",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5610": {
+      "name": "Kárášjohka - Karasjok kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f609b328713fc59b404448d2adc595ac4fea93e20c05b55ae6e70c12dfa556a5",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5618": {
+      "name": "Måsøy kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:23f41b192b0fb9f35dfd81937cae6b2211d89b60982aefd88ea74e6f6604c598",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5624": {
+      "name": "Lebesby kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:206ec1a8558cf073f6be53a1dfd8f36e9815a4894a16aa5f360d00d61e41a9ce",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5626": {
+      "name": "Gamvik kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5f164c1de5b77b1e3da7e5bdc2995821457a0fd3fa0e18472d7b0bd400dfc38e",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5628": {
+      "name": "Deatnu - Tana kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7cdb8dd03624ec10ff910845b54fa8a766c5cfb32c35a0f4425019aa785c209b",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5630": {
+      "name": "Berlevåg kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:326c30b920044af6e7ffd66e1341f8c8b89cd6dc78f94f2469bf51fe58b0c23a",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5632": {
+      "name": "Båtsfjord kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:02c992f556922ac6405b567021af1e9018265bcb7df8e012d895844af50ccf58",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommune-5634": {
+      "name": "Vardø kommune",
+      "tariffs": {
+        "metered-household": {
+          "name": "Metered household, water and wastewater",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b8af8dd10cfcb644de2b228d1a292ca8f34a53e831754d26db62e23bb8e6341f",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

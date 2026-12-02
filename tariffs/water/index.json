@@ -25,6 +25,14 @@
       "reason": "The metered non-domestic water and wastewater charges of Uisce Éireann. Households pay no metered charge. Unmetered charges and trade effluent charges are not held.",
       "tariffs": 2
     },
+    "NO": {
+      "availability": "partial",
+      "checksum": "sha256:a4856639138f0c64c7beb47195931a5b1680a91aeed2472c57d16314980120be",
+      "path": "no/index.json",
+      "providers": 193,
+      "reason": "The metered household water and wastewater fees of the municipalities that publish both a fee per cubic metre and a meter rental to Statistics Norway, before VAT. The fixed subscription fee some municipalities add, stipulated consumption for homes without a meter, connection fees, waste collection and septic tank emptying are not held, so a bill priced from a plan is below a real bill.",
+      "tariffs": 193
+    },
     "SG": {
       "availability": "partial",
       "checksum": "sha256:a674b9c986abca68ee55bfa31a5c4003e4210529dbb0599a1746ee8c21a678aa",
