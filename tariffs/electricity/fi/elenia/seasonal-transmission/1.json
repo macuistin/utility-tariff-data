@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "name": "Seasonal transmission, network and electricity tax",
+  "provider": "Elenia",
+  "component": "network",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "fi-elenia-network",
+    "url": "https://www.elenia.fi/asiointi-ja-palvelut/hinnastot/verkkopalvelutuotteet-ja-maksut"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Other time"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "hours": "07:00-22:00",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "name": "Winter weekday"
+    }
+  ],
+  "areas": {
+    "3x25a": {
+      "label": "Main fuse 3 x 25 A",
+      "rates": {
+        "Other time": "0.04525",
+        "Winter weekday": "0.06755"
+      },
+      "standing": "1.233863"
+    },
+    "3x35a": {
+      "label": "Main fuse 3 x 35 A",
+      "rates": {
+        "Other time": "0.04525",
+        "Winter weekday": "0.06755"
+      },
+      "standing": "2.251068"
+    },
+    "3x50a": {
+      "label": "Main fuse 3 x 50 A",
+      "rates": {
+        "Other time": "0.04525",
+        "Winter weekday": "0.06755"
+      },
+      "standing": "3.326466"
+    },
+    "3x63a": {
+      "label": "Main fuse 3 x 63 A",
+      "rates": {
+        "Other time": "0.04525",
+        "Winter weekday": "0.06755"
+      },
+      "standing": "4.578082"
+    }
+  }
+}

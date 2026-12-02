@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "name": "Night transmission, network and electricity tax",
+  "provider": "Elenia",
+  "component": "network",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "fi-elenia-network",
+    "url": "https://www.elenia.fi/asiointi-ja-palvelut/hinnastot/verkkopalvelutuotteet-ja-maksut"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Day"
+    },
+    {
+      "hours": "22:00-07:00",
+      "name": "Night"
+    }
+  ],
+  "areas": {
+    "3x25a": {
+      "label": "Main fuse 3 x 25 A",
+      "rates": {
+        "Day": "0.05935",
+        "Night": "0.04525"
+      },
+      "standing": "1.036932"
+    },
+    "3x35a": {
+      "label": "Main fuse 3 x 35 A",
+      "rates": {
+        "Day": "0.05935",
+        "Night": "0.04525"
+      },
+      "standing": "1.731945"
+    },
+    "3x50a": {
+      "label": "Main fuse 3 x 50 A",
+      "rates": {
+        "Day": "0.05935",
+        "Night": "0.04525"
+      },
+      "standing": "2.786301"
+    },
+    "3x63a": {
+      "label": "Main fuse 3 x 63 A",
+      "rates": {
+        "Day": "0.05935",
+        "Night": "0.04525"
+      },
+      "standing": "4.102685"
+    }
+  }
+}

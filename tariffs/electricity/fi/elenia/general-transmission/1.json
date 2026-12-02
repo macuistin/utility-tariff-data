@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "name": "General transmission, network and electricity tax",
+  "provider": "Elenia",
+  "component": "network",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "fi-elenia-network",
+    "url": "https://www.elenia.fi/asiointi-ja-palvelut/hinnastot/verkkopalvelutuotteet-ja-maksut"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "1x25a": {
+      "label": "Main fuse 1 x 25 A and 1 x 35 A",
+      "rates": {
+        "All day": "0.07015"
+      },
+      "standing": "0.336"
+    },
+    "3x25a": {
+      "label": "Main fuse 3 x 25 A",
+      "rates": {
+        "All day": "0.07015"
+      },
+      "standing": "0.597041"
+    },
+    "3x35a": {
+      "label": "Main fuse 3 x 35 A",
+      "rates": {
+        "All day": "0.07015"
+      },
+      "standing": "1.030685"
+    },
+    "3x50a": {
+      "label": "Main fuse 3 x 50 A",
+      "rates": {
+        "All day": "0.07015"
+      },
+      "standing": "1.933151"
+    },
+    "3x63a": {
+      "label": "Main fuse 3 x 63 A",
+      "rates": {
+        "All day": "0.07015"
+      },
+      "standing": "2.582466"
+    }
+  }
+}

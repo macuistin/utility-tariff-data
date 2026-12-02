@@ -39,5 +39,44 @@
       "percent": "$country.vat_percent"
     }
   },
-  "providers": {}
+  "providers": {
+    "elenia": {
+      "name": "Elenia",
+      "tariffs": {
+        "general-transmission": {
+          "component": "network",
+          "name": "General transmission, network and electricity tax",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:57d333b8b4fbcd7a5c66fe983e8256acd981b2b173c4ac1deb499ddc6a25240a",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "night-transmission": {
+          "component": "network",
+          "name": "Night transmission, network and electricity tax",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:014dcca94b132c37309d52812e840fa13556c888ac8bad1f728a472cf4599d2c",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "seasonal-transmission": {
+          "component": "network",
+          "name": "Seasonal transmission, network and electricity tax",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5df142aead68bacd01f1a17bf2ead184397b259b64ffbee1e54576c23d0819dc",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }
