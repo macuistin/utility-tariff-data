@@ -64,6 +64,18 @@
       },
       "tariffs": 1
     },
+    "HR": {
+      "availability": "partial",
+      "checksum": "sha256:8301ae75457aa5448d85698af635e3557b6973678485dbf5fd5dbd89d39a82bf",
+      "path": "hr/index.json",
+      "providers": 1,
+      "reason": "The public service gas supply price set by the regulator (HERA) for households, in each of the distribution areas, for each of the twelve tariff models by yearly use. Each tariff model is a tariff and each distribution area an area. The price per kWh is the end price without VAT: the price of gas, the distribution cost and the supply cost. The fixed monthly fee includes the extra charge for a dwelling. VAT is the reduced rate on gas, which the government has extended to 31 March 2027. The government's subsidy of the end price per kWh in each area is not held, so a bill is above what households pay. Gas offers on the free market are not held.",
+      "reason_local": {
+        "language": "hr",
+        "text": "Cijena javne usluge opskrbe plinom koju određuje regulator (HERA) za kućanstva, za svako distribucijsko područje i svaki od dvanaest tarifnih modela prema godišnjoj potrošnji. Svaki tarifni model je tarifa, a svako distribucijsko područje je područje. Cijena po kWh je krajnja cijena bez PDV-a: cijena plina, trošak distribucije i trošak opskrbe. Fiksna mjesečna naknada uključuje dodatak za stambene objekte. PDV je snižena stopa na plin, koju je Vlada produljila do 31. ožujka 2027. Državna subvencija krajnje cijene po kWh za svako područje nije uključena, pa je račun veći od onoga što kućanstva plaćaju. Ponude slobodnog tržišta nisu uključene."
+      },
+      "tariffs": 12
+    },
     "IE": {
       "availability": "available",
       "checksum": "sha256:c25e472c24263a1ec08ecf835e8872ffbc89e2249ae8c34838cec91882269cd5",

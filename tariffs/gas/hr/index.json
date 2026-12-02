@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "country": "HR",
+  "currency": "EUR",
+  "timezone": "Europe/Zagreb",
+  "vat_percent": "5",
+  "availability": "partial",
+  "reason": "The public service gas supply price set by the regulator (HERA) for households, in each of the distribution areas, for each of the twelve tariff models by yearly use. Each tariff model is a tariff and each distribution area an area. The price per kWh is the end price without VAT: the price of gas, the distribution cost and the supply cost. The fixed monthly fee includes the extra charge for a dwelling. VAT is the reduced rate on gas, which the government has extended to 31 March 2027. The government's subsidy of the end price per kWh in each area is not held, so a bill is above what households pay. Gas offers on the free market are not held.",
+  "reason_local": {
+    "language": "hr",
+    "text": "Cijena javne usluge opskrbe plinom koju određuje regulator (HERA) za kućanstva, za svako distribucijsko područje i svaki od dvanaest tarifnih modela prema godišnjoj potrošnji. Svaki tarifni model je tarifa, a svako distribucijsko područje je područje. Cijena po kWh je krajnja cijena bez PDV-a: cijena plina, trošak distribucije i trošak opskrbe. Fiksna mjesečna naknada uključuje dodatak za stambene objekte. PDV je snižena stopa na plin, koju je Vlada produljila do 31. ožujka 2027. Državna subvencija krajnje cijene po kWh za svako područje nije uključena, pa je račun veći od onoga što kućanstva plaćaju. Ponude slobodnog tržišta nisu uključene."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "PDV",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "units": {
+    "gas": {
+      "display": "kWh"
+    }
+  },
+  "providers": {
+    "hera-public-service": {
+      "name": "Public service gas supply (HERA)",
+      "tariffs": {
+        "tm1": {
+          "name": "Public service gas, tariff model TM1 (up to 5,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:64dfe3c2fc66eb96785e6e647b7f893a2ab317ee5d88386501f7bdd566cc15ca",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tm10": {
+          "name": "Public service gas, tariff model TM10 (25 to 50 million kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0d435582d73d93f0328ff5c967e674a280afeff7367c558d0674123744a22a30",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tm11": {
+          "name": "Public service gas, tariff model TM11 (50 to 100 million kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f1fdf5e3a66aa761f6e6800afd71812f7e3177fa8642981608eebdb0ad0f1c9f",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tm12": {
+          "name": "Public service gas, tariff model TM12 (over 100 million kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d6ee8a66e9469579a0e0367ebf93bbd43a9f91987a5b32adec31d32d04d499be",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tm2": {
+          "name": "Public service gas, tariff model TM2 (5,000 to 25,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:66d1e88e1676817aeb1479e1c97108c428f9f0ba6bf94b63e138b3062c46238d",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tm3": {
+          "name": "Public service gas, tariff model TM3 (25,000 to 50,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dd77069dd4e0bdd3d5259b9c454b118672d7cefd496a396aaaf3f5c7b8503cf9",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tm4": {
+          "name": "Public service gas, tariff model TM4 (50,000 to 100,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8779e20fe292ce4ee3bea1219c4def0dc3833e8be77dec47f5e5a4a56d197841",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tm5": {
+          "name": "Public service gas, tariff model TM5 (100,000 to 1,000,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c6dbc00ea19367fe93f60b703f7b481d5adda769a6d3c47dcb706f6e90fd8045",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tm6": {
+          "name": "Public service gas, tariff model TM6 (1 to 2.5 million kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a3dc60c69238a9f73f29559641263ec76223b4cd113f1c18c7fc97e56d49207b",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tm7": {
+          "name": "Public service gas, tariff model TM7 (2.5 to 5 million kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9d99934762b0ba7e968ca01abbde39a850d61ca35a28abfb1e19693071506e8d",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tm8": {
+          "name": "Public service gas, tariff model TM8 (5 to 10 million kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e1b40fffacc0e7c8d26a745d36e37e26cb94906b0fc859f4e90f28757b27dc40",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tm9": {
+          "name": "Public service gas, tariff model TM9 (10 to 25 million kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bf485e90208386b0ef7d1c48bb33809e41606ee863de2928d916e74293e4369f",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

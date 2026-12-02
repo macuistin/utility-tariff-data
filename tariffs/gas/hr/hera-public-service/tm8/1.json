@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "name": "Public service gas, tariff model TM8 (5 to 10 million kWh a year)",
+  "provider": "Public service gas supply (HERA)",
+  "service": "gas",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "hr-hera-gas",
+    "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_09_101_1223.html"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "PDV",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "fixed_fee": {
+            "amount": "20.31",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "brod-plin-d-o-o-slavonski-brod": {
+      "label": "BROD-PLIN d.o.o., Slavonski Brod, supplied by PLINARA ISTOČNE SLAVONIJE d.o.o.",
+      "rates": {
+        "All day": "0.0504"
+      },
+      "standing": "0"
+    },
+    "caplin-d-o-o-cazma": {
+      "label": "ČAPLIN d.o.o., Čazma, supplied by KOMUNALIJE d.o.o.",
+      "rates": {
+        "All day": "0.0513"
+      },
+      "standing": "0"
+    },
+    "dukom-plin-d-o-o-dugo-selo": {
+      "label": "DUKOM PLIN d.o.o., Dugo Selo, supplied by DUKOM PLIN d.o.o.",
+      "rates": {
+        "All day": "0.0501"
+      },
+      "standing": "0"
+    },
+    "e-on-distribucija-plina-d-o-o-koprivnica": {
+      "label": "E.ON Distribucija plina d.o.o., Koprivnica, supplied by E.ON PLIN d.o.o.",
+      "rates": {
+        "All day": "0.0537"
+      },
+      "standing": "0"
+    },
+    "energo-d-o-o-rijeka": {
+      "label": "ENERGO d.o.o., Rijeka, supplied by ENERGO d.o.o.",
+      "rates": {
+        "All day": "0.0586"
+      },
+      "standing": "0"
+    },
+    "energo-metan-d-o-o-samobor": {
+      "label": "ENERGO METAN d.o.o., Samobor, supplied by ENERGO METAN d.o.o.",
+      "rates": {
+        "All day": "0.0531"
+      },
+      "standing": "0"
+    },
+    "evn-croatia-plin-d-o-o-zagreb": {
+      "label": "EVN Croatia Plin d.o.o., Zagreb, supplied by EVN Croatia Plin d.o.o.",
+      "rates": {
+        "All day": "0.0556"
+      },
+      "standing": "0"
+    },
+    "gradska-plinara-bjelovar-d-o-o-bjelovar": {
+      "label": "GRADSKA PLINARA BJELOVAR d.o.o., Bjelovar, supplied by E.ON PLIN d.o.o.",
+      "rates": {
+        "All day": "0.0537"
+      },
+      "standing": "0"
+    },
+    "gradska-plinara-zagreb-d-o-o-zagreb": {
+      "label": "GRADSKA PLINARA ZAGREB d.o.o., Zagreb, supplied by MEĐIMURJE-PLIN d.o.o.",
+      "rates": {
+        "All day": "0.0534"
+      },
+      "standing": "0"
+    },
+    "hep-plin-d-o-o-osijek": {
+      "label": "HEP-PLIN d.o.o., Osijek, supplied by HEP OPSKRBA PLINOM d.o.o.",
+      "rates": {
+        "All day": "0.0524"
+      },
+      "standing": "0"
+    },
+    "humplin-d-o-o-hum-na-sutli": {
+      "label": "HUMPLIN d.o.o., Hum na Sutli, supplied by PETROL d.o.o.",
+      "rates": {
+        "All day": "0.0529"
+      },
+      "standing": "0"
+    },
+    "ivaplin-d-o-o-ivanic-grad": {
+      "label": "IVAPLIN d.o.o., Ivanić-Grad, supplied by E.ON PLIN d.o.o.",
+      "rates": {
+        "All day": "0.0532"
+      },
+      "standing": "0"
+    },
+    "ivkom-plin-d-o-o-ivanec": {
+      "label": "IVKOM-PLIN d.o.o., Ivanec, supplied by TERMOPLIN d.d.",
+      "rates": {
+        "All day": "0.0516"
+      },
+      "standing": "0"
+    },
+    "komunalije-plin-d-o-o-durdevac": {
+      "label": "KOMUNALIJE-PLIN d.o.o., Đurđevac, supplied by E.ON PLIN d.o.o.",
+      "rates": {
+        "All day": "0.0522"
+      },
+      "standing": "0"
+    },
+    "medimurje-plin-d-o-o-cakovec": {
+      "label": "MEĐIMURJE-PLIN d.o.o., Čakovec, supplied by E.ON PLIN d.o.o.",
+      "rates": {
+        "All day": "0.0526"
+      },
+      "standing": "0"
+    },
+    "papuk-plin-d-o-o-orahovica": {
+      "label": "PAPUK PLIN d.o.o., Orahovica, supplied by HEP OPSKRBA PLINOM d.o.o.",
+      "rates": {
+        "All day": "0.0538"
+      },
+      "standing": "0"
+    },
+    "petrol-d-o-o-zagreb": {
+      "label": "PETROL d.o.o., Zagreb, supplied by PETROL d.o.o.",
+      "rates": {
+        "All day": "0.0517"
+      },
+      "standing": "0"
+    },
+    "plin-d-o-o-garesnica": {
+      "label": "PLIN d.o.o., Garešnica, supplied by E.ON PLIN d.o.o.",
+      "rates": {
+        "All day": "0.0531"
+      },
+      "standing": "0"
+    },
+    "plin-konjscina-d-o-o-konjscina": {
+      "label": "PLIN KONJŠČINA d.o.o., Konjščina, supplied by PLIN KONJŠČINA d.o.o.",
+      "rates": {
+        "All day": "0.0529"
+      },
+      "standing": "0"
+    },
+    "plin-vrbovec-d-o-o-vrbovec": {
+      "label": "PLIN VRBOVEC d.o.o., Vrbovec, supplied by E.ON PLIN d.o.o.",
+      "rates": {
+        "All day": "0.0517"
+      },
+      "standing": "0"
+    },
+    "plinara-d-o-o-pula": {
+      "label": "PLINARA, d.o.o., Pula, supplied by PLINARA, d.o.o.",
+      "rates": {
+        "All day": "0.057"
+      },
+      "standing": "0"
+    },
+    "plinara-istocne-slavonije-d-o-o-vinkovci": {
+      "label": "PLINARA ISTOČNE SLAVONIJE d.o.o., Vinkovci, supplied by PLINARA ISTOČNE SLAVONIJE d.o.o.",
+      "rates": {
+        "All day": "0.0529"
+      },
+      "standing": "0"
+    },
+    "plinkom-d-o-o-pitomaca": {
+      "label": "PLINKOM d.o.o., Pitomača, supplied by E.ON PLIN d.o.o.",
+      "rates": {
+        "All day": "0.0543"
+      },
+      "standing": "0"
+    },
+    "radnik-plin-d-o-o-krizevci": {
+      "label": "RADNIK-PLIN d.o.o., Križevci, supplied by E.ON PLIN d.o.o.",
+      "rates": {
+        "All day": "0.0538"
+      },
+      "standing": "0"
+    },
+    "termoplin-d-d-varazdin": {
+      "label": "TERMOPLIN d.d., Varaždin, supplied by TERMOPLIN d.d.",
+      "rates": {
+        "All day": "0.0507"
+      },
+      "standing": "0"
+    },
+    "zelenjak-plin-d-o-o-klanjec": {
+      "label": "ZELENJAK PLIN d.o.o., Klanjec, supplied by PETROL d.o.o.",
+      "rates": {
+        "All day": "0.0518"
+      },
+      "standing": "0"
+    },
+    "zelina-plin-d-o-o-sveti-ivan-zelina": {
+      "label": "ZELINA-PLIN d.o.o., Sveti Ivan Zelina, supplied by TERMOPLIN d.d.",
+      "rates": {
+        "All day": "0.0509"
+      },
+      "standing": "0"
+    }
+  }
+}
