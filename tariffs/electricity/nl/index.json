@@ -43,6 +43,49 @@
     }
   },
   "providers": {
+    "anwb-energie": {
+      "name": "ANWB Energie",
+      "tariffs": {
+        "dynamic-electricity": {
+          "component": "supply",
+          "name": "Dynamic electricity contract (supply, energy tax and VAT)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3d34bcd310d3328cca7a4d6737811e68322593da2100b2c19ed3d14de17a65f5",
+              "effective_from": "2026-12-02",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
+    "easyenergy": {
+      "name": "easyEnergy",
+      "tariffs": {
+        "dynamic-electricity": {
+          "component": "supply",
+          "name": "Dynamic electricity contract (supply, energy tax and VAT)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ac3b63ed1517fee6e65d055372257d2762f691cde41df6db96a95fda0225dba3",
+              "effective_from": "2026-12-02",
+              "effective_to": "2026-12-31"
+            }
+          }
+        },
+        "dynamic-electricity-export": {
+          "direction": "export",
+          "name": "Dynamic electricity contract (supply, energy tax and VAT) Export",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:30103a5f79aca885bd2b549e1526d6d5b41baa7eafe847d58838910fea811ed0",
+              "effective_from": "2026-12-02",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
     "enexis": {
       "name": "Enexis (grid operator)",
       "tariffs": {
@@ -98,6 +141,22 @@
         }
       }
     },
+    "samsam": {
+      "name": "SamSam",
+      "tariffs": {
+        "dynamic-electricity": {
+          "component": "supply",
+          "name": "Dynamic electricity contract (supply, energy tax and VAT)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ac1e40602d561cc9ec1b250162142a3f79dfc2d64d213f5e0095f3193aff6904",
+              "effective_from": "2026-12-02",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
     "stedin": {
       "name": "Stedin (grid operator)",
       "tariffs": {
@@ -108,6 +167,22 @@
             "1": {
               "checksum": "sha256:be0436b51b42f493dd71917257c7a9209ba15d64142972e5e7b2222ef63a4b15",
               "effective_from": "2026-01-01",
+              "effective_to": "2026-12-31"
+            }
+          }
+        }
+      }
+    },
+    "tibber": {
+      "name": "Tibber",
+      "tariffs": {
+        "dynamic-electricity": {
+          "component": "supply",
+          "name": "Dynamic electricity contract (supply, energy tax and VAT)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dba7e417a06d77566347562732dd9e088364222bbfc6acfe328534be741e10fc",
+              "effective_from": "2026-09-01",
               "effective_to": "2026-12-31"
             }
           }
