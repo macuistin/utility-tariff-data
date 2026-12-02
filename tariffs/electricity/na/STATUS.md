@@ -1,4 +1,4 @@
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 # Namibia: electricity tariff status
 
@@ -6,7 +6,7 @@ Last updated: 2026-11-30
 
 - Coverage: partial. The flat residential tariffs of the distributors in the Electricity Control Board's Schedules of Approved Tariffs, with the ECB levy, the NEF levy and any local authority surcharge added to the energy price. VAT is zero rated for residential supply. Inclining block and time-of-use tariffs are not held. A postpaid bill needs the supply size in amperes. Every charge on the held tariffs is on the bill: the energy price, the ECB and NEF levies, the local authority surcharge and the capacity charge by supply size.
 - Bill: complete. Each tariff held prices a whole bill, and only coverage is partial.
-- Held: 25 providers and 52 tariffs. 52 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 27 providers and 55 tariffs. 55 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -40,6 +40,7 @@ Last updated: 2026-11-30
 | Koes Village Council | Residential Prepaid | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | na-ecb |
 | Leonardville Village Council | Residential Postpaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
 | Leonardville Village Council | Residential Prepaid | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | na-ecb |
+| Luderitz Town Council | Residential Prepaid | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | na-ecb |
 | Maltahohe Village Council | Residential Prepaid | import | Current | 2025-09-01 | open | 2 | 2026-11-01 | na-ecb |
 | Mariental Municipality | Residential Postpaid | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | na-ecb |
 | Mariental Municipality | Residential Prepaid | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | na-ecb |
@@ -51,6 +52,8 @@ Last updated: 2026-11-30
 | Oranjemund | Residential Prepaid | import | Current | 2026-02-01 | open | 1 | 2026-02-01 | na-ecb |
 | Oshakati Premier Electric | Residential Postpaid | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | na-ecb |
 | Oshakati Premier Electric | Residential Prepaid | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | na-ecb |
+| Rehoboth TC | Residential Postpaid | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | na-ecb |
+| Rehoboth TC | Residential Prepaid | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | na-ecb |
 | RoshSkor Township (Pty) Ltd | Residential Post Paid 3-Phase Flat | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | na-ecb |
 | RoshSkor Township (Pty) Ltd | Residential Postpaid | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | na-ecb |
 | RoshSkor Township (Pty) Ltd | Residential Prepaid | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | na-ecb |

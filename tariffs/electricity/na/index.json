@@ -439,6 +439,21 @@
         }
       }
     },
+    "luderitz-town-council": {
+      "name": "Luderitz Town Council",
+      "tariffs": {
+        "residential-prepaid": {
+          "name": "Residential Prepaid",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6050e5fc6f99fe1def214b88c9c5610465c42c82ee23ef10b7b4988e7b81b688",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "maltahohe-village-council": {
       "name": "Maltahohe Village Council",
       "tariffs": {
@@ -583,6 +598,31 @@
             "1": {
               "checksum": "sha256:e786575807a353fc49322772bc2d06ff5e44c2d145ffae5d0b4c1b1fa4125fae",
               "effective_from": "2026-09-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "rehoboth-tc": {
+      "name": "Rehoboth TC",
+      "tariffs": {
+        "residential-postpaid": {
+          "name": "Residential Postpaid",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:399b848f4d0bccef10f3876e244a7ff840a3ff520af33754d5431a7ff2e588a2",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residential-prepaid": {
+          "name": "Residential Prepaid",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d8fef9e1df6946fcb6c5bd825ce6e80edf2fe49129ecefba479ea547c304c80a",
+              "effective_from": "2026-11-01",
               "effective_to": null
             }
           }
