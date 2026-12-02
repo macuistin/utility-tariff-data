@@ -4234,6 +4234,84 @@
    "extra": {
     "component": "supply"
    }
+  },
+  {
+   "provider_id": "appalachian-power-virginia",
+   "provider": "Appalachian Power Company (Virginia)",
+   "tariff_id": "residential-schedule-15",
+   "name": "Residential Standard Schedule 15 (R.S.)",
+   "regions": [
+    "US-VA"
+   ],
+   "page": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Select_Residential_and_Non-Residential_Charges-Nov_1_2026.pdf",
+   "read_on": "2026-12-02",
+   "effective_from": "2026-11-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.16139"
+   },
+   "fixed_monthly": "7.96",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "the printed total of generation, distribution and every listed rider column (0.16139 per kWh), as at 1 November 2026",
+   "skipped": "The sheet is marked for illustrative purposes only. The tariff sheet 4-1 in the filed tariff (effective 1 January 2025) prints only generation 3.794 and distribution 3.828 cents. Time of day schedules not read."
+  },
+  {
+   "provider_id": "monongahela-power-wv",
+   "provider": "Monongahela Power (Mon Power)",
+   "tariff_id": "residential-schedule-a",
+   "name": "Residential Service Rate Schedule A",
+   "regions": [
+    "US-WV"
+   ],
+   "page": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/west-virginia/tariffs/WVMPRetailTariff.pdf",
+   "read_on": "2026-12-02",
+   "effective_from": "2026-08-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.12023"
+   },
+   "fixed_monthly": "6.00",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rate only, the environmental control charges, vegetation management surcharge and other charges on the sheet excluded",
+   "skipped": "Sheet 7-1 of P.S.C. W. Va. No. 22, issued 2026-08-06. A rate review request was announced in 2026."
+  },
+  {
+   "provider_id": "potomac-edison-wv",
+   "provider": "The Potomac Edison Company (West Virginia)",
+   "tariff_id": "residential-schedule-r",
+   "name": "Residential Service Rate Schedule R",
+   "regions": [
+    "US-WV"
+   ],
+   "page": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/west-virginia/tariffs/WVPERetailTariff.pdf",
+   "read_on": "2026-12-02",
+   "effective_from": "2026-08-01",
+   "check_by": "2027-04-30",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.12023"
+   },
+   "fixed_monthly": "6.00",
+   "standing_daily": null,
+   "tiers": [],
+   "riders": "base rate only, the environmental control charges, vegetation management surcharge and other charges on the sheet excluded",
+   "skipped": "Sheet 8-1 of P.S.C. W. Va. No. 3, issued 2026-08-06."
   }
  ]
 }
