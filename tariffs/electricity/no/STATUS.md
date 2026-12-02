@@ -1,4 +1,4 @@
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 # Norway: electricity tariff status
 
@@ -336,8 +336,8 @@ Last updated: 2026-11-30
 | Smart Energi | Smart Strøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Smart Energi | Spot Time | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Smart Energi | Varmepumpestrøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
-| Sodvin AS | Fastprisavtale Private NO3 12 mnd | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | no-forbrukerradet |
-| Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | no-forbrukerradet |
+| Sodvin AS | Fastprisavtale Private NO3 12 mnd | import | Current | 2026-11-23 | open | 2 | 2026-11-30 | no-forbrukerradet |
+| Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Current | 2026-11-23 | open | 2 | 2026-12-01 | no-forbrukerradet |
 | Sodvin AS | Sodvin Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Sodvin AS | VIP timespot  | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | SØR AURDAL ENERGI AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
