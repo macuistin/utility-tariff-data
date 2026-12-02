@@ -16,20 +16,20 @@ Last updated: 2026-12-02
 | Chubu Electric Power Miraiz (中部電力ミライズ) | Jūryō dentō B, 40 A (従量電灯B) | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | jp-utilities |
 | Chubu Electric Power Miraiz (中部電力ミライズ) | Jūryō dentō B, 50 A (従量電灯B) | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | jp-utilities |
 | Chubu Electric Power Miraiz (中部電力ミライズ) | Jūryō dentō B, 60 A (従量電灯B) | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | jp-utilities |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 10 A (従量電灯) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 15 A (従量電灯) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 20 A (従量電灯) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 30 A (従量電灯) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 40 A (従量電灯) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 50 A (従量電灯) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 60 A (従量電灯) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 10 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 15 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 20 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 30 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 40 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 50 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
-| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 60 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 2 | 2026-11-28 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 10 A (従量電灯) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 15 A (従量電灯) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 20 A (従量電灯) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 30 A (従量電灯) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 40 A (従量電灯) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 50 A (従量電灯) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō B, 60 A (従量電灯) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 10 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 15 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 20 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 30 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 40 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 50 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
+| Hokuriku Electric Power (北陸電力) | Jūryō dentō Next, 60 A (従量電灯ネクスト) | import | Current | 2026-11-26 | open | 3 | 2026-12-02 | jp-hokuriku |
 | Kyushu Electric Power (九州電力) | Jūryō dentō B, 10 A (従量電灯B) | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | jp-utilities |
 | Kyushu Electric Power (九州電力) | Jūryō dentō B, 15 A (従量電灯B) | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | jp-utilities |
 | Kyushu Electric Power (九州電力) | Jūryō dentō B, 20 A (従量電灯B) | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | jp-utilities |

@@ -47,10 +47,11 @@
       "name": "Enexis (grid operator)",
       "tariffs": {
         "network-charges-metered": {
+          "component": "network",
           "name": "Network charges for a metered connection (no energy price)",
           "revisions": {
             "1": {
-              "checksum": "sha256:2301f61a91b03879a2ba3f723ad2031d1256b54f0130719ef96cfc54295d576a",
+              "checksum": "sha256:85b32f45ced5399baa52307fce14aa4e6529c4f5c89a3fa527854dfeea4291e0",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -85,10 +86,11 @@
       "name": "Liander (grid operator)",
       "tariffs": {
         "network-charges-metered": {
+          "component": "network",
           "name": "Network charges for a metered connection (no energy price)",
           "revisions": {
             "1": {
-              "checksum": "sha256:5a18e990181ed3f1342d98df5f4fe6de7383f52028d88e3d326d7bacfc792eb3",
+              "checksum": "sha256:a258d4c6e4a8fa2bd47110cbb7a35ab55dc50f1df2e1e4a3fb1bf3c91d858f4c",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
@@ -100,10 +102,11 @@
       "name": "Stedin (grid operator)",
       "tariffs": {
         "network-charges-metered": {
+          "component": "network",
           "name": "Network charges for a metered connection (no energy price)",
           "revisions": {
             "1": {
-              "checksum": "sha256:55e992e1374b1872a14e1382faf3c42b1196a264453d09449c3e56b952254acf",
+              "checksum": "sha256:be0436b51b42f493dd71917257c7a9209ba15d64142972e5e7b2222ef63a4b15",
               "effective_from": "2026-01-01",
               "effective_to": "2026-12-31"
             }
