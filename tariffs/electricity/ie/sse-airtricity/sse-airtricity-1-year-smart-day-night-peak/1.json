@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "name": "1 Year Smart Day/Night/Peak",
+  "provider": "SSE Airtricity",
+  "effective_from": "2026-10-05",
+  "source": {
+    "id": "ie-supplier-pages",
+    "url": "https://www.sseairtricity.com/assets/Tariffs/ROI/Current/1YR-Elec-30.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "levy": {
+            "amount": "0.5559",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Day"
+    },
+    {
+      "hours": "23:00-08:00",
+      "name": "Night"
+    },
+    {
+      "hours": "17:00-19:00",
+      "name": "Peak"
+    }
+  ],
+  "areas": {
+    "rural": {
+      "label": "Rural",
+      "rates": {
+        "Day": "0.3381",
+        "Night": "0.2056",
+        "Peak": "0.3788"
+      },
+      "standing": "0.962904"
+    },
+    "urban": {
+      "label": "Urban",
+      "rates": {
+        "Day": "0.3381",
+        "Night": "0.2056",
+        "Peak": "0.3788"
+      },
+      "standing": "0.767096"
+    }
+  }
+}

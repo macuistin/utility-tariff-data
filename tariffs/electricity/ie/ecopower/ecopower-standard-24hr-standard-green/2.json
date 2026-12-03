@@ -3,10 +3,12 @@
   "name": "Standard, 24hr Standard Green",
   "provider": "Ecopower",
   "effective_from": "2026-11-22",
+  "effective_to": "2026-12-03",
   "source": {
     "id": "selectra-ie",
     "url": "https://selectra.ie/energy/providers/ecopower"
   },
+  "replaced_by": "ecopower/ecopower-24-hour",
   "bill": {
     "total": {
       "kind": "tax",

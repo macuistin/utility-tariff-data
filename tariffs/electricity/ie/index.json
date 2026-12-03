@@ -253,6 +253,7 @@
       "tariffs": {
         "community-power-nightsaver-standard-green": {
           "name": "NightSaver Standard Green",
+          "replaced_by": "community-power/community-power-standard-variable-day-night",
           "revisions": {
             "1": {
               "checksum": "sha256:cff311885798de49dd9b980390232ed5f156bf6e85ea1eeac141e4c9d06423d1",
@@ -260,14 +261,25 @@
               "effective_to": "2026-11-23"
             },
             "2": {
-              "checksum": "sha256:71926cc8187bf401e64edec45507a927a038eb3c8daa8b233fca4e7988ce3a58",
+              "checksum": "sha256:bdaf047d117289f143446782b4b4710ed26c402e851ab3b858642de3ff460371",
               "effective_from": "2026-11-23",
+              "effective_to": "2027-01-01"
+            }
+          }
+        },
+        "community-power-smart-sst": {
+          "name": "Smart SST",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8985c0228ec08964a9dd28d6c1a69aa5947deafa4a1eb1f373ddea28b1471f35",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
         },
         "community-power-standard-24hr-standard-green": {
           "name": "Standard, 24hr Standard Green",
+          "replaced_by": "community-power/community-power-standard-variable-24hr",
           "revisions": {
             "1": {
               "checksum": "sha256:e55e3c961639ce2a2fa0dcadcfb2343580cb5466c7673750bc645c413c6f86e2",
@@ -275,8 +287,30 @@
               "effective_to": "2026-11-23"
             },
             "2": {
-              "checksum": "sha256:3a51d38c6fa0f50f4ad0095fa88d82a2700ac02286e9062d5fd87e544e8d8d88",
+              "checksum": "sha256:a8452da797f75e9d994e8a993066fde94c8b5626eb8127299bcd77e458109100",
               "effective_from": "2026-11-23",
+              "effective_to": "2027-01-01"
+            }
+          }
+        },
+        "community-power-standard-variable-24hr": {
+          "name": "Standard Variable Rate (24hr)",
+          "replaces": "community-power/community-power-standard-24hr-standard-green",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:37cd7a025a853f8777e592dec1db4caf561e4a922637b548189f9de6e0230f26",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "community-power-standard-variable-day-night": {
+          "name": "Standard Variable Rate (Day/Night)",
+          "replaces": "community-power/community-power-nightsaver-standard-green",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fd1d0f993c3fa5661b8b334b367f858e5101ff040fc7956d1e9dc5a18c6fc5ac",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -286,8 +320,51 @@
     "ecopower": {
       "name": "Ecopower",
       "tariffs": {
+        "ecopower-24-hour": {
+          "name": "24 Hour",
+          "replaces": "ecopower/ecopower-standard-24hr-standard-green",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e249c9a4dd0c74677098f6ea59e64e9a0d29278747d959a1eefe241470e24a0f",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "ecopower-24-hour-smart": {
+          "name": "24 Hour Smart",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2ee95b99618c4903af8977307f40c83b7eac62d77ffb9070009439802fc04f5e",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "ecopower-24-hr-nightsaver": {
+          "name": "24 Hr Nightsaver",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a9ce18fc1994754c6b4d5ad45d45a2914c45f8928da71cdef374f2264ed88fd7",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "ecopower-day-night": {
+          "name": "Day/Night",
+          "replaces": "ecopower/ecopower-nightsaver-standard-green",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a8c8eff2b9111d3398668d13222ce84e8ddfceda5e271d88c97e8882741d7123",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
         "ecopower-nightsaver-standard-green": {
           "name": "NightSaver Standard Green",
+          "replaced_by": "ecopower/ecopower-day-night",
           "revisions": {
             "1": {
               "checksum": "sha256:f3efdbffec97e667c82b92d23313d484d170e3216e696c6a40a40a37f7e330fe",
@@ -295,14 +372,25 @@
               "effective_to": "2026-11-22"
             },
             "2": {
-              "checksum": "sha256:c990a749b532dfd7d98476c937a6f3410abc7c15274bbd32d0f107087295c92f",
+              "checksum": "sha256:1ffd776dfb74025ec920f08e2ec0563acfbf8187e5922c2b9050ea2b23d23b09",
               "effective_from": "2026-11-22",
+              "effective_to": "2026-12-03"
+            }
+          }
+        },
+        "ecopower-sst-smart": {
+          "name": "SST Smart",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3ac550a9d6d381effadf72422b130d670a43bb411225f58619dfb4adc9b7bb79",
+              "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
         },
         "ecopower-standard-24hr-standard-green": {
           "name": "Standard, 24hr Standard Green",
+          "replaced_by": "ecopower/ecopower-24-hour",
           "revisions": {
             "1": {
               "checksum": "sha256:c1524241ae1e70f3414be033e07c6dfb326602809603d6cbdbd666b18cf1b454",
@@ -310,9 +398,9 @@
               "effective_to": "2026-11-22"
             },
             "2": {
-              "checksum": "sha256:31cd811766bfe19c05c049510d6ea363a6bb8ad57e46d96f01b68e66e37aac2d",
+              "checksum": "sha256:b56b71c9629cad5851db670eb5942e22446871355c488676a788c5420fc02bc1",
               "effective_from": "2026-11-22",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         }
@@ -621,9 +709,9 @@
               "effective_to": "2026-11-23"
             },
             "2": {
-              "checksum": "sha256:947fba66942e0b6047820c13dfc468625fcc456a26797f6e6d28afa822cdf382",
+              "checksum": "sha256:25d39f04da9737b5400661673949dcfb055fa8cb0899d2230d7c285ba09a8c93",
               "effective_from": "2026-11-23",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
@@ -636,9 +724,9 @@
               "effective_to": "2026-11-23"
             },
             "2": {
-              "checksum": "sha256:2fa94f40fba71d9cd53612abe3936fc255ab8b3674076ec3c8d4b6404ef0687a",
+              "checksum": "sha256:e3a8c84890708d852b5dfe45809fc182c6a13f74809793a43eb1f1af140e42fc",
               "effective_from": "2026-11-23",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
@@ -673,9 +761,9 @@
               "effective_to": "2026-11-23"
             },
             "2": {
-              "checksum": "sha256:0ffd01883ee59a5a4ec8adb12c80c1bc9b215e4a1b66d2d84d8aa7498fb64895",
+              "checksum": "sha256:8ed27aca4622b105841f322cbcfa627e83e8f220f4e3176dc5129fe13fe306d4",
               "effective_from": "2026-11-23",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
@@ -703,9 +791,9 @@
               "effective_to": "2026-11-23"
             },
             "2": {
-              "checksum": "sha256:2f5ab688aec406587c9ee82243ff565fe1cb1636c09fb16195c6beecf1bcbae6",
+              "checksum": "sha256:8cbe48527c67c725e8232888b3e7cba86bc57cbbbeed6a9da2ccadbe5f068bbc",
               "effective_from": "2026-11-23",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
@@ -718,9 +806,9 @@
               "effective_to": "2026-11-23"
             },
             "2": {
-              "checksum": "sha256:b384d984cfd246b6eccd611c0e1e54f103cc493ea4589f1489e26cca064c08d2",
+              "checksum": "sha256:37c27d3e77205868f9f1322127638c30ad516b000672b7f2fc60653698a95576",
               "effective_from": "2026-11-23",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
@@ -753,9 +841,9 @@
               "effective_to": "2026-11-23"
             },
             "2": {
-              "checksum": "sha256:000540e594862e7a25c96ff3f35c0d6f6329b96f166d1b29886fb04c5f14c0fb",
+              "checksum": "sha256:21fd527242361bc2f85309c43b8f511c830e457b8889e6028e12d4f81786e517",
               "effective_from": "2026-11-23",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
@@ -773,9 +861,9 @@
               "effective_to": "2026-11-23"
             },
             "3": {
-              "checksum": "sha256:1fcfe33fc0ea17c181a10c077f810c4e212f44af3bb218640178f4521db298ed",
+              "checksum": "sha256:e5ae659530beac578e83d6025cca5055195f3461001bc8ed2fdb05c962d2821b",
               "effective_from": "2026-11-23",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         }
@@ -929,6 +1017,26 @@
     "sse-airtricity": {
       "name": "Sse Airtricity",
       "tariffs": {
+        "sse-airtricity-1-year-smart-day-night-peak": {
+          "name": "1 Year Smart Day/Night/Peak",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:951fe1fcbaf8580ab84f812822629a343eb93d76d6f067f461958564096013c7",
+              "effective_from": "2026-10-05",
+              "effective_to": null
+            }
+          }
+        },
+        "sse-airtricity-1-year-smart-ev-max": {
+          "name": "1 Year Smart EV Max",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6b9a939dfc7b0be226625f399b0c477ec8db8241447c16ae3ae339d929d0c2d7",
+              "effective_from": "2026-10-05",
+              "effective_to": null
+            }
+          }
+        },
         "sse-airtricity-microgen-export": {
           "direction": "export",
           "name": "Sse Airtricity Microgen Export",
@@ -995,6 +1103,27 @@
     "waterpower": {
       "name": "Waterpower",
       "tariffs": {
+        "waterpower-domestic-24-hour-e-bill": {
+          "name": "Domestic 24 Hour (E-Bill)",
+          "replaces": "waterpower/waterpower-standard-24hr-standard-green",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c08165c6b489bded68ba5d29516a102dd07f6834b323978f4d3718ed8a4266e8",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "waterpower-domestic-24-hour-post-bill": {
+          "name": "Domestic 24 Hour (Post Bill)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c1c80325f5c5783e021bc0580f6e2b68bf0ac20e5587af552b57fc52345c14c2",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
         "waterpower-nightsaver-standard-green": {
           "name": "NightSaver Standard Green",
           "revisions": {
@@ -1004,14 +1133,15 @@
               "effective_to": "2026-11-23"
             },
             "2": {
-              "checksum": "sha256:ed6c21e827299445a86bfa1ca2c13febb4382e70e3bc27789356338ad9229aec",
+              "checksum": "sha256:a072c549d9d0faa6f3217ae94dc35ab85134770e44e084079a6540b6b7f06712",
               "effective_from": "2026-11-23",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "waterpower-standard-24hr-standard-green": {
           "name": "Standard, 24hr Standard Green",
+          "replaced_by": "waterpower/waterpower-domestic-24-hour-e-bill",
           "revisions": {
             "1": {
               "checksum": "sha256:92ab5d2fe9a34367de315fe7f64df6e6c886f39326dd9791aa3cf9b5ed48ed5c",
@@ -1019,9 +1149,9 @@
               "effective_to": "2026-11-23"
             },
             "2": {
-              "checksum": "sha256:4b2dafc5f8667fc9f7c36952fd19855c5f3fe32605130f1da976ee66f0127b6c",
+              "checksum": "sha256:4cc9c9f72c9aa5531476f4d817ffafdbb7b9c6580279c460434423a2e8ce2cad",
               "effective_from": "2026-11-23",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         }

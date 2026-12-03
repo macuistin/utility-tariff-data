@@ -18,6 +18,7 @@ tariff files under `tariffs/`.
 | `au-sa-water.json` | `au_sa_water` | SA Water's residential water prices page, 2026-27 |
 | `sg-pub-water.json` | `sg_pub_water` | PUB's water price page |
 | `nl-dynamic-suppliers.json` | `nl_dynamic` | Each Dutch dynamic-contract supplier's own page: purchasing fee and monthly fee (Tibber, ANWB Energie, easyEnergy, SamSam) |
+| `ie-suppliers.json` | `ie_suppliers` | Each supplier's own price page or rate table (Waterpower, Community Power, Ecopower, SSE Airtricity), one entry per plan |
 | `equipment-prices.json` | `typed_prices` | Official pages and reports of equipment prices (Croatia ceilings, Poland average) |
 | `us-utilities.json` | `us-utility-rate-sheets` | Each US utility's own residential rate sheet, one entry per plan, read twice |
 | `equipment-incentives.json` | `typed_incentives` | Official pages of grants and tax credits for solar, batteries and heat pumps (NL, AT, HR, NZ, AU Victoria, JP, CZ, US, HK) |
