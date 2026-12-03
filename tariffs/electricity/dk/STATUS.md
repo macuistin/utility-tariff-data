@@ -1,16 +1,16 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 # Denmark: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.
-- Held: 45 providers and 68 tariffs. 67 current, 0 upcoming, 1 ended, as of the date above.
+- Held: 45 providers and 68 tariffs. 65 current, 0 upcoming, 3 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Andel Energi | FastEnergi 12 | import | Current | 2026-11-20 | 2026-12-03 | 2 | 2026-11-27 | dk-elpris |
-| Andel Energi | FastEnergi 6 | import | Current | 2026-11-20 | 2026-12-03 | 2 | 2026-11-27 | dk-elpris |
+| Andel Energi | FastEnergi 12 | import | Ended | 2026-11-20 | 2026-12-03 | 2 | 2026-11-27 | dk-elpris |
+| Andel Energi | FastEnergi 6 | import | Ended | 2026-11-20 | 2026-12-03 | 2 | 2026-11-27 | dk-elpris |
 | Andel Energi | MånedsEnergi | import | Current | 2026-11-01 | 2026-12-31 | 2 | 2026-12-01 | dk-elpris |
 | AURA | AURA FastEl | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | dk-elpris |
 | AURA | AURA FastEl | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | dk-elpris |
