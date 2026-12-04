@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "country": "ES",
+  "sources": {
+    "es-butano-cap": {
+      "fuel": "butane, commercial cylinders of 8 to under 20 kg, maximum price before taxes (butano comercial envasado)",
+      "currency": "EUR",
+      "latest": "2026-11-17",
+      "weeks": {
+        "2026-11-17": {
+          "path": "sources/es-butano-cap/2026-11-17.json",
+          "checksum": "sha256:515fc277244c585e36496753e8595cdd36f8670e11d9a1af8a51449a2aed2863"
+        }
+      }
+    },
+    "eu-weekly-oil-bulletin": {
+      "fuel": "heating gas oil, with taxes",
+      "currency": "EUR",
+      "latest": "2026-11-23",
+      "weeks": {
+        "2026-11-16": {
+          "path": "sources/eu-weekly-oil-bulletin/2026-11-16.json",
+          "checksum": "sha256:5583d8102c983ba79d45b6d60f77c9ebbbd805f6ad15b2e5275acd0fe5c28d59"
+        },
+        "2026-11-23": {
+          "path": "sources/eu-weekly-oil-bulletin/2026-11-23.json",
+          "checksum": "sha256:4fd1f61b59cfa3e5595058d42be10b9269e1e45316c1d657f1dd44e888f07836"
+        }
+      }
+    }
+  }
+}

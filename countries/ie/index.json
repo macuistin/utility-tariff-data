@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "country": "IE",
+  "sources": {
+    "eu-weekly-oil-bulletin": {
+      "fuel": "heating gas oil, with taxes",
+      "currency": "EUR",
+      "latest": "2026-11-23",
+      "weeks": {
+        "2026-11-16": {
+          "path": "sources/eu-weekly-oil-bulletin/2026-11-16.json",
+          "checksum": "sha256:5583d8102c983ba79d45b6d60f77c9ebbbd805f6ad15b2e5275acd0fe5c28d59"
+        },
+        "2026-11-23": {
+          "path": "sources/eu-weekly-oil-bulletin/2026-11-23.json",
+          "checksum": "sha256:4fd1f61b59cfa3e5595058d42be10b9269e1e45316c1d657f1dd44e888f07836"
+        }
+      }
+    },
+    "oilprices-ie": {
+      "fuel": "kerosene, 500 litre delivery",
+      "currency": "EUR",
+      "latest": "2026-11-28",
+      "weeks": {
+        "2026-11-24": {
+          "path": "sources/oilprices-ie/2026-11-24.json",
+          "checksum": "sha256:5ec001787d3893bac0448ec1013f061161f85d878fb17cf213f0f856d148c5c5"
+        },
+        "2026-11-28": {
+          "path": "sources/oilprices-ie/2026-11-28.json",
+          "checksum": "sha256:63f8003e65736da02531240b314082288d5c4d8c6ae89b9fbd909aa4cd81b8bc"
+        }
+      }
+    }
+  }
+}

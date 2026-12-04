@@ -3,262 +3,263 @@
   "service": "heating-oil",
   "countries": {
     "AT": {
-      "path": "at/index.json",
+      "path": "countries/at/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:a62ece15bd95acf86971866126d8e0edff023538648316130d624c2d77464c54"
+      "latest": "2026-11-23",
+      "checksum": "sha256:8fb5df7148307c90ad567f9f444f1bd0356b918c75aa07284413e0e9c31e37b2"
     },
     "BE": {
-      "path": "be/index.json",
+      "path": "countries/be/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:b265e51d85f1bea3c3766b9c5078cfa05cc32fac2c62adccf6a05806a1adfee9"
+      "latest": "2026-11-23",
+      "checksum": "sha256:06ba56547ea60a254baa590932224df373e0f357ea5f691df275d2060ecbbd5f"
     },
     "BG": {
-      "path": "bg/index.json",
+      "path": "countries/bg/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:fbb4bbde4db03c5b1bf4dbaea433d704d4055a76bc0c9efefa3356892b0821d7"
+      "latest": "2026-11-23",
+      "checksum": "sha256:fcbd6fbe432d033d7e25163a16169ac987d92078786265802a033feac80dff97"
     },
     "CA": {
-      "path": "ca/index.json",
+      "path": "countries/ca/index.json",
       "sources": [
         "statcan-heating-oil"
       ],
       "latest": "2026-10-01",
-      "checksum": "sha256:3e8e5f3506b4456e111e50ab6a34df4454540c7ca471bb20f078435fd59746db"
+      "checksum": "sha256:018a44f0e967e52b3c3ed7e77c8cd752b4422c1b8db00216e758027f1e24c55e"
     },
     "CH": {
-      "path": "ch/index.json",
+      "path": "countries/ch/index.json",
       "sources": [
         "bfs-heating-oil"
       ],
       "latest": "2026-11-01",
-      "checksum": "sha256:518fb5d60b14d7007308ae6272c9b7c3b473cda746059868cdffd49973792390"
+      "checksum": "sha256:3a3aaff0d0564f0cec797f1ae8cd576672126ec6cced44eb696771da66074511"
     },
     "CY": {
-      "path": "cy/index.json",
+      "path": "countries/cy/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:7a6789811daba5b33b1ede8ec2e24b34c1f71187ac1a7880a83bd475f4e38e41"
+      "latest": "2026-11-23",
+      "checksum": "sha256:de3f4f92ca44f8b086e68719b948afafcfced47099180ec05b5b9cb374efd813"
     },
     "CZ": {
-      "path": "cz/index.json",
+      "path": "countries/cz/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:e7bd1f946178acf1ab1dd2e527d47ac527d43298dbd1aa15482f282a79019697"
+      "latest": "2026-11-23",
+      "checksum": "sha256:94c9f6d895f32799f1ff25afe27230fed4993f60e8ea0ea471ffab727182ec18"
     },
     "DE": {
-      "path": "de/index.json",
+      "path": "countries/de/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:e9e43ab78b25df0df41275a1468494e318ea58b8fad4d7fa40d918f9a38a6348"
+      "latest": "2026-11-23",
+      "checksum": "sha256:e019ea6b1baa7f7fc69420229c1ba5aad0cf1f2633bc5229a2b39bdeb1af683e"
     },
     "DK": {
-      "path": "dk/index.json",
+      "path": "countries/dk/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:ac57ae831887384ab97852d466067ad9dc30edfab672718c5a2e3bc27ee95986"
+      "latest": "2026-11-23",
+      "checksum": "sha256:f7e32c97e05526178ef5bb62da07f190dab37e1f2e1ac2c0d6a598943a688aa0"
     },
     "EE": {
-      "path": "ee/index.json",
+      "path": "countries/ee/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:9bd913361aef17e2e92e0a65acaa5e5649ff75caacb0aa00d4a873f9644acb26"
+      "latest": "2026-11-23",
+      "checksum": "sha256:9cd1a55c77430ef79170c6381c92259e8bd83bd36b3a985d2873fea5a540563c"
     },
     "ES": {
-      "path": "es/index.json",
+      "path": "countries/es/index.json",
       "sources": [
+        "es-butano-cap",
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:59e0a0daa79956f166e38a7f1d721c849bc6fb40b09ab178c8f4ae539405f055"
+      "latest": "2026-11-23",
+      "checksum": "sha256:53ef29ad4cb2164705516f110c25ca5d75931141171338e099c7eba44ed313d7"
     },
     "FI": {
-      "path": "fi/index.json",
+      "path": "countries/fi/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:6170613492aff54fa7fef563ecb853fbc23a585b2dab563661b5cde81a615eb5"
+      "latest": "2026-11-23",
+      "checksum": "sha256:8834a6a16335300b8340350d9353439996aee6f805998b6f81e17499323294c7"
     },
     "FR": {
-      "path": "fr/index.json",
+      "path": "countries/fr/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:634461b2a15ba11bd3f4e3afe10c5d2f1089256b5c53680381d69028e66d768b"
+      "latest": "2026-11-23",
+      "checksum": "sha256:85352bf1d99142726e263488870ca57c518599f49a285518ecdb274be9647c05"
     },
     "GB": {
-      "path": "gb/index.json",
+      "path": "countries/gb/index.json",
       "sources": [
         "desnz-heating-oil"
       ],
       "latest": "2026-11-01",
-      "checksum": "sha256:29545d5472865cd5ac17b022cb771f3b67efb17b2f9e4671c2c47eac2899fa53"
+      "checksum": "sha256:b7be2ee141a924e159c492368632e66be97c441253e65112610b2a5c10af6c88"
     },
     "GR": {
-      "path": "gr/index.json",
+      "path": "countries/gr/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:932dd2d2ba1c2dc5ce0d0a9d9b7d73d4a872b29ca61094b729261f5f6eb9a49e"
+      "latest": "2026-11-23",
+      "checksum": "sha256:1c61962ac9fcad49c2a9ef4eea4f76e53b80a329b30d00201714c6c1b1025057"
     },
     "HR": {
-      "path": "hr/index.json",
+      "path": "countries/hr/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:7f52570a9eeb1d6f84e39833635465663494599b14655b7f49ebe992b3a095af"
+      "latest": "2026-11-23",
+      "checksum": "sha256:143efb109fc76f8c8618fe758bdb6df9741037689d225a8f722cd9a5eb5247c0"
     },
     "HU": {
-      "path": "hu/index.json",
+      "path": "countries/hu/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:28eedbd7d8eb71c25fd998ebf6a7ce19602bb9de3c6798cc9d735b524854f71c"
+      "latest": "2026-11-23",
+      "checksum": "sha256:960ab2b06cab89354e0b825f3bf70be077e51e3c51ec20de0b4acee2715b6a29"
     },
     "IE": {
-      "path": "ie/index.json",
+      "path": "countries/ie/index.json",
       "sources": [
         "eu-weekly-oil-bulletin",
         "oilprices-ie"
       ],
-      "latest": "2026-11-24",
-      "checksum": "sha256:aa142c4e285b9cc9d8853995d5b46fcb8069d9481ca7ea4a97fe3e0abbe7305b"
+      "latest": "2026-11-28",
+      "checksum": "sha256:d5e3a4dd1903756963dcc8dd71c55bfa57df1460f2c74977e952f1b6fc2619dd"
     },
     "IT": {
-      "path": "it/index.json",
+      "path": "countries/it/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:b9852bc0d6ba7973700948a99c60672cffba0f0113ee1a49aa6b8f1d0863cf7f"
+      "latest": "2026-11-23",
+      "checksum": "sha256:b84dbf3ebd6dbd4868695671abb60e6f156f2dd586432f0f6d37768407e9bde1"
     },
     "LT": {
-      "path": "lt/index.json",
+      "path": "countries/lt/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:25c91494b4ca6817632891c050e133f96d1f999ce7f09d5d4fc3ccdc1c26844a"
+      "latest": "2026-11-23",
+      "checksum": "sha256:ec96edff2371ebb62a8968be119edcd95b5afdc534db8efdbebb07acb7e46567"
     },
     "LU": {
-      "path": "lu/index.json",
+      "path": "countries/lu/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:0fa59b88fdba7d11df35382a6eedf92164e1df6bade293acf8b7bc1e23a02519"
+      "latest": "2026-11-23",
+      "checksum": "sha256:6bf9a4b95798eafe1e7b8860e370ff5f8ba00efb19839ec71be042ba24201aaf"
     },
     "LV": {
-      "path": "lv/index.json",
+      "path": "countries/lv/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:fa5809d4ece3e8c05f3b285ef20acddd196df359f0473d7250b12809a31d4ebd"
+      "latest": "2026-11-23",
+      "checksum": "sha256:367adcfce1ed4b785344b169dbccc8729604d98049745dc2e9ce0b5c704b0566"
     },
     "MT": {
-      "path": "mt/index.json",
+      "path": "countries/mt/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:6c026228577330ee533f9127e88455c1f482c74662f46922dfc3f13953d07951"
+      "latest": "2026-11-23",
+      "checksum": "sha256:f4ac5ce5d7df0416b8a06b60216a505780ddf0ed8fc8dfe0f962afd0447d5c4f"
     },
     "MX": {
-      "path": "mx/index.json",
+      "path": "countries/mx/index.json",
       "sources": [
         "cne-lp-gas"
       ],
       "latest": "2026-11-22",
-      "checksum": "sha256:6b5a8e2622ad427185dbe63cd33199e941c58e46613fc2ffb12f67d161321a0a"
+      "checksum": "sha256:b17d4a4cb63369eafbea95ab7ec8df7e8e31ad44a9587bcc45760b9a1a920660"
     },
     "NL": {
-      "path": "nl/index.json",
+      "path": "countries/nl/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:7ea05b7a09e2e61e54b0bdb07850bc0e77d4bf3580ed3b816710d808930b3569"
+      "latest": "2026-11-23",
+      "checksum": "sha256:e2f911b8abf451a76eba874d8118b3cd65d86388092151b74f23dd1f6018953b"
     },
     "PL": {
-      "path": "pl/index.json",
+      "path": "countries/pl/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:1b85235f00d5e4eed85c50917ad060cc81972344ba90a3d87a20ed6b3083458b"
+      "latest": "2026-11-23",
+      "checksum": "sha256:5516e248fd4af1272dbe00002d3d72197028934cd21a7a6ba4402e74c81d1f28"
     },
     "PT": {
-      "path": "pt/index.json",
+      "path": "countries/pt/index.json",
       "sources": [
         "dgeg-heating-oil",
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-24",
-      "checksum": "sha256:5603500d14481f49bfc7ca0a19a6a32396dd4ce157bea660b080b97a7ac7f880"
+      "latest": "2026-11-28",
+      "checksum": "sha256:9fbf65ae177641ef18656e892e414eab52903fff6efff130a77baf58a8302d21"
     },
     "RO": {
-      "path": "ro/index.json",
+      "path": "countries/ro/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:7ff0b09bbe8a84181bf7b4b811fc67baae6db501608294a301de635af31126ff"
+      "latest": "2026-11-23",
+      "checksum": "sha256:1c7d82a4d11518fac2c914f49e37a853adfe9f8a4e42e2fbdf1ee174e75fddaa"
     },
     "SE": {
-      "path": "se/index.json",
+      "path": "countries/se/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:deb05f96d90c17335efa76aa7aa4bd68e30c80e9ae7f476e90d595b281e423b6"
+      "latest": "2026-11-23",
+      "checksum": "sha256:2f5d96c0acfe1ef3fc350a3fdd2c0eb24fbd96198cb66dc10bf130313c2b2525"
     },
     "SI": {
-      "path": "si/index.json",
+      "path": "countries/si/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:ffe082d24332d6b7562f5def63de7e3256abc54aeece8cbd2a848469daa4b3a2"
+      "latest": "2026-11-23",
+      "checksum": "sha256:8601429c1ed48e5aa5bdd08b206fbc874091a64fb7a7596a3cb746aff0987971"
     },
     "SK": {
-      "path": "sk/index.json",
+      "path": "countries/sk/index.json",
       "sources": [
         "eu-weekly-oil-bulletin"
       ],
-      "latest": "2026-11-16",
-      "checksum": "sha256:8225ec1bc4c52f8a15299514f949eebd5b24130976f922e733589fe066fe0142"
+      "latest": "2026-11-23",
+      "checksum": "sha256:9deaedb96a4db93df5f3767804256c73a5ad08ed4224e575d6fac83ccb0d6faa"
     },
     "US": {
-      "path": "us/index.json",
+      "path": "countries/us/index.json",
       "sources": [
         "eia-heating-oil"
       ],
       "latest": "2026-11-30",
-      "checksum": "sha256:2c102c2c849e1c55ddf12def08aad765f1493c0f05d72daaf034b84932072ced"
+      "checksum": "sha256:b8b213bb4127db187fd8ee43966069fec82d1a3cd41ec780e5272c9843284ec9"
     }
   }
 }

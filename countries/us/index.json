@@ -1,0 +1,3229 @@
+{
+  "schema": 1,
+  "country": "US",
+  "sources": {
+    "eia-heating-oil": {
+      "fuel": "No. 2 heating oil, residential",
+      "currency": "USD",
+      "latest": "2026-11-30",
+      "weeks": {
+        "1990-10-01": {
+          "path": "sources/eia-heating-oil/1990-10-01.json",
+          "checksum": "sha256:991ff20762f961288b245dd06d34dd43e60c1bd777ab7908020e4ec26091a05c"
+        },
+        "1990-10-15": {
+          "path": "sources/eia-heating-oil/1990-10-15.json",
+          "checksum": "sha256:d963edcfac2df04b8e65f849621f7d8a669bdd87a4ac1a0b080c0e2031b39b93"
+        },
+        "1990-11-05": {
+          "path": "sources/eia-heating-oil/1990-11-05.json",
+          "checksum": "sha256:28c6000b4c1a2a081679bdb8091f6feeb3d9063144fccb5b388e9a1ef540845a"
+        },
+        "1990-11-19": {
+          "path": "sources/eia-heating-oil/1990-11-19.json",
+          "checksum": "sha256:a13c45f8153ee9e06a2f7da42e1b201e1f006409401dea43b8b4ec39591f9d53"
+        },
+        "1990-12-03": {
+          "path": "sources/eia-heating-oil/1990-12-03.json",
+          "checksum": "sha256:a1314cac31f811508f2e12730615821d3cb6fa8a965fd7bd12756756f2456499"
+        },
+        "1990-12-17": {
+          "path": "sources/eia-heating-oil/1990-12-17.json",
+          "checksum": "sha256:7ed69f0019662540e385d75517aacfaa9366a0bc2bfffa4d3f0aa6bda391e7f7"
+        },
+        "1991-01-07": {
+          "path": "sources/eia-heating-oil/1991-01-07.json",
+          "checksum": "sha256:b333469225060442fb2547745e268a89271b1c0f2be4678f45fbd07b609f130b"
+        },
+        "1991-01-21": {
+          "path": "sources/eia-heating-oil/1991-01-21.json",
+          "checksum": "sha256:795090f0f47867c45e946b54528378aae70ab7d406ed8b56da10ab2b59efed28"
+        },
+        "1991-02-04": {
+          "path": "sources/eia-heating-oil/1991-02-04.json",
+          "checksum": "sha256:606bfd3941496d1d10caa2299e5b295b7e5ce048726cc1071b390fc183b039cf"
+        },
+        "1991-02-18": {
+          "path": "sources/eia-heating-oil/1991-02-18.json",
+          "checksum": "sha256:f79f35b34977c1655131a2523e85de1957a935df2a0b1ca39b72ec4b3d8518de"
+        },
+        "1991-03-04": {
+          "path": "sources/eia-heating-oil/1991-03-04.json",
+          "checksum": "sha256:48ed21bd509fc85f53c25400c7f0b8e7635e6df8b230de9425caeea6ddd6cf2f"
+        },
+        "1991-03-18": {
+          "path": "sources/eia-heating-oil/1991-03-18.json",
+          "checksum": "sha256:786e7156111ddd772d9894cd2eeafec05b729ff4b64a2bf25b2b33bd131fffca"
+        },
+        "1991-10-07": {
+          "path": "sources/eia-heating-oil/1991-10-07.json",
+          "checksum": "sha256:de7edc2a321dd0049692640c873f948fa1069c9b9cbef33877393b3227771794"
+        },
+        "1991-10-21": {
+          "path": "sources/eia-heating-oil/1991-10-21.json",
+          "checksum": "sha256:ebc8d5a388692b547b9e76ebc441e9f65a2a1c74d8ebd6a3b5eef47e8f6955d9"
+        },
+        "1991-11-04": {
+          "path": "sources/eia-heating-oil/1991-11-04.json",
+          "checksum": "sha256:06ad9c65afff62816739090bb272850b81d8e3a2adee6a69256d7cf7519850e2"
+        },
+        "1991-11-18": {
+          "path": "sources/eia-heating-oil/1991-11-18.json",
+          "checksum": "sha256:749fd7d597e64604f579902ffce05bd08b8ed45746ccb93c4a784ad087e777d1"
+        },
+        "1991-12-02": {
+          "path": "sources/eia-heating-oil/1991-12-02.json",
+          "checksum": "sha256:afccf0afc4f95dd044b30f77a7e0db1bc4b50c8a4b659c178ba59e0bb7f2cc25"
+        },
+        "1991-12-16": {
+          "path": "sources/eia-heating-oil/1991-12-16.json",
+          "checksum": "sha256:b470ab9e85175cc33b2702beee1a5f9e74d2a2b5ead3d0e9f3f71cecdb1bf6f9"
+        },
+        "1992-01-06": {
+          "path": "sources/eia-heating-oil/1992-01-06.json",
+          "checksum": "sha256:1d2bb1c1d8c7b5c6a4ff61ef6ae61b50295b473f7711379dc393269212358ba2"
+        },
+        "1992-01-20": {
+          "path": "sources/eia-heating-oil/1992-01-20.json",
+          "checksum": "sha256:edad063e0ad3ac8f7c1a47e96021be082058fda19666a8bae0965470718f80f9"
+        },
+        "1992-02-03": {
+          "path": "sources/eia-heating-oil/1992-02-03.json",
+          "checksum": "sha256:d0063ee5a26006576fb2246f96136ccf4361cecea7b09d5b804d415164ff0593"
+        },
+        "1992-02-17": {
+          "path": "sources/eia-heating-oil/1992-02-17.json",
+          "checksum": "sha256:cc624aeabb3053eabf4fb28da947e603174f45a2465a6d5440e8a2424ab97cb4"
+        },
+        "1992-03-02": {
+          "path": "sources/eia-heating-oil/1992-03-02.json",
+          "checksum": "sha256:1e78da741e112dd69dc7cc3a87ffd1906db5f37a21d38884f7301bf25b6e0ec4"
+        },
+        "1992-03-16": {
+          "path": "sources/eia-heating-oil/1992-03-16.json",
+          "checksum": "sha256:4d17f5045b3bde1f56614265d0c8ab8d41db3cce33137672aa3d40cdf6463787"
+        },
+        "1992-10-05": {
+          "path": "sources/eia-heating-oil/1992-10-05.json",
+          "checksum": "sha256:5156ef400b23726ada11eda93697f8679359ae8e70b22eca25df348c3be730ea"
+        },
+        "1992-10-19": {
+          "path": "sources/eia-heating-oil/1992-10-19.json",
+          "checksum": "sha256:f806845ec94903b4149c64170f7fa2df06c73296519b91409ca362bb452cdf5a"
+        },
+        "1992-11-02": {
+          "path": "sources/eia-heating-oil/1992-11-02.json",
+          "checksum": "sha256:90848444cc9e3e432fe68c4167df973fc86ccb405081cc85fb34045f3cf580a8"
+        },
+        "1992-11-16": {
+          "path": "sources/eia-heating-oil/1992-11-16.json",
+          "checksum": "sha256:d072e3f1d3bbe866bd35d8d8c57144c9b96f4865b558b0170f93e38b903a21cf"
+        },
+        "1992-12-07": {
+          "path": "sources/eia-heating-oil/1992-12-07.json",
+          "checksum": "sha256:730674d8e8e2326a864918c31ea96bf4424c1211c18299c7bbae0ca1d2b83b18"
+        },
+        "1992-12-21": {
+          "path": "sources/eia-heating-oil/1992-12-21.json",
+          "checksum": "sha256:d6d8630495b8956ac5e4ec022e55c281025f86808d7e98381c5ad52ec467006c"
+        },
+        "1993-01-04": {
+          "path": "sources/eia-heating-oil/1993-01-04.json",
+          "checksum": "sha256:336e08defa02c7a952cfce38f5bc69ad541bf9d1fd73e4112425ec322bf56066"
+        },
+        "1993-01-18": {
+          "path": "sources/eia-heating-oil/1993-01-18.json",
+          "checksum": "sha256:c4a2735c7694b122d58fd576d468302b1f964d2c4dea0a5a4a09c3b2db08fd0e"
+        },
+        "1993-02-01": {
+          "path": "sources/eia-heating-oil/1993-02-01.json",
+          "checksum": "sha256:d1b0cd108dbce2a25b501eed9f46238572671c99b87cf8fca7db37d0ca616b1c"
+        },
+        "1993-02-15": {
+          "path": "sources/eia-heating-oil/1993-02-15.json",
+          "checksum": "sha256:471b899f057d5abf5e1711e06e75edba5febb38b6bbae17b128d5179bbbbc4f0"
+        },
+        "1993-03-01": {
+          "path": "sources/eia-heating-oil/1993-03-01.json",
+          "checksum": "sha256:d9b1530fbc676e94d6677f6e01d052bf32347237b9382e4cf5da0dbbc8e1576e"
+        },
+        "1993-03-15": {
+          "path": "sources/eia-heating-oil/1993-03-15.json",
+          "checksum": "sha256:c51d9a6c86bb122510af666f7e47d77b87986abe4acc062cac6203dc9b5dc3a3"
+        },
+        "1993-10-04": {
+          "path": "sources/eia-heating-oil/1993-10-04.json",
+          "checksum": "sha256:435c1b99d068105663c2348447554488ff562bc11525a9e6f6afb1163415b219"
+        },
+        "1993-10-18": {
+          "path": "sources/eia-heating-oil/1993-10-18.json",
+          "checksum": "sha256:757224d897ce3a1cb64a9c1b9bedee805d0bb4a1a2d9e5119f06284a4ace6986"
+        },
+        "1993-11-01": {
+          "path": "sources/eia-heating-oil/1993-11-01.json",
+          "checksum": "sha256:000d3c2e94525375a52f0db0a318adf3e2485681c66f5d9025f541bbe8abdcbd"
+        },
+        "1993-11-15": {
+          "path": "sources/eia-heating-oil/1993-11-15.json",
+          "checksum": "sha256:b21a399358cb535f29110acd0e80a8ad5b6e71c9ae24fc124cb9a5cf1520a8d6"
+        },
+        "1993-12-06": {
+          "path": "sources/eia-heating-oil/1993-12-06.json",
+          "checksum": "sha256:644ec04a39e37313aca7e2305b38dfdc49c4ef0393f04410b608f4d0a4931ab4"
+        },
+        "1993-12-20": {
+          "path": "sources/eia-heating-oil/1993-12-20.json",
+          "checksum": "sha256:73ff2df65155a8466129cdb34573285ad6436203c7e21c7f80599e95a3385fdd"
+        },
+        "1994-01-03": {
+          "path": "sources/eia-heating-oil/1994-01-03.json",
+          "checksum": "sha256:59171db7d8f85af394c20d117e8954dccf7e95a8f9b5ac0b5e2c8732fbd3d8b3"
+        },
+        "1994-01-17": {
+          "path": "sources/eia-heating-oil/1994-01-17.json",
+          "checksum": "sha256:25ee6dcd9eb8e7ee1756923dcfc9fd42d65a23a2b5dcce2ae491edda93349e02"
+        },
+        "1994-01-31": {
+          "path": "sources/eia-heating-oil/1994-01-31.json",
+          "checksum": "sha256:fe3a0fd1324bec2ffce7c244caaf6e18b8550439d11c4a9b6f4563ee87fa19be"
+        },
+        "1994-02-07": {
+          "path": "sources/eia-heating-oil/1994-02-07.json",
+          "checksum": "sha256:96e20fa26ac0709004f63b7866a52e26503eb1a62fe46f1c50a418d9079c6ee5"
+        },
+        "1994-02-14": {
+          "path": "sources/eia-heating-oil/1994-02-14.json",
+          "checksum": "sha256:f9b435ac4ea1271d05b94115490087ac6c825c6008f24316b44b1fd709c69f5d"
+        },
+        "1994-02-21": {
+          "path": "sources/eia-heating-oil/1994-02-21.json",
+          "checksum": "sha256:4e310a51e094c9d1716d4eecc32c1cfcf018c536f4af3f80ac23e0932b9eddf4"
+        },
+        "1994-02-28": {
+          "path": "sources/eia-heating-oil/1994-02-28.json",
+          "checksum": "sha256:ec3b0e043631cb408c8eb1b570ba369fba42f99636eb1eee14e77c71f45bc1ae"
+        },
+        "1994-03-07": {
+          "path": "sources/eia-heating-oil/1994-03-07.json",
+          "checksum": "sha256:1f2c7307ddab3a4c2bcb5276ce4f497dc325730c32276550d2fd2f137b97dc05"
+        },
+        "1994-03-21": {
+          "path": "sources/eia-heating-oil/1994-03-21.json",
+          "checksum": "sha256:61703d5e0c464552f55be7e30bc0bc130aee13cefda096e1159b1170a03261cd"
+        },
+        "1994-10-03": {
+          "path": "sources/eia-heating-oil/1994-10-03.json",
+          "checksum": "sha256:366df5cf16593054425e3d19010dcbf197db80536f44d746ce42e17c0df36636"
+        },
+        "1994-10-17": {
+          "path": "sources/eia-heating-oil/1994-10-17.json",
+          "checksum": "sha256:f0e87084d50fbade5a49a7f3499a01a8a8db32bf9bf5e043a1a0a50ab56cef72"
+        },
+        "1994-11-07": {
+          "path": "sources/eia-heating-oil/1994-11-07.json",
+          "checksum": "sha256:444976f106fa1ba2994461ac0a9e9bfe4ffad414788a162560d3a30e6bfed312"
+        },
+        "1994-11-21": {
+          "path": "sources/eia-heating-oil/1994-11-21.json",
+          "checksum": "sha256:79d951e843c19b123586bd533fcee41a1404c049830ab33ab8d7b53b65bb54c5"
+        },
+        "1994-12-05": {
+          "path": "sources/eia-heating-oil/1994-12-05.json",
+          "checksum": "sha256:95aefc9856882d5b008aa97aa0edc07447ba463c9083db442a18df64c9e33434"
+        },
+        "1994-12-19": {
+          "path": "sources/eia-heating-oil/1994-12-19.json",
+          "checksum": "sha256:654b3c7b663105f0171ccf228a8fd1c5a484fec7b9fb528c63fd6535e0fc0007"
+        },
+        "1995-01-02": {
+          "path": "sources/eia-heating-oil/1995-01-02.json",
+          "checksum": "sha256:d9ec84c462f11d70075ca5b7323d051756bff98e4387f15d3c7562210694ae3a"
+        },
+        "1995-01-16": {
+          "path": "sources/eia-heating-oil/1995-01-16.json",
+          "checksum": "sha256:2dd1e219116e28e7a518d7e622acd9e4fa7dc084c2c5e8e9c9460f628581575e"
+        },
+        "1995-02-06": {
+          "path": "sources/eia-heating-oil/1995-02-06.json",
+          "checksum": "sha256:7ae161d3671baf8d141ce77836c50cf7ca1a6241023c2542f4b67f1732719fd1"
+        },
+        "1995-02-20": {
+          "path": "sources/eia-heating-oil/1995-02-20.json",
+          "checksum": "sha256:f241d48b18228fc23d10c6d09c6ab82c6d11f1cf054009be99ef788cbd66808f"
+        },
+        "1995-03-06": {
+          "path": "sources/eia-heating-oil/1995-03-06.json",
+          "checksum": "sha256:82a15dfe098b44635a085e23b432ca84178258a2e458d7cff23bc61dbe7a374c"
+        },
+        "1995-03-20": {
+          "path": "sources/eia-heating-oil/1995-03-20.json",
+          "checksum": "sha256:8fd5228abd1d807d4747165ef6ad331d6a5d184b38902e177744dd66a249174d"
+        },
+        "1995-10-02": {
+          "path": "sources/eia-heating-oil/1995-10-02.json",
+          "checksum": "sha256:bdb0b5602e5f3f4b34a69edd00ac4269efabbdc79f6f62bb8cf5c826b2e68a8e"
+        },
+        "1995-10-16": {
+          "path": "sources/eia-heating-oil/1995-10-16.json",
+          "checksum": "sha256:281026e0978628503628acad799eacc8fe178fb0a76498749b561cb687dafe3a"
+        },
+        "1995-11-06": {
+          "path": "sources/eia-heating-oil/1995-11-06.json",
+          "checksum": "sha256:da84de39b546fdde83f7fa0e1bd0ed4defd27a3fdb5e343db5de64fb1681860e"
+        },
+        "1995-11-20": {
+          "path": "sources/eia-heating-oil/1995-11-20.json",
+          "checksum": "sha256:d758840f8739698a907579352eda428664f4401e7d966426eb42800b286983e0"
+        },
+        "1995-12-04": {
+          "path": "sources/eia-heating-oil/1995-12-04.json",
+          "checksum": "sha256:fd977ebf66c2d454048c0d913987a60900dc4dddc906fa64c78bac6270a43f1a"
+        },
+        "1995-12-18": {
+          "path": "sources/eia-heating-oil/1995-12-18.json",
+          "checksum": "sha256:a5042fbcb1b4c539e08249a4a537274124151e60f4febf3c659b06daa82ddaee"
+        },
+        "1996-01-01": {
+          "path": "sources/eia-heating-oil/1996-01-01.json",
+          "checksum": "sha256:537bfb2498532c4e675d0ffc52e89938a87c988452a55f297265f24050ce1399"
+        },
+        "1996-01-15": {
+          "path": "sources/eia-heating-oil/1996-01-15.json",
+          "checksum": "sha256:4c9aad46c3d32f652801419ec29d124b024c3b9d4aa239a5a0c37ffe49b21bb4"
+        },
+        "1996-02-05": {
+          "path": "sources/eia-heating-oil/1996-02-05.json",
+          "checksum": "sha256:2b30c91172562e0744e851d097a7ff421443304b1d47bfeca1a72c3425ed70f8"
+        },
+        "1996-02-19": {
+          "path": "sources/eia-heating-oil/1996-02-19.json",
+          "checksum": "sha256:04ea222e049107a5362cfa7bdf08cef66b6c387dee71a90b3018ea4ed503508f"
+        },
+        "1996-03-04": {
+          "path": "sources/eia-heating-oil/1996-03-04.json",
+          "checksum": "sha256:c474c3f55ee995450670519c099e1aa29b8a338abc4f969b5e99b2914e719733"
+        },
+        "1996-03-18": {
+          "path": "sources/eia-heating-oil/1996-03-18.json",
+          "checksum": "sha256:b9e97ceddac7a1b5fcd62b71ef06ceeb584fe283cba714f86e283e0a194b572a"
+        },
+        "1996-10-07": {
+          "path": "sources/eia-heating-oil/1996-10-07.json",
+          "checksum": "sha256:216a4cc6c8088d3da7ea68f9c85923d72b3950b2be997f1a3f69cd8ca1b65a9e"
+        },
+        "1996-10-21": {
+          "path": "sources/eia-heating-oil/1996-10-21.json",
+          "checksum": "sha256:e468a857153caf574d3ae383f9912aeb08d8a0f376c87c89985ddfd48a0dd712"
+        },
+        "1996-10-28": {
+          "path": "sources/eia-heating-oil/1996-10-28.json",
+          "checksum": "sha256:0fc03309198bb6f19da2b051f779221a949f9d23513d62bc28df90e40fbda75f"
+        },
+        "1996-11-04": {
+          "path": "sources/eia-heating-oil/1996-11-04.json",
+          "checksum": "sha256:c381cf30d8fb7a14fc2c9a9a5df18d6e129ef426c3db0e2a941ed8878be658ae"
+        },
+        "1996-11-11": {
+          "path": "sources/eia-heating-oil/1996-11-11.json",
+          "checksum": "sha256:0fcf49c0f448ccabba8d96dedde2752d70a86efca68c817dc1d32bcf79313ec0"
+        },
+        "1996-11-18": {
+          "path": "sources/eia-heating-oil/1996-11-18.json",
+          "checksum": "sha256:e7e84a40e0f95c5330818c84982eccdd2a9ba5fe301d1f8cd48eefe31eea7c1a"
+        },
+        "1996-11-25": {
+          "path": "sources/eia-heating-oil/1996-11-25.json",
+          "checksum": "sha256:b072709b5a384782d2c5e250ea0ec0fcf1326fff2539d14b420dbb9197871ccb"
+        },
+        "1996-12-02": {
+          "path": "sources/eia-heating-oil/1996-12-02.json",
+          "checksum": "sha256:b9e8153e4e171b15a0094a0b19d6cf088f070c286d42ebb8cb8fe50384750984"
+        },
+        "1996-12-09": {
+          "path": "sources/eia-heating-oil/1996-12-09.json",
+          "checksum": "sha256:412e5268acb5872728979af87a637c848db5c30376cee7599610b67036ce6f56"
+        },
+        "1996-12-16": {
+          "path": "sources/eia-heating-oil/1996-12-16.json",
+          "checksum": "sha256:12a6b31e8ad71830957f4c160ac22050509276aee183fb9655f88eef27ff664f"
+        },
+        "1996-12-23": {
+          "path": "sources/eia-heating-oil/1996-12-23.json",
+          "checksum": "sha256:907e610dcd0a6f1378219e26778f5467eb845dc4e2ddf00e5d713a8cabca9d4e"
+        },
+        "1996-12-30": {
+          "path": "sources/eia-heating-oil/1996-12-30.json",
+          "checksum": "sha256:43ef3a336e1e364580bec850b02309ead3950c44244c7097273c457643aa56e5"
+        },
+        "1997-01-06": {
+          "path": "sources/eia-heating-oil/1997-01-06.json",
+          "checksum": "sha256:06981d48b2fbdc0f744c17ceba52b567570e67b22802ef45b62037bec2db20d2"
+        },
+        "1997-01-13": {
+          "path": "sources/eia-heating-oil/1997-01-13.json",
+          "checksum": "sha256:dd55736be16eb438e19fb5bc499022563fc9ffc62a3fc47f6b38a9bf5810b8c6"
+        },
+        "1997-01-20": {
+          "path": "sources/eia-heating-oil/1997-01-20.json",
+          "checksum": "sha256:b10ab7d0373ec036bf030742d8d0d5a79130825da6c8bf977a8871e8cb697df0"
+        },
+        "1997-01-27": {
+          "path": "sources/eia-heating-oil/1997-01-27.json",
+          "checksum": "sha256:5272ab17e8ea9b2d99aa8fdd130fc648bc79ab8a4503b367c0384bef673e4686"
+        },
+        "1997-02-03": {
+          "path": "sources/eia-heating-oil/1997-02-03.json",
+          "checksum": "sha256:46c75e9a667fbb396ef0ca3f815a38cf7c374f1926db1cc0b9d5c73b9d43401d"
+        },
+        "1997-02-17": {
+          "path": "sources/eia-heating-oil/1997-02-17.json",
+          "checksum": "sha256:e09bc50b398747ff35ff4ad078583b384f2fb8a46df21920fcf56d8f89544759"
+        },
+        "1997-03-03": {
+          "path": "sources/eia-heating-oil/1997-03-03.json",
+          "checksum": "sha256:cb4bc39dd4431c3f08125dece7f7b3bcaf539fe1ce23bd98faa4957267b2da15"
+        },
+        "1997-03-17": {
+          "path": "sources/eia-heating-oil/1997-03-17.json",
+          "checksum": "sha256:56d7ca967a88dfa70a4193f0d4ef61de8c11b086fb37df817c2cb5f475ade7a6"
+        },
+        "1997-10-06": {
+          "path": "sources/eia-heating-oil/1997-10-06.json",
+          "checksum": "sha256:187194c42d2baf9ecf46dcd0a36dfd2b8efe4335ab3c45cc2572d0e8119b992f"
+        },
+        "1997-10-20": {
+          "path": "sources/eia-heating-oil/1997-10-20.json",
+          "checksum": "sha256:1dc6319f5422939171cfe6325adc77ff8d5ba4d6e516cbebb6878ec7dc6380d2"
+        },
+        "1997-11-03": {
+          "path": "sources/eia-heating-oil/1997-11-03.json",
+          "checksum": "sha256:14416892674bdc7a55e77023df1c982d58fdffcba564be48219ec1be407f4e50"
+        },
+        "1997-11-17": {
+          "path": "sources/eia-heating-oil/1997-11-17.json",
+          "checksum": "sha256:b017ce22cfc5469b4c7a717d766d086faee1f95dd7eee470aa4c9b2071394ec6"
+        },
+        "1997-12-01": {
+          "path": "sources/eia-heating-oil/1997-12-01.json",
+          "checksum": "sha256:ec3a7ad3f6151596fe81a335ec23426b63a737bb3fd322e9242174701660ba48"
+        },
+        "1997-12-15": {
+          "path": "sources/eia-heating-oil/1997-12-15.json",
+          "checksum": "sha256:a09e39b06fa437fcff9aaadcaed7d3e16b05d5f5e9c1922b9ad85c7eaaa6f3f5"
+        },
+        "1998-01-05": {
+          "path": "sources/eia-heating-oil/1998-01-05.json",
+          "checksum": "sha256:fd61c59958471c3c6a2bd3127b060eee755cf07f3a8b2150c2014476d44d123b"
+        },
+        "1998-01-19": {
+          "path": "sources/eia-heating-oil/1998-01-19.json",
+          "checksum": "sha256:e94d8a4869dcaaa4002a97dc47fa23a75d1d0f3edf4c8170706fbc35193b150d"
+        },
+        "1998-02-02": {
+          "path": "sources/eia-heating-oil/1998-02-02.json",
+          "checksum": "sha256:6d79188b39a8cbc48815a59437dd38a3445618992bca4497267beb9901b645ca"
+        },
+        "1998-02-16": {
+          "path": "sources/eia-heating-oil/1998-02-16.json",
+          "checksum": "sha256:08a930cad176f9046cf276f46c3a3a2c6e543aef01088e0aac75f5094aed0ec5"
+        },
+        "1998-03-02": {
+          "path": "sources/eia-heating-oil/1998-03-02.json",
+          "checksum": "sha256:07dc6f3e7b2d1a53972fd9ddc52e9f131952f4ee476749393aa1309ca9ddc28b"
+        },
+        "1998-03-16": {
+          "path": "sources/eia-heating-oil/1998-03-16.json",
+          "checksum": "sha256:8c91fa6825870de3a8201663083c48cd3af9fd069fb926b1e45806e8faa89aee"
+        },
+        "1998-10-05": {
+          "path": "sources/eia-heating-oil/1998-10-05.json",
+          "checksum": "sha256:4904dd1ed385fb2fbb6eb2e504ef52f32d772b78997f9c38a6055280e3763537"
+        },
+        "1998-10-19": {
+          "path": "sources/eia-heating-oil/1998-10-19.json",
+          "checksum": "sha256:e41c8478dba24b22787f4f7ec0fd35a8c3639360a07e68a7012d1c31d5d1e761"
+        },
+        "1998-11-02": {
+          "path": "sources/eia-heating-oil/1998-11-02.json",
+          "checksum": "sha256:6564e8308622b71d5295dbe439da5673612403c692d080cc9f6357b969fe9993"
+        },
+        "1998-11-16": {
+          "path": "sources/eia-heating-oil/1998-11-16.json",
+          "checksum": "sha256:c760738199d7627372e40df0236cbceb81e9d5f9d99b6701637b3e9a6cda0f26"
+        },
+        "1998-12-07": {
+          "path": "sources/eia-heating-oil/1998-12-07.json",
+          "checksum": "sha256:806a2919d0252550f3fc0d3ee28bc9f48d3f7333373f748afc13c2d734a3b25f"
+        },
+        "1998-12-21": {
+          "path": "sources/eia-heating-oil/1998-12-21.json",
+          "checksum": "sha256:aa5357652960b8466fea8ad9ebd33662c0d6fe51a9f57509a62ff7b51c93e34d"
+        },
+        "1999-01-04": {
+          "path": "sources/eia-heating-oil/1999-01-04.json",
+          "checksum": "sha256:ee716eafa1b8a6adac26de5e709b6a75af67d0cc651780004fddf3ad15857860"
+        },
+        "1999-01-18": {
+          "path": "sources/eia-heating-oil/1999-01-18.json",
+          "checksum": "sha256:9ebbd3eb868cd524a13656047c6a7b1e99076ca52a9d05e82237f7d16b7d3a16"
+        },
+        "1999-02-01": {
+          "path": "sources/eia-heating-oil/1999-02-01.json",
+          "checksum": "sha256:3b637684316e20702f2fae9cf041d4bb46af9e51bb2e195bfd6cd4303ba1b548"
+        },
+        "1999-02-15": {
+          "path": "sources/eia-heating-oil/1999-02-15.json",
+          "checksum": "sha256:5008b566bcfac205c3fbf9cda518f88ab2eb99cabefa10e87d10dcf624e91a49"
+        },
+        "1999-03-01": {
+          "path": "sources/eia-heating-oil/1999-03-01.json",
+          "checksum": "sha256:dbb2b44c27787d6c5aa1b891e102612aee767386cdd1cb66ba8f0731f13c268a"
+        },
+        "1999-03-15": {
+          "path": "sources/eia-heating-oil/1999-03-15.json",
+          "checksum": "sha256:a5c9aa3856c5f6301cba8a22bce1cac9fa589d7d67aef3e09ba16749a1fbb1b4"
+        },
+        "1999-10-04": {
+          "path": "sources/eia-heating-oil/1999-10-04.json",
+          "checksum": "sha256:fb55abdd3c37332493e5d0f2ab252a39c72e3ea4058fbc132b941bd01ff71abc"
+        },
+        "1999-10-18": {
+          "path": "sources/eia-heating-oil/1999-10-18.json",
+          "checksum": "sha256:ed65c0829ac89ccf4910c1a6c9db4098cce84e93c037344d9cde59ba8b83dfff"
+        },
+        "1999-11-01": {
+          "path": "sources/eia-heating-oil/1999-11-01.json",
+          "checksum": "sha256:ff02bbfe455cea645415fbf940b488a566d06650e2a7f1d445a4fb5b9cdb059a"
+        },
+        "1999-11-15": {
+          "path": "sources/eia-heating-oil/1999-11-15.json",
+          "checksum": "sha256:4f4dbc89eb09c25a3915de6655570f30cdab41b1467af4f15c72ce82890cc9e8"
+        },
+        "1999-12-06": {
+          "path": "sources/eia-heating-oil/1999-12-06.json",
+          "checksum": "sha256:64b670281db36369284ca7a572d259fd3e7e9eddccaeddc2b434fddd84b2d6ff"
+        },
+        "1999-12-20": {
+          "path": "sources/eia-heating-oil/1999-12-20.json",
+          "checksum": "sha256:4a93dadeecbac738797052e09f5819ade44669a211136ac4899bd0650afa1a4b"
+        },
+        "2000-01-03": {
+          "path": "sources/eia-heating-oil/2000-01-03.json",
+          "checksum": "sha256:05e850147b24862241037270879e7f2ee70e429bce6267304664f019207d9b1a"
+        },
+        "2000-01-17": {
+          "path": "sources/eia-heating-oil/2000-01-17.json",
+          "checksum": "sha256:fe5d2a5d28f5743fbff9bbd126fdcfd62e10d0b09885a3306e84f8450bf34c33"
+        },
+        "2000-01-24": {
+          "path": "sources/eia-heating-oil/2000-01-24.json",
+          "checksum": "sha256:2b959355bb571236fdc6b48af7276aaba59bee0fa02a3e09fa0b5e1a116c2e45"
+        },
+        "2000-01-31": {
+          "path": "sources/eia-heating-oil/2000-01-31.json",
+          "checksum": "sha256:c9fa5ffbf67364aa8fec20d33f273daad479b28d7be7c12ae552424015ff6aca"
+        },
+        "2000-02-07": {
+          "path": "sources/eia-heating-oil/2000-02-07.json",
+          "checksum": "sha256:470924ca87e52c0ae85058ff2858ce7757aa2c5f1bad9feae924e1875b5c2635"
+        },
+        "2000-02-14": {
+          "path": "sources/eia-heating-oil/2000-02-14.json",
+          "checksum": "sha256:1452cdc2bba99341e3f63b936b7ca49f53e784294fff891bb795264b32e6186c"
+        },
+        "2000-02-21": {
+          "path": "sources/eia-heating-oil/2000-02-21.json",
+          "checksum": "sha256:5829f0757a68c312531b1e4d1351654e62f4f75a30d4866ce974c5bf264d656b"
+        },
+        "2000-02-28": {
+          "path": "sources/eia-heating-oil/2000-02-28.json",
+          "checksum": "sha256:6418856726e661de40e1b7120978ef6d80ba6e72a6062b16aebafc3a3c2318cf"
+        },
+        "2000-03-06": {
+          "path": "sources/eia-heating-oil/2000-03-06.json",
+          "checksum": "sha256:8d6b20da4368fae1245e6d48ebe0dd8bff804c58591391f1fcd17f3519e13076"
+        },
+        "2000-03-13": {
+          "path": "sources/eia-heating-oil/2000-03-13.json",
+          "checksum": "sha256:0e573cc537d78dc803d47820a3f5f917f4925a1c4af03436b54b4196e9959db3"
+        },
+        "2000-03-20": {
+          "path": "sources/eia-heating-oil/2000-03-20.json",
+          "checksum": "sha256:2c9337f171957862da985e283328fad2e0e8b1ed9cb5d6e4f4da8a78faa232c8"
+        },
+        "2000-10-02": {
+          "path": "sources/eia-heating-oil/2000-10-02.json",
+          "checksum": "sha256:6cb08568c687d0665e70f9db2ab513b9ff8feeef6a4a990ccc11dd5c9e99a177"
+        },
+        "2000-10-09": {
+          "path": "sources/eia-heating-oil/2000-10-09.json",
+          "checksum": "sha256:1eff06de255d4a33e2d63f085211a23cb302304e4b539f2d5ab545e63747f9e7"
+        },
+        "2000-10-16": {
+          "path": "sources/eia-heating-oil/2000-10-16.json",
+          "checksum": "sha256:c94ae9cb662ea12e6deeaf6fb0f08f319a4e70221a34bbd6be60fe2a35aa254f"
+        },
+        "2000-10-23": {
+          "path": "sources/eia-heating-oil/2000-10-23.json",
+          "checksum": "sha256:9f2637b0568d0b6a54754911e4b257c72b200d614a2ee476f18d9945e2da7e9b"
+        },
+        "2000-10-30": {
+          "path": "sources/eia-heating-oil/2000-10-30.json",
+          "checksum": "sha256:d244ba1f8f4d3af76f51d2fa5e900246206d367c8a4f136b46834436d394ebd8"
+        },
+        "2000-11-06": {
+          "path": "sources/eia-heating-oil/2000-11-06.json",
+          "checksum": "sha256:7c6a0f2216408deab10833ea387df2140d5ff6fb13513998f11a4fc350dfe2c9"
+        },
+        "2000-11-13": {
+          "path": "sources/eia-heating-oil/2000-11-13.json",
+          "checksum": "sha256:f6bfa71a686589354b41cb00ce80766b904bcabfaa0be09dd1c22c7d50fb381e"
+        },
+        "2000-11-20": {
+          "path": "sources/eia-heating-oil/2000-11-20.json",
+          "checksum": "sha256:1d150da2b5a5abe10cd05eb9df2374b78b7b5825d4bba140de190a956f696991"
+        },
+        "2000-11-27": {
+          "path": "sources/eia-heating-oil/2000-11-27.json",
+          "checksum": "sha256:bbaea67c0c7c9f31d3bb22d4dda43799ea6306902af615aa73287be7de395b87"
+        },
+        "2000-12-04": {
+          "path": "sources/eia-heating-oil/2000-12-04.json",
+          "checksum": "sha256:067027833e2bb393bfe285268e157f5fab00c9d6c8a0fa7550b8ad2921f575fc"
+        },
+        "2000-12-11": {
+          "path": "sources/eia-heating-oil/2000-12-11.json",
+          "checksum": "sha256:7640fbcc6470ccdcfd3ee19dda74faa23b7a7324e53b04fd229a99cfba741e8a"
+        },
+        "2000-12-18": {
+          "path": "sources/eia-heating-oil/2000-12-18.json",
+          "checksum": "sha256:e99f7a9d8731e6471a579427ffecb160f2874aa846515b4880984ea7a43b1b02"
+        },
+        "2000-12-25": {
+          "path": "sources/eia-heating-oil/2000-12-25.json",
+          "checksum": "sha256:3edf815f5560105e6d8e932c400f07ce0042147ef147edf8238c0ccdae3275c0"
+        },
+        "2001-01-01": {
+          "path": "sources/eia-heating-oil/2001-01-01.json",
+          "checksum": "sha256:8db84690b59046750ef30282f9bcf59c05813ffa73025eaeb23d7e7fc712b93f"
+        },
+        "2001-01-08": {
+          "path": "sources/eia-heating-oil/2001-01-08.json",
+          "checksum": "sha256:d29c1be8a4de81d9e07c7958b76aaa2d5c5df01655555d67875cea2ad1493dbe"
+        },
+        "2001-01-15": {
+          "path": "sources/eia-heating-oil/2001-01-15.json",
+          "checksum": "sha256:20b3271b9229cf15bb761eb6c9ae514e6dfd0a7baf1bf2c84927760aaae45189"
+        },
+        "2001-01-22": {
+          "path": "sources/eia-heating-oil/2001-01-22.json",
+          "checksum": "sha256:f8d952a1b3c6cbcc0c4379107e31c2238f7c4447d87e5171e6b6c16072e5edad"
+        },
+        "2001-01-29": {
+          "path": "sources/eia-heating-oil/2001-01-29.json",
+          "checksum": "sha256:6e3ae9665ad09373b3dd052cbca72eb4107c41b063a5de20a13d1ffec331095d"
+        },
+        "2001-02-05": {
+          "path": "sources/eia-heating-oil/2001-02-05.json",
+          "checksum": "sha256:91a2ff08d66a5a7132be29469d563605854798c066e409fd9936a2760f73d572"
+        },
+        "2001-02-12": {
+          "path": "sources/eia-heating-oil/2001-02-12.json",
+          "checksum": "sha256:ef9d550c2e71fae0be9d7f157038529e94c2a8695e97aab9b095196eab638a48"
+        },
+        "2001-02-19": {
+          "path": "sources/eia-heating-oil/2001-02-19.json",
+          "checksum": "sha256:a9117c1e743cc0436613f56d2891ce0d90f221d2174fa2ccfc89db7882e1cea3"
+        },
+        "2001-02-26": {
+          "path": "sources/eia-heating-oil/2001-02-26.json",
+          "checksum": "sha256:a6b505968c978344ac25615311634c979667739073da09c127a468f90ac3d2cf"
+        },
+        "2001-03-05": {
+          "path": "sources/eia-heating-oil/2001-03-05.json",
+          "checksum": "sha256:878b3271c1f94b8f133ae3e7901ac26e1b75ac44571368a304202081d50fec1e"
+        },
+        "2001-03-12": {
+          "path": "sources/eia-heating-oil/2001-03-12.json",
+          "checksum": "sha256:3d8c8dafd2665d8f02f91b36550bf3dd93d483795a78bf0009ce4bc0a1441e26"
+        },
+        "2001-03-19": {
+          "path": "sources/eia-heating-oil/2001-03-19.json",
+          "checksum": "sha256:94102d29698f8bd84ed0cbad4d50ad0164e89801984c73efefae08d20243180e"
+        },
+        "2001-10-01": {
+          "path": "sources/eia-heating-oil/2001-10-01.json",
+          "checksum": "sha256:52c25e084e1ffe7977c95f9889472a64d2aa25fcc71d6498d9eaf2f6e1b36f7a"
+        },
+        "2001-10-08": {
+          "path": "sources/eia-heating-oil/2001-10-08.json",
+          "checksum": "sha256:ed24edf9cc30088aee7179454c8fc8d2a145d29970d43c5f54026d99cf27c52e"
+        },
+        "2001-10-15": {
+          "path": "sources/eia-heating-oil/2001-10-15.json",
+          "checksum": "sha256:6bd45505455a31a9a3d21e713ece3378996cd099132248a731763ff975333964"
+        },
+        "2001-10-22": {
+          "path": "sources/eia-heating-oil/2001-10-22.json",
+          "checksum": "sha256:3f7068bfe9577d6316a871ad84e71f45a23dc91bea26594b4a79a6f2a61b20b9"
+        },
+        "2001-10-29": {
+          "path": "sources/eia-heating-oil/2001-10-29.json",
+          "checksum": "sha256:c29e41a8884f9d157e494cdda3c9da14e00e72573b523d8e449f4763e2eec7ec"
+        },
+        "2001-11-05": {
+          "path": "sources/eia-heating-oil/2001-11-05.json",
+          "checksum": "sha256:7bd079a1d1c83b27dbcf960fb127d217a6781486332389eefedf0a6778837863"
+        },
+        "2001-11-12": {
+          "path": "sources/eia-heating-oil/2001-11-12.json",
+          "checksum": "sha256:2d748f7983b572c071372fac815a49c13c851af6bcb0ceb9d570fbe1d4a5fe7f"
+        },
+        "2001-11-19": {
+          "path": "sources/eia-heating-oil/2001-11-19.json",
+          "checksum": "sha256:ddf7fd131b40aaf7739703eca52e5fbba93e45f9d070753fb323d4afdb1b3143"
+        },
+        "2001-11-26": {
+          "path": "sources/eia-heating-oil/2001-11-26.json",
+          "checksum": "sha256:f23b601a0106b88e7dabd64064a530b63b3626cd976c37c4c08cb241630e68d1"
+        },
+        "2001-12-03": {
+          "path": "sources/eia-heating-oil/2001-12-03.json",
+          "checksum": "sha256:dffa3b8a81b3aff95dcd64796f26a9c9d76cd9d26616e05ddc725d0e0d3d844b"
+        },
+        "2001-12-10": {
+          "path": "sources/eia-heating-oil/2001-12-10.json",
+          "checksum": "sha256:2c8ced8737e8fd4b5d2102f7e42e8eee43d384fa99c7403cbcf601b3edf73db0"
+        },
+        "2001-12-17": {
+          "path": "sources/eia-heating-oil/2001-12-17.json",
+          "checksum": "sha256:46c39dcf6abaa7af520079014325c1273838c085b3025f4ac04f7fac2ebd0181"
+        },
+        "2001-12-24": {
+          "path": "sources/eia-heating-oil/2001-12-24.json",
+          "checksum": "sha256:6f809c706b8277f50ce38bd196377ff7c60ce9ed7d072b8a4db4a1c30ac6b1f1"
+        },
+        "2001-12-31": {
+          "path": "sources/eia-heating-oil/2001-12-31.json",
+          "checksum": "sha256:65e4efbe77b284a7d86d97b5dda03c6d0eb61869b8065b8fc13f88afa584dfdf"
+        },
+        "2002-01-07": {
+          "path": "sources/eia-heating-oil/2002-01-07.json",
+          "checksum": "sha256:d659828a62becac90be04a2510a10c1d264d63a59d23b077a9c18ab17c26a510"
+        },
+        "2002-01-14": {
+          "path": "sources/eia-heating-oil/2002-01-14.json",
+          "checksum": "sha256:25a758bd21a680975db5a28662a6a3d325736fea8e1d319173b6e7e80722f6eb"
+        },
+        "2002-01-21": {
+          "path": "sources/eia-heating-oil/2002-01-21.json",
+          "checksum": "sha256:b6e1d238877d0157fce73ddbcc3d2a1167f74a6f96548293a472dfc829641a02"
+        },
+        "2002-01-28": {
+          "path": "sources/eia-heating-oil/2002-01-28.json",
+          "checksum": "sha256:ec35c517bbc1adb08439f5764b5b2fca3a62a7377f7b10f585747628aab1f197"
+        },
+        "2002-02-04": {
+          "path": "sources/eia-heating-oil/2002-02-04.json",
+          "checksum": "sha256:332faf8f96638b4ad5ab5147d4c58c218e4f7bf177b55569039ff050f887144b"
+        },
+        "2002-02-11": {
+          "path": "sources/eia-heating-oil/2002-02-11.json",
+          "checksum": "sha256:dba007c2e8109ca45963ebd9b5004fb79fb7d11b0bf6286dd946317b10cf265a"
+        },
+        "2002-02-18": {
+          "path": "sources/eia-heating-oil/2002-02-18.json",
+          "checksum": "sha256:0da8b11678366e6a6e564685024751ad261c32b027bd95ba09ebd174fef3dff5"
+        },
+        "2002-02-25": {
+          "path": "sources/eia-heating-oil/2002-02-25.json",
+          "checksum": "sha256:477e3cbe78bed82e7eec3c1b62789899cdc6a95fa38fb8898a093cf169e78b4a"
+        },
+        "2002-03-04": {
+          "path": "sources/eia-heating-oil/2002-03-04.json",
+          "checksum": "sha256:540e58a0393fd7ed400a8518a3ddb92d82c76377e15693b4c9ce455823a164c8"
+        },
+        "2002-03-11": {
+          "path": "sources/eia-heating-oil/2002-03-11.json",
+          "checksum": "sha256:ad535f5d548005e03f26c81aa04b61cb866699f5cfc99d0597212094f6893682"
+        },
+        "2002-03-18": {
+          "path": "sources/eia-heating-oil/2002-03-18.json",
+          "checksum": "sha256:bd69e1b0ba30d7d53265dca2d7ca2d914ed014511c2666e0cc4141b283436cc2"
+        },
+        "2002-10-07": {
+          "path": "sources/eia-heating-oil/2002-10-07.json",
+          "checksum": "sha256:fc3ae955aee99d5ed92f10915aacb349b8b1a608664edd7436d1b9e0658a6bf9"
+        },
+        "2002-10-14": {
+          "path": "sources/eia-heating-oil/2002-10-14.json",
+          "checksum": "sha256:f70440a4efc1e735177cb4a23a32f54f6d82f1e367eff6a596b12d34f1b87b1f"
+        },
+        "2002-10-21": {
+          "path": "sources/eia-heating-oil/2002-10-21.json",
+          "checksum": "sha256:5c09bf3bdb0439e429e79c69e7309e01980ec27746f0593aa38fe8c99c53f038"
+        },
+        "2002-10-28": {
+          "path": "sources/eia-heating-oil/2002-10-28.json",
+          "checksum": "sha256:b81e405b2d6e7087b6f3e629bbbd98da50b0b49ddffc051e112e46605f4d3b60"
+        },
+        "2002-11-04": {
+          "path": "sources/eia-heating-oil/2002-11-04.json",
+          "checksum": "sha256:cabe3b78dbde1338c2dd9e218927358ecdae2f58231ff46b37ef01dacab0253e"
+        },
+        "2002-11-11": {
+          "path": "sources/eia-heating-oil/2002-11-11.json",
+          "checksum": "sha256:660d1e88212549300f0542d366236f9d8d34fd3e1f554a997933bf19b572b3fc"
+        },
+        "2002-11-18": {
+          "path": "sources/eia-heating-oil/2002-11-18.json",
+          "checksum": "sha256:744ab504ebac805b088be52e7f581dd0947d61e4546b1a6f74e5038b3a345154"
+        },
+        "2002-11-25": {
+          "path": "sources/eia-heating-oil/2002-11-25.json",
+          "checksum": "sha256:13a47755b6b9b5658506fdefd43272c27efcb9e27254171fb1ad018e0faefed8"
+        },
+        "2002-12-02": {
+          "path": "sources/eia-heating-oil/2002-12-02.json",
+          "checksum": "sha256:7e0be4a3abafa474c0e3de4b7df1224ee241bda7e99f56ab093019824672ab01"
+        },
+        "2002-12-09": {
+          "path": "sources/eia-heating-oil/2002-12-09.json",
+          "checksum": "sha256:ffcffc1e2ba70d9e98d9ed7ef0e26e9243815d27f80f79d09fe0c7c2e71b74ae"
+        },
+        "2002-12-16": {
+          "path": "sources/eia-heating-oil/2002-12-16.json",
+          "checksum": "sha256:497f72b3ef36924c0822f96de89f0f97ad29959584bfc44f9b1f28515eebe4c5"
+        },
+        "2002-12-23": {
+          "path": "sources/eia-heating-oil/2002-12-23.json",
+          "checksum": "sha256:08bc305c1280bffad13c3531afd1dc0980ff72d6da4ebeb3dfe65884c2263800"
+        },
+        "2002-12-30": {
+          "path": "sources/eia-heating-oil/2002-12-30.json",
+          "checksum": "sha256:1faa324a0cf82a9d0d3f38d664b62927cd0a86cadf7833055b6cb61943e9065f"
+        },
+        "2003-01-06": {
+          "path": "sources/eia-heating-oil/2003-01-06.json",
+          "checksum": "sha256:80ea11bca72585b2ad544af9830315ab6189d5d4e29f6779c6aa7eb6b0bc5931"
+        },
+        "2003-01-13": {
+          "path": "sources/eia-heating-oil/2003-01-13.json",
+          "checksum": "sha256:6a020ed432cc9cc6f848d6fec424a287a1a1fa4c362aff973fd6ffbc5fd7fda9"
+        },
+        "2003-01-20": {
+          "path": "sources/eia-heating-oil/2003-01-20.json",
+          "checksum": "sha256:5c980941451e79ddb7efb0f451a9572e8deee3556467a30f0e7fb8bcba054cfb"
+        },
+        "2003-01-27": {
+          "path": "sources/eia-heating-oil/2003-01-27.json",
+          "checksum": "sha256:d7b4dff20942967b69246d4af4efde3b55a847b4283954e7a44e7a58ae41641f"
+        },
+        "2003-02-03": {
+          "path": "sources/eia-heating-oil/2003-02-03.json",
+          "checksum": "sha256:943b67249939d827a6db69b09a7d6d813d0e33510ee1e9be13774129dd32d402"
+        },
+        "2003-02-10": {
+          "path": "sources/eia-heating-oil/2003-02-10.json",
+          "checksum": "sha256:dd79cf52b76ef1c78bab65c0acce37caaee39105f78d15cf82196264e5a42c3c"
+        },
+        "2003-02-17": {
+          "path": "sources/eia-heating-oil/2003-02-17.json",
+          "checksum": "sha256:6ee7eeb5c80cdff326bcf77bab86454099dbcda8850e5b816cafec4999ab8590"
+        },
+        "2003-02-24": {
+          "path": "sources/eia-heating-oil/2003-02-24.json",
+          "checksum": "sha256:b703b0d9136cf2ee1ca9da32799790a08292436fd46aeebdb2c8c68d0014bf92"
+        },
+        "2003-03-03": {
+          "path": "sources/eia-heating-oil/2003-03-03.json",
+          "checksum": "sha256:462e86dd848574cece474d506abe202d2a40af198ee48e1447303fb2f092f557"
+        },
+        "2003-03-10": {
+          "path": "sources/eia-heating-oil/2003-03-10.json",
+          "checksum": "sha256:3f34e3a9dbadc31d50341c8b51146766a5328f6308467dd3fe2bcf75797f56a0"
+        },
+        "2003-03-17": {
+          "path": "sources/eia-heating-oil/2003-03-17.json",
+          "checksum": "sha256:e02ff9afe63d4dfb14ed60ee4ddfbce691612b939fe230d7b22bd8c574c76178"
+        },
+        "2003-10-06": {
+          "path": "sources/eia-heating-oil/2003-10-06.json",
+          "checksum": "sha256:63f0afe5ce14da884efeaba9c335d8ed446a3c926c9c9478feaadb0fa9abc85c"
+        },
+        "2003-10-13": {
+          "path": "sources/eia-heating-oil/2003-10-13.json",
+          "checksum": "sha256:3f55bf88f4d2e1465a8170b440907af6516e339b6d63eb47250d7b6479ef48c6"
+        },
+        "2003-10-20": {
+          "path": "sources/eia-heating-oil/2003-10-20.json",
+          "checksum": "sha256:e1e38368e2f13b7e4e810d8b7c194f9fe8237d5c56529aa012c29f6f5e1ddd9e"
+        },
+        "2003-10-27": {
+          "path": "sources/eia-heating-oil/2003-10-27.json",
+          "checksum": "sha256:86473759cdc47e25ff7b7d330003bbc55f03025614dca5a3a4718d9ae2c888f9"
+        },
+        "2003-11-03": {
+          "path": "sources/eia-heating-oil/2003-11-03.json",
+          "checksum": "sha256:a9df547001be03bd4bc7b347288741fd175daf2c885b739ad68496ef2d603c38"
+        },
+        "2003-11-10": {
+          "path": "sources/eia-heating-oil/2003-11-10.json",
+          "checksum": "sha256:d67c89edf4bc3a7c57ff3d7bb7b860ccd334b939bd25a7168c8d5fc5c5eb6a43"
+        },
+        "2003-11-17": {
+          "path": "sources/eia-heating-oil/2003-11-17.json",
+          "checksum": "sha256:a6e44ce15e43445ebe3e3bc95d09d630183fb6c516e63d8ea56827cea674c7f8"
+        },
+        "2003-11-24": {
+          "path": "sources/eia-heating-oil/2003-11-24.json",
+          "checksum": "sha256:2f82c6674faaede80f14deeb30b62b7b565669a7d04dfa6621af50e9c29a104e"
+        },
+        "2003-12-01": {
+          "path": "sources/eia-heating-oil/2003-12-01.json",
+          "checksum": "sha256:a746ef6e8ea04ab52b51524d319cc48cc2ab0530cf27c42b0610cb153475e013"
+        },
+        "2003-12-08": {
+          "path": "sources/eia-heating-oil/2003-12-08.json",
+          "checksum": "sha256:a16dafb4c4b16097ef2b2b67918f68efee59fd2ee7302fd30854ec316d966cb9"
+        },
+        "2003-12-15": {
+          "path": "sources/eia-heating-oil/2003-12-15.json",
+          "checksum": "sha256:a656ac0acd086c71b811dd4f3d77cff2b1bd057fe781da1e5b98db36f309ce06"
+        },
+        "2003-12-22": {
+          "path": "sources/eia-heating-oil/2003-12-22.json",
+          "checksum": "sha256:71bd1354a6462bbbacacade0b66dc1cad5c4e8ca5e6019a7fd7b452a5ed56d0f"
+        },
+        "2003-12-29": {
+          "path": "sources/eia-heating-oil/2003-12-29.json",
+          "checksum": "sha256:c103f542b55bc4a8602f3abde649a11b26b0ab1e98d32e47b2834a6f806e42dc"
+        },
+        "2004-01-05": {
+          "path": "sources/eia-heating-oil/2004-01-05.json",
+          "checksum": "sha256:0a2c1b2d33d92b3e37ffd63423bed8f3aedb6bcf493c8fcf29e17990d0ea246c"
+        },
+        "2004-01-12": {
+          "path": "sources/eia-heating-oil/2004-01-12.json",
+          "checksum": "sha256:0f388a981ded55d6ad2acaa9b6871868ef49cb6a9cc3e82026faced20faaca93"
+        },
+        "2004-01-19": {
+          "path": "sources/eia-heating-oil/2004-01-19.json",
+          "checksum": "sha256:8448c5375d1ded418e67cf2badc131ae0524c13631ad7b161b5cc0b1b9ca08d7"
+        },
+        "2004-01-26": {
+          "path": "sources/eia-heating-oil/2004-01-26.json",
+          "checksum": "sha256:36b33f12880ded515196e8980a916ab725386baca02957c13101edd6b8e624fb"
+        },
+        "2004-02-02": {
+          "path": "sources/eia-heating-oil/2004-02-02.json",
+          "checksum": "sha256:21f18f0aca83c6971fe3a9ec5f2ee0118627345e1ad6d4252f23d9138c314084"
+        },
+        "2004-02-09": {
+          "path": "sources/eia-heating-oil/2004-02-09.json",
+          "checksum": "sha256:5220706e43e5712de61d82c28dbddfee69f98e197fcf7fc28043b2d236b66952"
+        },
+        "2004-02-16": {
+          "path": "sources/eia-heating-oil/2004-02-16.json",
+          "checksum": "sha256:73c28599754565ffcd1cc8143a4809be39cf7b6ae1a571c8a0de4a5bf51d9867"
+        },
+        "2004-02-23": {
+          "path": "sources/eia-heating-oil/2004-02-23.json",
+          "checksum": "sha256:0f876628470f06212ed988546bb162701d31d3f76657af2bcf4fae93cc1d958a"
+        },
+        "2004-03-01": {
+          "path": "sources/eia-heating-oil/2004-03-01.json",
+          "checksum": "sha256:7b542e753133b444f4d674c9b1322a91984f67922b9580e0f63bfe50634747ee"
+        },
+        "2004-03-08": {
+          "path": "sources/eia-heating-oil/2004-03-08.json",
+          "checksum": "sha256:157e71769b8ebab4b7c11a35b4f566379bd51dd88237ffdf532b02ec4302253d"
+        },
+        "2004-03-15": {
+          "path": "sources/eia-heating-oil/2004-03-15.json",
+          "checksum": "sha256:053bd2f7fc1d5769a69197ff4e3d67ff7f96a2d052360429a0623f1ec75442d1"
+        },
+        "2004-10-04": {
+          "path": "sources/eia-heating-oil/2004-10-04.json",
+          "checksum": "sha256:197b07b75e91f23e25c59a9463d8afa83b84312c1a4091c3176ba7e3fb9b4888"
+        },
+        "2004-10-11": {
+          "path": "sources/eia-heating-oil/2004-10-11.json",
+          "checksum": "sha256:bdb02f56f81d91d85373a8bdc4625ef0d22bda8b0097cd60fb43838d908445be"
+        },
+        "2004-10-18": {
+          "path": "sources/eia-heating-oil/2004-10-18.json",
+          "checksum": "sha256:50f306db291bcf4ee69caad2df2bf24d3da16e074b9069c749b58766eb44c175"
+        },
+        "2004-10-25": {
+          "path": "sources/eia-heating-oil/2004-10-25.json",
+          "checksum": "sha256:8704ece895979481cd593f99b175ac3b30d315a87122f2336ec17f0534c231f0"
+        },
+        "2004-11-01": {
+          "path": "sources/eia-heating-oil/2004-11-01.json",
+          "checksum": "sha256:73c9249b78d85749d371ad8edcea24c2434a96e3ab3cf3319c04f48ba0d4242a"
+        },
+        "2004-11-08": {
+          "path": "sources/eia-heating-oil/2004-11-08.json",
+          "checksum": "sha256:36fd8454b76b1434075162990b708159d322a995ed494c5b5613650f9aff9c9e"
+        },
+        "2004-11-15": {
+          "path": "sources/eia-heating-oil/2004-11-15.json",
+          "checksum": "sha256:50bddc3e771f4dd6ed30909fd23e16f0e4d3389b5b3045effa8a28646dc1eba4"
+        },
+        "2004-11-22": {
+          "path": "sources/eia-heating-oil/2004-11-22.json",
+          "checksum": "sha256:20ae045bf4d41ab7954786b4a9a8770b40fc18824c357c5adde15498333f92a6"
+        },
+        "2004-11-29": {
+          "path": "sources/eia-heating-oil/2004-11-29.json",
+          "checksum": "sha256:118cc7d76c5c68963a1d21154adfe728dae0d1a28c1c981ffb2c9ddb8a7eb583"
+        },
+        "2004-12-06": {
+          "path": "sources/eia-heating-oil/2004-12-06.json",
+          "checksum": "sha256:ef04af4773a1339e48fe309e3ccdd2e2277c63fcab2505a05ac681b2cbf3408f"
+        },
+        "2004-12-13": {
+          "path": "sources/eia-heating-oil/2004-12-13.json",
+          "checksum": "sha256:22e827f233294536239389fc798a112adace17956d990a03be1e7493122d3b94"
+        },
+        "2004-12-20": {
+          "path": "sources/eia-heating-oil/2004-12-20.json",
+          "checksum": "sha256:473241b566bb1b70a66bd33152a7a99fafc4c69020b14de3bfc7da6299644f4c"
+        },
+        "2004-12-27": {
+          "path": "sources/eia-heating-oil/2004-12-27.json",
+          "checksum": "sha256:93dc461f2477716f2f6d5c66ad400b9936f4edb033329947e8f0edc389a09ebb"
+        },
+        "2005-01-03": {
+          "path": "sources/eia-heating-oil/2005-01-03.json",
+          "checksum": "sha256:b1e0447c233577c5bc283e47221e1987ac8b478eab504c7827203fe8e9a1a2ba"
+        },
+        "2005-01-10": {
+          "path": "sources/eia-heating-oil/2005-01-10.json",
+          "checksum": "sha256:5e272281e1cff7613e04bd89cd8025e62ef58b4bbac1cb1401da6bcd594c0718"
+        },
+        "2005-01-17": {
+          "path": "sources/eia-heating-oil/2005-01-17.json",
+          "checksum": "sha256:6d79905656728bf22c8f7db4e7b2fddba2c948dd6f1efe734f28e176c3af11df"
+        },
+        "2005-01-24": {
+          "path": "sources/eia-heating-oil/2005-01-24.json",
+          "checksum": "sha256:f126ce314a334aff92a771b7b4c1f03f98eb9f2f615b3ffcc455cde929064c6e"
+        },
+        "2005-01-31": {
+          "path": "sources/eia-heating-oil/2005-01-31.json",
+          "checksum": "sha256:40155a5b68cfc72d6945a69a87ea54de127266af23d33f5a305509a3fc9869a2"
+        },
+        "2005-02-07": {
+          "path": "sources/eia-heating-oil/2005-02-07.json",
+          "checksum": "sha256:44af61b05e23736906baf8b4738ffa46e29cd7d02378253d09d8d2f1d3ed483a"
+        },
+        "2005-02-14": {
+          "path": "sources/eia-heating-oil/2005-02-14.json",
+          "checksum": "sha256:2c36e6e16d4b8d59ebd4cb7903921099e67a585702d8446b0e73b6d74aec5eb2"
+        },
+        "2005-02-21": {
+          "path": "sources/eia-heating-oil/2005-02-21.json",
+          "checksum": "sha256:9ae6c8639e4fed422ebec7aef42fee46568f47702ad8339fb2acb30f1979efa6"
+        },
+        "2005-02-28": {
+          "path": "sources/eia-heating-oil/2005-02-28.json",
+          "checksum": "sha256:9b6a4fcb21f8fea2e104b138150507a4f3c475d5c1919d0d206fd59a5ee6c72a"
+        },
+        "2005-03-07": {
+          "path": "sources/eia-heating-oil/2005-03-07.json",
+          "checksum": "sha256:f644139b00e390ab536e5a8cdb4eae57364f87e9b7bfb47b14b18e13cf5f877b"
+        },
+        "2005-03-14": {
+          "path": "sources/eia-heating-oil/2005-03-14.json",
+          "checksum": "sha256:ae6e67dca33d8badb14ef1ffcee1cf2e98adff94dc3c8c05aca7875ee16e4d26"
+        },
+        "2005-10-03": {
+          "path": "sources/eia-heating-oil/2005-10-03.json",
+          "checksum": "sha256:4d51e25f10ef5998224228d979b38de8200d6e669c98b20859457ac28c3c35be"
+        },
+        "2005-10-10": {
+          "path": "sources/eia-heating-oil/2005-10-10.json",
+          "checksum": "sha256:7ae6a1c52f69fd91216e79fc932868cf7a696841c0e5d008b1b1533e3ddad40d"
+        },
+        "2005-10-17": {
+          "path": "sources/eia-heating-oil/2005-10-17.json",
+          "checksum": "sha256:2efd41968aacdca67bd68fff6c41d6a131141790cc62a36e6b8ace40b502b551"
+        },
+        "2005-10-24": {
+          "path": "sources/eia-heating-oil/2005-10-24.json",
+          "checksum": "sha256:101b4f771d09e5f268c5ea278ec6631a8937fe65cdae0e6eb2ee848014ed02ba"
+        },
+        "2005-10-31": {
+          "path": "sources/eia-heating-oil/2005-10-31.json",
+          "checksum": "sha256:846f3c81c17b6a555efc46442840dccfa7eb2c52a1ae7c22bf1d7370fc9c8ba6"
+        },
+        "2005-11-07": {
+          "path": "sources/eia-heating-oil/2005-11-07.json",
+          "checksum": "sha256:fb22a133bccc19e468aaae89eacd32711b787ca1bef81f70543d50400f2a0fdd"
+        },
+        "2005-11-14": {
+          "path": "sources/eia-heating-oil/2005-11-14.json",
+          "checksum": "sha256:e33edc6a488f6597b566245e5e6cda50c28c41df528da84c182595eb33d66fb2"
+        },
+        "2005-11-21": {
+          "path": "sources/eia-heating-oil/2005-11-21.json",
+          "checksum": "sha256:be7ee903662f7cf7ba7d60013961719f7f196bed4060233998a887dffeca04e9"
+        },
+        "2005-11-28": {
+          "path": "sources/eia-heating-oil/2005-11-28.json",
+          "checksum": "sha256:9db55415ca9baf86ca6981446d271579adeb63b09f2f7c1015032e342d01e0bf"
+        },
+        "2005-12-05": {
+          "path": "sources/eia-heating-oil/2005-12-05.json",
+          "checksum": "sha256:d9da3a0f41c75a36c803ec59996024fa99dc6d3c3215e377cc7209b230cd7f7b"
+        },
+        "2005-12-12": {
+          "path": "sources/eia-heating-oil/2005-12-12.json",
+          "checksum": "sha256:fdfc97b6bd63122d4167f64965b3d9986da02e2cb22da23e20ef4e05e4c1d9e5"
+        },
+        "2005-12-19": {
+          "path": "sources/eia-heating-oil/2005-12-19.json",
+          "checksum": "sha256:47af98d74ef5d0815976bb10f02b2a2ad83d9431d808a181497f4da0b16f6d1d"
+        },
+        "2005-12-26": {
+          "path": "sources/eia-heating-oil/2005-12-26.json",
+          "checksum": "sha256:d1240b3fcfb3631fca79c970da86e6493eb6e4b90d87e521e9b1870be56ab08e"
+        },
+        "2006-01-02": {
+          "path": "sources/eia-heating-oil/2006-01-02.json",
+          "checksum": "sha256:6b1f257cfae0d91aad687a9daff6bcf1ae31d3a2c81ed3568b757ba651fc346d"
+        },
+        "2006-01-09": {
+          "path": "sources/eia-heating-oil/2006-01-09.json",
+          "checksum": "sha256:a3bd6fbf164bab9d9fd32028fa1898f52c5a89bc10c765d7bf855b2ee23fdaae"
+        },
+        "2006-01-16": {
+          "path": "sources/eia-heating-oil/2006-01-16.json",
+          "checksum": "sha256:d48eb0ea0b6e80a683362a64d1da9f52424b9524228b806fc227809a1a64474a"
+        },
+        "2006-01-23": {
+          "path": "sources/eia-heating-oil/2006-01-23.json",
+          "checksum": "sha256:5de5e43ab7ddda7eda144ae91de31b9a43be9f2925a6f716296ba7c5526b4675"
+        },
+        "2006-01-30": {
+          "path": "sources/eia-heating-oil/2006-01-30.json",
+          "checksum": "sha256:bff4082ca3ad0d8c44dee9eb3f975ad97de02fb35dc4523730ef94500d5dc89e"
+        },
+        "2006-02-06": {
+          "path": "sources/eia-heating-oil/2006-02-06.json",
+          "checksum": "sha256:cae2649d8ca3a113352d57dc9aa021940118178f003e9ad6101b2e49ce019264"
+        },
+        "2006-02-13": {
+          "path": "sources/eia-heating-oil/2006-02-13.json",
+          "checksum": "sha256:7caf5e80e13016cee4641021e98395e2fa1741e01f716f89b2389f93957b705a"
+        },
+        "2006-02-20": {
+          "path": "sources/eia-heating-oil/2006-02-20.json",
+          "checksum": "sha256:b6dd8d24938e3333389d3aec3f5dbcd9868583a489060a297ab5ef6cbbab215d"
+        },
+        "2006-02-27": {
+          "path": "sources/eia-heating-oil/2006-02-27.json",
+          "checksum": "sha256:0d1acc241154642215ef2fab2d76f0a36e12d64ce8f89e19b244c86e563cb5d7"
+        },
+        "2006-03-06": {
+          "path": "sources/eia-heating-oil/2006-03-06.json",
+          "checksum": "sha256:0a54df42b5098cdb5d188b3bb180e54df4ca17432a7588e18b890cb9d777c86b"
+        },
+        "2006-03-13": {
+          "path": "sources/eia-heating-oil/2006-03-13.json",
+          "checksum": "sha256:0df523ce0e394d63ddce92891ce32bbba7831bdbb4579d8ee21665d33d90b4f7"
+        },
+        "2006-10-02": {
+          "path": "sources/eia-heating-oil/2006-10-02.json",
+          "checksum": "sha256:130c45bea8a5ee538c83db39c9bf9400e01ca1af3a2dd664bfb2ae09879139d4"
+        },
+        "2006-10-09": {
+          "path": "sources/eia-heating-oil/2006-10-09.json",
+          "checksum": "sha256:968175f915fce6fa27dd6a70cb4505746faa51b5b7c12abe6f817ffa882c8aad"
+        },
+        "2006-10-16": {
+          "path": "sources/eia-heating-oil/2006-10-16.json",
+          "checksum": "sha256:fbcf129eeb446193f351cbb0f82ec8febf54f5aa24d4f6bb3911c15b1e16aa90"
+        },
+        "2006-10-23": {
+          "path": "sources/eia-heating-oil/2006-10-23.json",
+          "checksum": "sha256:68ed55bdc68abc8ad915e4927dc1bca5b6010d6f137041fd12e64511dcd87c92"
+        },
+        "2006-10-30": {
+          "path": "sources/eia-heating-oil/2006-10-30.json",
+          "checksum": "sha256:410f910fe41967606db5ca7a0592c817f5d92f50f3559143ed90bfe38177bbeb"
+        },
+        "2006-11-06": {
+          "path": "sources/eia-heating-oil/2006-11-06.json",
+          "checksum": "sha256:83c8b8da5ec6bbe3a35b75c8085af1bed9c7b8f88dba1c8238b546d81a0f9687"
+        },
+        "2006-11-13": {
+          "path": "sources/eia-heating-oil/2006-11-13.json",
+          "checksum": "sha256:e259d68601e6d094d2eb01ff9da99d5ab5fa287d3f54bdbacbe02016827072b4"
+        },
+        "2006-11-20": {
+          "path": "sources/eia-heating-oil/2006-11-20.json",
+          "checksum": "sha256:203857835d48b009b9f8ba8aa001726a1e758d902c4c1b3e3f2beb9f5992810d"
+        },
+        "2006-11-27": {
+          "path": "sources/eia-heating-oil/2006-11-27.json",
+          "checksum": "sha256:b0b7cd866f21961d7fd69be364e355d905b3636ddb271e1ef5945d5100a430c5"
+        },
+        "2006-12-04": {
+          "path": "sources/eia-heating-oil/2006-12-04.json",
+          "checksum": "sha256:435d2f2f7a112e2bda77fb31938a7c24cd6ad88b51a315cc8b203d216ae970f9"
+        },
+        "2006-12-11": {
+          "path": "sources/eia-heating-oil/2006-12-11.json",
+          "checksum": "sha256:afb84cc7a93ab0293a2b0d1cdff1f3007bc88a65db76099113047c4aabb9e073"
+        },
+        "2006-12-18": {
+          "path": "sources/eia-heating-oil/2006-12-18.json",
+          "checksum": "sha256:e964ca309096b04da40f3f8da0443226954da7d7a1581cc926ade104349675ac"
+        },
+        "2006-12-25": {
+          "path": "sources/eia-heating-oil/2006-12-25.json",
+          "checksum": "sha256:7795fe1fda2d2d4703e8223700e1828dfbc3218a5403b6cb9d3c4e51d04e5a6d"
+        },
+        "2007-01-01": {
+          "path": "sources/eia-heating-oil/2007-01-01.json",
+          "checksum": "sha256:363d398ea5a10dc53f01d1a0d5e4743a1963312bd3310f641a140b80c113280d"
+        },
+        "2007-01-08": {
+          "path": "sources/eia-heating-oil/2007-01-08.json",
+          "checksum": "sha256:b9d9d71649f233abf56d3e231b3a7e8186d7aaf0777418272178e308daaffc58"
+        },
+        "2007-01-15": {
+          "path": "sources/eia-heating-oil/2007-01-15.json",
+          "checksum": "sha256:7dd96505694136e2a94aa00b8bc8655b61275a6d89cfc2dc87641891c3ae7842"
+        },
+        "2007-01-22": {
+          "path": "sources/eia-heating-oil/2007-01-22.json",
+          "checksum": "sha256:854c449ef9846a883757d344cf9dd2bc1885aef6435fff2a758eb33a79d000f8"
+        },
+        "2007-01-29": {
+          "path": "sources/eia-heating-oil/2007-01-29.json",
+          "checksum": "sha256:ec3fd02893debe76b7ad63661f82f132a98527326d6c8a9537ee52a3226712b8"
+        },
+        "2007-02-05": {
+          "path": "sources/eia-heating-oil/2007-02-05.json",
+          "checksum": "sha256:c1d35c251ca496224bc44aec57c8198c0b68f085bdcae0d90e2101f8ef86e3db"
+        },
+        "2007-02-12": {
+          "path": "sources/eia-heating-oil/2007-02-12.json",
+          "checksum": "sha256:08525c3474a2908c6c7579b14a578bef48847278b15081d925574e777afce716"
+        },
+        "2007-02-19": {
+          "path": "sources/eia-heating-oil/2007-02-19.json",
+          "checksum": "sha256:be60c4cd35d0eb86d2ae970cd0e0c6aea12b8513f2af48a0992ff53be30ccf44"
+        },
+        "2007-02-26": {
+          "path": "sources/eia-heating-oil/2007-02-26.json",
+          "checksum": "sha256:a83ddaa55d580e4f8deecdb31c529fdcb25b2821dd942c23d4cf407672586a0f"
+        },
+        "2007-03-05": {
+          "path": "sources/eia-heating-oil/2007-03-05.json",
+          "checksum": "sha256:94022df1416abe02ae1b834e59b075b7e12380fe1783c3f76ab3b32af1fb1c21"
+        },
+        "2007-03-12": {
+          "path": "sources/eia-heating-oil/2007-03-12.json",
+          "checksum": "sha256:677dcac565d37f53885af32653d4caed1d8e1a9455bd87ff40eaf12821cc3afb"
+        },
+        "2007-10-08": {
+          "path": "sources/eia-heating-oil/2007-10-08.json",
+          "checksum": "sha256:03ad5f31e3b6119f40848db5cd7100d9ccddd438c2ecea42627f563dc5d15427"
+        },
+        "2007-10-15": {
+          "path": "sources/eia-heating-oil/2007-10-15.json",
+          "checksum": "sha256:d690f96d819c7600f776f6d326ec9fe901db976f23e27777eee5d1bfc7db15cb"
+        },
+        "2007-10-22": {
+          "path": "sources/eia-heating-oil/2007-10-22.json",
+          "checksum": "sha256:39211cb5724de22f8529b5685f594dc42ddadeb0850d0db835434542b8db3f12"
+        },
+        "2007-10-29": {
+          "path": "sources/eia-heating-oil/2007-10-29.json",
+          "checksum": "sha256:da12e1f6dc842e51ce0b1ee58ad612e9690c149cf0a9d1d9346d8dcfe36b74c5"
+        },
+        "2007-11-05": {
+          "path": "sources/eia-heating-oil/2007-11-05.json",
+          "checksum": "sha256:a2e9537e805105b92713225d4423c9c687f50327064e83560496759dffc89d5f"
+        },
+        "2007-11-12": {
+          "path": "sources/eia-heating-oil/2007-11-12.json",
+          "checksum": "sha256:148394daa5a34adb4c2064696f833e589cfc34e675f54468f6dcb90f718c420c"
+        },
+        "2007-11-19": {
+          "path": "sources/eia-heating-oil/2007-11-19.json",
+          "checksum": "sha256:94f41128b504900b717ef9da0f01ae5b8262a60f3f27c493fa5378fcab1840b3"
+        },
+        "2007-11-26": {
+          "path": "sources/eia-heating-oil/2007-11-26.json",
+          "checksum": "sha256:7b89400a316ac06cc323849511de19ffea1cbcc58ad2ae7e54a3a05e52fc7b9f"
+        },
+        "2007-12-03": {
+          "path": "sources/eia-heating-oil/2007-12-03.json",
+          "checksum": "sha256:6219a905b851220ee3e224071a86b750cf5e9c34cd81964dfd7e62e98979b805"
+        },
+        "2007-12-10": {
+          "path": "sources/eia-heating-oil/2007-12-10.json",
+          "checksum": "sha256:99cba3ba2b11841f5e318fbf7a9863346ba2c72e18fd517ba7b2ee20acf05449"
+        },
+        "2007-12-17": {
+          "path": "sources/eia-heating-oil/2007-12-17.json",
+          "checksum": "sha256:3e2ba8898c8011c86f3831ecc651abe483eb6826c85c278f7088b9e46b33076a"
+        },
+        "2007-12-24": {
+          "path": "sources/eia-heating-oil/2007-12-24.json",
+          "checksum": "sha256:7e456aad5d9b0da5750b541396ee459d2c530a69a115aec4eeeb65109b7148d2"
+        },
+        "2007-12-31": {
+          "path": "sources/eia-heating-oil/2007-12-31.json",
+          "checksum": "sha256:7bc66ce3057e2589df27ade10a9a98fd13a0f83f918fe85df9683b4cac3b4a64"
+        },
+        "2008-01-07": {
+          "path": "sources/eia-heating-oil/2008-01-07.json",
+          "checksum": "sha256:c8dbb65b495e745160e5e0db41a6aa51d3240bfd8f0fc691e6e6f32613958157"
+        },
+        "2008-01-14": {
+          "path": "sources/eia-heating-oil/2008-01-14.json",
+          "checksum": "sha256:54aa412e5ca09210e072448120c9329f740f3918c42e631f394ccc346abb40f5"
+        },
+        "2008-01-21": {
+          "path": "sources/eia-heating-oil/2008-01-21.json",
+          "checksum": "sha256:fe477625479da8d12f70310c5417d7aed5eb1c06dc991d4adc0bd05b2a3c146b"
+        },
+        "2008-01-28": {
+          "path": "sources/eia-heating-oil/2008-01-28.json",
+          "checksum": "sha256:5d31f8e547048ab6875f3de3d39cae999802836a4dcc3f3c3e40ec389372912b"
+        },
+        "2008-02-04": {
+          "path": "sources/eia-heating-oil/2008-02-04.json",
+          "checksum": "sha256:92959c907c84e26123c7dfc573d034bca90a0db124c3cadc39eb98954e7215ac"
+        },
+        "2008-02-11": {
+          "path": "sources/eia-heating-oil/2008-02-11.json",
+          "checksum": "sha256:0e3b6a566b83729cdc31120b2aa41abdb96efaf7a04404127f671a07e78a33c1"
+        },
+        "2008-02-18": {
+          "path": "sources/eia-heating-oil/2008-02-18.json",
+          "checksum": "sha256:da83b9eea460c16be7a230e7a71a4b8ce462706e1aea69a81002b4a1f6e8148b"
+        },
+        "2008-02-25": {
+          "path": "sources/eia-heating-oil/2008-02-25.json",
+          "checksum": "sha256:c21973e24885b0c4c497bb93240e3fc7057cf3905ebac27819c41ad4a14670ab"
+        },
+        "2008-03-03": {
+          "path": "sources/eia-heating-oil/2008-03-03.json",
+          "checksum": "sha256:9e61ef846da82a1a0325e64fa1726e93d0453beb83a22281f896b0b5765d023a"
+        },
+        "2008-03-10": {
+          "path": "sources/eia-heating-oil/2008-03-10.json",
+          "checksum": "sha256:90602a06e41d69aa350a0ea402ce62959f412acb1f330413e23bb382ca2ff86f"
+        },
+        "2008-03-17": {
+          "path": "sources/eia-heating-oil/2008-03-17.json",
+          "checksum": "sha256:3d46fb60588e135db43d42a4d2cb5127f5ced0fd06a3b9604e3d3298f53e9e97"
+        },
+        "2008-10-06": {
+          "path": "sources/eia-heating-oil/2008-10-06.json",
+          "checksum": "sha256:d6e9751e7f8212f52d332b38efb531fe09a730f0a42593c1235725b796d437c6"
+        },
+        "2008-10-13": {
+          "path": "sources/eia-heating-oil/2008-10-13.json",
+          "checksum": "sha256:04ea4216c86a2009c5cd86e7b266a5ee5d2671bf26a0cf0386dae8668afcd78e"
+        },
+        "2008-10-20": {
+          "path": "sources/eia-heating-oil/2008-10-20.json",
+          "checksum": "sha256:3f08aaba5a26016245888365f1f016ecaaf5d149b8df1098b7b18b57f7c3f100"
+        },
+        "2008-10-27": {
+          "path": "sources/eia-heating-oil/2008-10-27.json",
+          "checksum": "sha256:3148bfd8830ef8742cc20de8c9c355c47a21bd3671bdac05c662b79926bdc5b5"
+        },
+        "2008-11-03": {
+          "path": "sources/eia-heating-oil/2008-11-03.json",
+          "checksum": "sha256:f2b25467f9a44a2b7d5b08206c8d4a2bd344cbc0fd81600afe58ab3bd7656336"
+        },
+        "2008-11-10": {
+          "path": "sources/eia-heating-oil/2008-11-10.json",
+          "checksum": "sha256:8be3bfeddf3098041fec8618156c368f0fd9941dc3bafaf3b53b452b682da31a"
+        },
+        "2008-11-17": {
+          "path": "sources/eia-heating-oil/2008-11-17.json",
+          "checksum": "sha256:f2db8bdc0076d28ec9a516edd559502f5066c81d98bb249285623f19dcef4064"
+        },
+        "2008-11-24": {
+          "path": "sources/eia-heating-oil/2008-11-24.json",
+          "checksum": "sha256:961b20f68f32cfeb7c0a4b376889dc2a4217a358568803084879b3fa025f96d4"
+        },
+        "2008-12-01": {
+          "path": "sources/eia-heating-oil/2008-12-01.json",
+          "checksum": "sha256:4c78b2b9d53426e38c071c3af00ac3a69d962f83e95b65586df48069f64e1d5d"
+        },
+        "2008-12-08": {
+          "path": "sources/eia-heating-oil/2008-12-08.json",
+          "checksum": "sha256:bc01e768ddc0228047bcc1caf0e2475d8e6807014a34b10dbdef458b0488f149"
+        },
+        "2008-12-15": {
+          "path": "sources/eia-heating-oil/2008-12-15.json",
+          "checksum": "sha256:e6d89a1fd274b4d2fbb42731a260e0b1e4d0f22d457305c44d042aa13a2e8f0f"
+        },
+        "2008-12-22": {
+          "path": "sources/eia-heating-oil/2008-12-22.json",
+          "checksum": "sha256:c68c752a27875997c51f702adcb741c44c8c5884c5df50dd4671e3f0ee1c2171"
+        },
+        "2008-12-29": {
+          "path": "sources/eia-heating-oil/2008-12-29.json",
+          "checksum": "sha256:d9b75b348b6a1d323ca7ee2f02d2163561a3d75c7a801a0977341c5b5f221aab"
+        },
+        "2009-01-05": {
+          "path": "sources/eia-heating-oil/2009-01-05.json",
+          "checksum": "sha256:954e9862f836d8606b2786a6177cf7c50f58d6a967e6532fad405daf4911e8e9"
+        },
+        "2009-01-12": {
+          "path": "sources/eia-heating-oil/2009-01-12.json",
+          "checksum": "sha256:a104c58dc4762550db793035c53093d32dcaa3b7ad0472e24b30de1e89d1ed24"
+        },
+        "2009-01-19": {
+          "path": "sources/eia-heating-oil/2009-01-19.json",
+          "checksum": "sha256:438f9290a87fa884aea35d43f2d23c5cffbcc3284f1e787244ae0158b53a773b"
+        },
+        "2009-01-26": {
+          "path": "sources/eia-heating-oil/2009-01-26.json",
+          "checksum": "sha256:a247d2a021a2adcb43a924100fe596e7e4d0fa9fd10ccd92ed68c90339eea1e3"
+        },
+        "2009-02-02": {
+          "path": "sources/eia-heating-oil/2009-02-02.json",
+          "checksum": "sha256:857a6c881577b33d0947f017fa73dcd22c339f70e38d80727b9acc3efc210e16"
+        },
+        "2009-02-09": {
+          "path": "sources/eia-heating-oil/2009-02-09.json",
+          "checksum": "sha256:45bb96418287e4490c256861d59db6658b26212fb794aa389f55f58ecfe284ed"
+        },
+        "2009-02-16": {
+          "path": "sources/eia-heating-oil/2009-02-16.json",
+          "checksum": "sha256:01ae6d3c0d8075f4ab5da7c8252177cbb15aad9f0927dd9f65be74622e3edde8"
+        },
+        "2009-02-23": {
+          "path": "sources/eia-heating-oil/2009-02-23.json",
+          "checksum": "sha256:c7c32c6e6b2c7785fcb8f3584f0c722cb96d09e62df653389ad482ea28c77f09"
+        },
+        "2009-03-02": {
+          "path": "sources/eia-heating-oil/2009-03-02.json",
+          "checksum": "sha256:a9c91fa29e938fa31357f9c9e61fa3e13c08ee89256051347caff0ec1e6a7cf6"
+        },
+        "2009-03-09": {
+          "path": "sources/eia-heating-oil/2009-03-09.json",
+          "checksum": "sha256:4565c58e70367642e483648c802c687c7bef4a431e85b7123ea8e326647488cb"
+        },
+        "2009-03-16": {
+          "path": "sources/eia-heating-oil/2009-03-16.json",
+          "checksum": "sha256:6f75a10ecfb6de25e5334be92b82ef5a831f1c96c35e9250b46fe53ee8eb4348"
+        },
+        "2009-10-05": {
+          "path": "sources/eia-heating-oil/2009-10-05.json",
+          "checksum": "sha256:c69285b234c604aa1f6b3fd44b5bee44000961c90e31d3bd9cbdc95c7cec1ec5"
+        },
+        "2009-10-12": {
+          "path": "sources/eia-heating-oil/2009-10-12.json",
+          "checksum": "sha256:ce6417a1da87e9742a3085b3af6ec273988d05c4a0ba3e562b9b5c2be839d50c"
+        },
+        "2009-10-19": {
+          "path": "sources/eia-heating-oil/2009-10-19.json",
+          "checksum": "sha256:52d3ed65c2db133b86b49a86a115f7844e9822f7889613514bb7961574a6ac4a"
+        },
+        "2009-10-26": {
+          "path": "sources/eia-heating-oil/2009-10-26.json",
+          "checksum": "sha256:0ad20a2521d2f272e6b044c6f68b5d7eef13409ffb2b539167cdf4ace2d707ef"
+        },
+        "2009-11-02": {
+          "path": "sources/eia-heating-oil/2009-11-02.json",
+          "checksum": "sha256:f3ff8ff37ca747bfaf6b6ea382585a9ccafa522c0a890b10703a94b6643a1374"
+        },
+        "2009-11-09": {
+          "path": "sources/eia-heating-oil/2009-11-09.json",
+          "checksum": "sha256:bb36a9401e5e0749d18530f716bf8c96cdccef0c0137af02d675b177952b2f96"
+        },
+        "2009-11-16": {
+          "path": "sources/eia-heating-oil/2009-11-16.json",
+          "checksum": "sha256:aa8c4f21057694b1752b14f3e068cf4fcb9cd6b972391c09f2c1dc675add5211"
+        },
+        "2009-11-23": {
+          "path": "sources/eia-heating-oil/2009-11-23.json",
+          "checksum": "sha256:31379e891259fda8db725fd4c3b203ecd414ac38797d190b27ff7c9e449d0b6f"
+        },
+        "2009-11-30": {
+          "path": "sources/eia-heating-oil/2009-11-30.json",
+          "checksum": "sha256:dbdff2d1cb4f0553f25b9f80d7597b2a02da45e2d12da621a1c9ad3ec9f0fe3b"
+        },
+        "2009-12-07": {
+          "path": "sources/eia-heating-oil/2009-12-07.json",
+          "checksum": "sha256:ad6b1a5a5abc891bc16069882b9ca120ec96a17c66b4f46fb34b25919382f3c3"
+        },
+        "2009-12-14": {
+          "path": "sources/eia-heating-oil/2009-12-14.json",
+          "checksum": "sha256:1f10ee0bc614c31d689efacdab14a9dcf2dc934d4834d430cec96e9299909736"
+        },
+        "2009-12-21": {
+          "path": "sources/eia-heating-oil/2009-12-21.json",
+          "checksum": "sha256:1da5c33f3b7878b7c9de1737124723a596946044eaf7608ce9c274b8c5090baf"
+        },
+        "2009-12-28": {
+          "path": "sources/eia-heating-oil/2009-12-28.json",
+          "checksum": "sha256:1c627429d4158fd0cfd8a8f5824b295fde168112cd2fa2bb0dce7902a7686c37"
+        },
+        "2010-01-04": {
+          "path": "sources/eia-heating-oil/2010-01-04.json",
+          "checksum": "sha256:2d7f2f21560c92c13613f5e2bd54e616b12e8ac99fdd32c84dc3ac46c97d09da"
+        },
+        "2010-01-11": {
+          "path": "sources/eia-heating-oil/2010-01-11.json",
+          "checksum": "sha256:b4ce6064211ed11857ea5f7c23423f402a493d0c33914a41617187c1d35661a0"
+        },
+        "2010-01-18": {
+          "path": "sources/eia-heating-oil/2010-01-18.json",
+          "checksum": "sha256:5346e3436dc09b1aaf405370c418990e350162271c434ff12d7d95f4fd5078aa"
+        },
+        "2010-01-25": {
+          "path": "sources/eia-heating-oil/2010-01-25.json",
+          "checksum": "sha256:c3a04e49e97d59c743ceaf0f9c3f8c19b3cebfb2fdb9a8b737e7c49d3c7af88b"
+        },
+        "2010-02-01": {
+          "path": "sources/eia-heating-oil/2010-02-01.json",
+          "checksum": "sha256:0405f022291dd87cf501bc059d3d653db91ca323f4bc26416c8fa0b440e394fe"
+        },
+        "2010-02-08": {
+          "path": "sources/eia-heating-oil/2010-02-08.json",
+          "checksum": "sha256:a5237a6dde7927b91c8aeeb2e8390c53ec64d74e2c017c4a0de1f24ef900d46e"
+        },
+        "2010-02-15": {
+          "path": "sources/eia-heating-oil/2010-02-15.json",
+          "checksum": "sha256:8cbad40d2b72ffce0b7bdd0c5f2693ba42ccc33319356035d485580683171619"
+        },
+        "2010-02-22": {
+          "path": "sources/eia-heating-oil/2010-02-22.json",
+          "checksum": "sha256:27e315cefea158e252297dddf12b876848f01b5f63a910117eba646130cc350c"
+        },
+        "2010-03-01": {
+          "path": "sources/eia-heating-oil/2010-03-01.json",
+          "checksum": "sha256:bea0613e793262d50488d2d35c210afe971505f3e6245aa64c5d384ce7002703"
+        },
+        "2010-03-08": {
+          "path": "sources/eia-heating-oil/2010-03-08.json",
+          "checksum": "sha256:2ef5dab03b144c50cfc47d9a25c0b473a0b50e808f8d7c3d4614d3130347d868"
+        },
+        "2010-03-15": {
+          "path": "sources/eia-heating-oil/2010-03-15.json",
+          "checksum": "sha256:483bc723577933b902fdd15f7880a934677a143671025f6e584bbe458f4978e2"
+        },
+        "2010-10-04": {
+          "path": "sources/eia-heating-oil/2010-10-04.json",
+          "checksum": "sha256:f2e77bfb2bb8e40d4c1a8cfc0da114037844acb5a10501b4b01256d17baff47d"
+        },
+        "2010-10-11": {
+          "path": "sources/eia-heating-oil/2010-10-11.json",
+          "checksum": "sha256:278e702e928b2f7f490c940728048aa3dd4724a2e3759ce7d9a6e3564aee326a"
+        },
+        "2010-10-18": {
+          "path": "sources/eia-heating-oil/2010-10-18.json",
+          "checksum": "sha256:493e6e6be3ebe1c67111f933171802ef210503066aa016c24372e0638495d694"
+        },
+        "2010-10-25": {
+          "path": "sources/eia-heating-oil/2010-10-25.json",
+          "checksum": "sha256:6d595bb467b6595a21b92bef5df579a8ae025fe39cfe7eb24b67237256c953dc"
+        },
+        "2010-11-01": {
+          "path": "sources/eia-heating-oil/2010-11-01.json",
+          "checksum": "sha256:bb925469a063de721ce0cf9f7adbacb57a61b72066a9955509811a7ef8ffdc18"
+        },
+        "2010-11-08": {
+          "path": "sources/eia-heating-oil/2010-11-08.json",
+          "checksum": "sha256:0097436bd4021bb2f1a9eb7368d702ba65c5af89547d58082800f299c7383373"
+        },
+        "2010-11-15": {
+          "path": "sources/eia-heating-oil/2010-11-15.json",
+          "checksum": "sha256:be6b420a5544588c61717716687a0fd5b89bc982209f140cbb6111a02840e6d4"
+        },
+        "2010-11-22": {
+          "path": "sources/eia-heating-oil/2010-11-22.json",
+          "checksum": "sha256:2e8696b7df77ace9d3f14f2ef0fbec55dabc208235e86e2d0a92c36bf1f44e7e"
+        },
+        "2010-11-29": {
+          "path": "sources/eia-heating-oil/2010-11-29.json",
+          "checksum": "sha256:5ddcc21aa46e1b87616df570d0e1665c5021d4a41a21283195649161414a692f"
+        },
+        "2010-12-06": {
+          "path": "sources/eia-heating-oil/2010-12-06.json",
+          "checksum": "sha256:4188237aa9b7338f3aa43b1027ef00eb9dc14151224f4ab25083d3b7f591d955"
+        },
+        "2010-12-13": {
+          "path": "sources/eia-heating-oil/2010-12-13.json",
+          "checksum": "sha256:fdee3138c1320cf56e501ca269bbf785e412897839c28710134bfda6d139a309"
+        },
+        "2010-12-20": {
+          "path": "sources/eia-heating-oil/2010-12-20.json",
+          "checksum": "sha256:f2a2141eaef73f9ab31a7a847a44dbf0ecd35e5edef715f83f0279502b25bdda"
+        },
+        "2010-12-27": {
+          "path": "sources/eia-heating-oil/2010-12-27.json",
+          "checksum": "sha256:f80d51272db8251fa9ff5344edc68bff76003e4cf2cdade2579385d9ec5e154f"
+        },
+        "2011-01-03": {
+          "path": "sources/eia-heating-oil/2011-01-03.json",
+          "checksum": "sha256:95109dd3ab40e257a8727f03abc0e8d747fbf32c835b0dc54fa34feb1e04daed"
+        },
+        "2011-01-10": {
+          "path": "sources/eia-heating-oil/2011-01-10.json",
+          "checksum": "sha256:1105cc6f2aa509003e89d4f40ffbef66c863a7a2ff430c5f57a3e2cc873a0582"
+        },
+        "2011-01-17": {
+          "path": "sources/eia-heating-oil/2011-01-17.json",
+          "checksum": "sha256:5fd9ba1d12dd3257f7392321273ef558cad5bc5f739e665c30b149ebdfb9d3af"
+        },
+        "2011-01-24": {
+          "path": "sources/eia-heating-oil/2011-01-24.json",
+          "checksum": "sha256:c2481dddeae70da1039e1b95a4df62eb70e25faf468037104dc247c80cf170c5"
+        },
+        "2011-01-31": {
+          "path": "sources/eia-heating-oil/2011-01-31.json",
+          "checksum": "sha256:bce49d2b3380aaef7da442c531f153211773382b05d1a77182193b77a5feee85"
+        },
+        "2011-02-07": {
+          "path": "sources/eia-heating-oil/2011-02-07.json",
+          "checksum": "sha256:79524ef8ac09b9182c5d0a14b67f4f969414dbaff048959b0542b01ce6da8fde"
+        },
+        "2011-02-14": {
+          "path": "sources/eia-heating-oil/2011-02-14.json",
+          "checksum": "sha256:c6a629380cc74a1ea477524af413e4a8f86edd3ddca46540e992c9335a2cd30c"
+        },
+        "2011-02-21": {
+          "path": "sources/eia-heating-oil/2011-02-21.json",
+          "checksum": "sha256:c4cb46fd1685564dbafb2ac28f05f8cb5cfd4f7420574abcf61c2f493ace4573"
+        },
+        "2011-02-28": {
+          "path": "sources/eia-heating-oil/2011-02-28.json",
+          "checksum": "sha256:1c2644f45f0f6a24280a316776c408b71581e9afb77bb12bb50c6ec7150bfe0d"
+        },
+        "2011-03-07": {
+          "path": "sources/eia-heating-oil/2011-03-07.json",
+          "checksum": "sha256:c0995f3e18d415cf44d1b9e7b5eb56fa31270ec32e7b0cc5eb6ee80d6e492692"
+        },
+        "2011-03-14": {
+          "path": "sources/eia-heating-oil/2011-03-14.json",
+          "checksum": "sha256:3d8285ca01334529f621585a094a63cda33cc399b05fc036e8b8f932ef38a203"
+        },
+        "2011-10-03": {
+          "path": "sources/eia-heating-oil/2011-10-03.json",
+          "checksum": "sha256:6c46ef172b829a70b339fbc64a7e36dfd8f808552ebb7812fefa11b744af591c"
+        },
+        "2011-10-10": {
+          "path": "sources/eia-heating-oil/2011-10-10.json",
+          "checksum": "sha256:3960b2a26b4c09b3b1f411bba78c06a5597eb619c5679ace4d155f6f82c44b39"
+        },
+        "2011-10-17": {
+          "path": "sources/eia-heating-oil/2011-10-17.json",
+          "checksum": "sha256:ac54033cd637a6cc4d0b03ea9b1ec2891bdb13d2e364323b879ab0740e67ee03"
+        },
+        "2011-10-24": {
+          "path": "sources/eia-heating-oil/2011-10-24.json",
+          "checksum": "sha256:ab8a99e7570ce1657322b1f2c61fd06109ddf8e68912643440213ad41183befc"
+        },
+        "2011-10-31": {
+          "path": "sources/eia-heating-oil/2011-10-31.json",
+          "checksum": "sha256:a961d0aa5b46dde38504c4793232d727278c06a6d77e183e758a526aa8beee84"
+        },
+        "2011-11-07": {
+          "path": "sources/eia-heating-oil/2011-11-07.json",
+          "checksum": "sha256:de4f54cce3a83f90df646fa6862135fa871cb430875ca2c7938447b0331cde43"
+        },
+        "2011-11-14": {
+          "path": "sources/eia-heating-oil/2011-11-14.json",
+          "checksum": "sha256:6447772adce0a2b7e2f1fd2280a1936f093e0d0085fb394302ab15e58c5814f8"
+        },
+        "2011-11-21": {
+          "path": "sources/eia-heating-oil/2011-11-21.json",
+          "checksum": "sha256:e99d0f78115065fad9033a997dc4096bff316758e897a0b448b1dc5d8b604bba"
+        },
+        "2011-11-28": {
+          "path": "sources/eia-heating-oil/2011-11-28.json",
+          "checksum": "sha256:ab2c1df1374079d9dd8804d5ba96f36fe4dd145e9a3712ee844130ae4dd1fb5d"
+        },
+        "2011-12-05": {
+          "path": "sources/eia-heating-oil/2011-12-05.json",
+          "checksum": "sha256:5cad4129b99abc2d880e7c4480546988a172367c4886d96699eae25759936e61"
+        },
+        "2011-12-12": {
+          "path": "sources/eia-heating-oil/2011-12-12.json",
+          "checksum": "sha256:4a5db7942ed09a83efcc19c3e528d09e0c1c7f506a0f5ee2d9a182b80c1056a9"
+        },
+        "2011-12-19": {
+          "path": "sources/eia-heating-oil/2011-12-19.json",
+          "checksum": "sha256:57fe14c627abab19acc70c5ccd97feb207d668a1d949e16773c9bcbf84c4c2e6"
+        },
+        "2011-12-26": {
+          "path": "sources/eia-heating-oil/2011-12-26.json",
+          "checksum": "sha256:1a2d7fe11c24a7d7431ebb4f3933acef0f194fe0bb7c01b80231657f8404c303"
+        },
+        "2012-01-02": {
+          "path": "sources/eia-heating-oil/2012-01-02.json",
+          "checksum": "sha256:02e0a05b3334926900c4bf8be3cd6b16fd3c0708653ec75e0ea95b7784bc3ec4"
+        },
+        "2012-01-09": {
+          "path": "sources/eia-heating-oil/2012-01-09.json",
+          "checksum": "sha256:039a1a964c0cc696965f7c64604269fb3c1094938a483008911eec959a7308cb"
+        },
+        "2012-01-16": {
+          "path": "sources/eia-heating-oil/2012-01-16.json",
+          "checksum": "sha256:06bd420ab213365c5b0ab96ef00dcc5c0ae010871d7bfae1fdbffbfbc9cd1232"
+        },
+        "2012-01-23": {
+          "path": "sources/eia-heating-oil/2012-01-23.json",
+          "checksum": "sha256:0805379cbcd38d10c734c3bf4705471da4f08c8f2ccc1ba2b004c83da18c8251"
+        },
+        "2012-01-30": {
+          "path": "sources/eia-heating-oil/2012-01-30.json",
+          "checksum": "sha256:eae5d2aa03a4d9072f38aeffc90f29f4fb3e0c57a58f26010f098dfed6e64988"
+        },
+        "2012-02-06": {
+          "path": "sources/eia-heating-oil/2012-02-06.json",
+          "checksum": "sha256:96a869e31c7e284aef0544d7760254b93caa1bc5e5e12d053729128c41e5f8fd"
+        },
+        "2012-02-13": {
+          "path": "sources/eia-heating-oil/2012-02-13.json",
+          "checksum": "sha256:5e72c8ec9da401486f98cff2032b3a453f2c7b546de8e1a54e72b30d42334085"
+        },
+        "2012-02-20": {
+          "path": "sources/eia-heating-oil/2012-02-20.json",
+          "checksum": "sha256:aa5a7979b5388e37dee9a94332c5bea161c2ccd701581925303fef031c079e3c"
+        },
+        "2012-02-27": {
+          "path": "sources/eia-heating-oil/2012-02-27.json",
+          "checksum": "sha256:09f201900f91fa72012d4bb5d3fa99e27b6f41c6614b554babcc568f492f255b"
+        },
+        "2012-03-05": {
+          "path": "sources/eia-heating-oil/2012-03-05.json",
+          "checksum": "sha256:740683baa1b38d66ca1cce0190f6754a9b35d682c696c0e62dafe73ae4404133"
+        },
+        "2012-03-12": {
+          "path": "sources/eia-heating-oil/2012-03-12.json",
+          "checksum": "sha256:2a3d07a4e2dc33ed921ddeeb569f6583a4a35b304d982e7bd1043b327e74d062"
+        },
+        "2012-03-19": {
+          "path": "sources/eia-heating-oil/2012-03-19.json",
+          "checksum": "sha256:b5707593e27e08476bed092b598e36e22d424254517031403a800c195233fb68"
+        },
+        "2012-10-01": {
+          "path": "sources/eia-heating-oil/2012-10-01.json",
+          "checksum": "sha256:bd075c71e0ce0fee35e153356237538fe782247f4e31e5c5204a80a6cd688b4f"
+        },
+        "2012-10-08": {
+          "path": "sources/eia-heating-oil/2012-10-08.json",
+          "checksum": "sha256:c9a3d4c6e3e111eaf20e5f9381dfad5c967900e1a19167a80e0a5878e857ad7f"
+        },
+        "2012-10-15": {
+          "path": "sources/eia-heating-oil/2012-10-15.json",
+          "checksum": "sha256:2213681b7ea14a0ab35badba74d9344377695e085b12d2a18d3f6f05fa64f0c4"
+        },
+        "2012-10-22": {
+          "path": "sources/eia-heating-oil/2012-10-22.json",
+          "checksum": "sha256:ad6980ef29965e5193a3ec470f7dde7a845295a2fad8364871098f960995a3cc"
+        },
+        "2012-10-29": {
+          "path": "sources/eia-heating-oil/2012-10-29.json",
+          "checksum": "sha256:639a9c1d0b41c1dff7a6de52691e9c31088cceede207e47061b73b0a5453201a"
+        },
+        "2012-11-05": {
+          "path": "sources/eia-heating-oil/2012-11-05.json",
+          "checksum": "sha256:c02ed002c937cdc0a8dca946712eae255dab355d8f13d43936543609d400d960"
+        },
+        "2012-11-12": {
+          "path": "sources/eia-heating-oil/2012-11-12.json",
+          "checksum": "sha256:20899ad1ff0b17a050221294758dae9dea33b1434ab7fecad6b2326d11a11cc9"
+        },
+        "2012-11-19": {
+          "path": "sources/eia-heating-oil/2012-11-19.json",
+          "checksum": "sha256:a7744e33cca829b731dbbd2a1c6174a25ad0d88f86dffa47fa0f451babf5ed10"
+        },
+        "2012-11-26": {
+          "path": "sources/eia-heating-oil/2012-11-26.json",
+          "checksum": "sha256:a95b13bfa482432879ab2577cbf04a29a4b6d91bd7937e9f22c49e46f52c3a12"
+        },
+        "2012-12-03": {
+          "path": "sources/eia-heating-oil/2012-12-03.json",
+          "checksum": "sha256:3f27f3a85b985bb04c4c54be4322bafd7f6328221406e50c3d0b62023974dc60"
+        },
+        "2012-12-10": {
+          "path": "sources/eia-heating-oil/2012-12-10.json",
+          "checksum": "sha256:4980750cb5677f502625fbf3f3c53a52b656e7d8b513b2e818789577c84b71eb"
+        },
+        "2012-12-17": {
+          "path": "sources/eia-heating-oil/2012-12-17.json",
+          "checksum": "sha256:cf38b83427fbf0faf6a558d4c3161cd8c2ae214f50d1268de6d2ec010f9c4b9a"
+        },
+        "2012-12-24": {
+          "path": "sources/eia-heating-oil/2012-12-24.json",
+          "checksum": "sha256:bbb111f6f90f664621a4468457cc78c48375efa41b04dff5463878403f08c888"
+        },
+        "2012-12-31": {
+          "path": "sources/eia-heating-oil/2012-12-31.json",
+          "checksum": "sha256:71309533020f9241ad2677bf2d59c84353f3f43f25ecca5704db2ab428660295"
+        },
+        "2013-01-07": {
+          "path": "sources/eia-heating-oil/2013-01-07.json",
+          "checksum": "sha256:cc05369039c0b77517221b2bbc16e796539f9f3219c25df127d339efa9581938"
+        },
+        "2013-01-14": {
+          "path": "sources/eia-heating-oil/2013-01-14.json",
+          "checksum": "sha256:93a283aee689916991d5849cc56787cfff43917cbc5671e68f8951190adfa9e7"
+        },
+        "2013-01-21": {
+          "path": "sources/eia-heating-oil/2013-01-21.json",
+          "checksum": "sha256:415b0a40da259a978a840e1a0e3984c72bb2b5ad76f1083f0dca1b76d45fa8d2"
+        },
+        "2013-01-28": {
+          "path": "sources/eia-heating-oil/2013-01-28.json",
+          "checksum": "sha256:d7640cad974222debbea9686eaa0e2f4e9f73e779b8f94427f10c01baebbfa9c"
+        },
+        "2013-02-04": {
+          "path": "sources/eia-heating-oil/2013-02-04.json",
+          "checksum": "sha256:c612edcc4aadf96514149d73566c66730f0d24ef1ce5ae2aeb6030268b6ef388"
+        },
+        "2013-02-11": {
+          "path": "sources/eia-heating-oil/2013-02-11.json",
+          "checksum": "sha256:d326959b7a3d995a44ae51e9a3733525a2e225d143d3f5b272ff541172c6eae4"
+        },
+        "2013-02-18": {
+          "path": "sources/eia-heating-oil/2013-02-18.json",
+          "checksum": "sha256:c5cab75cc57d77d139c496b13697eca290520e2cc49f637e0d87db43411f9d07"
+        },
+        "2013-02-25": {
+          "path": "sources/eia-heating-oil/2013-02-25.json",
+          "checksum": "sha256:19ffde8ac99e2559c2bf1e8af4f728dfbb1011aea8bacfcb31d583a19fd927f6"
+        },
+        "2013-03-04": {
+          "path": "sources/eia-heating-oil/2013-03-04.json",
+          "checksum": "sha256:d867052ac385798b6453ba08343190b092a98f9be2a16d24575545af8f6105a5"
+        },
+        "2013-03-11": {
+          "path": "sources/eia-heating-oil/2013-03-11.json",
+          "checksum": "sha256:d3a5086565bb53f0ab5efe15ce0afe0144ce656cdc2b7401146e2938e303e93d"
+        },
+        "2013-03-18": {
+          "path": "sources/eia-heating-oil/2013-03-18.json",
+          "checksum": "sha256:083c57e971d5a460c52f6eba1f9c898a03a35c5feeed1a234fae57a4f70dbec5"
+        },
+        "2013-10-07": {
+          "path": "sources/eia-heating-oil/2013-10-07.json",
+          "checksum": "sha256:5a07b2884e0778efa5941b1f9c78a80f71530ec90f2c6686a541d6c5729a0813"
+        },
+        "2013-10-14": {
+          "path": "sources/eia-heating-oil/2013-10-14.json",
+          "checksum": "sha256:5a0421cf05a86c07738919d670e8ea448b92805c9a7d91c06981f664960e64cd"
+        },
+        "2013-10-21": {
+          "path": "sources/eia-heating-oil/2013-10-21.json",
+          "checksum": "sha256:d54c430378eeb92392651542be24a7cf4c696c5f2d11f96579473ee5573025f6"
+        },
+        "2013-10-28": {
+          "path": "sources/eia-heating-oil/2013-10-28.json",
+          "checksum": "sha256:4c785dc6f70b3a10610b139d5259dffe69a59229918dabaf8d47e1e91471184f"
+        },
+        "2013-11-04": {
+          "path": "sources/eia-heating-oil/2013-11-04.json",
+          "checksum": "sha256:32dafe38d06db59b160087b4dcc27cb20681df34ad7e6870b9b67ca0835f2258"
+        },
+        "2013-11-11": {
+          "path": "sources/eia-heating-oil/2013-11-11.json",
+          "checksum": "sha256:499a1947b15fb50b8a3c88617b04adf48c370ce1f3fd3a9813276364555c0c27"
+        },
+        "2013-11-18": {
+          "path": "sources/eia-heating-oil/2013-11-18.json",
+          "checksum": "sha256:192e4d102a7f3491b5ab3613778e2363dec871c641dfd390a29c777b4ce5e0f2"
+        },
+        "2013-11-25": {
+          "path": "sources/eia-heating-oil/2013-11-25.json",
+          "checksum": "sha256:7ce998986ff26074577b18803bc496a36185bf8f50bcd486ce2e109f468c1987"
+        },
+        "2013-12-02": {
+          "path": "sources/eia-heating-oil/2013-12-02.json",
+          "checksum": "sha256:146ef5d1cf07dae806cea796729a826bbae06cd53d699b2ea91d4b7d266deea0"
+        },
+        "2013-12-09": {
+          "path": "sources/eia-heating-oil/2013-12-09.json",
+          "checksum": "sha256:ff7c340f205063eb8e7e6073b6b05486d9012f18469185054272d1a5a7b7295e"
+        },
+        "2013-12-16": {
+          "path": "sources/eia-heating-oil/2013-12-16.json",
+          "checksum": "sha256:0b3db0706633476427770504464b8c6ad2fcee1044e94a8f6ca133cb2e977e6c"
+        },
+        "2013-12-23": {
+          "path": "sources/eia-heating-oil/2013-12-23.json",
+          "checksum": "sha256:7a5305f874626a8a2648281990f8464e0400181d0a21926ba0d1bd895164419e"
+        },
+        "2013-12-30": {
+          "path": "sources/eia-heating-oil/2013-12-30.json",
+          "checksum": "sha256:e0187329bae5c7aa871873fdfef1a57544b97553ba8dd3ca309832f3d67a38c5"
+        },
+        "2014-01-06": {
+          "path": "sources/eia-heating-oil/2014-01-06.json",
+          "checksum": "sha256:fdbae570b702278ad2cb7c7424b0b8243c89ff08a3ad2d8b5129e03b0b9e8259"
+        },
+        "2014-01-13": {
+          "path": "sources/eia-heating-oil/2014-01-13.json",
+          "checksum": "sha256:6367729217ee870ab7d007051e0c33e2d34657dae6f7684fe73dd8b98068f77f"
+        },
+        "2014-01-20": {
+          "path": "sources/eia-heating-oil/2014-01-20.json",
+          "checksum": "sha256:ebcb8fb444cbc9d06e26497e5ea727a8eb03ca2adee67a9ae7573f3608135417"
+        },
+        "2014-01-27": {
+          "path": "sources/eia-heating-oil/2014-01-27.json",
+          "checksum": "sha256:cb5612c939e2ac4fc2fdacbaa55c4339fcc0e2fcaef547a09f50b4d567356c01"
+        },
+        "2014-02-03": {
+          "path": "sources/eia-heating-oil/2014-02-03.json",
+          "checksum": "sha256:820e1ba238d2a4f3d28a1b78b7385b0c5840be3951ecc57d50358b9546a90371"
+        },
+        "2014-02-10": {
+          "path": "sources/eia-heating-oil/2014-02-10.json",
+          "checksum": "sha256:830f645e53609b9efa6bd258e10bc9e3e0bff6d4592db8cd55aa075e2fe6e139"
+        },
+        "2014-02-17": {
+          "path": "sources/eia-heating-oil/2014-02-17.json",
+          "checksum": "sha256:d8c54e33a9c869698db1ce8531f4cf10d769c7a9e103df70a561a3f7160623a9"
+        },
+        "2014-02-24": {
+          "path": "sources/eia-heating-oil/2014-02-24.json",
+          "checksum": "sha256:cd88bb04d9c2b5e35e8d93d833f8b4d4716368176190ea0642470a59bea683e9"
+        },
+        "2014-03-03": {
+          "path": "sources/eia-heating-oil/2014-03-03.json",
+          "checksum": "sha256:029060c9f4772e3b16788888803549ca823ea71022714f251a7937a48aeb7c38"
+        },
+        "2014-03-10": {
+          "path": "sources/eia-heating-oil/2014-03-10.json",
+          "checksum": "sha256:fa72ce8e50753f632e8a05418eb36d91af83863dcfec033c31b30878074ea387"
+        },
+        "2014-03-17": {
+          "path": "sources/eia-heating-oil/2014-03-17.json",
+          "checksum": "sha256:3b0d66c5ea8e37774ec94352e123f7c00ce77202bd3d78d278743c0652b85edb"
+        },
+        "2014-10-13": {
+          "path": "sources/eia-heating-oil/2014-10-13.json",
+          "checksum": "sha256:d051ff6ecc95d735b9e51ea804289dae843281b60618b5f0ca6c5c67194d38e3"
+        },
+        "2014-10-20": {
+          "path": "sources/eia-heating-oil/2014-10-20.json",
+          "checksum": "sha256:102126818dfc14f7498c2d6f5ac9780fd3623af2fcc6b04df3a533bb2081a035"
+        },
+        "2014-10-27": {
+          "path": "sources/eia-heating-oil/2014-10-27.json",
+          "checksum": "sha256:e642a62d24315fa57a83b35e294baa9b0fee205f7e154c05210071a60aaf06d0"
+        },
+        "2014-11-03": {
+          "path": "sources/eia-heating-oil/2014-11-03.json",
+          "checksum": "sha256:7a1aeee50ad5f46af9a12c4e651fc4c505734cc468b7ce4a5109134b2e16e1da"
+        },
+        "2014-11-10": {
+          "path": "sources/eia-heating-oil/2014-11-10.json",
+          "checksum": "sha256:0f5c76685ad8acb7e33cad994e87720a0bcb178c5411bc113a826bd195891320"
+        },
+        "2014-11-17": {
+          "path": "sources/eia-heating-oil/2014-11-17.json",
+          "checksum": "sha256:d859acab4f20325685483a1c326f5c61562ad8bdb15d84a24d73c3b315840969"
+        },
+        "2014-11-24": {
+          "path": "sources/eia-heating-oil/2014-11-24.json",
+          "checksum": "sha256:965f51c138e062ef106139805cabca36c9a06df32393dfe6e0c8ca7d3c9dcfea"
+        },
+        "2014-12-01": {
+          "path": "sources/eia-heating-oil/2014-12-01.json",
+          "checksum": "sha256:4e5f532c2e68d90d31466629a0006985deff45c7a1c14b609e4ac002e889416b"
+        },
+        "2014-12-08": {
+          "path": "sources/eia-heating-oil/2014-12-08.json",
+          "checksum": "sha256:cd0c78a8ca36b38992308012ac042c7a7edf266963544fa070a68ec66d9603ea"
+        },
+        "2014-12-15": {
+          "path": "sources/eia-heating-oil/2014-12-15.json",
+          "checksum": "sha256:1165e88ed8a4c3d323a5b66e345aeed4e056889215f5a634806cad5d91350675"
+        },
+        "2014-12-22": {
+          "path": "sources/eia-heating-oil/2014-12-22.json",
+          "checksum": "sha256:efcb4f035b87d7c72889b3baaac2a74999555fd8e1ac27ceed545a5d8adbd995"
+        },
+        "2014-12-29": {
+          "path": "sources/eia-heating-oil/2014-12-29.json",
+          "checksum": "sha256:3e2136c01a9ac20c5664d457fa07c4b89446ac53f429d3bd161562a4a4008076"
+        },
+        "2015-01-05": {
+          "path": "sources/eia-heating-oil/2015-01-05.json",
+          "checksum": "sha256:3087ae6b5f0450abdadaf3c9bf4a5b8a6c6c089849ec04835e67f1ac8ea005d7"
+        },
+        "2015-01-12": {
+          "path": "sources/eia-heating-oil/2015-01-12.json",
+          "checksum": "sha256:b0958152cd20ff3d96ea95ef8727d6621553c87ead0b89866b20d6000515228d"
+        },
+        "2015-01-19": {
+          "path": "sources/eia-heating-oil/2015-01-19.json",
+          "checksum": "sha256:285516f2b5085b4f5d584d338f6b6aec74cafd273821176506654372f688ac52"
+        },
+        "2015-01-26": {
+          "path": "sources/eia-heating-oil/2015-01-26.json",
+          "checksum": "sha256:f6eb8c1fd836b8d8bc3c573a98da73ca57267376ddf9e46382fd794f946ac290"
+        },
+        "2015-02-02": {
+          "path": "sources/eia-heating-oil/2015-02-02.json",
+          "checksum": "sha256:e7ae150708b7c7cd13188d8d341c31d7f589b174bd202d3792d0bb98b14e8e86"
+        },
+        "2015-02-09": {
+          "path": "sources/eia-heating-oil/2015-02-09.json",
+          "checksum": "sha256:e1fb3b1cb352248edf615f65655183ce968d895f1df842f9c349c4820249a0dc"
+        },
+        "2015-02-16": {
+          "path": "sources/eia-heating-oil/2015-02-16.json",
+          "checksum": "sha256:63ff46330b78ee3d8339ca483eac9c293225c41c15bcae354ea01f2ba6c75513"
+        },
+        "2015-02-23": {
+          "path": "sources/eia-heating-oil/2015-02-23.json",
+          "checksum": "sha256:86f958601301a7db4a290cb46b37c90146c91c04465fa03498bbe48e833e5f06"
+        },
+        "2015-03-02": {
+          "path": "sources/eia-heating-oil/2015-03-02.json",
+          "checksum": "sha256:45aa093c4108148cd63693d74b3100c51e6858aa8087e8bec5a47ee9a48048db"
+        },
+        "2015-03-09": {
+          "path": "sources/eia-heating-oil/2015-03-09.json",
+          "checksum": "sha256:276a9bbf1361097375963ffba318e25c36c2c90566c9fab546e703c356dce572"
+        },
+        "2015-03-16": {
+          "path": "sources/eia-heating-oil/2015-03-16.json",
+          "checksum": "sha256:92ccfa865658181176f6b210f5349dfe98d00ecd5e3c4692d74734c475e4d017"
+        },
+        "2015-03-23": {
+          "path": "sources/eia-heating-oil/2015-03-23.json",
+          "checksum": "sha256:3fa821e4e2b516378e3c404a044e55866ab68e01f300dc33db4e959df231d336"
+        },
+        "2015-03-30": {
+          "path": "sources/eia-heating-oil/2015-03-30.json",
+          "checksum": "sha256:bfdee27df9a424d1c525e1b34da39ae40f35027e71b701cd3dce9062a9f3a674"
+        },
+        "2015-10-05": {
+          "path": "sources/eia-heating-oil/2015-10-05.json",
+          "checksum": "sha256:b76156ac153d43e2780211fadc2d255a6135c591d5674a074c2dfb278ff46b2c"
+        },
+        "2015-10-12": {
+          "path": "sources/eia-heating-oil/2015-10-12.json",
+          "checksum": "sha256:c684d2f15841dbef683125c6a97cd3d9884239d8104e909ae073f11697a61ba6"
+        },
+        "2015-10-19": {
+          "path": "sources/eia-heating-oil/2015-10-19.json",
+          "checksum": "sha256:90f52e6250603ef216ecf8ff808db8cad52925da7307c9aa10b3e7b32b191649"
+        },
+        "2015-10-26": {
+          "path": "sources/eia-heating-oil/2015-10-26.json",
+          "checksum": "sha256:dcbcf6ae468288851017863865acdcc52d0187e104307b83c05f295f7202334e"
+        },
+        "2015-11-02": {
+          "path": "sources/eia-heating-oil/2015-11-02.json",
+          "checksum": "sha256:64b8ab326b4fcd78c16b5067279abfa0c1b4e4f432bf3d6b36a2ff55ec46cc90"
+        },
+        "2015-11-09": {
+          "path": "sources/eia-heating-oil/2015-11-09.json",
+          "checksum": "sha256:d411299b48f0d095cfe076ac7490b69c84fa1dbdf93d5c5fb150e90679d40d27"
+        },
+        "2015-11-16": {
+          "path": "sources/eia-heating-oil/2015-11-16.json",
+          "checksum": "sha256:82127b97e77d981a5791672e1ebca264c74c576baccdc8df6640c377324769ae"
+        },
+        "2015-11-23": {
+          "path": "sources/eia-heating-oil/2015-11-23.json",
+          "checksum": "sha256:338e4263ea61435934c657209a6fb0a939994145b5b9c3893b7e58c3ad63aa0c"
+        },
+        "2015-11-30": {
+          "path": "sources/eia-heating-oil/2015-11-30.json",
+          "checksum": "sha256:1e47f77107d346b0fd32c96f7267a3357846a91a226b8e1d044bb5d1fa036857"
+        },
+        "2015-12-07": {
+          "path": "sources/eia-heating-oil/2015-12-07.json",
+          "checksum": "sha256:5296c6fb24c524cd143acee390df6421e97608641d7d09cb8c6a8a16147e3e1a"
+        },
+        "2015-12-14": {
+          "path": "sources/eia-heating-oil/2015-12-14.json",
+          "checksum": "sha256:6ccf526264f8445b3a8d1704c9eca00a6d962d11d5dda8dc3e637f1f963f1da0"
+        },
+        "2015-12-21": {
+          "path": "sources/eia-heating-oil/2015-12-21.json",
+          "checksum": "sha256:df5dc7894deee9cd82fa804277d272c59b75d95e18e4bd8c0f55871b07c2b82e"
+        },
+        "2015-12-28": {
+          "path": "sources/eia-heating-oil/2015-12-28.json",
+          "checksum": "sha256:4cd32630faaab24a30fbd654449b726644b85f554d93f741f0eb6f997b87f953"
+        },
+        "2016-01-04": {
+          "path": "sources/eia-heating-oil/2016-01-04.json",
+          "checksum": "sha256:6c6c5b07a9cda62e9dd5e0ac06c31076a843b15ceb9fd476d78fc2c2a0c0237f"
+        },
+        "2016-01-11": {
+          "path": "sources/eia-heating-oil/2016-01-11.json",
+          "checksum": "sha256:88498e3dfccbdd14282362de8797e0b28d51dfc358ac7f6e1e09d2ed81e6fa77"
+        },
+        "2016-01-18": {
+          "path": "sources/eia-heating-oil/2016-01-18.json",
+          "checksum": "sha256:bf5c2ff381f13cbc325814df6ee8e3cc6825a218de77116f38bfdc2c6be0cfaa"
+        },
+        "2016-01-25": {
+          "path": "sources/eia-heating-oil/2016-01-25.json",
+          "checksum": "sha256:0a84aeff0f932beff6c36b0c8e14f26175cdb2ac8b4867345fc02a5aeaa42a2c"
+        },
+        "2016-02-01": {
+          "path": "sources/eia-heating-oil/2016-02-01.json",
+          "checksum": "sha256:e54710b823d6a55473939df2b3d7db7552fcddf125d2fb88f9982b96050778b2"
+        },
+        "2016-02-08": {
+          "path": "sources/eia-heating-oil/2016-02-08.json",
+          "checksum": "sha256:43e13039a1da19534a15111d85028e28f231e1b2a0296c8dc63b3acd8f211650"
+        },
+        "2016-02-15": {
+          "path": "sources/eia-heating-oil/2016-02-15.json",
+          "checksum": "sha256:bb84c982996dad788a3bd351d9fd91044e07abf0f6ab4b52d052efb61321db20"
+        },
+        "2016-02-22": {
+          "path": "sources/eia-heating-oil/2016-02-22.json",
+          "checksum": "sha256:12cb73d699ea59d57da9d63ee5c46ad6ae3faf6e0f10e26adf783fdffdfc9eb2"
+        },
+        "2016-02-29": {
+          "path": "sources/eia-heating-oil/2016-02-29.json",
+          "checksum": "sha256:1afe8376529b1251e1b820d27afc9cf961ca36192cbc3b097c21a12742f981e3"
+        },
+        "2016-03-07": {
+          "path": "sources/eia-heating-oil/2016-03-07.json",
+          "checksum": "sha256:8ee8834ca875fe2356145b563ccaf1149959bbfd419b57e6339a2cb6ca564fe0"
+        },
+        "2016-03-14": {
+          "path": "sources/eia-heating-oil/2016-03-14.json",
+          "checksum": "sha256:ee17bc2e36d32298a30cf60c9e715c6c1145ea2573e17544ec2fa8791376f16f"
+        },
+        "2016-03-21": {
+          "path": "sources/eia-heating-oil/2016-03-21.json",
+          "checksum": "sha256:641fc7de30e014a9850500963958b1a1bdc6b54315257bf90f0d483cd9302034"
+        },
+        "2016-03-28": {
+          "path": "sources/eia-heating-oil/2016-03-28.json",
+          "checksum": "sha256:6fd403c61877ba3789352b58fe5d963bc50986e1e188f46166adfde1a64c807e"
+        },
+        "2016-10-03": {
+          "path": "sources/eia-heating-oil/2016-10-03.json",
+          "checksum": "sha256:25f82a23c2408167dc7d5d699b1a164b6ee3a15dd96f81ad4dac5b9f80b5c849"
+        },
+        "2016-10-10": {
+          "path": "sources/eia-heating-oil/2016-10-10.json",
+          "checksum": "sha256:3e05843a4c87582c546cb0f204a8614831a5040088c7be7a26dca6936e76644a"
+        },
+        "2016-10-17": {
+          "path": "sources/eia-heating-oil/2016-10-17.json",
+          "checksum": "sha256:84252dbcac9dc51288c1999532b46f2e44e43a6582f5188577b24dda992ef1f3"
+        },
+        "2016-10-24": {
+          "path": "sources/eia-heating-oil/2016-10-24.json",
+          "checksum": "sha256:3e3cde7ad1532433760c7539dad9a978888e3ce5bf7b937bd8135afc24402a90"
+        },
+        "2016-10-31": {
+          "path": "sources/eia-heating-oil/2016-10-31.json",
+          "checksum": "sha256:33333d7a26d3678fe60af61090e47991ea0e05dcad55f61457b6c313572c1914"
+        },
+        "2016-11-07": {
+          "path": "sources/eia-heating-oil/2016-11-07.json",
+          "checksum": "sha256:a1eb173328cc4fc0a73adb061141f7cce4e14e8ce5d31326b6b08c6bffc92894"
+        },
+        "2016-11-14": {
+          "path": "sources/eia-heating-oil/2016-11-14.json",
+          "checksum": "sha256:0d9c9fa83b275664d63b1c110ea85ce496acd80c7ac1e27701d01a28530c9bc0"
+        },
+        "2016-11-21": {
+          "path": "sources/eia-heating-oil/2016-11-21.json",
+          "checksum": "sha256:31beb2ade7c1a75319e200f36f803a1bb660284ad7ee6b344e595f6d988b04b8"
+        },
+        "2016-11-28": {
+          "path": "sources/eia-heating-oil/2016-11-28.json",
+          "checksum": "sha256:d7c6bdf58eee5ac2a134d717f9e3b7b09681a29f8b0a1e992bb6cdc4cbf57dfc"
+        },
+        "2016-12-05": {
+          "path": "sources/eia-heating-oil/2016-12-05.json",
+          "checksum": "sha256:8880aa91cfac52b08bd7d2422a36f6ebeb212636b622acd705a62854bd9bc532"
+        },
+        "2016-12-12": {
+          "path": "sources/eia-heating-oil/2016-12-12.json",
+          "checksum": "sha256:12d08ffb0a44379c87d9a4629f1a746ac994749c281f283bf870da79107b48ec"
+        },
+        "2016-12-19": {
+          "path": "sources/eia-heating-oil/2016-12-19.json",
+          "checksum": "sha256:91454a89aeb7f0bc3b6363cf8aca6c7b3475835d2a4f4a165551ff1f4d257992"
+        },
+        "2016-12-26": {
+          "path": "sources/eia-heating-oil/2016-12-26.json",
+          "checksum": "sha256:493eac16c86797ed4327fd005ba44a3a06b733b9f18cf33fb677d647248fcb8a"
+        },
+        "2017-01-02": {
+          "path": "sources/eia-heating-oil/2017-01-02.json",
+          "checksum": "sha256:8ad2a4aa610826bdc36dd11705c6f637d1cc39fa0bad5381efb76ea246188f42"
+        },
+        "2017-01-09": {
+          "path": "sources/eia-heating-oil/2017-01-09.json",
+          "checksum": "sha256:57cb9927573572f29a30375dc9228231347becda9aa1383313f7205ed887985e"
+        },
+        "2017-01-16": {
+          "path": "sources/eia-heating-oil/2017-01-16.json",
+          "checksum": "sha256:05567e3b5d45d1b0ede0b7f6cb08f93991b551695afb2d63abcca7fd790944f0"
+        },
+        "2017-01-23": {
+          "path": "sources/eia-heating-oil/2017-01-23.json",
+          "checksum": "sha256:9481c65bbef7a063297f5418e3835c4f6d73765b67c2eb95504dded9141efffc"
+        },
+        "2017-01-30": {
+          "path": "sources/eia-heating-oil/2017-01-30.json",
+          "checksum": "sha256:540cc9e064ebf1204bd61a335a3a4eada5b26b6bb36818815970b52ee9d758ea"
+        },
+        "2017-02-06": {
+          "path": "sources/eia-heating-oil/2017-02-06.json",
+          "checksum": "sha256:cc7b238bf58066d277c74698cae291a9027af21cfd67868b88fb2231d4f42687"
+        },
+        "2017-02-13": {
+          "path": "sources/eia-heating-oil/2017-02-13.json",
+          "checksum": "sha256:e37cc48993c06efb924f836336c6a1a867c9afec8fef912b5250eaaebc452110"
+        },
+        "2017-02-20": {
+          "path": "sources/eia-heating-oil/2017-02-20.json",
+          "checksum": "sha256:17f41adf6cafcebb4dd2bbcae4b1f7177c96929c1685457dd584f3e3b521aa19"
+        },
+        "2017-02-27": {
+          "path": "sources/eia-heating-oil/2017-02-27.json",
+          "checksum": "sha256:fd5b37366d0cec32e23a10d848beaabb5812f2137dca4d198f50c704d1d27638"
+        },
+        "2017-03-06": {
+          "path": "sources/eia-heating-oil/2017-03-06.json",
+          "checksum": "sha256:5f391238100173efe2b56b89af71d2b870381e118116a6eee99fb7cea7034ff9"
+        },
+        "2017-03-13": {
+          "path": "sources/eia-heating-oil/2017-03-13.json",
+          "checksum": "sha256:61dae134e2a103b8683e9796477d8443471f5457a4fb24c70a916ebd8d52ebca"
+        },
+        "2017-03-20": {
+          "path": "sources/eia-heating-oil/2017-03-20.json",
+          "checksum": "sha256:b6d1dd2568223aa449f3d877f2ded11f16f48bfd3499c368960ce04feef736e9"
+        },
+        "2017-03-27": {
+          "path": "sources/eia-heating-oil/2017-03-27.json",
+          "checksum": "sha256:3e6ef466baad7c03cd9720de175f99edd8df13f130536712def37a79cb0c8d73"
+        },
+        "2017-10-02": {
+          "path": "sources/eia-heating-oil/2017-10-02.json",
+          "checksum": "sha256:eff226d4d20a988d128339bb6da845062a0c07c2a92ac7be9dfb7f2f5f5b3efd"
+        },
+        "2017-10-09": {
+          "path": "sources/eia-heating-oil/2017-10-09.json",
+          "checksum": "sha256:916e233a3115051ee35800020878bbb02b3a519cac65e7c429f8beca671eecb5"
+        },
+        "2017-10-16": {
+          "path": "sources/eia-heating-oil/2017-10-16.json",
+          "checksum": "sha256:42810ec3d4d85a84585d41c510adec4ffe9556de47cc8e2852d97af6ad71792f"
+        },
+        "2017-10-23": {
+          "path": "sources/eia-heating-oil/2017-10-23.json",
+          "checksum": "sha256:2d00bdd9e7667a82c30e2406c8f1ef4b569427b1ffc7f0d2781d4d60e7c47f4e"
+        },
+        "2017-10-30": {
+          "path": "sources/eia-heating-oil/2017-10-30.json",
+          "checksum": "sha256:a4a91cae07cddc4440b979df6234e48b7022ceccb1f091f93858f8cb084997c3"
+        },
+        "2017-11-06": {
+          "path": "sources/eia-heating-oil/2017-11-06.json",
+          "checksum": "sha256:d881a6ca0cf3cbf4b8ee84af772b744b56db6b616275e4eb8cda6aad657dd291"
+        },
+        "2017-11-13": {
+          "path": "sources/eia-heating-oil/2017-11-13.json",
+          "checksum": "sha256:a8cec1e7ec77449441493ddfabcfbbf9e167335b326f66eaedd74df3065488bd"
+        },
+        "2017-11-20": {
+          "path": "sources/eia-heating-oil/2017-11-20.json",
+          "checksum": "sha256:e157fc4331bb8930a0ca8a9022b70e68f8804f358e9d07d3ec30056813f6b1e2"
+        },
+        "2017-11-27": {
+          "path": "sources/eia-heating-oil/2017-11-27.json",
+          "checksum": "sha256:9c58a1dfa13af63143c330411f87c7e2369b2f494cd507f5b07a8ad4082c9cb9"
+        },
+        "2017-12-04": {
+          "path": "sources/eia-heating-oil/2017-12-04.json",
+          "checksum": "sha256:ce718fbba234c739b8a30f1c9f48d500dc83f5c0f4c8fcc86c658bae5f71eed3"
+        },
+        "2017-12-11": {
+          "path": "sources/eia-heating-oil/2017-12-11.json",
+          "checksum": "sha256:31dccdf20cd8be3eb42469618c6ec3a647a8bbc4488530ffd1ae3ea4746b0833"
+        },
+        "2017-12-18": {
+          "path": "sources/eia-heating-oil/2017-12-18.json",
+          "checksum": "sha256:3c95d0e83cb42688ed8a26a8f5d956442a4e4fc7b18c7eb0450d010337bf7b06"
+        },
+        "2017-12-25": {
+          "path": "sources/eia-heating-oil/2017-12-25.json",
+          "checksum": "sha256:0c8a19952dae19831918581840c33db1f45ff2b3bf2bf52c27a0862f0bf958e3"
+        },
+        "2018-01-01": {
+          "path": "sources/eia-heating-oil/2018-01-01.json",
+          "checksum": "sha256:404dc22ef6660722b4463eb3667bf5f9d9f3b51e179ec810c6dba84d4fc92e07"
+        },
+        "2018-01-08": {
+          "path": "sources/eia-heating-oil/2018-01-08.json",
+          "checksum": "sha256:9bc161934e36bacb21802e5614ba43d5a02721bccc70ddd38dcff44fe37661e4"
+        },
+        "2018-01-15": {
+          "path": "sources/eia-heating-oil/2018-01-15.json",
+          "checksum": "sha256:592f440b5a626b652f6296473037a8ed34293e00d2bf1a9339bcfca34042d923"
+        },
+        "2018-01-22": {
+          "path": "sources/eia-heating-oil/2018-01-22.json",
+          "checksum": "sha256:a00666ccb00de9294012ae14fbd030091a3c6e1d4d8390738334f0c51497699b"
+        },
+        "2018-01-29": {
+          "path": "sources/eia-heating-oil/2018-01-29.json",
+          "checksum": "sha256:0dc4db575bfcf78af23caf9e2bbd1fb42cb46170cfa5bc169369d5a2edb9a3ca"
+        },
+        "2018-02-05": {
+          "path": "sources/eia-heating-oil/2018-02-05.json",
+          "checksum": "sha256:c217abb76e77e095e9af400198a5a05ae6a9b0ed4e5eb0ab5da6756b118297a1"
+        },
+        "2018-02-12": {
+          "path": "sources/eia-heating-oil/2018-02-12.json",
+          "checksum": "sha256:ada6bccffd6566fff100e83011aed126f6906ccfbb48724b3d87f01d981e6d33"
+        },
+        "2018-02-19": {
+          "path": "sources/eia-heating-oil/2018-02-19.json",
+          "checksum": "sha256:9568358a524aa98ab50f73fc2463f41283e328235e38f8ef04de0a83cc451003"
+        },
+        "2018-02-26": {
+          "path": "sources/eia-heating-oil/2018-02-26.json",
+          "checksum": "sha256:68593a7459b19a16a6f543294be70990f13f3b04387a05798fa2f5e5342d776e"
+        },
+        "2018-03-05": {
+          "path": "sources/eia-heating-oil/2018-03-05.json",
+          "checksum": "sha256:ec0830227f783ba404b7f3f7d0eee3c1e4c3a325e4b2f2f062d977322681c334"
+        },
+        "2018-03-12": {
+          "path": "sources/eia-heating-oil/2018-03-12.json",
+          "checksum": "sha256:274b065605a202fe3c05011d6469c731727f97391e1f30f8d3a1493ce45efd52"
+        },
+        "2018-03-19": {
+          "path": "sources/eia-heating-oil/2018-03-19.json",
+          "checksum": "sha256:911ffd97fdd7603affbfd783bf855f4a0873384ece10f42792ad5253c8a74566"
+        },
+        "2018-03-26": {
+          "path": "sources/eia-heating-oil/2018-03-26.json",
+          "checksum": "sha256:352ff071f89bafb16cf310fa3d9eaef62431a5ff24a5ce4d664d8be6256b9858"
+        },
+        "2018-10-01": {
+          "path": "sources/eia-heating-oil/2018-10-01.json",
+          "checksum": "sha256:8946eb697462c21f94bbd37aa30120c45d8af2d10c311f95bf801ced39962c61"
+        },
+        "2018-10-08": {
+          "path": "sources/eia-heating-oil/2018-10-08.json",
+          "checksum": "sha256:f6ba397f7d985e91de27d90a49fd74663ec84c8fa81c152ca8960cf11ddab296"
+        },
+        "2018-10-15": {
+          "path": "sources/eia-heating-oil/2018-10-15.json",
+          "checksum": "sha256:5a81c8b63918c78e56eb77be554fa8a6ee71a5939a075fb303585a37e10c9ae0"
+        },
+        "2018-10-22": {
+          "path": "sources/eia-heating-oil/2018-10-22.json",
+          "checksum": "sha256:6ccaaa391f77632ccea0b6c50ea95b3eb8330164a230a9bb643a7c8cfd29d3b4"
+        },
+        "2018-10-29": {
+          "path": "sources/eia-heating-oil/2018-10-29.json",
+          "checksum": "sha256:b02b5d14ec3b55e0cc126bf52865b1c957ce560236a29eeb1832913957f1bfd6"
+        },
+        "2018-11-05": {
+          "path": "sources/eia-heating-oil/2018-11-05.json",
+          "checksum": "sha256:e906542ee1820a4c509108715c3671bc8bec593eacea78d340ab57e4c84ccd50"
+        },
+        "2018-11-12": {
+          "path": "sources/eia-heating-oil/2018-11-12.json",
+          "checksum": "sha256:aba7d54445e482107b61cddc81dc50eced84d788fb8e152354e00e172f4bbb6f"
+        },
+        "2018-11-19": {
+          "path": "sources/eia-heating-oil/2018-11-19.json",
+          "checksum": "sha256:b4ca68d41255187c7ac71426ee9a53efd66b93e0e2ebc7d0ea38aa48516edc0d"
+        },
+        "2018-11-26": {
+          "path": "sources/eia-heating-oil/2018-11-26.json",
+          "checksum": "sha256:3371b79f00223a70fc6ccca8c4f4088aad955ba67d25aa3ba38b2c884d06b104"
+        },
+        "2018-12-03": {
+          "path": "sources/eia-heating-oil/2018-12-03.json",
+          "checksum": "sha256:c60e366633e7ca47430d0448b3c84c70b7098e6d60417269df16df2abf4cedbf"
+        },
+        "2018-12-10": {
+          "path": "sources/eia-heating-oil/2018-12-10.json",
+          "checksum": "sha256:18ddd6b5f032dd4289232c4eb065c8f48d1b3b9bab16c0801170a7f8cfeceb87"
+        },
+        "2018-12-17": {
+          "path": "sources/eia-heating-oil/2018-12-17.json",
+          "checksum": "sha256:82885ebc644da0924c2e5aae64daefbcb7cdead2f2efa894ac943fd5fd0e2f10"
+        },
+        "2018-12-24": {
+          "path": "sources/eia-heating-oil/2018-12-24.json",
+          "checksum": "sha256:7d887839371fdb588a1d2ee8d034b5641ca7efbb6862288c5eb1f91d457a6eef"
+        },
+        "2018-12-31": {
+          "path": "sources/eia-heating-oil/2018-12-31.json",
+          "checksum": "sha256:d744d7c99745b432219f8f621d4a5c5c1874217926a03d9a35ec0fb8fc00029d"
+        },
+        "2019-01-07": {
+          "path": "sources/eia-heating-oil/2019-01-07.json",
+          "checksum": "sha256:a921e02268eae6574c6adcd6357251d927b537e05b23e4bbcb2077e42be7f698"
+        },
+        "2019-01-14": {
+          "path": "sources/eia-heating-oil/2019-01-14.json",
+          "checksum": "sha256:d68b377711b799d26e2d7aa21f4abdfe3727c1b9ddf1933439cc91b14cfd727f"
+        },
+        "2019-01-21": {
+          "path": "sources/eia-heating-oil/2019-01-21.json",
+          "checksum": "sha256:739353538ecbd1adf4f85969d9918ea498d5d3371a9184ae2b29eaa503214c0c"
+        },
+        "2019-01-28": {
+          "path": "sources/eia-heating-oil/2019-01-28.json",
+          "checksum": "sha256:dc36b611f13909e902771abce37f8636d535329a4df237a39834daa4de16c6a6"
+        },
+        "2019-02-04": {
+          "path": "sources/eia-heating-oil/2019-02-04.json",
+          "checksum": "sha256:02e2013af8210d6a0c9fb8a0b0c6d6f6380fc5c5322c592a721642970be25807"
+        },
+        "2019-02-11": {
+          "path": "sources/eia-heating-oil/2019-02-11.json",
+          "checksum": "sha256:607e850fafbc829215596c486b08790b6c5051aad3ccf798c9e909923401e1a9"
+        },
+        "2019-02-18": {
+          "path": "sources/eia-heating-oil/2019-02-18.json",
+          "checksum": "sha256:31b831631e54704c5fb45db8ef300a64c2b5f5f8ecc04a4ce6d728c370b1a050"
+        },
+        "2019-02-25": {
+          "path": "sources/eia-heating-oil/2019-02-25.json",
+          "checksum": "sha256:62ebb31b645396420af7fe4e683da1c582eaaa954f4ec1b57b7123eab7792546"
+        },
+        "2019-03-04": {
+          "path": "sources/eia-heating-oil/2019-03-04.json",
+          "checksum": "sha256:140ca842c4ad86bd68018f34a2417a475a826525c7595b56e328324cfc95c2c0"
+        },
+        "2019-03-11": {
+          "path": "sources/eia-heating-oil/2019-03-11.json",
+          "checksum": "sha256:d2979d0290a3bc9ad0616ee09307403217148518c3880ee84835669fece01bc8"
+        },
+        "2019-03-18": {
+          "path": "sources/eia-heating-oil/2019-03-18.json",
+          "checksum": "sha256:5f3d2357bcc556b1c02798b78152cc4bafbcfe24a932bf54410faa1fa6c41689"
+        },
+        "2019-03-25": {
+          "path": "sources/eia-heating-oil/2019-03-25.json",
+          "checksum": "sha256:1149189d3166cecf26101b3df32060e3e8509e1b0c3bd44253bbc2193781fc07"
+        },
+        "2019-10-07": {
+          "path": "sources/eia-heating-oil/2019-10-07.json",
+          "checksum": "sha256:7140ade8e09d99d3793290da4fe3c651b7484c369cf3a811a748618974a2cbb1"
+        },
+        "2019-10-14": {
+          "path": "sources/eia-heating-oil/2019-10-14.json",
+          "checksum": "sha256:eab420b338ba36099b85ab43e70da7e1865882f9a8532f4839739db8ea00cd42"
+        },
+        "2019-10-21": {
+          "path": "sources/eia-heating-oil/2019-10-21.json",
+          "checksum": "sha256:a574203e3a36299db3fb4cc4afcf2742b3d8a9a80ff07950fd098270ad130696"
+        },
+        "2019-10-28": {
+          "path": "sources/eia-heating-oil/2019-10-28.json",
+          "checksum": "sha256:ec571b2a0864c28858563898f1755cf6b2617881e191291ae01ba6899df185ee"
+        },
+        "2019-11-04": {
+          "path": "sources/eia-heating-oil/2019-11-04.json",
+          "checksum": "sha256:d8b1ceba456d7da7948f294f355bac2c3663871a8493b3e52e13ad33e55af2f1"
+        },
+        "2019-11-11": {
+          "path": "sources/eia-heating-oil/2019-11-11.json",
+          "checksum": "sha256:c54f92ae341261403fbff4e0e01f2f44a60afbbf8f7143f004d8a25b41901239"
+        },
+        "2019-11-18": {
+          "path": "sources/eia-heating-oil/2019-11-18.json",
+          "checksum": "sha256:8c058df1f3357d5e0180146ad67ed820fd0c5c5d6201cc365267e532ce324c7e"
+        },
+        "2019-11-25": {
+          "path": "sources/eia-heating-oil/2019-11-25.json",
+          "checksum": "sha256:80b9966be4709415cb2e320cf769ab8b5fe1b8559ce943f3f11c494f45021c6d"
+        },
+        "2019-12-02": {
+          "path": "sources/eia-heating-oil/2019-12-02.json",
+          "checksum": "sha256:14a9c1a0f9b7241de1a33764a129999e467634c4b3aff1c908c65ec554034e22"
+        },
+        "2019-12-09": {
+          "path": "sources/eia-heating-oil/2019-12-09.json",
+          "checksum": "sha256:67aaba197d38cbf01c55cb3a7ca656b9340df2465390e832105d0fa55d79779a"
+        },
+        "2019-12-16": {
+          "path": "sources/eia-heating-oil/2019-12-16.json",
+          "checksum": "sha256:b54db169c9fdfa094eb8c2bf896409803c532e47fe5e7dce456d8aae8985c098"
+        },
+        "2019-12-23": {
+          "path": "sources/eia-heating-oil/2019-12-23.json",
+          "checksum": "sha256:ba4e3f3071b94e5038b8f5516a43c38ff8190cf770157e82e791f9ea3347b127"
+        },
+        "2019-12-30": {
+          "path": "sources/eia-heating-oil/2019-12-30.json",
+          "checksum": "sha256:7bea0730f934616b5c093f6b64b6d0748c3c9db80a47c40b6cbecf081c644002"
+        },
+        "2020-01-06": {
+          "path": "sources/eia-heating-oil/2020-01-06.json",
+          "checksum": "sha256:9dd5449fe474d370ac5add50f1cddec0d79bc68c350abd76dfa35b7f7dd43914"
+        },
+        "2020-01-13": {
+          "path": "sources/eia-heating-oil/2020-01-13.json",
+          "checksum": "sha256:b97f23bd6bdf83916d760f0467a8b6c278e49b5bdb1d69517b739a25cdf538ae"
+        },
+        "2020-01-20": {
+          "path": "sources/eia-heating-oil/2020-01-20.json",
+          "checksum": "sha256:4d6ad0d99764ddaf776ec8f85deb15c926f5f7b3f24c5f8310cdd546861afc06"
+        },
+        "2020-01-27": {
+          "path": "sources/eia-heating-oil/2020-01-27.json",
+          "checksum": "sha256:21519fee9b9adea5c817a182e6980a30a7140fee4adbeb7244f0d2fb29371258"
+        },
+        "2020-02-03": {
+          "path": "sources/eia-heating-oil/2020-02-03.json",
+          "checksum": "sha256:9b034d6e274e4ae98a61893800d32b485b94dd0dad90b82b47b7a8e79fcbc0ae"
+        },
+        "2020-02-10": {
+          "path": "sources/eia-heating-oil/2020-02-10.json",
+          "checksum": "sha256:14caa4d765b8b39b946934161e1eb19e06a1f6b69c400166793c58d285dbaa49"
+        },
+        "2020-02-17": {
+          "path": "sources/eia-heating-oil/2020-02-17.json",
+          "checksum": "sha256:e8f3c50b45a9883b1b1cdfe858ece693520e7190561f99f059ea50abec780a35"
+        },
+        "2020-02-24": {
+          "path": "sources/eia-heating-oil/2020-02-24.json",
+          "checksum": "sha256:fa02a6ed4120e667ce9bb5211e49c72afeeb85e5e0f4d202c5adf4b9193b8341"
+        },
+        "2020-03-02": {
+          "path": "sources/eia-heating-oil/2020-03-02.json",
+          "checksum": "sha256:d7a16ab3003e5c09bedb4586aa8333eda0b97f6f7f0dc97c96ae050083ebcf7d"
+        },
+        "2020-03-09": {
+          "path": "sources/eia-heating-oil/2020-03-09.json",
+          "checksum": "sha256:32d3fd4ec32fc67b94f3806b2da4b7562575dd7c41b4333af6c17013c82edc65"
+        },
+        "2020-03-16": {
+          "path": "sources/eia-heating-oil/2020-03-16.json",
+          "checksum": "sha256:174a35b4abfbcbdf378914d96aea21c10bc536b59890e0c93a2753836098d665"
+        },
+        "2020-03-23": {
+          "path": "sources/eia-heating-oil/2020-03-23.json",
+          "checksum": "sha256:d015759eea966625796e5a73ca438d1d76fe0364070a94c7cf8fd78d1bcdd6f4"
+        },
+        "2020-03-30": {
+          "path": "sources/eia-heating-oil/2020-03-30.json",
+          "checksum": "sha256:062d623174f579acaf1898a0877d5b0534ac3f90c5d3b4551d42fcb146c8c26d"
+        },
+        "2020-10-05": {
+          "path": "sources/eia-heating-oil/2020-10-05.json",
+          "checksum": "sha256:47995e1c91c8a4b2608f6da80b6454526c2f3e90341a121c73b6ebf583fd61e9"
+        },
+        "2020-10-12": {
+          "path": "sources/eia-heating-oil/2020-10-12.json",
+          "checksum": "sha256:6c57f29080c422579e2049f3c998505274da84e46dd3d0bca8f11e3f8d0ec52a"
+        },
+        "2020-10-19": {
+          "path": "sources/eia-heating-oil/2020-10-19.json",
+          "checksum": "sha256:5ba35e4acfa8993a7465dd27f3e6d4e0ed9d4048603dd58e38dca9d1abb60c26"
+        },
+        "2020-10-26": {
+          "path": "sources/eia-heating-oil/2020-10-26.json",
+          "checksum": "sha256:4e8ad9b638863c80f85f4d947e3865f69af89a5e9e418e6bdd38e5ed27538907"
+        },
+        "2020-11-02": {
+          "path": "sources/eia-heating-oil/2020-11-02.json",
+          "checksum": "sha256:026d32109e93ed6c5ee7336b145c2e113aa1036ed0e19d8a576b6c04423b4bf2"
+        },
+        "2020-11-09": {
+          "path": "sources/eia-heating-oil/2020-11-09.json",
+          "checksum": "sha256:0b38986932330d9b062ef4ad300975af640b4ca65593f49519d0111cd0bdb514"
+        },
+        "2020-11-16": {
+          "path": "sources/eia-heating-oil/2020-11-16.json",
+          "checksum": "sha256:af4456301c37e70ec2c0e70deccf5b9ea607373199ed8f4c47e7fb3d67bd2cd8"
+        },
+        "2020-11-23": {
+          "path": "sources/eia-heating-oil/2020-11-23.json",
+          "checksum": "sha256:40e48400dd9ede57254c4c7022d9367dca711454b87738030bd30be15f1ebee2"
+        },
+        "2020-11-30": {
+          "path": "sources/eia-heating-oil/2020-11-30.json",
+          "checksum": "sha256:3a1a9aa13e679e48638ee70ccdfa525d858f04744508cb364ba9af13b8843c6d"
+        },
+        "2020-12-07": {
+          "path": "sources/eia-heating-oil/2020-12-07.json",
+          "checksum": "sha256:5e72565c9f81ba38c3f2d8d25e05af17887d9b6f7e9e129a612b7194eecd6b37"
+        },
+        "2020-12-14": {
+          "path": "sources/eia-heating-oil/2020-12-14.json",
+          "checksum": "sha256:d6f9e8208c65aec1bfd2e03a69d9da5562c3cdcd675b1bef6d285795b9fee248"
+        },
+        "2020-12-21": {
+          "path": "sources/eia-heating-oil/2020-12-21.json",
+          "checksum": "sha256:1d752717839d14d88eccb02d02d6601897eeb6ecab8a429f82ff36c8d307d6a5"
+        },
+        "2020-12-28": {
+          "path": "sources/eia-heating-oil/2020-12-28.json",
+          "checksum": "sha256:f267f275fdfb060258455a523534bf29bffdd13e19c7c607a3eb1e1b8c3d0b87"
+        },
+        "2021-01-04": {
+          "path": "sources/eia-heating-oil/2021-01-04.json",
+          "checksum": "sha256:cf8ce363af41ee91d52a5644cabf4f202ae455b046c912d39a2a68211b5a7471"
+        },
+        "2021-01-11": {
+          "path": "sources/eia-heating-oil/2021-01-11.json",
+          "checksum": "sha256:ae44258399c5cbfa189b7b78645f543dbde28d8ba4efe99adb686aae7d371531"
+        },
+        "2021-01-18": {
+          "path": "sources/eia-heating-oil/2021-01-18.json",
+          "checksum": "sha256:006c9e39f83f363a04a9759ebbd70400a836d424fbd1bea0dcd49a2165c8d986"
+        },
+        "2021-01-25": {
+          "path": "sources/eia-heating-oil/2021-01-25.json",
+          "checksum": "sha256:6ee52e72bd170820b32e47d6a28be50c320b53b80fa48d5035e46dec9a9d100c"
+        },
+        "2021-02-01": {
+          "path": "sources/eia-heating-oil/2021-02-01.json",
+          "checksum": "sha256:c469f9c67bcdc9c3527c67d4ab5a3db36d5b1945a110a233b7ffb85ea892ff80"
+        },
+        "2021-02-08": {
+          "path": "sources/eia-heating-oil/2021-02-08.json",
+          "checksum": "sha256:50fc84e97cb60894d4e58f2021b42bfbc996c535717758c38ea0b25c80759867"
+        },
+        "2021-02-15": {
+          "path": "sources/eia-heating-oil/2021-02-15.json",
+          "checksum": "sha256:75fd720eb8a542bea3b95bda801a738af5eec77c79752e625dd00a30a19ddc75"
+        },
+        "2021-02-22": {
+          "path": "sources/eia-heating-oil/2021-02-22.json",
+          "checksum": "sha256:a3be7c4a6f225db1dc533859db2461f34f2f46afbdb8855bbad0a9504d56313d"
+        },
+        "2021-03-01": {
+          "path": "sources/eia-heating-oil/2021-03-01.json",
+          "checksum": "sha256:0fc12cee96a1274ab89959e52c187ad02235a8af261b29ddf134ad88ceda4aa0"
+        },
+        "2021-03-08": {
+          "path": "sources/eia-heating-oil/2021-03-08.json",
+          "checksum": "sha256:ed702b0294778425a5dd5ba94969e1179980a90cc09b33dd7c55eb0b36821247"
+        },
+        "2021-03-15": {
+          "path": "sources/eia-heating-oil/2021-03-15.json",
+          "checksum": "sha256:bad09762264a2cf99a0307e58995663d94b06e21facb8796bfc50dcfa6a19046"
+        },
+        "2021-03-22": {
+          "path": "sources/eia-heating-oil/2021-03-22.json",
+          "checksum": "sha256:0b6b2d191a514827be82df2110a364347cdbf65d51861d0b584c4835da4f2735"
+        },
+        "2021-03-29": {
+          "path": "sources/eia-heating-oil/2021-03-29.json",
+          "checksum": "sha256:128d64c082149b162470fe6d06a6d79572004e488a5b59672c30d226c4e1b952"
+        },
+        "2021-10-04": {
+          "path": "sources/eia-heating-oil/2021-10-04.json",
+          "checksum": "sha256:2c8deb5cd83239f538fc7366d24ffe6bd7529025449d566f44260c134d8b64f9"
+        },
+        "2021-10-11": {
+          "path": "sources/eia-heating-oil/2021-10-11.json",
+          "checksum": "sha256:6cb851a15e7c17766daad1aa09c354423780a8e14a9b360dd2e82264273c1ead"
+        },
+        "2021-10-18": {
+          "path": "sources/eia-heating-oil/2021-10-18.json",
+          "checksum": "sha256:2740aadf5bcdad0806e0c62cbc14bbe05dcc52729cb56b8dcecdc6675b838528"
+        },
+        "2021-10-25": {
+          "path": "sources/eia-heating-oil/2021-10-25.json",
+          "checksum": "sha256:f4524e6b6d17b6f15e94732c90d7fd26e122362dc981ca5ca0753efa0e8526ba"
+        },
+        "2021-11-01": {
+          "path": "sources/eia-heating-oil/2021-11-01.json",
+          "checksum": "sha256:2698038f8b9d17e68afe1f71643645a56d0480dabf864cf6d9377da331171e83"
+        },
+        "2021-11-08": {
+          "path": "sources/eia-heating-oil/2021-11-08.json",
+          "checksum": "sha256:3cb29a134cb8003edceb019a777cc7c4b9bf7467274977f92c31cd0d5c54d222"
+        },
+        "2021-11-15": {
+          "path": "sources/eia-heating-oil/2021-11-15.json",
+          "checksum": "sha256:1367edd5566f458916a8ffb9ddfac01041ab744991c60b0a58d31d2870e8400c"
+        },
+        "2021-11-22": {
+          "path": "sources/eia-heating-oil/2021-11-22.json",
+          "checksum": "sha256:0e2c1c1ca71280e0301f7dedecd1a8f593dfc02a139d97247948c9805614fef5"
+        },
+        "2021-11-29": {
+          "path": "sources/eia-heating-oil/2021-11-29.json",
+          "checksum": "sha256:7b17ef7b6fe2487821f48a486515afb161c473cde1cd1f528fe45c52135fcc99"
+        },
+        "2021-12-06": {
+          "path": "sources/eia-heating-oil/2021-12-06.json",
+          "checksum": "sha256:ffd907223b7b90ed3964ba4f43dfaf359e497f46783cb501672ff082f846bfdd"
+        },
+        "2021-12-13": {
+          "path": "sources/eia-heating-oil/2021-12-13.json",
+          "checksum": "sha256:8c6513872c4d3ccca07ef85e5ab0d960c18c3eefec14c366823b6e00f685402f"
+        },
+        "2021-12-20": {
+          "path": "sources/eia-heating-oil/2021-12-20.json",
+          "checksum": "sha256:10d9d71d9cffc0ca419f5a552184a5caf7f9e234f8cbd4b9d5c196ad9c12ca94"
+        },
+        "2021-12-27": {
+          "path": "sources/eia-heating-oil/2021-12-27.json",
+          "checksum": "sha256:70643b6abcd63aa25148c7e15a1ee9d7245355afd529f30562cc0fa22e979497"
+        },
+        "2022-01-03": {
+          "path": "sources/eia-heating-oil/2022-01-03.json",
+          "checksum": "sha256:15164d791f12af709227710ec322d2c76d9113a775561e23c0978881545ba51b"
+        },
+        "2022-01-10": {
+          "path": "sources/eia-heating-oil/2022-01-10.json",
+          "checksum": "sha256:fc3b2a260585b98c1259d4a7083642a3665bfc8f431c7ec1ac6eb07949b97ff0"
+        },
+        "2022-01-17": {
+          "path": "sources/eia-heating-oil/2022-01-17.json",
+          "checksum": "sha256:43258463171865907c785d938a57a70fad5fcb40f9f0b9dcf1bb323a88fe476b"
+        },
+        "2022-01-24": {
+          "path": "sources/eia-heating-oil/2022-01-24.json",
+          "checksum": "sha256:9e32694c1a482b2072ee1d0e5ed228df690c4a5cd6960999f040222efd57de60"
+        },
+        "2022-01-31": {
+          "path": "sources/eia-heating-oil/2022-01-31.json",
+          "checksum": "sha256:8fd6bf4247f38e7afb69036b0b1540c4f8c42c7276ca8dd7e42b368f151c5e4f"
+        },
+        "2022-02-07": {
+          "path": "sources/eia-heating-oil/2022-02-07.json",
+          "checksum": "sha256:bf0440f145de868ec1ca8b06fe91455178d5df1e643335881f5226c39fc1d9cb"
+        },
+        "2022-02-14": {
+          "path": "sources/eia-heating-oil/2022-02-14.json",
+          "checksum": "sha256:392496d216eaf8f35f11044f27ca9c16255f39764c81337615df0d237bde4d61"
+        },
+        "2022-02-21": {
+          "path": "sources/eia-heating-oil/2022-02-21.json",
+          "checksum": "sha256:c1002ed76b15dfad6affead8b5a34c4daeebbe52421cfbfa7c06ad68c3841c02"
+        },
+        "2022-02-28": {
+          "path": "sources/eia-heating-oil/2022-02-28.json",
+          "checksum": "sha256:14a55c46985ae87965d9f060edc825fb4451654b22391cadf2df19ea1152729d"
+        },
+        "2022-03-07": {
+          "path": "sources/eia-heating-oil/2022-03-07.json",
+          "checksum": "sha256:c8af3c7bab4b51e8bce785fa5430053d04d2484e73a8c86befbfcfdfaaff7217"
+        },
+        "2022-03-14": {
+          "path": "sources/eia-heating-oil/2022-03-14.json",
+          "checksum": "sha256:a875b4da88f271116e058e2af9f41d19984a6e2a575718f5cde3ea0f4a9fb0f7"
+        },
+        "2022-03-21": {
+          "path": "sources/eia-heating-oil/2022-03-21.json",
+          "checksum": "sha256:3736a7da54e16482659dd6e8b3fb3880884f6241343abdb483fc35f05641caed"
+        },
+        "2022-03-28": {
+          "path": "sources/eia-heating-oil/2022-03-28.json",
+          "checksum": "sha256:2d7534c19a0b783b34027dbac6a71a2bda77f94e860a0778f214bba6799ca131"
+        },
+        "2022-10-03": {
+          "path": "sources/eia-heating-oil/2022-10-03.json",
+          "checksum": "sha256:d9ea4a674429590af16c8a37e15c700be4978223636976852a4b5c65b6363c02"
+        },
+        "2022-10-10": {
+          "path": "sources/eia-heating-oil/2022-10-10.json",
+          "checksum": "sha256:92ad4027869a653031a96a54bcb03e99dfc1da5ad5e082377e7a2367e09571f0"
+        },
+        "2022-10-17": {
+          "path": "sources/eia-heating-oil/2022-10-17.json",
+          "checksum": "sha256:edbe971476f355f36e608831e4189e78081afe820f12b7ae9eeac64b9aa8a646"
+        },
+        "2022-10-24": {
+          "path": "sources/eia-heating-oil/2022-10-24.json",
+          "checksum": "sha256:d5daff9a2c368cceb49b2b1749ceeca8dddd14aaff22d29ebb524e17e43c27fc"
+        },
+        "2022-10-31": {
+          "path": "sources/eia-heating-oil/2022-10-31.json",
+          "checksum": "sha256:80809d68cc583934fdca5c65f52744a5183695af36ae00262671d6550c792005"
+        },
+        "2022-11-07": {
+          "path": "sources/eia-heating-oil/2022-11-07.json",
+          "checksum": "sha256:7d832b2b8098c1625f761aec9c0a83e07718e30d4d3b10d92ccd15f9467be1bd"
+        },
+        "2022-11-14": {
+          "path": "sources/eia-heating-oil/2022-11-14.json",
+          "checksum": "sha256:e9564b8e68275c2c78ceafda1f3cd3d2b3097275a63151e8a8737a8fe2def06b"
+        },
+        "2022-11-21": {
+          "path": "sources/eia-heating-oil/2022-11-21.json",
+          "checksum": "sha256:dc64b1b44ca449389f5f6e770e2a185223f9faf8abe24fe4e6b96d09b86940b5"
+        },
+        "2022-11-28": {
+          "path": "sources/eia-heating-oil/2022-11-28.json",
+          "checksum": "sha256:e22c4487f8e450df6e2c36090cae1673fd3067d564677e52a8bb1b7f8d4e8f79"
+        },
+        "2022-12-05": {
+          "path": "sources/eia-heating-oil/2022-12-05.json",
+          "checksum": "sha256:6cc11a62aa09c01cc87fbd37f35e0e522842fbb7827f843f8606eca887d6a8a2"
+        },
+        "2022-12-12": {
+          "path": "sources/eia-heating-oil/2022-12-12.json",
+          "checksum": "sha256:59dda507eeb12180e8de97b36e4f879b63880caa5d5754ac987ef7463483b132"
+        },
+        "2022-12-19": {
+          "path": "sources/eia-heating-oil/2022-12-19.json",
+          "checksum": "sha256:ed943be13d273c063d84147eaf86f4f66a073700054241e92ad856db2d1b9be4"
+        },
+        "2022-12-26": {
+          "path": "sources/eia-heating-oil/2022-12-26.json",
+          "checksum": "sha256:aa1cd44ec55987ddffefb363409e9620038a6fc4296997d9fc2d5e73b5961879"
+        },
+        "2023-01-02": {
+          "path": "sources/eia-heating-oil/2023-01-02.json",
+          "checksum": "sha256:ff4740f3378e96b121c9adc73ce34e1007a2c23d98506e204fce22f11cd7f9cf"
+        },
+        "2023-01-09": {
+          "path": "sources/eia-heating-oil/2023-01-09.json",
+          "checksum": "sha256:aaf99ec3b03400c118be5a8a0240e7029b7950a63e428387faf3c76839b39ca8"
+        },
+        "2023-01-16": {
+          "path": "sources/eia-heating-oil/2023-01-16.json",
+          "checksum": "sha256:7c9f1a140b3868484ed169880fe267cea463c000aca6aa408e2b8f3c13888a3e"
+        },
+        "2023-01-23": {
+          "path": "sources/eia-heating-oil/2023-01-23.json",
+          "checksum": "sha256:cb07e7956519dc2de72be02df5c54a8bc41730f2e077ae8f527249fcae1de4a5"
+        },
+        "2023-01-30": {
+          "path": "sources/eia-heating-oil/2023-01-30.json",
+          "checksum": "sha256:4da575f9b528aa8431049c990b6f6260098a50f1fe54c1c618f8b6e32f8afaeb"
+        },
+        "2023-02-06": {
+          "path": "sources/eia-heating-oil/2023-02-06.json",
+          "checksum": "sha256:cedb0f8f7ed6113ba18f8bb803e85a85c10f29fcaa3d896bd2260ec1b84fd782"
+        },
+        "2023-02-13": {
+          "path": "sources/eia-heating-oil/2023-02-13.json",
+          "checksum": "sha256:0bf9e87b88ffc38c4d11e7fb6c199750992397442b198e591f2f27764babb3e2"
+        },
+        "2023-02-20": {
+          "path": "sources/eia-heating-oil/2023-02-20.json",
+          "checksum": "sha256:3559ab8fd2e82f73f3a95ddd2ab4a7949e6900ebd827bcdff43117ccef74fae1"
+        },
+        "2023-02-27": {
+          "path": "sources/eia-heating-oil/2023-02-27.json",
+          "checksum": "sha256:701d19148be28c2c7a45fa231983c01ca95d40da58f41f3ae3b61aa6cb12ae77"
+        },
+        "2023-03-06": {
+          "path": "sources/eia-heating-oil/2023-03-06.json",
+          "checksum": "sha256:b6eda217bc8990b04f17425979e8ad4432cd3fcc095886a12d9b4be6ed0684fd"
+        },
+        "2023-03-13": {
+          "path": "sources/eia-heating-oil/2023-03-13.json",
+          "checksum": "sha256:bc20987ae8d96c79f2619511e36a27dde8e18eb3ac9fe38f1369857c8f4f3358"
+        },
+        "2023-03-20": {
+          "path": "sources/eia-heating-oil/2023-03-20.json",
+          "checksum": "sha256:61d55440ab848209e178b74d59d9f05607a4ef26cb50421d96af68b6ae22df91"
+        },
+        "2023-03-27": {
+          "path": "sources/eia-heating-oil/2023-03-27.json",
+          "checksum": "sha256:c6ad454d7cf6842f8c9188797f8f4b231e6bdfdbff37d01c3bd0b253378cf47d"
+        },
+        "2023-10-02": {
+          "path": "sources/eia-heating-oil/2023-10-02.json",
+          "checksum": "sha256:28b8b5c34e94bba98aab9748fe7977b1b0bf991bff70beff178709600d5fa1ee"
+        },
+        "2023-10-09": {
+          "path": "sources/eia-heating-oil/2023-10-09.json",
+          "checksum": "sha256:796095ade734216e2b99b04b14428c31dfd925dc8759534db36aab154034445d"
+        },
+        "2023-10-16": {
+          "path": "sources/eia-heating-oil/2023-10-16.json",
+          "checksum": "sha256:636d539c7b906d162ac83c6a171f0ddefe49b9f15bd09c85556b4e874860666b"
+        },
+        "2023-10-23": {
+          "path": "sources/eia-heating-oil/2023-10-23.json",
+          "checksum": "sha256:79d719251ba216c6bdeeb8cbb046a26760b8a35a239eff6b978afc8845ae355a"
+        },
+        "2023-10-30": {
+          "path": "sources/eia-heating-oil/2023-10-30.json",
+          "checksum": "sha256:1df349610271bf88fd0e2199286274ce1bb12ab522a30e1067bb26e9502c238a"
+        },
+        "2023-11-06": {
+          "path": "sources/eia-heating-oil/2023-11-06.json",
+          "checksum": "sha256:adc753d6c675b34edbb7410c8095665cc59993306f0bac9911642ee01287a1ed"
+        },
+        "2023-11-13": {
+          "path": "sources/eia-heating-oil/2023-11-13.json",
+          "checksum": "sha256:ddd44f73fe242268d27e06a75bf7827725899c70f0a94295dd7eff88bafcf3a4"
+        },
+        "2023-11-20": {
+          "path": "sources/eia-heating-oil/2023-11-20.json",
+          "checksum": "sha256:8de0f1f1c29f50c4ffd138a03b449865a91028b1d676be7ba48016bad4c657c3"
+        },
+        "2023-11-27": {
+          "path": "sources/eia-heating-oil/2023-11-27.json",
+          "checksum": "sha256:f0473267571dbf6b4f7f9118a9f464d8ab8bf819bdca74619bc8177512b6157a"
+        },
+        "2023-12-04": {
+          "path": "sources/eia-heating-oil/2023-12-04.json",
+          "checksum": "sha256:5230fb1877a614795a5ad65e9992f8c28259691bb2b8514fba8b7cebbbd10eff"
+        },
+        "2023-12-11": {
+          "path": "sources/eia-heating-oil/2023-12-11.json",
+          "checksum": "sha256:4e6605319ad8290beb726bd96ceca5d4420128903c552c46518b4e0e17274e60"
+        },
+        "2023-12-18": {
+          "path": "sources/eia-heating-oil/2023-12-18.json",
+          "checksum": "sha256:41ea77cbe14821b56f865414df258f6f72804a6f0c15b81b3789f22c998e51d9"
+        },
+        "2023-12-25": {
+          "path": "sources/eia-heating-oil/2023-12-25.json",
+          "checksum": "sha256:4388e49946a57b7ae50a4507ae6095766e9e3fddd8d1288c0cb8ff105642ae1e"
+        },
+        "2024-01-01": {
+          "path": "sources/eia-heating-oil/2024-01-01.json",
+          "checksum": "sha256:ef78a1ba2a41f7f555e5fd96897150cd4d63150deea45887bce5e0c2fc4e12c7"
+        },
+        "2024-01-08": {
+          "path": "sources/eia-heating-oil/2024-01-08.json",
+          "checksum": "sha256:4224269f21a77d2ed7edbf010a33d3943b3bf9190508e4625af24fb74be3d42e"
+        },
+        "2024-01-15": {
+          "path": "sources/eia-heating-oil/2024-01-15.json",
+          "checksum": "sha256:af87bd228b01958edcc19bb7ede5056cbd50e33123e7975b4ca598caeb76b919"
+        },
+        "2024-01-22": {
+          "path": "sources/eia-heating-oil/2024-01-22.json",
+          "checksum": "sha256:4a901b56a646fa0ef2680fd5ddee2c37f8bb06df9f4b78c02dfea8f4ef7d2ddc"
+        },
+        "2024-01-29": {
+          "path": "sources/eia-heating-oil/2024-01-29.json",
+          "checksum": "sha256:e955adc25c01b0d6e9b672be73295c450cb10dccd9729bf7ba3e3fbbaec0b4bc"
+        },
+        "2024-02-05": {
+          "path": "sources/eia-heating-oil/2024-02-05.json",
+          "checksum": "sha256:c13771003f79befaf01629c4cd777a93f11b058e6b5f6f6df8c8d61b6054bbef"
+        },
+        "2024-02-12": {
+          "path": "sources/eia-heating-oil/2024-02-12.json",
+          "checksum": "sha256:bfa7b8d1d0f27daf7021622d6f0d27101d1d5b47679a340bcf0a5b872b273086"
+        },
+        "2024-02-19": {
+          "path": "sources/eia-heating-oil/2024-02-19.json",
+          "checksum": "sha256:db04c9baaee8c62d0f6428db0d7b9cdabf36ad5e2f44acbfcfb3a601b4008b38"
+        },
+        "2024-02-26": {
+          "path": "sources/eia-heating-oil/2024-02-26.json",
+          "checksum": "sha256:a33508703be15aacce23b1919455d779c7f514902cd15d50e1662efbec7f4622"
+        },
+        "2024-03-04": {
+          "path": "sources/eia-heating-oil/2024-03-04.json",
+          "checksum": "sha256:bca1708521a4d0d43530c1bc7833669475f3e532575985bed805535c0687a1fa"
+        },
+        "2024-03-11": {
+          "path": "sources/eia-heating-oil/2024-03-11.json",
+          "checksum": "sha256:3e5ff3fb10b7924d064cba3d6fad4ba24aab57baa9dc834a96a367c599b80058"
+        },
+        "2024-03-18": {
+          "path": "sources/eia-heating-oil/2024-03-18.json",
+          "checksum": "sha256:ed79792fb8ae329d20a43ad1fdb912529ea584cb79e4bb3a6d48be10b454b39b"
+        },
+        "2024-03-25": {
+          "path": "sources/eia-heating-oil/2024-03-25.json",
+          "checksum": "sha256:6eefa9a15ecaf15504b1857eae985feb19cf11be82682eecc112632ca6767c33"
+        },
+        "2024-04-08": {
+          "path": "sources/eia-heating-oil/2024-04-08.json",
+          "checksum": "sha256:2892af09a20a1c402e53aa7ee7114a9fc0b6b5d24f37326ce83cbc5ae896a1fc"
+        },
+        "2024-05-13": {
+          "path": "sources/eia-heating-oil/2024-05-13.json",
+          "checksum": "sha256:874c61e5386081d8d252b9182739239147f6eaa68809d2f7d039d432d7efac56"
+        },
+        "2024-06-10": {
+          "path": "sources/eia-heating-oil/2024-06-10.json",
+          "checksum": "sha256:baba99d68deeb5a1e77bc42131629f2c28baba452e57356e14998e50c3dba522"
+        },
+        "2024-07-08": {
+          "path": "sources/eia-heating-oil/2024-07-08.json",
+          "checksum": "sha256:dd2e0260d230f29592772d7a56afd159a785b224af1d5807d8a70e87d93485fa"
+        },
+        "2024-08-12": {
+          "path": "sources/eia-heating-oil/2024-08-12.json",
+          "checksum": "sha256:072c342772254b06c1f5519386a12846d516d4aae4fd97eec79b5efae30c5846"
+        },
+        "2024-09-09": {
+          "path": "sources/eia-heating-oil/2024-09-09.json",
+          "checksum": "sha256:0866df752f02809b9b5187bc468a624893ee4949ab796df697ae202c2bd6301a"
+        },
+        "2024-10-07": {
+          "path": "sources/eia-heating-oil/2024-10-07.json",
+          "checksum": "sha256:4113cd005850b253563ba6f2fca7d3eccb343aebe88a4f307faf2ec36dbc2ea9"
+        },
+        "2024-10-14": {
+          "path": "sources/eia-heating-oil/2024-10-14.json",
+          "checksum": "sha256:d9e738ababffe5fc8d9a61d4a3279523f66a9dca8cbf40828a2e965ab42a6926"
+        },
+        "2024-10-21": {
+          "path": "sources/eia-heating-oil/2024-10-21.json",
+          "checksum": "sha256:7251c828b256ac5c3a355bda250aa67eaea0dc546f503147232cdfc7e6c51394"
+        },
+        "2024-10-28": {
+          "path": "sources/eia-heating-oil/2024-10-28.json",
+          "checksum": "sha256:6af5319736b854db497c4d3843871f2223b11f59e8676a692f4a7f38c20e234c"
+        },
+        "2024-11-04": {
+          "path": "sources/eia-heating-oil/2024-11-04.json",
+          "checksum": "sha256:d5e99be45c878d8578800a84499815679bc48015a20623c1a8fdfeba6cd29e02"
+        },
+        "2024-11-11": {
+          "path": "sources/eia-heating-oil/2024-11-11.json",
+          "checksum": "sha256:1cef66062256cd24f354d0dd611e42ccc9f92ee494cfe17a44b6dd7c19bb7a58"
+        },
+        "2024-11-18": {
+          "path": "sources/eia-heating-oil/2024-11-18.json",
+          "checksum": "sha256:7fc1ee48f22af19170b7adc2a3dee5d015e00e088007b44c76c16043555a8578"
+        },
+        "2024-11-25": {
+          "path": "sources/eia-heating-oil/2024-11-25.json",
+          "checksum": "sha256:a7eaf8978f020e688a0c61a34fc2c7e7f60426f1e7d744b5386736280a89ffe1"
+        },
+        "2024-12-02": {
+          "path": "sources/eia-heating-oil/2024-12-02.json",
+          "checksum": "sha256:78475508689d9c5bca53c23cfa65dcefe56a35c5503f56a652292e0c43b57ee2"
+        },
+        "2024-12-09": {
+          "path": "sources/eia-heating-oil/2024-12-09.json",
+          "checksum": "sha256:b87a9dd158acb2a3e17ba051a9ea4ce404ed877255e49961a18477903f5dda49"
+        },
+        "2024-12-16": {
+          "path": "sources/eia-heating-oil/2024-12-16.json",
+          "checksum": "sha256:08678e268fd9742689747f5f8990f853448fa9b35fed3e50887d57879efa412c"
+        },
+        "2024-12-23": {
+          "path": "sources/eia-heating-oil/2024-12-23.json",
+          "checksum": "sha256:ddc5a515fc56ed9ee888b29b2f519c5c79b6f16d940c39d7257e3c8b634c100c"
+        },
+        "2024-12-30": {
+          "path": "sources/eia-heating-oil/2024-12-30.json",
+          "checksum": "sha256:e738576e8162b5eb695ec8cb3aa0587cdb987275330a0d18b79a9731ba533168"
+        },
+        "2025-01-06": {
+          "path": "sources/eia-heating-oil/2025-01-06.json",
+          "checksum": "sha256:30a613a5d9d874a5f20af391c99c6aa50e3eca9ceb06470a806b51d253c222b5"
+        },
+        "2025-01-13": {
+          "path": "sources/eia-heating-oil/2025-01-13.json",
+          "checksum": "sha256:14e766b76e31c0901d6630fe6a4213b6cbb9375569fbdeeb4726bd9d12872d7e"
+        },
+        "2025-01-20": {
+          "path": "sources/eia-heating-oil/2025-01-20.json",
+          "checksum": "sha256:4f72c097f54e261231f16ec19f8941387e47629bd9629683ff9ba9b1721a5209"
+        },
+        "2025-01-27": {
+          "path": "sources/eia-heating-oil/2025-01-27.json",
+          "checksum": "sha256:e67a7ece74ee7efd831e4fa0437d3e25ced0a196aab14dc718bffbbb52990bd5"
+        },
+        "2025-02-03": {
+          "path": "sources/eia-heating-oil/2025-02-03.json",
+          "checksum": "sha256:8aac684f96329e29cdc6167eeefca264940f302291d7c82f92fa9fd8f3e52c20"
+        },
+        "2025-02-10": {
+          "path": "sources/eia-heating-oil/2025-02-10.json",
+          "checksum": "sha256:c46de623e3e4f5e1cb6fe27208f6f371584e150b359381828a989f34c34ea085"
+        },
+        "2025-02-17": {
+          "path": "sources/eia-heating-oil/2025-02-17.json",
+          "checksum": "sha256:37a7e204d46d882532c3e2987f83bbfc2c4cd2d4457eb3479edcab16775c03e4"
+        },
+        "2025-02-24": {
+          "path": "sources/eia-heating-oil/2025-02-24.json",
+          "checksum": "sha256:9d37b5c89f81f51790a9bb60c2f98402a7e6d47d7e2bc3cfe709cb1fd3c6d8d4"
+        },
+        "2025-03-03": {
+          "path": "sources/eia-heating-oil/2025-03-03.json",
+          "checksum": "sha256:78b68e82fb106ae75602e1977ec028e23bf77b678ed6d49c37cb15999a17bc4c"
+        },
+        "2025-03-10": {
+          "path": "sources/eia-heating-oil/2025-03-10.json",
+          "checksum": "sha256:45591580115503e6da7b07ad187167c91cc7d554aaf1d6861579a756f65e57c4"
+        },
+        "2025-03-17": {
+          "path": "sources/eia-heating-oil/2025-03-17.json",
+          "checksum": "sha256:f2ad240e931eb895a4cd789064b384eac530d4e89506c040e2063104ba5db46b"
+        },
+        "2025-03-24": {
+          "path": "sources/eia-heating-oil/2025-03-24.json",
+          "checksum": "sha256:e936e860850420cfd80a616f79e15091ed8cfa4aa5f8e1483cf397bc9eb5a922"
+        },
+        "2025-03-31": {
+          "path": "sources/eia-heating-oil/2025-03-31.json",
+          "checksum": "sha256:222fba625687766361f6982bfd28564fa4505c798e967140860a68f97e23c643"
+        },
+        "2025-04-14": {
+          "path": "sources/eia-heating-oil/2025-04-14.json",
+          "checksum": "sha256:cce108dd0814a10b247c01b75fbf9abc85fd8be614c8957d45746b7eb6bf3778"
+        },
+        "2025-05-12": {
+          "path": "sources/eia-heating-oil/2025-05-12.json",
+          "checksum": "sha256:b28263b1dadde5b56ba25b99c458954ede39ff2a7e74ca20752f6bf22acb7b66"
+        },
+        "2025-10-06": {
+          "path": "sources/eia-heating-oil/2025-10-06.json",
+          "checksum": "sha256:c957fd29ebdba70cb609d80b95fcb54759edda590ec89253b5f7a780cf7096a3"
+        },
+        "2025-10-13": {
+          "path": "sources/eia-heating-oil/2025-10-13.json",
+          "checksum": "sha256:cf567b9fee1669a87c64536f314c99d4e5a746c8e29740908b130cb0c3fbfab2"
+        },
+        "2025-10-20": {
+          "path": "sources/eia-heating-oil/2025-10-20.json",
+          "checksum": "sha256:acc6912047a4bf40af1bdc8332ac15f3e0cfb446183c8212be4ccc5bbaaf5ae0"
+        },
+        "2025-10-27": {
+          "path": "sources/eia-heating-oil/2025-10-27.json",
+          "checksum": "sha256:56b050cda0c5203557c7a9424f79ed7f56f03a1133ce9e809a40658815ec3ced"
+        },
+        "2025-11-03": {
+          "path": "sources/eia-heating-oil/2025-11-03.json",
+          "checksum": "sha256:ad03d5464a9c62d73ae9ba037a5683be36cee5b8ed24b39fd2f73b3ec3fb3f07"
+        },
+        "2025-11-10": {
+          "path": "sources/eia-heating-oil/2025-11-10.json",
+          "checksum": "sha256:c22be3f1510a207962ecd999b62d048455f1665e844110706f0aabbf55e01183"
+        },
+        "2025-11-17": {
+          "path": "sources/eia-heating-oil/2025-11-17.json",
+          "checksum": "sha256:8647626461b1e7ae1b80041533f09a81d4c0fb168494300b62f6727ccfdce6d5"
+        },
+        "2025-11-24": {
+          "path": "sources/eia-heating-oil/2025-11-24.json",
+          "checksum": "sha256:5cce4268a239a22a58a02f2b03a25457ea963b991b6adf21dcb6ce66f5b22d55"
+        },
+        "2025-12-01": {
+          "path": "sources/eia-heating-oil/2025-12-01.json",
+          "checksum": "sha256:63bc50ad704b8b38ce4e61bdbe55755b7f83f1818d0a7f49952c9bef4cdc543d"
+        },
+        "2025-12-08": {
+          "path": "sources/eia-heating-oil/2025-12-08.json",
+          "checksum": "sha256:105f897c5756739c196e5727ae3bad1b4761ca55289e8e1712a706a37a56d625"
+        },
+        "2025-12-15": {
+          "path": "sources/eia-heating-oil/2025-12-15.json",
+          "checksum": "sha256:60b4d20e71ec0bf57a5d842771434e72acc00c8be61ad14ab9751186e4c238a4"
+        },
+        "2025-12-22": {
+          "path": "sources/eia-heating-oil/2025-12-22.json",
+          "checksum": "sha256:d9621293cd85b80c0f53026792f28c73ce2d7e644a71ced3ec3011ca52aa5bc5"
+        },
+        "2025-12-29": {
+          "path": "sources/eia-heating-oil/2025-12-29.json",
+          "checksum": "sha256:c093f99ecde07ed0b9bb625f11525db050daf09d6e039b342cbae03c2fbefb8b"
+        },
+        "2026-01-05": {
+          "path": "sources/eia-heating-oil/2026-01-05.json",
+          "checksum": "sha256:b6e57da617ca71a21e032d607125d0ddb236adc3f0ce840d3de6e7ad42162963"
+        },
+        "2026-01-12": {
+          "path": "sources/eia-heating-oil/2026-01-12.json",
+          "checksum": "sha256:0bc5d168e9814f259b57c56afb09bef4ca3fd9711fc7088cfd66ec63fe02a7c9"
+        },
+        "2026-01-19": {
+          "path": "sources/eia-heating-oil/2026-01-19.json",
+          "checksum": "sha256:93e7f17d688480ee6cd56a8fba8d0941c30131b048d08878db763104c66ac898"
+        },
+        "2026-01-26": {
+          "path": "sources/eia-heating-oil/2026-01-26.json",
+          "checksum": "sha256:5bd05d8ea762aeae230f6c56247dee532b8ce65de4209f3359415aa964c05861"
+        },
+        "2026-02-02": {
+          "path": "sources/eia-heating-oil/2026-02-02.json",
+          "checksum": "sha256:d761f8938aeb1e42b82610818be6a6bdbc93d6fb5e0513a4bafb9398e22168d8"
+        },
+        "2026-02-09": {
+          "path": "sources/eia-heating-oil/2026-02-09.json",
+          "checksum": "sha256:6cadab582b03d9ea612143e2212cac4a45abe5872283655d576adbd7f5c0d2a9"
+        },
+        "2026-02-16": {
+          "path": "sources/eia-heating-oil/2026-02-16.json",
+          "checksum": "sha256:f4b9a951befa9488eaccfa41109abd0d3d8cc68234a1a793bfabb423b5efd044"
+        },
+        "2026-02-23": {
+          "path": "sources/eia-heating-oil/2026-02-23.json",
+          "checksum": "sha256:cefa80387fa7fb9c52e0035714bb44ce3488e038087319d2e2b3a08581b2398f"
+        },
+        "2026-03-02": {
+          "path": "sources/eia-heating-oil/2026-03-02.json",
+          "checksum": "sha256:3391ef43731622bf1b1d71570fca4070ddad3aaad76bd4fb812067dacb32c8fc"
+        },
+        "2026-03-09": {
+          "path": "sources/eia-heating-oil/2026-03-09.json",
+          "checksum": "sha256:b14d27b8dbbe9979c422b4e367b46e5841e87e98db8f521db7d96c78f5413188"
+        },
+        "2026-03-16": {
+          "path": "sources/eia-heating-oil/2026-03-16.json",
+          "checksum": "sha256:9b3ebd31ca6daa351c99fbe9123c596e6bcc44bfe9b0cda90702a091e5e2d106"
+        },
+        "2026-03-23": {
+          "path": "sources/eia-heating-oil/2026-03-23.json",
+          "checksum": "sha256:49c1f395f64ade9097659d2bbcab979108d61c83409afef6cdb111b5ada93b8c"
+        },
+        "2026-03-30": {
+          "path": "sources/eia-heating-oil/2026-03-30.json",
+          "checksum": "sha256:8bcae395518b0e0dbc40b28b7f9e8e1e73b4da6d160c07e19242ff3a3c7e9907"
+        },
+        "2026-10-05": {
+          "path": "sources/eia-heating-oil/2026-10-05.json",
+          "checksum": "sha256:678bcd3b301b41384f4ebd83c37f557633ca98d2d9b41f020d6858962b20ddf0"
+        },
+        "2026-10-12": {
+          "path": "sources/eia-heating-oil/2026-10-12.json",
+          "checksum": "sha256:5f8d14e99165038daa0ce02495aa823390342a93f0e1734490eafe7be6bc2e33"
+        },
+        "2026-10-19": {
+          "path": "sources/eia-heating-oil/2026-10-19.json",
+          "checksum": "sha256:c30a758c7f676ef835a8d3b18c4e252696a485f92d4837dba89cfba9906afce1"
+        },
+        "2026-10-26": {
+          "path": "sources/eia-heating-oil/2026-10-26.json",
+          "checksum": "sha256:05bbebd343edb5e27189917d28c94fbfb8538d14ba7c005197d37d1bda2438f1"
+        },
+        "2026-11-02": {
+          "path": "sources/eia-heating-oil/2026-11-02.json",
+          "checksum": "sha256:f877fb527ece96bd9ecf4793e927e0c012bed69d0467b8e95452d25b8afc413c"
+        },
+        "2026-11-09": {
+          "path": "sources/eia-heating-oil/2026-11-09.json",
+          "checksum": "sha256:10363c344011e810a8b3dbf48b72ea57879246a7c5afa531ac22ba346b65d280"
+        },
+        "2026-11-16": {
+          "path": "sources/eia-heating-oil/2026-11-16.json",
+          "checksum": "sha256:6ddabd4c404229a62c1877d419aa39d3b430916706c0e5d01113a965a8391940"
+        },
+        "2026-11-23": {
+          "path": "sources/eia-heating-oil/2026-11-23.json",
+          "checksum": "sha256:210d9718d35f6797bfc813d5f48f0e30dc20d21fc3e2e9b918e12144fd97d09e"
+        },
+        "2026-11-30": {
+          "path": "sources/eia-heating-oil/2026-11-30.json",
+          "checksum": "sha256:0002e88f9efb41aa4f9262d50273ab8ec1df255954f3d0cfc9c019cd1ff1bb29"
+        }
+      }
+    }
+  }
+}
