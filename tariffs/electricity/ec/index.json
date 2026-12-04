@@ -43,5 +43,26 @@
       "name": "Morona Santiago"
     }
   },
-  "providers": {}
+  "providers": {
+    "centrosur": {
+      "name": "Empresa Electrica Regional Centro Sur",
+      "tariffs": {
+        "residential": {
+          "name": "Residential",
+          "regions": [
+            "EC-A",
+            "EC-F",
+            "EC-S"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:31610003e5416fcfcbb77070a3676d416a238fa409e23063c7d69bd5c18b9f63",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

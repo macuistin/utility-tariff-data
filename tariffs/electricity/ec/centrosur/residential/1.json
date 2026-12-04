@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "name": "Residential",
+  "provider": "Empresa Electrica Regional Centro Sur",
+  "regions": [
+    "EC-A",
+    "EC-F",
+    "EC-S"
+  ],
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "ec-arconel-tariff-book",
+    "url": "https://www.cnelep.gob.ec/wp-content/uploads/2026/01/Resoluci%C3%B3n-Nro.-ARCONEL-029-2025-y-anexos-cert-signed.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "commercialisation": {
+          "amount": "1.414",
+          "kind": "per_period",
+          "per": "month"
+        },
+        "energy": {
+          "blocks": {
+            "block_1": {
+              "from_kwh": "0",
+              "price": "0.091",
+              "upto_kwh": "50"
+            },
+            "block_10": {
+              "from_kwh": "700",
+              "price": "0.145",
+              "upto_kwh": "1000"
+            },
+            "block_11": {
+              "from_kwh": "1000",
+              "price": "0.1709",
+              "upto_kwh": "1500"
+            },
+            "block_12": {
+              "from_kwh": "1500",
+              "price": "0.2752",
+              "upto_kwh": "2500"
+            },
+            "block_13": {
+              "from_kwh": "2500",
+              "price": "0.436",
+              "upto_kwh": "3500"
+            },
+            "block_14": {
+              "from_kwh": "3500",
+              "price": "0.6812"
+            },
+            "block_2": {
+              "from_kwh": "50",
+              "price": "0.093",
+              "upto_kwh": "100"
+            },
+            "block_3": {
+              "from_kwh": "100",
+              "price": "0.095",
+              "upto_kwh": "150"
+            },
+            "block_4": {
+              "from_kwh": "150",
+              "price": "0.097",
+              "upto_kwh": "200"
+            },
+            "block_5": {
+              "from_kwh": "200",
+              "price": "0.099",
+              "upto_kwh": "250"
+            },
+            "block_6": {
+              "from_kwh": "250",
+              "price": "0.101",
+              "upto_kwh": "300"
+            },
+            "block_7": {
+              "from_kwh": "300",
+              "price": "0.103",
+              "upto_kwh": "350"
+            },
+            "block_8": {
+              "from_kwh": "350",
+              "price": "0.105",
+              "upto_kwh": "500"
+            },
+            "block_9": {
+              "from_kwh": "500",
+              "price": "0.1285",
+              "upto_kwh": "700"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month",
+          "pricing": "marginal"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.091"
+      },
+      "standing": "0"
+    }
+  }
+}
