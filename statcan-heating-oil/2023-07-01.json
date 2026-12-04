@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "service": "heating-oil",
+  "source": "statcan-heating-oil",
+  "fuel": "household heating fuel",
+  "currency": "CAD",
+  "unit": "l",
+  "price_date": "2023-07-01",
+  "fetched": "2026-12-04",
+  "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101",
+  "credit": "Source: Statistics Canada, Table 18-10-0001-01. Adapted from Statistics Canada; this does not constitute an endorsement.",
+  "conversion": {
+    "from_unit": "cent per l",
+    "litres_per_unit": "1",
+    "note": "Statistics Canada publishes cents per litre. This store divides by 100 for dollars per litre."
+  },
+  "rows": [
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Charlottetown and Summerside, Prince Edward Island"
+      },
+      "price": "1.284",
+      "source_price": "128.4"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Halifax, Nova Scotia"
+      },
+      "price": "1.456",
+      "source_price": "145.6"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Montr\u00e9al, Quebec"
+      },
+      "price": "1.574",
+      "source_price": "157.4"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Ottawa-Gatineau, Ontario part, Ontario/Quebec"
+      },
+      "price": "1.687",
+      "source_price": "168.7"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Qu\u00e9bec, Quebec"
+      },
+      "price": "1.583",
+      "source_price": "158.3"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Regina, Saskatchewan"
+      },
+      "price": "1.736",
+      "source_price": "173.6"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Saint John, New Brunswick"
+      },
+      "price": "1.599",
+      "source_price": "159.9"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Saskatoon, Saskatchewan"
+      },
+      "price": "1.486",
+      "source_price": "148.6"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "St. John's, Newfoundland and Labrador"
+      },
+      "price": "1.498",
+      "source_price": "149.8"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Thunder Bay, Ontario"
+      },
+      "price": "1.74",
+      "source_price": "174.0"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Toronto, Ontario"
+      },
+      "price": "1.685",
+      "source_price": "168.5"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Vancouver, British Columbia"
+      },
+      "price": "1.707",
+      "source_price": "170.7"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Victoria, British Columbia"
+      },
+      "price": "1.872",
+      "source_price": "187.2"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Whitehorse, Yukon"
+      },
+      "price": "1.714",
+      "source_price": "171.4"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Winnipeg, Manitoba"
+      },
+      "price": "1.392",
+      "source_price": "139.2"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CA",
+        "area": "Yellowknife, Northwest Territories"
+      },
+      "price": "1.619",
+      "source_price": "161.9"
+    }
+  ]
+}
