@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "name": "Tarif GO, base option, 36 kVA",
+  "provider": "SMEG",
+  "effective_from": "2026-08-01",
+  "source": {
+    "id": "mc-smeg",
+    "url": "https://www.smeg.mc/tarif-go/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "fixed": {
+          "amount": "60.29",
+          "kind": "per_period",
+          "per": "month",
+          "share": "days_in_period"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.2006"
+      },
+      "standing": "0"
+    }
+  }
+}
