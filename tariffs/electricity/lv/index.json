@@ -38,5 +38,54 @@
       "percent": "$country.vat_percent"
     }
   },
-  "providers": {}
+  "providers": {
+    "sadales-tikls": {
+      "name": "Sadales tikls",
+      "tariffs": {
+        "basic": {
+          "component": "network",
+          "name": "Basic (Pamata), network charge only",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d540cca09c31b504e9fe4c6721289aff7e03696f604fe6413dcf85a3047aff12",
+              "effective_from": "2024-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:1160b121fea39b3f34df2a2882c89bb5fe22137c1a7f1ab49fa07e75298edd74",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "powerful": {
+          "component": "network",
+          "name": "Powerful (Jaudīgais), network charge only",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:834d852323707e60ea0c2470bee3e3221c32b36b7f9d57f4e75856ec5e2fd7c7",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "special": {
+          "component": "network",
+          "name": "Special (Speciālais), network charge only",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e4cf04b793d3137ff644210b8fa7d087ff71b23b9bc7db5c33e77b8c075dbb1a",
+              "effective_from": "2024-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:55ea2cd91690476987234399b49d7a37d47a092191032e271d89f29e94f0cf42",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "name": "Household under 10,000 kWh, LKWclassic single tariff",
+  "provider": "Liechtensteinische Kraftwerke (LKW)",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "li-lkw",
+    "url": "https://www.lkw.li/angebot-und-leistungen/strom-und-waerme/stromtarife.html"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "fixed": {
+            "amount": "10.5",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Winter"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Summer": "0.2078",
+        "Winter": "0.2258"
+      },
+      "standing": "0"
+    }
+  }
+}

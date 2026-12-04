@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "name": "Network, smart meter, standard client (no overshoot supplement)",
+  "provider": "Creos, Diekirch, Ettelbruck and Sudstroum",
+  "component": "network",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "lu-creos-network",
+    "url": "https://www.creos-net.lu/fileadmin/dokumente/downloads/fr_tarif_electricite_2026.pdf"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "100kw": {
+      "label": "Reference power 100 kW",
+      "rates": {
+        "All day": "0.051"
+      },
+      "standing": "4.564932"
+    },
+    "12kw": {
+      "label": "Reference power 12 kW",
+      "rates": {
+        "All day": "0.051"
+      },
+      "standing": "0.644712"
+    },
+    "17kw": {
+      "label": "Reference power 17 kW",
+      "rates": {
+        "All day": "0.051"
+      },
+      "standing": "0.867616"
+    },
+    "27kw": {
+      "label": "Reference power 27 kW",
+      "rates": {
+        "All day": "0.051"
+      },
+      "standing": "1.313096"
+    },
+    "3kw": {
+      "label": "Reference power 3 kW",
+      "rates": {
+        "All day": "0.051"
+      },
+      "standing": "0.243945"
+    },
+    "43kw": {
+      "label": "Reference power 43 kW",
+      "rates": {
+        "All day": "0.051"
+      },
+      "standing": "2.025863"
+    },
+    "70kw": {
+      "label": "Reference power 70 kW",
+      "rates": {
+        "All day": "0.051"
+      },
+      "standing": "3.228493"
+    },
+    "7kw": {
+      "label": "Reference power 7 kW",
+      "rates": {
+        "All day": "0.051"
+      },
+      "standing": "0.422137"
+    }
+  }
+}

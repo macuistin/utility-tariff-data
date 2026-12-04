@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "Household A1, MVM Émász area",
+  "provider": "MVM Next (universal service)",
+  "effective_from": "2026-12-04",
+  "source": {
+    "id": "hu-mvm-next",
+    "url": "https://www.mvmnext.hu/aram/servlet/download?type=file&id=16214"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "above_limit": {
+                "from_kwh": "6.91232877",
+                "price": "55.2"
+              },
+              "within_limit": {
+                "from_kwh": "0",
+                "price": "28.34",
+                "upto_kwh": "6.91232877"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "day"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "MVM Émász",
+      "rates": {
+        "All day": "28.34"
+      },
+      "standing": "3.961644"
+    }
+  }
+}

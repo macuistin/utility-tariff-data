@@ -38,5 +38,22 @@
       "percent": "$country.vat_percent"
     }
   },
-  "providers": {}
+  "providers": {
+    "creos": {
+      "name": "Creos, Diekirch, Ettelbruck and Sudstroum",
+      "tariffs": {
+        "network-smart-meter-standard": {
+          "component": "network",
+          "name": "Network, smart meter, standard client (no overshoot supplement)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9fbce9bca00af75018b30998e112679a47cdea6a9796e2ed37947f96a1e1e5ae",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

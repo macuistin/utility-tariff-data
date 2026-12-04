@@ -32,5 +32,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "telasi": {
+      "name": "Tbilisi Electricity Supply and Telasi",
+      "tariffs": {
+        "household-tbilisi": {
+          "name": "Household in Tbilisi, 220/380 V",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:be4166fcd6fa8f9e3f3c04e8edb0430138b395faffff03e5e667a0cebde6dc24",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

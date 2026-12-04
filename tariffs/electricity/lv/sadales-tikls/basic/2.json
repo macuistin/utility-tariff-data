@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "name": "Basic (Pamata), network charge only",
+  "provider": "Sadales tikls",
+  "component": "network",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lv-sadales-tikls-network",
+    "url": "https://sadalestikls.lv/lv/tarifi"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "1p16a": {
+      "label": "Single phase, 16 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "0.178849"
+    },
+    "1p20a": {
+      "label": "Single phase, 20 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "0.223562"
+    },
+    "1p25a": {
+      "label": "Single phase, 25 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "0.279452"
+    },
+    "1p32a": {
+      "label": "Single phase, 32 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "0.357699"
+    },
+    "1p40a": {
+      "label": "Single phase, 40 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "0.447123"
+    },
+    "1p50a": {
+      "label": "Single phase, 50 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "0.558904"
+    },
+    "1p63a": {
+      "label": "Single phase, 63 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "0.704219"
+    },
+    "3p100a": {
+      "label": "Three phase, 100 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "2.69589"
+    },
+    "3p16a": {
+      "label": "Three phase, 16 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "0.431342"
+    },
+    "3p20a": {
+      "label": "Three phase, 20 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "0.539178"
+    },
+    "3p25a": {
+      "label": "Three phase, 25 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "0.673973"
+    },
+    "3p32a": {
+      "label": "Three phase, 32 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "0.862685"
+    },
+    "3p40a": {
+      "label": "Three phase, 40 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "1.078356"
+    },
+    "3p50a": {
+      "label": "Three phase, 50 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "1.347945"
+    },
+    "3p63a": {
+      "label": "Three phase, 63 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "1.698411"
+    },
+    "3p80a": {
+      "label": "Three phase, 80 A",
+      "rates": {
+        "All day": "0.03865"
+      },
+      "standing": "2.156712"
+    }
+  }
+}

@@ -32,5 +32,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "lkw": {
+      "name": "Liechtensteinische Kraftwerke (LKW)",
+      "tariffs": {
+        "household-lkwclassic-single": {
+          "name": "Household under 10,000 kWh, LKWclassic single tariff",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9b15520d938c4b1ba57df2188d72397f0c2de9dc4e4b95a2791f03b42403d548",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

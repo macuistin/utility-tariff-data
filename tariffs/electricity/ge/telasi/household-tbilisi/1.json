@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "name": "Household in Tbilisi, 220/380 V",
+  "provider": "Tbilisi Electricity Supply and Telasi",
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "ge-gnerc",
+    "url": "https://esco.ge/files/data/Legislation/Tariffs_geo.pdf"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "first": {
+                "from_kwh": "0",
+                "price": "0.16984",
+                "upto_kwh": "101"
+              },
+              "second": {
+                "from_kwh": "101",
+                "price": "0.20384",
+                "upto_kwh": "301"
+              },
+              "third": {
+                "from_kwh": "301",
+                "price": "0.24184"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month",
+            "pricing": "whole"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.16984"
+      },
+      "standing": "0"
+    }
+  }
+}
