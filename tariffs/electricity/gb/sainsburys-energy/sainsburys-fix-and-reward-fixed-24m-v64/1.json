@@ -3,11 +3,13 @@
   "name": "Sainsburys Fix and Reward Fixed 24m v64",
   "provider": "Sainsbury's Energy",
   "effective_from": "2026-11-24",
+  "effective_to": "2026-12-03",
   "source": {
     "id": "kraken-import-gb",
     "url": "https://api.eonnext-kraken.energy/v1/products/SAINSBURYS_FIX_AND_REWARD_FIXED_24M_V64/"
   },
   "replaces": "sainsburys-energy/sainsburys-fix-and-reward-fixed-24m-v63",
+  "replaced_by": "sainsburys-energy/sainsburys-fix-and-reward-fixed-24m-v65",
   "bands": [
     {
       "name": "Single rate"

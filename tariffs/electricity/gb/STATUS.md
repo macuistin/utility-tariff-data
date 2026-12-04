@@ -1,11 +1,11 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 # United Kingdom: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 92 tariffs. 68 current, 0 upcoming, 24 ended, as of the date above.
+- Held: 11 providers and 100 tariffs. 69 current, 0 upcoming, 31 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23,11 +23,12 @@ Last updated: 2026-12-02
 | EDF | Simply Fixed Apr28v5 | import | Ended | 2026-11-25 | 2026-11-26 | 1 | 2026-11-25 | kraken-import-gb |
 | EDF | Simply Fixed Apr28v6 | import | Current | 2026-11-26 | open | 1 | 2026-11-26 | kraken-import-gb |
 | EDF | Simply Fixed Jan28 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | kraken-import-gb |
+| EDF | Simply Fixed Jun28 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | kraken-import-gb |
 | EDF | Simply Fixed May28 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | kraken-import-gb |
 | EDF | Simply Fixed Nov27v5 | import | Ended | 2026-11-24 | 2026-11-25 | 1 | 2026-11-24 | kraken-import-gb |
 | EDF | Simply Fixed Nov27v6 | import | Ended | 2026-11-25 | 2026-11-28 | 1 | 2026-11-25 | kraken-import-gb |
 | EDF | Simply Fixed Nov27v7 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | kraken-import-gb |
-| EDF | Standard Variable | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | kraken-import-gb |
+| EDF | Standard Variable | import | Current | 2026-11-24 | open | 2 | 2026-12-03 | kraken-import-gb |
 | EDF | Export 12m V2 (fixed 12 months, EDF electricity customers) | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | seg-edf-gb |
 | EDF | Export Exclusive 12m V3 (fixed 12 months, with solar or battery bought from EDF) | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | seg-edf-gb |
 | EDF | SEG Export Variable (variable, anyone) | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | seg-edf-gb |
@@ -37,18 +38,23 @@ Last updated: 2026-12-02
 | E.ON Next | Next Export Exclusive v3 | export | Current | 2025-10-31 | open | 1 | 2025-10-31 | kraken-export-gb |
 | E.ON Next | Next Export Premium v2 | export | Current | 2024-10-01 | open | 1 | 2024-10-01 | kraken-export-gb |
 | E.ON Next | Next Fixed 12m v172 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | kraken-import-gb |
-| E.ON Next | Next Fixed 12m v173 | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | kraken-import-gb |
+| E.ON Next | Next Fixed 12m v173 | import | Ended | 2026-11-24 | 2026-12-03 | 1 | 2026-11-24 | kraken-import-gb |
+| E.ON Next | Next Fixed 12m v174 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | kraken-import-gb |
 | E.ON Next | Next Fixed 24m v87 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | kraken-import-gb |
-| E.ON Next | Next Fixed 24m v88 | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | kraken-import-gb |
+| E.ON Next | Next Fixed 24m v88 | import | Ended | 2026-11-24 | 2026-12-03 | 1 | 2026-11-24 | kraken-import-gb |
+| E.ON Next | Next Fixed 24m v89 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | kraken-import-gb |
 | E.ON Next | Next Flex | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | kraken-import-gb |
 | E.ON Next | Next Flex Export v1 | export | Current | 2025-10-31 | open | 1 | 2025-10-31 | kraken-export-gb |
 | E.ON Next | Next Lower Daily Fixed 24m v87 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | kraken-import-gb |
-| E.ON Next | Next Lower Daily Fixed 24m v88 | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | kraken-import-gb |
+| E.ON Next | Next Lower Daily Fixed 24m v88 | import | Ended | 2026-11-24 | 2026-12-03 | 1 | 2026-11-24 | kraken-import-gb |
+| E.ON Next | Next Lower Daily Fixed 24m v89 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | kraken-import-gb |
 | E.ON Next | Next Secure Fixed 12m v106 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | kraken-import-gb |
 | E.ON Next | Next Secure Fixed 12m v107 | import | Ended | 2026-11-24 | 2026-11-25 | 1 | 2026-11-24 | kraken-import-gb |
-| E.ON Next | Next Secure Fixed 12m v108 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | kraken-import-gb |
+| E.ON Next | Next Secure Fixed 12m v108 | import | Ended | 2026-11-25 | 2026-12-03 | 1 | 2026-11-25 | kraken-import-gb |
+| E.ON Next | Next Secure Fixed 12m v109 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | kraken-import-gb |
 | E.ON Next | Next Secure Fixed 24m v61 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | kraken-import-gb |
-| E.ON Next | Next Secure Fixed 24m v62 | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | kraken-import-gb |
+| E.ON Next | Next Secure Fixed 24m v62 | import | Ended | 2026-11-24 | 2026-12-03 | 1 | 2026-11-24 | kraken-import-gb |
+| E.ON Next | Next Secure Fixed 24m v63 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | kraken-import-gb |
 | Good Energy | Good Energy 18m Exclusive Renewal Fix Nov26 | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | good-energy-gb |
 | Good Energy | Good Energy 18m Fix Dec26 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | good-energy-gb |
 | Good Energy | Good Energy 18m Fix Nov26 | import | Ended | 2026-10-29 | 2026-11-25 | 1 | 2026-10-29 | good-energy-gb |
@@ -77,9 +83,11 @@ Last updated: 2026-12-02
 | OVO | SEG Beyond Exclusive | export | Current | 2026-11-24 | open | 1 | 2026-11-24 | seg-pages-gb |
 | OVO | SEG | export | Current | 2026-11-24 | open | 1 | 2026-11-24 | seg-pages-gb |
 | Sainsbury's Energy | Sainsburys Energy Fix and Save 12m v44 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | kraken-import-gb |
-| Sainsbury's Energy | Sainsburys Energy Fix and Save 12m v45 | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | kraken-import-gb |
+| Sainsbury's Energy | Sainsburys Energy Fix and Save 12m v45 | import | Ended | 2026-11-24 | 2026-12-03 | 1 | 2026-11-24 | kraken-import-gb |
+| Sainsbury's Energy | Sainsburys Energy Fix and Save 12m v46 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | kraken-import-gb |
 | Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v63 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | kraken-import-gb |
-| Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v64 | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | kraken-import-gb |
+| Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v64 | import | Ended | 2026-11-24 | 2026-12-03 | 1 | 2026-11-24 | kraken-import-gb |
+| Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v65 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | kraken-import-gb |
 | Sainsbury's Energy | Sainsbury's Standard Variable | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | kraken-import-gb |
 | Utility Warehouse | EV Double Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | utility-warehouse-gb |
 | Utility Warehouse | EV Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | utility-warehouse-gb |
