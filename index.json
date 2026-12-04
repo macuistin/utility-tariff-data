@@ -16,12 +16,34 @@
     "cost-ceiling": "the most a grant scheme counts as cost, not a price paid"
   },
   "sources": {
+    "cbs-heat-pumps": {
+      "latest": "2025",
+      "periods": {
+        "2025": {
+          "path": "cbs-heat-pumps/2025.json",
+          "checksum": "sha256:83833f23ecbbb7b80b8527dea03ed49a11fc98576db10fe156e1f2f845e83080"
+        }
+      }
+    },
     "de-verbraucherzentrale-nrw-pv-prices": {
       "latest": "2026",
       "periods": {
         "2026": {
           "path": "de-verbraucherzentrale-nrw-pv-prices/2026.json",
           "checksum": "sha256:b62cfed268a622131ae217d7d67987c86f3932ca23dc49e8c0ad491d37d982b1"
+        }
+      }
+    },
+    "desnz-battery-cost": {
+      "latest": "2026",
+      "periods": {
+        "2025": {
+          "path": "desnz-battery-cost/2025.json",
+          "checksum": "sha256:ae311d379922db2da5f194a0fe67a6bb66db0fb2bb34e890bf0f1aac01b23149"
+        },
+        "2026": {
+          "path": "desnz-battery-cost/2026.json",
+          "checksum": "sha256:97a82f4cd186e2a586782d37353d8233bfd99f77807b5662ececa6e76b701c71"
         }
       }
     },

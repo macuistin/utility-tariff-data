@@ -1,0 +1,762 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "cbs-heat-pumps",
+  "period": "2025",
+  "fetched": "2026-12-04",
+  "source_url": "https://www.cbs.nl/nl-nl/maatwerk/2026/44/prijsontwikkeling-van-warmtepompen-2023-2025",
+  "credit": "Source: CBS (Statistics Netherlands), Prijsontwikkeling van warmtepompen. CC BY 4.0.",
+  "rows": [
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "6200",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "2025, air-water, 1-5 kW, total invoice",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 27600 weighted invoices in the group. 95% interval of the mean 6150 to 6210. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "1",
+      "size_max": "5",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "10600",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "2025, air-water, 11-20 kW, heat pump incl. installation",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 2300 weighted invoices in the group. 95% interval of the mean 10390 to 10830. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "11",
+      "size_max": "20",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "7600",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "2025, air-water, 6-10 kW, heat pump incl. installation",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 23810 weighted invoices in the group. 95% interval of the mean 7610 to 7690. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "9200",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "2025, air-water, 6-10 kW, total invoice",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 23810 weighted invoices in the group. 95% interval of the mean 9170 to 9270. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "6500",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "2025, air-water, all sizes, heat pump incl. installation",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 53730 weighted invoices in the group. 95% interval of the mean 6440 to 6490. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "7800",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "2025, air-water, all sizes, total invoice",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 53730 weighted invoices in the group. 95% interval of the mean 7780 to 7850. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "6200",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "2025, all kinds, 1-5 kW, total invoice",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 27780 weighted invoices in the group. 95% interval of the mean 6210 to 6270. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "1",
+      "size_max": "5",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "11300",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "2025, all kinds, 11-20 kW, heat pump incl. installation",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 2730 weighted invoices in the group. 95% interval of the mean 11120 to 11560. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "11",
+      "size_max": "20",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "7900",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "2025, all kinds, 6-10 kW, heat pump incl. installation",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 24930 weighted invoices in the group. 95% interval of the mean 7830 to 7920. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "9600",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "2025, all kinds, 6-10 kW, total invoice",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 24930 weighted invoices in the group. 95% interval of the mean 9510 to 9620. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "6700",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "2025, all kinds, all sizes, heat pump incl. installation",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 55520 weighted invoices in the group. 95% interval of the mean 6640 to 6690. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "8200",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "2025, all kinds, all sizes, total invoice",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 55520 weighted invoices in the group. 95% interval of the mean 8130 to 8210. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "8600",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q1 2025, air-water, 6-10 kW, heat pump incl. installation",
+      "valid_to": "2025-03-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 6110 weighted invoices in the group. 95% interval of the mean 8480 to 8630. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "9300",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q1 2025, air-water, 6-10 kW, total invoice",
+      "valid_to": "2025-03-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 6110 weighted invoices in the group. 95% interval of the mean 9200 to 9380. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "7400",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q1 2025, air-water, all sizes, total invoice",
+      "valid_to": "2025-03-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 17270 weighted invoices in the group. 95% interval of the mean 7340 to 7440. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "6100",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q1 2025, all kinds, 1-5 kW, total invoice",
+      "valid_to": "2025-03-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 10600 weighted invoices in the group. 95% interval of the mean 6020 to 6100. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "1",
+      "size_max": "5",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "8600",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q1 2025, all kinds, 6-10 kW, heat pump incl. installation",
+      "valid_to": "2025-03-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 6370 weighted invoices in the group. 95% interval of the mean 8480 to 8630. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "9600",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q1 2025, all kinds, 6-10 kW, total invoice",
+      "valid_to": "2025-03-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 6370 weighted invoices in the group. 95% interval of the mean 9470 to 9670. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "7700",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q1 2025, all kinds, all sizes, total invoice",
+      "valid_to": "2025-03-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 17700 weighted invoices in the group. 95% interval of the mean 7640 to 7770. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "5900",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q2 2025, air-water, 1-5 kW, total invoice",
+      "valid_to": "2025-06-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 7250 weighted invoices in the group. 95% interval of the mean 5860 to 5980. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "1",
+      "size_max": "5",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "8500",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q2 2025, air-water, 6-10 kW, heat pump incl. installation",
+      "valid_to": "2025-06-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 5350 weighted invoices in the group. 95% interval of the mean 8430 to 8610. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "10100",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q2 2025, air-water, 6-10 kW, total invoice",
+      "valid_to": "2025-06-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 5350 weighted invoices in the group. 95% interval of the mean 9960 to 10190. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "6800",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q2 2025, air-water, all sizes, heat pump incl. installation",
+      "valid_to": "2025-06-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 13130 weighted invoices in the group. 95% interval of the mean 6770 to 6880. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "7900",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q2 2025, air-water, all sizes, total invoice",
+      "valid_to": "2025-06-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 13130 weighted invoices in the group. 95% interval of the mean 7800 to 7940. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "5900",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q2 2025, all kinds, 1-5 kW, total invoice",
+      "valid_to": "2025-06-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 7280 weighted invoices in the group. 95% interval of the mean 5890 to 6000. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "1",
+      "size_max": "5",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "8700",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q2 2025, all kinds, 6-10 kW, heat pump incl. installation",
+      "valid_to": "2025-06-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 5570 weighted invoices in the group. 95% interval of the mean 8640 to 8830. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "10300",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q2 2025, all kinds, 6-10 kW, total invoice",
+      "valid_to": "2025-06-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 5570 weighted invoices in the group. 95% interval of the mean 10170 to 10410. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "7000",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q2 2025, all kinds, all sizes, heat pump incl. installation",
+      "valid_to": "2025-06-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 13500 weighted invoices in the group. 95% interval of the mean 6950 to 7070. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "8200",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q2 2025, all kinds, all sizes, total invoice",
+      "valid_to": "2025-06-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 13500 weighted invoices in the group. 95% interval of the mean 8070 to 8230. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "5200",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q3 2025, air-water, 1-5 kW, heat pump incl. installation",
+      "valid_to": "2025-09-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 4320 weighted invoices in the group. 95% interval of the mean 5170 to 5280. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "1",
+      "size_max": "5",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "6400",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q3 2025, air-water, 1-5 kW, total invoice",
+      "valid_to": "2025-09-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 4320 weighted invoices in the group. 95% interval of the mean 6280 to 6440. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "1",
+      "size_max": "5",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "7300",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q3 2025, air-water, 6-10 kW, heat pump incl. installation",
+      "valid_to": "2025-09-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 5500 weighted invoices in the group. 95% interval of the mean 7170 to 7360. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "9500",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q3 2025, air-water, 6-10 kW, total invoice",
+      "valid_to": "2025-09-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 5500 weighted invoices in the group. 95% interval of the mean 9370 to 9620. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "6600",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q3 2025, air-water, all sizes, heat pump incl. installation",
+      "valid_to": "2025-09-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 10320 weighted invoices in the group. 95% interval of the mean 6510 to 6650. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "8400",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q3 2025, air-water, all sizes, total invoice",
+      "valid_to": "2025-09-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 10320 weighted invoices in the group. 95% interval of the mean 8310 to 8510. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "5300",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q3 2025, all kinds, 1-5 kW, heat pump incl. installation",
+      "valid_to": "2025-09-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 4380 weighted invoices in the group. 95% interval of the mean 5280 to 5400. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "1",
+      "size_max": "5",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "6500",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q3 2025, all kinds, 1-5 kW, total invoice",
+      "valid_to": "2025-09-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 4380 weighted invoices in the group. 95% interval of the mean 6420 to 6600. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "1",
+      "size_max": "5",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "7600",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q3 2025, all kinds, 6-10 kW, heat pump incl. installation",
+      "valid_to": "2025-09-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 5760 weighted invoices in the group. 95% interval of the mean 7530 to 7730. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "9900",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q3 2025, all kinds, 6-10 kW, total invoice",
+      "valid_to": "2025-09-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 5760 weighted invoices in the group. 95% interval of the mean 9810 to 10090. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "7000",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q3 2025, all kinds, all sizes, heat pump incl. installation",
+      "valid_to": "2025-09-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 10740 weighted invoices in the group. 95% interval of the mean 6900 to 7060. The heat pump with labour and commissioning, which CBS treats as the price the consumer pays for the heat pump. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "8900",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q3 2025, all kinds, all sizes, total invoice",
+      "valid_to": "2025-09-30",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 10740 weighted invoices in the group. 95% interval of the mean 8780 to 8990. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "6700",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q4 2025, air-water, 1-5 kW, total invoice",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 5460 weighted invoices in the group. 95% interval of the mean 6570 to 6730. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "1",
+      "size_max": "5",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "8300",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q4 2025, air-water, 6-10 kW, total invoice",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 6860 weighted invoices in the group. 95% interval of the mean 8200 to 8360. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "7800",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q4 2025, air-water, all sizes, total invoice",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 13020 weighted invoices in the group. 95% interval of the mean 7780 to 7910. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "6800",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q4 2025, all kinds, 1-5 kW, total invoice",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 5510 weighted invoices in the group. 95% interval of the mean 6680 to 6850. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "1",
+      "size_max": "5",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "8700",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q4 2025, all kinds, 6-10 kW, total invoice",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 7230 weighted invoices in the group. 95% interval of the mean 8610 to 8800. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in.",
+      "size_min": "6",
+      "size_max": "10",
+      "size_unit": "kw"
+    },
+    {
+      "item": "heat-pump-installed",
+      "unit": "per-installation",
+      "scope": {
+        "country": "NL"
+      },
+      "currency": "EUR",
+      "typical": "8300",
+      "basis": "mean",
+      "vat": "unknown",
+      "size": "Q4 2025, all kinds, all sizes, total invoice",
+      "valid_to": "2025-12-31",
+      "note": "Mean of a weighted sample of ISDE grant invoices, about 13580 weighted invoices in the group. 95% interval of the mean 8180 to 8330. Whole invoice for changing the heating: installation, equipment, changes to the home, less discounts, and nothing unrelated to heating. CBS rounds to the nearest 100 euro and does not say whether VAT is in."
+    }
+  ]
+}

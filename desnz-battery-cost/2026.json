@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "desnz-battery-cost",
+  "period": "2026",
+  "fetched": "2026-12-04",
+  "source_url": "https://www.gov.uk/government/statistics/mcs-certified-domestic-battery-installation-statistics",
+  "credit": "Contains public sector information licensed under the Open Government Licence v3.0. Source: DESNZ, MCS certified domestic battery installation statistics.",
+  "rows": [
+    {
+      "item": "battery-installed",
+      "unit": "per-kwh",
+      "scope": {
+        "country": "GB"
+      },
+      "currency": "GBP",
+      "typical": "1300.00",
+      "basis": "median",
+      "vat": "incl",
+      "size": "1-5.99 kWh",
+      "size_min": "1",
+      "size_max": "5.99",
+      "size_unit": "kwh",
+      "valid_to": "2026-03-31",
+      "note": "Median cost per kWh of battery capacity installed in existing homes in the financial year 2025/26, April to March. Includes fitting, the grid connection and VAT where it applied, and leaves out any solar fitted alongside. 16,270 installations in the sample."
+    },
+    {
+      "item": "battery-installed",
+      "unit": "per-kwh",
+      "scope": {
+        "country": "GB"
+      },
+      "currency": "GBP",
+      "typical": "630.00",
+      "basis": "median",
+      "vat": "incl",
+      "size": "11-29.99 kWh",
+      "size_min": "11",
+      "size_max": "29.99",
+      "size_unit": "kwh",
+      "valid_to": "2026-03-31",
+      "note": "Median cost per kWh of battery capacity installed in existing homes in the financial year 2025/26, April to March. Includes fitting, the grid connection and VAT where it applied, and leaves out any solar fitted alongside. 12,176 installations in the sample."
+    },
+    {
+      "item": "battery-installed",
+      "unit": "per-kwh",
+      "scope": {
+        "country": "GB"
+      },
+      "currency": "GBP",
+      "typical": "890.00",
+      "basis": "median",
+      "vat": "incl",
+      "size": "6-10.99 kWh",
+      "size_min": "6",
+      "size_max": "10.99",
+      "size_unit": "kwh",
+      "valid_to": "2026-03-31",
+      "note": "Median cost per kWh of battery capacity installed in existing homes in the financial year 2025/26, April to March. Includes fitting, the grid connection and VAT where it applied, and leaves out any solar fitted alongside. 14,457 installations in the sample."
+    }
+  ]
+}

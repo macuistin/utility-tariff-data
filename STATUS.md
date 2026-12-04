@@ -9,10 +9,11 @@ open source was found, not that the price is zero. Prices are in the files, not 
 | DE | de-verbraucherzentrale-nrw-pv-prices 2026 | de-verbraucherzentrale-nrw-pv-prices 2026 |  |  |
 | DK |  |  | dk-energistyrelsen-heat-pumps 2025 |  |
 | FR | iea-pvps-nsr 2025 |  |  |  |
-| GB | desnz-solar-pv-cost 2026 |  |  |  |
+| GB | desnz-solar-pv-cost 2026 | desnz-battery-cost 2026 |  |  |
 | HR | hr-fzoeu-eligible-cost-ceilings 2026 | hr-fzoeu-eligible-cost-ceilings 2026 | hr-fzoeu-eligible-cost-ceilings 2026 |  |
 | IE | seai-median-costs 2026 |  | seai-median-costs 2026 |  |
 | IT | iea-pvps-nsr 2025 |  |  |  |
+| NL |  |  | cbs-heat-pumps 2025 |  |
 | PL | pl-ieo-pv-market-report 2024 |  |  |  |
 | SE | iea-pvps-nsr 2025 |  |  |  |
 | US | us-ny-nyserda-solar-cost 2026 | nrel-atb 2025 |  |  |
