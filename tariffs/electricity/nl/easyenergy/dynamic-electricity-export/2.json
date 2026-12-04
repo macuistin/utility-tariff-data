@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "name": "Dynamic electricity contract (supply, energy tax and VAT) Export",
+  "provider": "easyEnergy",
+  "direction": "export",
+  "effective_from": "2026-12-03",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "nl-dynamic-suppliers",
+    "url": "https://www.easyenergy.com/klantenservice/stroom-terugleveren"
+  },
+  "reprices": 1,
+  "export_series": {
+    "adder": "0",
+    "factor": "1",
+    "series": "energyzero"
+  },
+  "bands": [
+    {
+      "name": "Dynamic"
+    }
+  ],
+  "areas": {
+    "nl": {
+      "label": "Netherlands",
+      "rates": {
+        "Dynamic": "0"
+      }
+    }
+  }
+}

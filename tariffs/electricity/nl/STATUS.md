@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 # Netherlands: electricity tariff status
 
@@ -9,12 +9,12 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ANWB Energie | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2026-12-31 | 1 | 2026-12-02 | nl-dynamic-suppliers |
-| easyEnergy | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2026-12-31 | 1 | 2026-12-02 | nl-dynamic-suppliers |
-| easyEnergy | Dynamic electricity contract (supply, energy tax and VAT) Export | export | Current | 2026-12-02 | 2026-12-31 | 1 | 2026-12-02 | nl-dynamic-suppliers |
+| ANWB Energie | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2026-12-31 | 2 | 2026-12-03 | nl-dynamic-suppliers |
+| easyEnergy | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2026-12-31 | 2 | 2026-12-03 | nl-dynamic-suppliers |
+| easyEnergy | Dynamic electricity contract (supply, energy tax and VAT) Export | export | Current | 2026-12-02 | 2026-12-31 | 2 | 2026-12-03 | nl-dynamic-suppliers |
 | Enexis (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | nl-netbeheer-tariff-sheets |
 | Greenchoice | Variable model contract (supply, energy tax and VAT) | import | Current | 2026-05-18 | 2026-12-31 | 2 | 2026-05-18 | nl-greenchoice-model-contract |
 | Liander (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | nl-netbeheer-tariff-sheets |
-| SamSam | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2026-12-31 | 1 | 2026-12-02 | nl-dynamic-suppliers |
+| SamSam | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2026-12-31 | 2 | 2026-12-03 | nl-dynamic-suppliers |
 | Stedin (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | nl-netbeheer-tariff-sheets |
-| Tibber | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-09-01 | 2026-12-31 | 1 | 2026-09-01 | nl-dynamic-suppliers |
+| Tibber | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-09-01 | 2026-12-31 | 2 | 2026-12-03 | nl-dynamic-suppliers |

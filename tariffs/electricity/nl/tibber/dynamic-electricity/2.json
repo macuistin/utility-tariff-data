@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "name": "Dynamic electricity contract (supply, energy tax and VAT)",
+  "provider": "Tibber",
+  "component": "supply",
+  "effective_from": "2026-12-03",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "nl-dynamic-suppliers",
+    "url": "https://tibber.com/nl/energiecontract"
+  },
+  "prices_include_tax": false,
+  "reprices": 1,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "market_and_purchasing_fee": {
+            "adder": "0.01487603",
+            "kind": "series_energy",
+            "series": "energyzero"
+          },
+          "monthly_fee": {
+            "amount": "5.776860",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          },
+          "state_tax": {
+            "amount": "0",
+            "kind": "minimum",
+            "of": {
+              "kind": "sum",
+              "of": {
+                "energy_tax": {
+                  "amount": "0.09161",
+                  "kind": "per_kwh"
+                },
+                "tax_reduction": {
+                  "amount": "-519.80",
+                  "kind": "per_period",
+                  "per": "year",
+                  "share": "days_in_period"
+                }
+              }
+            },
+            "per": "period"
+          }
+        }
+      },
+      "percent": "21"
+    }
+  },
+  "bands": [
+    {
+      "name": "Dynamic"
+    }
+  ],
+  "areas": {
+    "nl": {
+      "label": "Netherlands",
+      "rates": {
+        "Dynamic": "0"
+      },
+      "standing": "0"
+    }
+  }
+}
