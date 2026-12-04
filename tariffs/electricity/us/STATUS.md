@@ -1,11 +1,11 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 # United States: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.
-- Held: 124 providers and 155 tariffs. 155 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 127 providers and 158 tariffs. 158 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -30,6 +30,7 @@ Last updated: 2026-12-02
 | Burbank Water and Power | Residential Rates | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Burlington Electric Department | Residential Service (RS) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | us-utility-rate-sheets |
 | Cedar Falls Utilities | Residential Service EL-100 | import | Current | 2026-01-01 | open | 2 | 2026-12-02 | us-utility-rate-sheets |
+| CenterPoint Energy Houston Electric | Residential delivery charges | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-puct-delivery-reports |
 | Central Electric Membership Corporation | Residential All Electric Service Single Phase | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | openei-urdb-us |
 | Chugach Electric Association (South District) | Residential Service, South District | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | City of Colorado Springs, Colorado (Utility Company) | Energy Wise Standard Time of Day (ETR) | import | Current | 2025-10-01 | open | 1 | 2025-10-01 | openei-urdb-us |
@@ -103,6 +104,7 @@ Last updated: 2026-12-02
 | Ohio Power Co | Residential Time-of-Day Bundled Ohio Power Rate Zone (RS-TOD) | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Ohio Power Co | Residential Time-of-Day  Ohio Power Rate Zone (RS-TOD) | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Omaha Public Power District | Rate Schedule 110 Standard Residential Service | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Oncor Electric Delivery | Residential delivery charges | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-puct-delivery-reports |
 | Orcas Power & Light Coop | TARIFF R-14 RESIDENTIAL SERVICE | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Otter Tail Power | Residential Service S101 | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | us-utility-rate-sheets |
 | Ozarks Electric Cooperative | Arkansas Residential / General Service | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | us-utility-rate-sheets |
@@ -147,6 +149,7 @@ Last updated: 2026-12-02
 | St Croix Electric Coop | Residential | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Superior Water, Light and Power Co | Residential Service Time-of-Day (Single-Phase) ERTD | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Tampa Electric | Schedule RS Residential Service (Sheet 6.030) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Texas-New Mexico Power | Residential delivery charges | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-puct-delivery-reports |
 | Town of Belmont, Massachusetts (Utility Company) | RESIDENTIAL TIME OF USE RATE A TOU | import | Current | 2025-06-01 | open | 1 | 2025-06-01 | openei-urdb-us |
 | Tri-County Elec Member Corp | Residential Prepay - Single Phase | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | openei-urdb-us |
 | Tri-County Elec Member Corp | Residential Service - Single Phase | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | openei-urdb-us |

@@ -569,6 +569,25 @@
         }
       }
     },
+    "centerpoint-energy-houston-electric": {
+      "name": "CenterPoint Energy Houston Electric",
+      "tariffs": {
+        "residential-delivery": {
+          "component": "network",
+          "name": "Residential delivery charges",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:14f4bb6128b8c30b1ee9b66e5fa7a40d86068a509411fe2640db79830fba8a59",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "central-electric-membership-corporation": {
       "name": "Central Electric Membership Corporation",
       "tariffs": {
@@ -1859,6 +1878,25 @@
         }
       }
     },
+    "oncor-electric-delivery": {
+      "name": "Oncor Electric Delivery",
+      "tariffs": {
+        "residential-delivery": {
+          "component": "network",
+          "name": "Residential delivery charges",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:510987b2bf88c350cae9ca5f9ebb15e8cb0d8acfb18d07e291bd7b077d655df6",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "orcas-power-light-coop": {
       "name": "Orcas Power & Light Coop",
       "tariffs": {
@@ -2585,6 +2623,25 @@
             "1": {
               "checksum": "sha256:d91bb732d2c567f4f81fa38beb1f5b5eddd382068e72119c56b9e29d1f1f8605",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "texas-new-mexico-power": {
+      "name": "Texas-New Mexico Power",
+      "tariffs": {
+        "residential-delivery": {
+          "component": "network",
+          "name": "Residential delivery charges",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:53f2fbd5c17854627693b2383aa6e60c09303e5f8657fc24cbfa70243ac3998a",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }

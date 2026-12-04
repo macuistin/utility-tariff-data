@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "name": "Residential delivery charges",
+  "provider": "Oncor Electric Delivery",
+  "component": "network",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "tx-puct-delivery-reports",
+    "url": "https://ftp.puc.texas.gov/public/puct-info/industry/electric/rates/tdr/tdu/Oncor_Rate_Report.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "4.06",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0697"
+      },
+      "standing": "0"
+    }
+  }
+}
