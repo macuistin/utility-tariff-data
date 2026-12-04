@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "service": "motor-fuel",
+  "source": "ssb-fuel-petrol",
+  "fuel": "unleaded 95 petrol, average retail price with taxes and fees",
+  "currency": "NOK",
+  "unit": "l",
+  "price_date": "1989-03-01",
+  "fetched": "2026-12-04",
+  "source_url": "https://www.ssb.no/en/statbank/table/09654",
+  "credit": "Source: Statistics Norway (SSB), table 09654, licensed CC BY 4.0.",
+  "rows": [
+    {
+      "label": "average",
+      "scope": {
+        "country": "NO"
+      },
+      "price": "4.92",
+      "source_price": "4.92"
+    }
+  ]
+}
