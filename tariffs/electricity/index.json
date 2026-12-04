@@ -55,7 +55,7 @@
     },
     "AU": {
       "availability": "partial",
-      "checksum": "sha256:dc82add09487c321c7bdc10cc7a0df456b44de703db2558c2ac8bf3c9c60d068",
+      "checksum": "sha256:df421e88a1a6d0b91328a0b34906c8b64402c53ea3572da9d9afe5ca8ebba29c",
       "path": "au/index.json",
       "providers": 18,
       "reason": "Retailer plans, about 8 per retailer for 17 of 20 retailers. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped. Retailer plans are held for New South Wales, Victoria, ACT and Tasmania, and none yet for Queensland and South Australia. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.",
@@ -809,7 +809,7 @@
     },
     "US": {
       "availability": "partial",
-      "checksum": "sha256:6e64f7d5e4d343cb906d0fa59d7ab432d52463154888abfadaafc79be4c3c690",
+      "checksum": "sha256:026a596bc9967c0195634c69a9f0944498bb38753cb5ae04030cd9cc4055577c",
       "path": "us/index.json",
       "providers": 124,
       "reason": "Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.",

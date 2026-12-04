@@ -2,6 +2,9 @@
   "schema": 1,
   "name": "Real Deal - Time of Use with Controlled Load (Jemena)",
   "provider": "Dodo Power & Gas",
+  "requires": [
+    "second_meter"
+  ],
   "effective_from": "2026-07-26",
   "source": {
     "id": "au-cdr-energy",

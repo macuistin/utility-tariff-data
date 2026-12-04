@@ -2,6 +2,9 @@
   "schema": 1,
   "name": "Freedom Switched On! Midday Power Controlled Load (AusNet Services (electricity))",
   "provider": "Flipped Energy",
+  "requires": [
+    "second_meter"
+  ],
   "effective_from": "2026-03-31",
   "effective_to": "2027-06-29",
   "source": {

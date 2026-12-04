@@ -2,6 +2,9 @@
   "schema": 1,
   "name": "Real Deal - Single Rate with Controlled Load (United Energy)",
   "provider": "Dodo Power & Gas",
+  "requires": [
+    "second_meter"
+  ],
   "effective_from": "2026-10-16",
   "source": {
     "id": "au-cdr-energy",

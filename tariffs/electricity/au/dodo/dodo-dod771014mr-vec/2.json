@@ -2,6 +2,9 @@
   "schema": 1,
   "name": "Real Deal - Time of Use with Controlled Load (Powercor)",
   "provider": "Dodo Power & Gas",
+  "requires": [
+    "second_meter"
+  ],
   "effective_from": "2026-11-13",
   "source": {
     "id": "au-cdr-energy",

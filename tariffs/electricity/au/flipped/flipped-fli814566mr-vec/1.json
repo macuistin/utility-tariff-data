@@ -2,6 +2,9 @@
   "schema": 1,
   "name": "Freedom Switched On! Midday Power Controlled Load (Powercor)",
   "provider": "Flipped Energy",
+  "requires": [
+    "second_meter"
+  ],
   "effective_from": "2026-05-31",
   "effective_to": "2027-06-29",
   "source": {

@@ -2,6 +2,9 @@
   "schema": 1,
   "name": "Freedom Switched On 2.3! Controlled Load (Ausgrid)",
   "provider": "Flipped Energy",
+  "requires": [
+    "second_meter"
+  ],
   "effective_from": "2026-11-13",
   "source": {
     "id": "au-cdr-energy",

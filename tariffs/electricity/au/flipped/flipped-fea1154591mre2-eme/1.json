@@ -3,6 +3,9 @@
   "name": "Freedom Switched On 2.2! Controlled Load (SA Power Networks)",
   "provider": "Flipped Energy",
   "timezone": "Australia/Adelaide",
+  "requires": [
+    "second_meter"
+  ],
   "effective_from": "2026-09-15",
   "source": {
     "id": "au-cdr-energy",

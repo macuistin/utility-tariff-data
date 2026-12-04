@@ -667,14 +667,20 @@
           "name": "Real Deal - Time of Use with Controlled Load (Jemena)",
           "revisions": {
             "1": {
-              "checksum": "sha256:4fcd00dfe26a8142891eb1adccdfc9f7aa5ebcd67dbfd33caba7184ffccc0a36",
+              "checksum": "sha256:f77e09daf1def6107eb5d14945ae57022d7e24184a37ba985278d3bb08004a4c",
               "effective_from": "2026-07-26",
-              "effective_to": "2026-11-13"
+              "effective_to": "2026-11-13",
+              "requires": [
+                "second_meter"
+              ]
             },
             "2": {
-              "checksum": "sha256:75cc72802e732ffc10bf9580125ec1b058c8b9f5a850940a2c4c113e7b07aac5",
+              "checksum": "sha256:6f8037a5a4b95d40d4e823a568b2bc7a98ae027b40fad60008ba0729f4d4c257",
               "effective_from": "2026-11-13",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "second_meter"
+              ]
             }
           }
         },
@@ -693,14 +699,20 @@
           "name": "Real Deal - Time of Use with Controlled Load (Powercor)",
           "revisions": {
             "1": {
-              "checksum": "sha256:6dca2f2680f53c7f9fdacb35fcfbafff6f9266620aaa25612936e5ac423afa6a",
+              "checksum": "sha256:bb74ad01fc71122a6ed8d3a1c370d36bb8fcb563cc468d9a353386b450fc7a4a",
               "effective_from": "2026-07-26",
-              "effective_to": "2026-11-13"
+              "effective_to": "2026-11-13",
+              "requires": [
+                "second_meter"
+              ]
             },
             "2": {
-              "checksum": "sha256:3bc644fd11ae99254623b955bd2253cde3bf99cd35d5117ad15cfee42b497dc6",
+              "checksum": "sha256:7db83daf5e0f6ae8136758946086d53809edda4da7e807dda11843651682983b",
               "effective_from": "2026-11-13",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "second_meter"
+              ]
             }
           }
         },
@@ -719,9 +731,12 @@
           "name": "Real Deal - Single Rate with Controlled Load (United Energy)",
           "revisions": {
             "1": {
-              "checksum": "sha256:cbfd51af093de35f732b0194ab23c1f118fa23fedc42149a3b285997d5d2106e",
+              "checksum": "sha256:bf80d449ddf8a273934a49326cdf94f3c94451052f4b9df78ad0d7a895e96a98",
               "effective_from": "2026-10-16",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "second_meter"
+              ]
             }
           }
         }
@@ -1090,9 +1105,12 @@
           "name": "Anytime Switched On 2.2! Controlled Load (SA Power Networks)",
           "revisions": {
             "1": {
-              "checksum": "sha256:422320ae9255055f22e7bfba1700401f3aaf4eabdc22221c8c09552c6f3211da",
+              "checksum": "sha256:6504d2fcbb740ed54c4569dbee98e16cb258ffe6e718c3be9e5bf8ae87126811",
               "effective_from": "2026-09-15",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "second_meter"
+              ]
             }
           }
         },
@@ -1111,9 +1129,12 @@
           "name": "Freedom Switched On 2.2! Controlled Load (SA Power Networks)",
           "revisions": {
             "1": {
-              "checksum": "sha256:77d1243c6780118e6604462e223d46fdb211ccf8ba546b92aeb9e9c73f2120fc",
+              "checksum": "sha256:96c570b866aba424ab29fea2320d985dd07c804924b09b07d1abf8c0c5750366",
               "effective_from": "2026-09-15",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "second_meter"
+              ]
             }
           }
         },
@@ -1153,9 +1174,12 @@
           "name": "Anytime Switched On 2.2! Controlled Load (Energex)",
           "revisions": {
             "1": {
-              "checksum": "sha256:196b5f34811fd16a41dda4976883181c78e4a84f0169b64d8868d963e78110c9",
+              "checksum": "sha256:78505d158416eb55cfc86aa7ed4d1c514d5ed903289e3177a2839914f7d2f190",
               "effective_from": "2026-09-15",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "second_meter"
+              ]
             }
           }
         },
@@ -1242,14 +1266,20 @@
           "name": "Freedom Switched On 2.3! Controlled Load (Ausgrid)",
           "revisions": {
             "1": {
-              "checksum": "sha256:02e288bcc40d29c19774b31cafae6f6bb517e88909a8d01928a89948a4880f6d",
+              "checksum": "sha256:417f9aba9fd3d44bcb67301df3ef0cf9383315abff284c6f4cba747818ca8d5f",
               "effective_from": "2026-09-22",
-              "effective_to": "2026-11-13"
+              "effective_to": "2026-11-13",
+              "requires": [
+                "second_meter"
+              ]
             },
             "2": {
-              "checksum": "sha256:a5116915ea0feb569c656243a1cfba9540f18077ad0622b72fdee4a92e9ef5d5",
+              "checksum": "sha256:3075c3b867df3f69373a7849a920112bdb13ef0704573cb349a37d0e20ddc15f",
               "effective_from": "2026-11-13",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "second_meter"
+              ]
             }
           }
         },
@@ -1268,9 +1298,12 @@
           "name": "Freedom Switched On! Midday Power Controlled Load (Jemena)",
           "revisions": {
             "1": {
-              "checksum": "sha256:11ead0adcf77390be8f75e223a8b592f95a83c4fac4d02bc2ec04c5bec6f90b1",
+              "checksum": "sha256:26825f3b0b0f50cc6745d28d680967a35c445bc3bf0f2810d300c85721c36329",
               "effective_from": "2026-03-31",
-              "effective_to": "2027-06-29"
+              "effective_to": "2027-06-29",
+              "requires": [
+                "second_meter"
+              ]
             }
           }
         },
@@ -1278,9 +1311,12 @@
           "name": "Freedom Switched On! Midday Power Controlled Load (AusNet Services (electricity))",
           "revisions": {
             "1": {
-              "checksum": "sha256:101858643a79d86aba3d17948dc3e2ee4179645da71c8bb663b818df95c3117a",
+              "checksum": "sha256:6d8319dbce3779f09140f7e540a363b3bd5b4e9e9735312a6272457d9a1916ca",
               "effective_from": "2026-03-31",
-              "effective_to": "2027-06-29"
+              "effective_to": "2027-06-29",
+              "requires": [
+                "second_meter"
+              ]
             }
           }
         },
@@ -1288,9 +1324,12 @@
           "name": "Freedom Switched On! Midday Power Controlled Load (Powercor)",
           "revisions": {
             "1": {
-              "checksum": "sha256:3815d987d449f4d2222433934cc292a8b288562e9d0c2779cafca79002afa0a6",
+              "checksum": "sha256:eda40c07d0ebc35b407de54825c3b38467971d6da5d8b6d2865de13d2e140353",
               "effective_from": "2026-05-31",
-              "effective_to": "2027-06-29"
+              "effective_to": "2027-06-29",
+              "requires": [
+                "second_meter"
+              ]
             }
           }
         },
