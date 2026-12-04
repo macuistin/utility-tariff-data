@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "service": "motor-fuel",
+  "source": "eu-weekly-oil-bulletin-petrol",
+  "fuel": "petrol, Euro-super 95, with taxes",
+  "currency": "EUR",
+  "unit": "l",
+  "price_date": "2013-04-01",
+  "fetched": "2026-12-04",
+  "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+  "credit": "Source: European Commission, Weekly Oil Bulletin. The Commission does not endorse this store.",
+  "conversion": {
+    "from_unit": "1000 l",
+    "litres_per_unit": "1000",
+    "note": "Prices are converted from euros per 1000 litres by this store."
+  },
+  "rows": [
+    {
+      "label": "average",
+      "scope": {
+        "country": "BG"
+      },
+      "price": "1.334780",
+      "source_price": "1334.78"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CY"
+      },
+      "price": "1.422960",
+      "source_price": "1422.96"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "DE"
+      },
+      "price": "1.672000",
+      "source_price": "1672"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "DK"
+      },
+      "price": "1.720920",
+      "source_price": "1720.92"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "FI"
+      },
+      "price": "1.667000",
+      "source_price": "1667"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "FR"
+      },
+      "price": "1.599400",
+      "source_price": "1599.4"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "HU"
+      },
+      "price": "1.431990",
+      "source_price": "1431.99"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "IE"
+      },
+      "price": "1.589220",
+      "source_price": "1589.22"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "LT"
+      },
+      "price": "1.387910",
+      "source_price": "1387.91"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "LU"
+      },
+      "price": "1.363270",
+      "source_price": "1363.27"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "LV"
+      },
+      "price": "1.383070",
+      "source_price": "1383.07"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "MT"
+      },
+      "price": "1.490000",
+      "source_price": "1490"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "NL"
+      },
+      "price": "1.770000",
+      "source_price": "1770"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "PL"
+      },
+      "price": "1.345150",
+      "source_price": "1345.15"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "PT"
+      },
+      "price": "1.630000",
+      "source_price": "1630"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "RO"
+      },
+      "price": "1.316840",
+      "source_price": "1316.84"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "SE"
+      },
+      "price": "1.776720",
+      "source_price": "1776.72"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "SI"
+      },
+      "price": "1.505000",
+      "source_price": "1505"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "SK"
+      },
+      "price": "1.508000",
+      "source_price": "1508"
+    }
+  ]
+}
