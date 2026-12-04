@@ -132,9 +132,9 @@
               "effective_to": "2026-11-29"
             },
             "2": {
-              "checksum": "sha256:a4e6dffa2315f14fa08f5a563d7abbf3561cb21ef54ced9c9b9d7f7062e772d0",
+              "checksum": "sha256:635335e92e1e2016aa911cafbb17dfe1338b1a9c5d615a0f043cff82ce345134",
               "effective_from": "2026-11-29",
-              "effective_to": null
+              "effective_to": "2026-12-04"
             }
           }
         },
@@ -147,9 +147,9 @@
               "effective_to": "2026-11-29"
             },
             "2": {
-              "checksum": "sha256:b4b1f6b2da3bd39c87b1aa988035306d1d87519073afe3069152b1e44f8b1627",
+              "checksum": "sha256:89c836ef2973df548b45c564896aa43afe4fd73b7998f07d8f19c13615322434",
               "effective_from": "2026-11-29",
-              "effective_to": null
+              "effective_to": "2026-12-04"
             }
           }
         }
@@ -192,9 +192,9 @@
               "effective_to": "2026-11-29"
             },
             "2": {
-              "checksum": "sha256:79511c2f81fa39d07de24dc86f482ffd8b49270784e6a7c0c3c4154da48d1861",
+              "checksum": "sha256:e7e6457e23835737ef3969b600c094af04b823aaa909e03beeea4b68dd47a7eb",
               "effective_from": "2026-11-29",
-              "effective_to": null
+              "effective_to": "2026-12-04"
             }
           }
         }
@@ -522,9 +522,9 @@
               "effective_to": "2026-11-29"
             },
             "2": {
-              "checksum": "sha256:5af63abdadc7922ef97992bf1c33cc1511923085804c19a5ac5ecfd9b292301b",
+              "checksum": "sha256:69ff8960e1330ac58ba05f5eccab85b936967bb114363b043c36ca9dad5c0625",
               "effective_from": "2026-11-29",
-              "effective_to": null
+              "effective_to": "2026-12-04"
             }
           }
         },
@@ -557,9 +557,9 @@
               "effective_to": "2026-11-29"
             },
             "2": {
-              "checksum": "sha256:fb243ffe93a81daeb1934a264fb6fb327a1d8ff6697ddee7db97bf9edb50d50f",
+              "checksum": "sha256:a2d5df3ce72d5a7f8a69e4524c41fc8004a0d68e25e8625c453d0aa427529b21",
               "effective_from": "2026-11-29",
-              "effective_to": null
+              "effective_to": "2026-12-04"
             }
           }
         },
@@ -572,9 +572,9 @@
               "effective_to": "2026-11-29"
             },
             "2": {
-              "checksum": "sha256:4d482fb906ca121f8e967e94d5e928a29d84a09e82e262ebb6ba2c1c2de49266",
+              "checksum": "sha256:82c345fa5beabd040c64b94839d8a544f08b5ce2cc7ea169efc09d67a3d579eb",
               "effective_from": "2026-11-29",
-              "effective_to": null
+              "effective_to": "2026-12-04"
             }
           }
         }
@@ -589,6 +589,21 @@
             "1": {
               "checksum": "sha256:4f5e10f2d5d03ef73d00038a3ccba416d0134d3869495a1a98931d01626ccd1e",
               "effective_from": "2026-11-16",
+              "effective_to": "2026-12-01"
+            },
+            "2": {
+              "checksum": "sha256:60f9a5e0db5863e4be396dbb91125eca3666871b09701f599824b57ab0018c07",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "fijo-energetico-1p-2-0td": {
+          "name": "Fijo Energético 1P 2.0TD",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e4025f2f452ccf0a6f58b772bc719ad7c46402db5f9131a515a875f8552fad7d",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
@@ -599,6 +614,21 @@
             "1": {
               "checksum": "sha256:a1fb7c86d582da5ee4a24142655f4e7c18abf0cf40caedb875c60a91dc4434bc",
               "effective_from": "2026-11-16",
+              "effective_to": "2026-12-01"
+            },
+            "2": {
+              "checksum": "sha256:e04b45012613bb5fddaf5898c28df9ac02761c0b2ad7abfc0f0f7dda2c26e9b7",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "fijo-uniprecio-2-0td": {
+          "name": "Fijo Uniprecio 2.0TD",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f2f43b632b2329dfdde71c65f6ab2fda8dc6d9f567e5ec3e5b511336fc018b99",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
@@ -693,6 +723,16 @@
     "inerenergia": {
       "name": "inerenergia.es",
       "tariffs": {
+        "coche-electrico": {
+          "name": "COCHE ELÉCTRICO",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3d82efc6b8da2b9b93c4fd054ebb7a260b24c41ef9392643cdbf84883191459b",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
         "la-clasica": {
           "name": "LA CLASICA",
           "revisions": {
@@ -732,9 +772,9 @@
           "name": "2.0TD Precio Fijo 24h",
           "revisions": {
             "1": {
-              "checksum": "sha256:cd21bd4c78504fbd17b1cd07f5bce65ce22a60e5121e3b6c81c888388ff931d0",
+              "checksum": "sha256:7a8436b79d744344ae358f92bdb7f78584b6360f38eb402afce43618b41900b4",
               "effective_from": "2026-01-01",
-              "effective_to": null
+              "effective_to": "2026-12-04"
             }
           }
         }
@@ -752,9 +792,9 @@
               "effective_to": "2026-11-29"
             },
             "2": {
-              "checksum": "sha256:aa0a742858b6fcfc619252426d68e5226a2f40834657e6e3ab2c13496696f7df",
+              "checksum": "sha256:e4cf223ffc8b2fad2f9d384ed8a7f0ef4b643597aea752771845aa26add57807",
               "effective_from": "2026-11-29",
-              "effective_to": null
+              "effective_to": "2026-12-04"
             }
           }
         },
@@ -807,9 +847,9 @@
               "effective_to": "2026-11-29"
             },
             "2": {
-              "checksum": "sha256:f89ece8877cdcbe9cf84e1b3c898846db4e6d980334464eb45c5ae98edd2dce4",
+              "checksum": "sha256:4dbbb7f8772b567cc0afcb5a8a7695645791cc21f02557e2833335b92446d8f2",
               "effective_from": "2026-11-29",
-              "effective_to": null
+              "effective_to": "2026-12-04"
             }
           }
         },
@@ -822,9 +862,9 @@
               "effective_to": "2026-11-29"
             },
             "2": {
-              "checksum": "sha256:53b128f86f53a9afe802f7e7818e471ca783d42f322fe0c134183bbfeb6bb127",
+              "checksum": "sha256:7bfcf9d6cbfc5336a623afcaae35fe8b17cbefc222c4417d0a1448b4d991190b",
               "effective_from": "2026-11-29",
-              "effective_to": null
+              "effective_to": "2026-12-04"
             }
           }
         }
@@ -914,6 +954,51 @@
             "2": {
               "checksum": "sha256:f0f0f48d837ca09394fee6078967aaf6d37478d478ae62a19bcfcf6287448edd",
               "effective_from": "2026-11-29",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "numinarion": {
+      "name": "numinarion.com",
+      "tariffs": {
+        "tarifa-honesta": {
+          "name": "Tarifa Honesta",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3733e7c223c8e83c1aa4588d0b27f979a2e5bf33ffc75fcd24ec443a8e7089d4",
+              "effective_from": "2026-11-26",
+              "effective_to": null
+            }
+          }
+        },
+        "tarifa-honesta-premium": {
+          "name": "Tarifa Honesta Premium",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3f5d00b1d1cc12d4939b379030e722ff92ffc174c3df61f0174453fb250e381d",
+              "effective_from": "2026-11-26",
+              "effective_to": null
+            }
+          }
+        },
+        "tarifa-honesta-premium-plus": {
+          "name": "Tarifa Honesta Premium Plus",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1d51139b778d33658eb4ffd1590cfe1492ad0c1779192a930f71feeffc488d05",
+              "effective_from": "2026-11-26",
+              "effective_to": null
+            }
+          }
+        },
+        "tarifa-tranquilidad": {
+          "name": "Tarifa Tranquilidad",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2e83460de9d9ab748006f807a93f42e0fce7f5319c8b9041914501ce39bf8a23",
+              "effective_from": "2026-11-26",
               "effective_to": null
             }
           }
@@ -1070,9 +1155,9 @@
               "effective_to": "2026-11-29"
             },
             "2": {
-              "checksum": "sha256:f7a4b45753dbabdd731f761c51c416b40b25a751527309e55c19c3982e1b4f58",
+              "checksum": "sha256:44bd393feb3ec68026dec95a803477c51e8941a58240ac3708a1e141a46695e7",
               "effective_from": "2026-11-29",
-              "effective_to": null
+              "effective_to": "2026-12-04"
             }
           }
         }
@@ -1115,9 +1200,9 @@
           "name": "Visalia Luz Fijo Plan Ahorro 3 meses",
           "revisions": {
             "1": {
-              "checksum": "sha256:068d14c2a80958a26fc74babf5fd3cd2f560f673ddd3133892b4c5675ea18e5e",
+              "checksum": "sha256:990dc728785bcf2a0a56666913cfd06a0a31ef22dd8475aed9ba81327440dd8f",
               "effective_from": "2026-04-01",
-              "effective_to": null
+              "effective_to": "2026-12-04"
             }
           }
         }

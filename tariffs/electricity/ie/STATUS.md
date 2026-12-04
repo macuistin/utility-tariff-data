@@ -1,4 +1,4 @@
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 # Ireland: electricity tariff status
 
@@ -58,7 +58,7 @@ Last updated: 2026-12-03
 | Energia | Day Night | import | Current | 2026-10-16 | open | 1 | 2026-10-16 | energia |
 | Energia | Dual Fuel 24 Hour (electricity) | import | Current | 2026-10-12 | open | 1 | 2026-10-12 | energia |
 | Energia | Dual Fuel Day Night (electricity) | import | Current | 2026-10-12 | open | 1 | 2026-10-12 | energia |
-| Energia | Dual Fuel Smart Data (electricity) | import | Current | 2026-10-12 | open | 1 | 2026-10-12 | energia |
+| Energia | Dual Fuel Smart Data (electricity) | import | Current | 2026-10-12 | open | 2 | 2026-12-01 | energia |
 | Energia | Dual Fuel Standard Smart (electricity) | import | Current | 2026-10-12 | open | 1 | 2026-10-12 | energia |
 | Energia | EV Smart Drive | import | Current | 2026-10-12 | open | 1 | 2026-10-12 | energia |
 | Energia | EV Smart Drive Plus | import | Current | 2026-10-12 | open | 1 | 2026-10-12 | energia |

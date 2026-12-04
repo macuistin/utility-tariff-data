@@ -258,15 +258,15 @@
     },
     "ES": {
       "availability": "partial",
-      "checksum": "sha256:712904ff28544b8ba641c2067b4212cb4755132386c35d481ed1e5d21ab60458",
+      "checksum": "sha256:af242cdb454d8287003dde1fe42eb21836781cd2bcab038725c087be6c27908d",
       "path": "es/index.json",
-      "providers": 29,
+      "providers": 30,
       "reason": "Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Only the energy prices by period are held, with VAT and the electricity tax on them. The power term, priced per kW of contracted power per year and billed by the day, is not held, nor are the meter rental, the social bonus financing and promotions, so a bill is short of those. Indexed offers (PVPC), offers with the supplier's own hours, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.",
       "reason_local": {
         "language": "es",
         "text": "Se incluyen las ofertas de precio fijo para hogares (2.0TD) del comparador de la CNMC, para la Península y las Illes Balears. Solo se guardan los precios de la energía por periodo, con el IVA y el impuesto sobre la electricidad. No se guarda el término de potencia, que se fija por kW contratado y año y se factura por días, ni el alquiler del contador, la financiación del bono social y las promociones, así que la factura no los incluye. No se incluyen las ofertas indexadas (PVPC), las de horarios propios del comercializador, ni Canarias, Ceuta y Melilla. Los precios son los que figuran en el comparador, que pueden ir por detrás de la web del comercializador."
       },
-      "tariffs": 62
+      "tariffs": 69
     },
     "ET": {
       "availability": "partial",
@@ -368,7 +368,7 @@
     },
     "IE": {
       "availability": "available",
-      "checksum": "sha256:b23a65919ef3c784cde435da699d02f40f68e2756c1ef429c608be547760b5b4",
+      "checksum": "sha256:37f7a44590d3408f3a189c029b8825a381e38a4fd296f7dac2a632b8c3bc7a83",
       "path": "ie/index.json",
       "providers": 11,
       "tariffs": 87
