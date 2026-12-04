@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 # Norway: electricity tariff status
 
@@ -81,11 +81,11 @@ Last updated: 2026-12-02
 | ELINETT AS | Nettleie husholdning, Møre og Romsdal | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | ELMEA AS | Nettleie husholdning, Nordland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | ELVENETT AS | Nettleie husholdning, Buskerud | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
-| ELVIA AS | Nettleie husholdning, Oslo | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
-| ELVIA AS | Nettleie husholdning, Østfold | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
-| ELVIA AS | Nettleie husholdning, Akershus | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
-| ELVIA AS | Nettleie husholdning, Buskerud | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
-| ELVIA AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
+| ELVIA AS | Nettleie husholdning, Oslo | import | Current | 2026-11-28 | open | 2 | 2026-12-04 | no-elvia-nettleie |
+| ELVIA AS | Nettleie husholdning, Østfold | import | Current | 2026-11-28 | open | 2 | 2026-12-04 | no-elvia-nettleie |
+| ELVIA AS | Nettleie husholdning, Akershus | import | Current | 2026-11-28 | open | 2 | 2026-12-04 | no-elvia-nettleie |
+| ELVIA AS | Nettleie husholdning, Buskerud | import | Current | 2026-11-28 | open | 2 | 2026-12-04 | no-elvia-nettleie |
+| ELVIA AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 2 | 2026-12-04 | no-elvia-nettleie |
 | Energihuset Marked AS | Kraft Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | ENIDA AS | Nettleie husholdning, Rogaland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | ENIDA AS | Nettleie husholdning, Agder | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |

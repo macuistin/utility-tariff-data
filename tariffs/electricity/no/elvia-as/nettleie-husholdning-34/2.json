@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "name": "Nettleie husholdning, Innlandet",
+  "provider": "ELVIA AS",
+  "component": "network",
+  "effective_from": "2026-12-04",
+  "source": {
+    "id": "no-elvia-nettleie",
+    "url": "https://www.elvia.no/nettleie/alt-om-nettleiepriser/nettleiepriser-for-privatkunder/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "kind": "capacity_steps",
+            "steps": {
+              "step_1": {
+                "price": "120",
+                "upto_kw": "2"
+              },
+              "step_10": {
+                "price": "5440"
+              },
+              "step_2": {
+                "price": "200",
+                "upto_kw": "5"
+              },
+              "step_3": {
+                "price": "336",
+                "upto_kw": "10"
+              },
+              "step_4": {
+                "price": "468",
+                "upto_kw": "15"
+              },
+              "step_5": {
+                "price": "604",
+                "upto_kw": "20"
+              },
+              "step_6": {
+                "price": "740",
+                "upto_kw": "25"
+              },
+              "step_7": {
+                "price": "1408",
+                "upto_kw": "50"
+              },
+              "step_8": {
+                "price": "2080",
+                "upto_kw": "75"
+              },
+              "step_9": {
+                "price": "2752",
+                "upto_kw": "100"
+              }
+            },
+            "window": "peak"
+          },
+          "electricity_tax": {
+            "amount": "0.0713",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "enova_levy": {
+            "amount": "0.01",
+            "kind": "per_kwh"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "22:00-06:00",
+      "name": "Weekday 22:00-06:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "00:00-12:00",
+      "name": "Weekend 00:00-12:00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "12:00-00:00",
+      "name": "Weekend 12:00-00:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2899",
+        "Weekday 22:00-06:00": "0.1699",
+        "Weekend 00:00-12:00": "0.1699",
+        "Weekend 12:00-00:00": "0.1699"
+      },
+      "standing": "0"
+    }
+  }
+}
