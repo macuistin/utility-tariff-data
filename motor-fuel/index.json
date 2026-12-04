@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "service": "motor-fuel",
+  "countries": {
+    "CH": {
+      "path": "ch/index.json",
+      "sources": [
+        "bfs-motor-fuel-diesel"
+      ],
+      "latest": "2026-11-01",
+      "checksum": "sha256:6378e5a7ef4deab8919efb6e66b1dfb549748974c5de8e045da79582e695d4f4"
+    }
+  }
+}
