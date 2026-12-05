@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "service": "heating-oil",
+  "source": "eu-weekly-oil-bulletin",
+  "fuel": "heating gas oil, with taxes",
+  "currency": "EUR",
+  "unit": "l",
+  "price_date": "2026-11-30",
+  "fetched": "2026-12-05",
+  "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+  "credit": "Source: European Commission, Weekly Oil Bulletin. The Commission does not endorse this store.",
+  "conversion": {
+    "from_unit": "1000 l",
+    "litres_per_unit": "1000",
+    "note": "Prices are converted from euros per 1000 litres by this store."
+  },
+  "rows": [
+    {
+      "label": "average",
+      "scope": {
+        "country": "AT"
+      },
+      "price": "1.644650",
+      "source_price": "1644.65"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "BE"
+      },
+      "price": "1.321200",
+      "source_price": "1321.2"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CY"
+      },
+      "price": "1.415980",
+      "source_price": "1415.98"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "CZ"
+      },
+      "price": "1.329100",
+      "source_price": "1329.0999221598593"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "DE"
+      },
+      "price": "1.581700",
+      "source_price": "1581.7"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "DK"
+      },
+      "price": "2.222356",
+      "source_price": "2222.3560265467777"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "EE"
+      },
+      "price": "1.594000",
+      "source_price": "1594"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "ES"
+      },
+      "price": "1.312632",
+      "source_price": "1312.6320000000001"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "FI"
+      },
+      "price": "1.816749",
+      "source_price": "1816.7493055555558"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "FR"
+      },
+      "price": "1.562160",
+      "source_price": "1562.16"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "GR"
+      },
+      "price": "1.355000",
+      "source_price": "1355"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "HR"
+      },
+      "price": "1.450000",
+      "source_price": "1450"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "HU"
+      },
+      "price": "1.850172",
+      "source_price": "1850.1718928256362"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "IE"
+      },
+      "price": "1.348500",
+      "source_price": "1348.5"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "IT"
+      },
+      "price": "1.867000",
+      "source_price": "1867"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "LT"
+      },
+      "price": "1.439550",
+      "source_price": "1439.55"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "LU"
+      },
+      "price": "1.352000",
+      "source_price": "1352"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "LV"
+      },
+      "price": "1.657220",
+      "source_price": "1657.22"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "MT"
+      },
+      "price": "1.000000",
+      "source_price": "1000"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "PL"
+      },
+      "price": "1.425803",
+      "source_price": "1425.803482749199"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "PT"
+      },
+      "price": "1.995000",
+      "source_price": "1995"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "RO"
+      },
+      "price": "1.445314",
+      "source_price": "1445.3136117701636"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "SE"
+      },
+      "price": "1.616097",
+      "source_price": "1616.0968660968663"
+    },
+    {
+      "label": "average",
+      "scope": {
+        "country": "SI"
+      },
+      "price": "1.427320",
+      "source_price": "1427.32"
+    }
+  ]
+}
