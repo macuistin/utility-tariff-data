@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-05
 
 # Portugal: electricity tariff status
 
@@ -9,16 +9,16 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Audax Renovables | TOP T0 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers |
-| Audax Renovables | TOP T0 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers |
-| Audax Renovables | TOP T1 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers |
-| Audax Renovables | TOP T1 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers |
-| Audax Renovables | TOP T2 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers |
-| Audax Renovables | TOP T2 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers |
-| Audax Renovables | TOP T3 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers |
-| Audax Renovables | TOP T3 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers |
-| Audax Renovables | TOP T4 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers |
-| Audax Renovables | TOP T4 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | pt-erse-offers |
+| Audax Renovables | TOP T0 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers |
+| Audax Renovables | TOP T0 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers |
+| Audax Renovables | TOP T1 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers |
+| Audax Renovables | TOP T1 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers |
+| Audax Renovables | TOP T2 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers |
+| Audax Renovables | TOP T2 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers |
+| Audax Renovables | TOP T3 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers |
+| Audax Renovables | TOP T3 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers |
+| Audax Renovables | TOP T4 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers |
+| Audax Renovables | TOP T4 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers |
 | EDP Comercial | Eletricidade - Oferta de Preço Fixo durante 12 meses, simple | import | Current | 2026-05-07 | open | 1 | 2026-05-07 | pt-erse-offers |
 | EDP Comercial | Eletricidade - Oferta de Preço Fixo durante 12 meses, two-rate, daily cycle | import | Current | 2026-05-07 | open | 1 | 2026-05-07 | pt-erse-offers |
 | EDP Comercial | Eletricidade - Parceria Pingo Doce, simple | import | Current | 2026-05-07 | open | 1 | 2026-05-07 | pt-erse-offers |
@@ -151,5 +151,5 @@ Last updated: 2026-12-02
 | Repsol | VIVA+ Eletricidade DD (VIVA+ Eletricidade - 13% Desc (DD)), simple | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | pt-erse-offers |
 | Repsol | VIVA+ Eletricidade DD + FE (VIVA+ Eletricidade - 15% Desc (DD + FE)), simple | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | pt-erse-offers |
 | Repsol | VIVA+ Eletricidade (VIVA+ Eletricidade - 5% Desc (Bem-vindo à Repsol)), simple | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | pt-erse-offers |
-| YES Energy | #SMARTLIVING (Contratação Electronica, Pagamento por Debito Direto), simple | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | pt-erse-offers |
-| YES Energy | #SMARTLIVING (Contratação Electronica, Pagamento por Debito Direto), two-rate, daily cycle | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | pt-erse-offers |
+| YES Energy | #SMARTLIVING (Contratação Electronica, Pagamento por Debito Direto), simple | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | pt-erse-offers |
+| YES Energy | #SMARTLIVING (Contratação Electronica, Pagamento por Debito Direto), two-rate, daily cycle | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | pt-erse-offers |
