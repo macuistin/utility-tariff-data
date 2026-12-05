@@ -68,12 +68,16 @@
       "name": "Eneco",
       "tariffs": {
         "zon-wind-fix-one": {
-          "component": "supply",
           "name": "Zon & Wind Fix One",
           "revisions": {
             "1": {
               "checksum": "sha256:75fecf1e85f33a11ab842cc9ad66535b821f57fa47095f62d284a91f21bc02f2",
               "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01"
+            },
+            "2": {
+              "checksum": "sha256:2fdc1785398346e0b91c501412704622f5437e7a288bf37b0603f50f7b500b84",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }

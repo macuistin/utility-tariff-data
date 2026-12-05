@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-05
 
 # Belgium: electricity tariff status
 
@@ -10,7 +10,7 @@ Last updated: 2026-12-02
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Elegant | Zeker & Vast | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | be-elegant |
-| Eneco | Zon & Wind Fix One | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | be-eneco |
+| Eneco | Zon & Wind Fix One | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | be-eneco |
 | Fluvius Antwerpen (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | be-vreg-distribution |
 | Fluvius Antwerpen (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | be-vreg-distribution |
 | Fluvius Halle-Vilvoorde (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | be-vreg-distribution |
