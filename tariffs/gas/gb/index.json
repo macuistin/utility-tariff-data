@@ -148,6 +148,16 @@
     "edf": {
       "name": "EDF",
       "tariffs": {
+        "edf-simply-fixed-2yr-jan2029": {
+          "name": "Simply Fixed 2Yr Jan29",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2f06a7b033e608f91cc5997079f4d261b67c44312e1ddd79aaa225298745804a",
+              "effective_from": "2026-12-05",
+              "effective_to": null
+            }
+          }
+        },
         "edf-simply-fixed-2yr-nov2028-v5": {
           "name": "Simply Fixed 2Yr Nov28v5",
           "replaced_by": "edf/edf-simply-fixed-2yr-nov2028-v6",
@@ -188,6 +198,26 @@
             "1": {
               "checksum": "sha256:6e322e9513d9531dfe0f16ea048aba3feecb18e8fe3834c0e985307867d661d8",
               "effective_from": "2026-11-25",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-simply-fixed-jan2028": {
+          "name": "Simply Fixed Jan28",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:41388f0fae3cfda53e371eadf8ed9f87c5a8644b783932da47a4f8f9034b77a3",
+              "effective_from": "2026-12-05",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-simply-fixed-jun2028": {
+          "name": "Simply Fixed Jun28",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1e59e1b8f9fe4b09d0ad8901a26b2481e3321ff19f8c552c993b4e0573751c8d",
+              "effective_from": "2026-12-05",
               "effective_to": null
             }
           }
@@ -286,11 +316,23 @@
         },
         "eon-next-next-fixed-12m-v173": {
           "name": "Next Fixed 12m v173",
+          "replaced_by": "eon-next/eon-next-next-fixed-12m-v174",
           "replaces": "eon-next/eon-next-next-fixed-12m-v172",
           "revisions": {
             "1": {
-              "checksum": "sha256:6af4555dc3d01527ff55fdef6891319824b2889f4e20ac6f5ebda5e8c42e33c0",
+              "checksum": "sha256:8f9e0ce7b4657def606b49258cb554b39b98a329cfea4d12926dd243405e9cf8",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-04"
+            }
+          }
+        },
+        "eon-next-next-fixed-12m-v174": {
+          "name": "Next Fixed 12m v174",
+          "replaces": "eon-next/eon-next-next-fixed-12m-v173",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3e8de68d584cf6e46cdf6741248b992e6fa5a10aff13b3e6c6a4aa993253d588",
+              "effective_from": "2026-12-04",
               "effective_to": null
             }
           }
@@ -308,11 +350,23 @@
         },
         "eon-next-next-fixed-24m-v88": {
           "name": "Next Fixed 24m v88",
+          "replaced_by": "eon-next/eon-next-next-fixed-24m-v89",
           "replaces": "eon-next/eon-next-next-fixed-24m-v87",
           "revisions": {
             "1": {
-              "checksum": "sha256:de64397ddc350176bc3c77044acccc6602842c030d1ede643cedc2ade6150f2c",
+              "checksum": "sha256:a5e3115dbf9e39f40eea420fd88b16f5d7ac470a3d3140a73011194ccc36e69f",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-04"
+            }
+          }
+        },
+        "eon-next-next-fixed-24m-v89": {
+          "name": "Next Fixed 24m v89",
+          "replaces": "eon-next/eon-next-next-fixed-24m-v88",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0652e52d88e9fae59cbf9c7f7acd26f4a05e8efdba73d90acaa300bb1536c168",
+              "effective_from": "2026-12-04",
               "effective_to": null
             }
           }
@@ -340,11 +394,23 @@
         },
         "eon-next-next-lower-daily-fixed-24m-v88": {
           "name": "Next Lower Daily Fixed 24m v88",
+          "replaced_by": "eon-next/eon-next-next-lower-daily-fixed-24m-v89",
           "replaces": "eon-next/eon-next-next-lower-daily-fixed-24m-v87",
           "revisions": {
             "1": {
-              "checksum": "sha256:3867c2a382ba628b84ab7e3a0ebe4305edfa111f3ae381c0d0171559fe7adb30",
+              "checksum": "sha256:6973ab24cb70efb1bffec279817fe4b0a7de09c6c956dbda88c929c1cd89851d",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-04"
+            }
+          }
+        },
+        "eon-next-next-lower-daily-fixed-24m-v89": {
+          "name": "Next Lower Daily Fixed 24m v89",
+          "replaces": "eon-next/eon-next-next-lower-daily-fixed-24m-v88",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9c57a9a96a93165fd9fd3673d60b8ae828ceacb0b1cdaadfcf9ecbb4d13387e7",
+              "effective_from": "2026-12-04",
               "effective_to": null
             }
           }
@@ -362,21 +428,45 @@
         },
         "eon-next-next-secure-fixed-12m-v108": {
           "name": "Next Secure Fixed 12m v108",
+          "replaced_by": "eon-next/eon-next-next-secure-fixed-12m-v109",
           "replaces": "eon-next/eon-next-next-secure-fixed-12m-v107",
           "revisions": {
             "1": {
-              "checksum": "sha256:02e3f8b3caf171f62f1f39d6681ca33bb3a406eaad0790e6bd8e73ca43b67e96",
+              "checksum": "sha256:a21f0de4dbe5655a446fc67bb4439f30696ef2c05ff562574954612914e6d480",
               "effective_from": "2026-11-27",
+              "effective_to": "2026-12-04"
+            }
+          }
+        },
+        "eon-next-next-secure-fixed-12m-v109": {
+          "name": "Next Secure Fixed 12m v109",
+          "replaces": "eon-next/eon-next-next-secure-fixed-12m-v108",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9b545c4a3e2c3ff835158ba4aeb3a0c52cacb0d7352b8f3aaed340d9eb6b373b",
+              "effective_from": "2026-12-04",
               "effective_to": null
             }
           }
         },
         "eon-next-next-secure-fixed-24m-v62": {
           "name": "Next Secure Fixed 24m v62",
+          "replaced_by": "eon-next/eon-next-next-secure-fixed-24m-v63",
           "revisions": {
             "1": {
-              "checksum": "sha256:0dfabef71968de9e7a47d8688b6e5f0f106ae01851ed3f1d84bd43d62743ca7a",
+              "checksum": "sha256:10ce9a9053e6acf49724e20379575c19f75e3e3a0f00f35ce1364620f4418c8b",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-04"
+            }
+          }
+        },
+        "eon-next-next-secure-fixed-24m-v63": {
+          "name": "Next Secure Fixed 24m v63",
+          "replaces": "eon-next/eon-next-next-secure-fixed-24m-v62",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4381762c004199dd6eb0093f07128e923f60c7565f388a55722ace52deffdb13",
+              "effective_from": "2026-12-04",
               "effective_to": null
             }
           }
@@ -590,11 +680,23 @@
         },
         "sainsburys-energy-fix-and-save-12m-v45": {
           "name": "Sainsburys Energy Fix and Save 12m v45",
+          "replaced_by": "sainsburys-energy/sainsburys-energy-fix-and-save-12m-v46",
           "replaces": "sainsburys-energy/sainsburys-energy-fix-and-save-12m-v44",
           "revisions": {
             "1": {
-              "checksum": "sha256:cb60cc445577f05e9a26927180493b85259de6ba9809883e69455bed3e904f6e",
+              "checksum": "sha256:e1f7454589b1b8180159596d1ea52d7ef2318f44ef76aefdff2b939d489f1d21",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-05"
+            }
+          }
+        },
+        "sainsburys-energy-fix-and-save-12m-v46": {
+          "name": "Sainsburys Energy Fix and Save 12m v46",
+          "replaces": "sainsburys-energy/sainsburys-energy-fix-and-save-12m-v45",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ac51631127b7d52628ad3fd6654f8ed6274da213bad71555854362c5f7975d6c",
+              "effective_from": "2026-12-05",
               "effective_to": null
             }
           }
@@ -612,11 +714,23 @@
         },
         "sainsburys-fix-and-reward-fixed-24m-v64": {
           "name": "Sainsburys Fix and Reward Fixed 24m v64",
+          "replaced_by": "sainsburys-energy/sainsburys-fix-and-reward-fixed-24m-v65",
           "replaces": "sainsburys-energy/sainsburys-fix-and-reward-fixed-24m-v63",
           "revisions": {
             "1": {
-              "checksum": "sha256:ba559038a5d8eec2d07a532b740b28b69d78dae516e78067460464db36ad096d",
+              "checksum": "sha256:3258bb0178632d595280ff0145ddeabf0a44d35c70868e1bfa77270f02fe914a",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-04"
+            }
+          }
+        },
+        "sainsburys-fix-and-reward-fixed-24m-v65": {
+          "name": "Sainsburys Fix and Reward Fixed 24m v65",
+          "replaces": "sainsburys-energy/sainsburys-fix-and-reward-fixed-24m-v64",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7ce45fca6741fa846e3e3a54138ae3ca1ac7dfbd132cd29733c002752a38ffee",
+              "effective_from": "2026-12-04",
               "effective_to": null
             }
           }
