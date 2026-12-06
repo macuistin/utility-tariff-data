@@ -5,10 +5,35 @@ Last updated: 2026-12-06
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.
-- Held: 139 providers and 172 tariffs. 172 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 156 providers and 501 tariffs. 501 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Abundance Energy | Confident Renter 12, AEP Texas Central | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Confident Renter 12, AEP Texas North | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Confident Renter 12, Lubbock Power and Light | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Confident Renter 12, Oncor | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Confident Renter 12, TNMP | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | tx-electricity-facts-labels |
+| Abundance Energy | Confident Renter 3, AEP Texas Central | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Confident Renter 6, AEP Texas North | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Confident Renter 6, Lubbock Power and Light | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Confident Renter 6, Oncor | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Confident Renter 6, TNMP | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 12, AEP Texas Central | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 12, AEP Texas North | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 12, Lubbock Power and Light | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 12, Oncor | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 12, TNMP | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 24, AEP Texas Central | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 24, AEP Texas North | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 24, Lubbock Power and Light | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 24, Oncor | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 24, TNMP | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 36, AEP Texas Central | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 36, AEP Texas North | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 36, Lubbock Power and Light | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 36, Oncor | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| Abundance Energy | Straight Forward 36, TNMP | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
 | AES Ohio (Dayton Power and Light) | AES Ohio territory, Default supply, Electric Generation Service Standard Offer Rate Residential Sheet G10 | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | us-utility-rate-sheets |
 | AES Ohio (Dayton Power and Light) | AES Ohio territory, Delivery, Electric Distribution Service Residential Sheet D17 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Aiken Electric Coop Inc | SINGLE-PHASE SERVICE AP | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
@@ -21,18 +46,96 @@ Last updated: 2026-12-06
 | Austin Utilities | Residential Service (110) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Avista Utilities | Schedule 1 Residential Service | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Avista Utilities | Schedule 1 Residential Service | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | us-utility-rate-sheets |
+| BKV Energy | Daisy 12, AEP Texas Central | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 12, AEP Texas North | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 12, CenterPoint Houston | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 12, Lubbock Power and Light | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 12, Oncor | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 12, TNMP | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 24, AEP Texas Central | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 24, AEP Texas North | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 24, CenterPoint Houston | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 24, Oncor | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 24, TNMP | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 6, AEP Texas Central | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 6, AEP Texas North | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 6, CenterPoint Houston | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 6, Lubbock Power and Light | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 6, Oncor | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 6, TNMP | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 9, AEP Texas Central | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 9, AEP Texas North | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 9, CenterPoint Houston | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 9, Lubbock Power and Light | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 9, Oncor | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy 9, TNMP | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy Green 12, AEP Texas North | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy Green 12, CenterPoint Houston | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy Green 12, Oncor | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| BKV Energy | Daisy Green 12, TNMP | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
 | Black Hills Power | Rate R Residential Service | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
 | Blue Ridge Elec Member Corp | Residential All Electric - Single Phase | import | Current | 2024-10-02 | open | 1 | 2024-10-02 | openei-urdb-us |
 | Blue Ridge Elec Member Corp | Residential - Single Phase | import | Current | 2024-10-02 | open | 1 | 2024-10-02 | openei-urdb-us |
 | Blue Ridge Elec Member Corp | Residential TOU Pilot - Single Phase | import | Current | 2024-10-02 | open | 1 | 2024-10-02 | openei-urdb-us |
 | Bluebonnet Electric Coop, Inc | Residential General Service | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Blue Grass Energy | GS-1 Residential and Farm | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | us-utility-rate-sheets |
+| Budget Power | No Gimmicks 12, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Budget Power | No Gimmicks 12, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Budget Power | No Gimmicks 12, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Budget Power | No Gimmicks 18, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Budget Power | No Gimmicks 18, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Budget Power | No Gimmicks 18, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Budget Power | No Gimmicks 24, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Budget Power | No Gimmicks 24, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Budget Power | No Gimmicks 24, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Budget Power | No Gimmicks 36, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Budget Power | No Gimmicks 36, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Budget Power | No Gimmicks 36, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Budget Power | No Gimmicks 6, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
 | Burbank Water and Power | Residential Rates | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Burlington Electric Department | Residential Service (RS) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | us-utility-rate-sheets |
 | Cedar Falls Utilities | Residential Service EL-100 | import | Current | 2026-01-01 | open | 2 | 2026-12-02 | us-utility-rate-sheets |
 | CenterPoint Energy Houston Electric | Residential delivery charges | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-puct-delivery-reports |
 | Central Electric Membership Corporation | Residential All Electric Service Single Phase | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | openei-urdb-us |
+| Chariot Energy | Chariot Choice 24, Oncor | import | Current | 2026-11-18 | open | 1 | 2026-11-18 | tx-electricity-facts-labels |
+| Chariot Energy | Chariot Choice 36, Oncor | import | Current | 2026-11-02 | open | 1 | 2026-11-02 | tx-electricity-facts-labels |
+| Chariot Energy | Chariot Freedom, AEP Texas Central | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Chariot Energy | Chariot Freedom, AEP Texas North | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Chariot Energy | Chariot Freedom, CenterPoint Houston | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Chariot Energy | Chariot Freedom, Lubbock Power and Light | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Chariot Energy | Chariot Freedom, Oncor | import | Current | 2026-11-02 | open | 1 | 2026-11-02 | tx-electricity-facts-labels |
+| Chariot Energy | Chariot Freedom, TNMP | import | Current | 2026-11-02 | open | 1 | 2026-11-02 | tx-electricity-facts-labels |
 | Chugach Electric Association (South District) | Residential Service, South District | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Cirro Energy | Smart Simple 12, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 12, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 12, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 12, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 12, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 12, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 13, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 13, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 13, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 13, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 13, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 13, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 18, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 18, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 18, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 18, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 18, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 18, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 24, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 24, AEP Texas North | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 24, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 24, Lubbock Power and Light | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 24, Oncor | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 24, TNMP | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 7, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 7, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 7, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 7, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 7, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Cirro Energy | Smart Simple 7, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
 | City of Colorado Springs, Colorado (Utility Company) | Energy Wise Standard Time of Day (ETR) | import | Current | 2025-10-01 | open | 1 | 2025-10-01 | openei-urdb-us |
 | City of Dover Electric | Residential Service Classification R | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | us-utility-rate-sheets |
 | City of La Grange, Georgia (Utility Company) | RESIDENTIAL | import | Current | 2024-07-01 | open | 1 | 2024-07-01 | openei-urdb-us |
@@ -47,10 +150,93 @@ Last updated: 2026-12-06
 | Colorado Springs Utilities | Energy Wise Standard Time-of-Day Option (ETR) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Commonwealth Edison (ComEd) | ComEd price to compare, residential | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Commonwealth Edison (ComEd) | ComEd delivery, residential single family without electric space heat | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Companion Energy | Companion + Perks 12, AEP Texas Central | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
+| Companion Energy | Companion + Perks 12, AEP Texas North | import | Current | 2026-11-17 | open | 1 | 2026-11-17 | tx-electricity-facts-labels |
+| Companion Energy | Companion + Perks 12, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Companion Energy | Companion + Perks 12, Lubbock Power and Light | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | tx-electricity-facts-labels |
+| Companion Energy | Companion + Perks 12, Oncor | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
+| Companion Energy | Companion + Perks 12, TNMP | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
+| Companion Energy | Companion + Perks 6, AEP Texas Central | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | tx-electricity-facts-labels |
+| Companion Energy | Companion + Perks 6, AEP Texas North | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | tx-electricity-facts-labels |
+| Companion Energy | Companion + Perks 6, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Companion Energy | Companion + Perks 6, Lubbock Power and Light | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
+| Companion Energy | Companion + Perks 6, Oncor | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | tx-electricity-facts-labels |
+| Companion Energy | Companion + Perks 6, TNMP | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | tx-electricity-facts-labels |
+| Companion Energy | Companion Pro + Perks 3, AEP Texas Central | import | Current | 2026-10-27 | open | 1 | 2026-10-27 | tx-electricity-facts-labels |
+| Companion Energy | Companion Pro + Perks 3, AEP Texas North | import | Current | 2026-10-27 | open | 1 | 2026-10-27 | tx-electricity-facts-labels |
+| Companion Energy | Companion Pro + Perks 3, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Companion Energy | Companion Pro + Perks 3, Lubbock Power and Light | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | tx-electricity-facts-labels |
+| Companion Energy | Companion Pro + Perks 3, Oncor | import | Current | 2026-10-27 | open | 1 | 2026-10-27 | tx-electricity-facts-labels |
+| Companion Energy | Companion Pro + Perks 3, TNMP | import | Current | 2026-10-27 | open | 1 | 2026-10-27 | tx-electricity-facts-labels |
 | Connexus Energy | Section III Residential and Single Phase | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
+| Constellation Newenergy Inc | Simple Switch 11, CenterPoint Houston | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| Constellation Newenergy Inc | Simple Switch 6, CenterPoint Houston | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| Constellation Newenergy Inc | Simple Switch 7, AEP Texas Central | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| Constellation Newenergy Inc | Simple Switch 7, Oncor | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| Constellation Newenergy Inc | Simple Switch 7, TNMP | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
 | Cuivre River Electric Coop Inc | Residential | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Cullman Electric Cooperative | Residential Rate Class | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | us-utility-rate-sheets |
 | Dakota Electric Association | Residential member rates, final rates | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | us-utility-rate-sheets |
+| Direct Energy | Autopay Texas 12, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 12, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 12, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 12, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 12, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 12, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 13, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 13, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 13, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 13, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 13, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 13, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 18, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 18, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 18, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 18, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 18, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 18, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 24, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 24, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 24, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 24, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 24, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 24, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 7, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 7, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 7, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 7, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 7, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Direct Energy | Autopay Texas 7, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 12, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 12, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 12, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 12, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 12, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 12, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 13, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 13, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 13, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 13, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 13, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 13, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 18, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 18, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 18, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 18, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 18, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 18, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 24, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 24, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 24, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 24, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 24, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 24, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 7, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 7, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 7, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 7, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 7, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Discount Power | Saver 7, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
 | Dominion Energy South Carolina | Rate 8 Residential Service | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | us-utility-rate-sheets |
 | Duke Energy Florida | Rate Schedule RS-1 Residential Service (Sheet 6.120) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | us-utility-rate-sheets |
 | Duke Energy Kentucky | Rate RS Residential Service (Sheet 30) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | us-utility-rate-sheets |
@@ -61,7 +247,50 @@ Last updated: 2026-12-06
 | Evergy Missouri West | Residential Standard Tier Service | import | Current | 2026-02-04 | open | 1 | 2026-02-04 | us-utility-rate-sheets |
 | Fayetteville Public Works Commission | Electric Rate Schedule RL Residential Service | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | us-utility-rate-sheets |
 | Florida Keys El Coop Assn, Inc | Rate Code 1 - Residential Service | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | openei-urdb-us |
+| Frontier Utilities | Frontier Power Saver 12, AEP Texas Central | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 12, AEP Texas North | import | Current | 2026-11-17 | open | 1 | 2026-11-17 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 12, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 12, Lubbock Power and Light | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 12, Oncor | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 12, TNMP | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 3, AEP Texas Central | import | Current | 2026-10-27 | open | 1 | 2026-10-27 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 3, AEP Texas North | import | Current | 2026-10-27 | open | 1 | 2026-10-27 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 3, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 3, Lubbock Power and Light | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 3, Oncor | import | Current | 2026-10-27 | open | 1 | 2026-10-27 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 3, TNMP | import | Current | 2026-10-27 | open | 1 | 2026-10-27 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 6, AEP Texas Central | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 6, AEP Texas North | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 6, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 6, Lubbock Power and Light | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 6, Oncor | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | tx-electricity-facts-labels |
+| Frontier Utilities | Frontier Power Saver 6, TNMP | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | tx-electricity-facts-labels |
 | Georgia Power | Residential Service R-31 | import | Current | 2026-06-01 | open | 2 | 2026-12-02 | us-utility-rate-sheets |
+| Gexa Energy | Gexa Eco Choice 12, AEP Texas Central | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 12, AEP Texas North | import | Current | 2026-11-17 | open | 1 | 2026-11-17 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 12, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 12, Lubbock Power and Light | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 12, Oncor | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 12, TNMP | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 3, AEP Texas Central | import | Current | 2026-10-30 | open | 1 | 2026-10-30 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 3, AEP Texas North | import | Current | 2026-10-30 | open | 1 | 2026-10-30 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 3, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 3, Lubbock Power and Light | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 3, Oncor | import | Current | 2026-10-30 | open | 1 | 2026-10-30 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 3, TNMP | import | Current | 2026-10-30 | open | 1 | 2026-10-30 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 6, AEP Texas Central | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 6, AEP Texas North | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 6, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 6, Lubbock Power and Light | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 6, Oncor | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | tx-electricity-facts-labels |
+| Gexa Energy | Gexa Eco Choice 6, TNMP | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | tx-electricity-facts-labels |
+| Good Charlie & Co Llc | GoodEnergy 12, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Good Charlie & Co Llc | GoodEnergy 12, AEP Texas North | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Good Charlie & Co Llc | GoodEnergy 12, CenterPoint Houston | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Good Charlie & Co Llc | GoodEnergy 12, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Good Charlie & Co Llc | GoodEnergy 36, AEP Texas North | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Good Charlie & Co Llc | GoodEnergy 36, CenterPoint Houston | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Good Charlie & Co Llc | GoodEnergy 36, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
 | Green Mountain Power | Residential Service Rate 1 | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Hawaii Electric Light Company, Inc. | Schedule R Residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
 | Hawaiian Electric Company, Inc. | Schedule R Residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
@@ -117,6 +346,18 @@ Last updated: 2026-12-06
 | Pacific Power (PacifiCorp) | Schedule 4 Residential, single family (Oregon) | import | Current | 2026-10-31 | open | 1 | 2026-10-31 | us-utility-rate-sheets |
 | Pacific Power (PacifiCorp) | Schedule 16 Residential Service | import | Current | 2026-11-07 | open | 1 | 2026-11-07 | us-utility-rate-sheets |
 | Pacific Power (PacifiCorp) | Schedule 19 Optional Residential Service Time of Use Pilot Program | import | Current | 2026-11-07 | open | 1 | 2026-11-07 | us-utility-rate-sheets |
+| Payless Power | PTC 12 Month - Postpaid, AEP Texas Central | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Payless Power | PTC 12 Month - Postpaid, AEP Texas North | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Payless Power | PTC 12 Month - Postpaid, CenterPoint Houston | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Payless Power | PTC 12 Month - Postpaid, Oncor | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Payless Power | PTC 3 Month - Postpaid, AEP Texas Central | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Payless Power | PTC 3 Month - Postpaid, AEP Texas North | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Payless Power | PTC 3 Month - Postpaid, CenterPoint Houston | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Payless Power | PTC 3 Month - Postpaid, Oncor | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Payless Power | PTC 6 Month - Postpaid, AEP Texas Central | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Payless Power | PTC 6 Month - Postpaid, AEP Texas North | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Payless Power | PTC 6 Month - Postpaid, CenterPoint Houston | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
+| Payless Power | PTC 6 Month - Postpaid, Oncor | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
 | PECO Energy Company | PECO default service price to compare, Residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
 | PECO Energy Company | PECO delivery, Rate R Residence Service | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | us-utility-rate-sheets |
 | Peninsula Light Company | Residential | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | openei-urdb-us |
@@ -134,9 +375,61 @@ Last updated: 2026-12-06
 | Public Service Co of NM | 1A (Residential Service) | import | Current | 2025-11-15 | open | 1 | 2025-11-15 | openei-urdb-us |
 | Public Service Co of NM | 1A (Residential Whole House Electric Vehicle Rate Pilot) | import | Current | 2025-11-15 | open | 1 | 2025-11-15 | openei-urdb-us |
 | Public Service Co of NM | 1B (Residential Service Time-Of-Use) | import | Current | 2025-11-15 | open | 1 | 2025-11-15 | openei-urdb-us |
+| Ranchero Power | No Contract Advantage, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | No Contract Advantage, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero Cheapskate - 3, AEP Texas North | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero Cheapskate - 3, CenterPoint Houston | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero Cheapskate - 3, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero Cheapskate - 3, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero Fixed Prime - 48, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero Fixed Prime - 48, AEP Texas North | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero Fixed Prime - 48, CenterPoint Houston | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero Fixed Prime - 48, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero Fixed Prime - 48, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero No Worries - 6, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero No Worries - 6, AEP Texas North | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero No Worries - 6, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero No Worries - 6, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero Smart & Fixed - 12, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero Smart & Fixed - 12, AEP Texas North | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Ranchero Smart & Fixed - 12, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Smart & Fixed - 36, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Smart & Fixed - 36, AEP Texas North | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Smart & Fixed - 36, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Ranchero Power | Smart & Fixed - 36, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
 | Randolph Electric Member Corp | Residential A28 - SINGLE-PHASE SERVICE | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
 | Randolph Electric Member Corp | Residential A28EE - SINGLE-PHASE ENERGY EFFICIENT HOME SERVICE | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
 | Randolph Electric Member Corp | Residential A28TOU - SINGLE-PHASE TIME OF USE SERVICE | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
+| Reliant | Reliant Power On 12 Plan, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 12 Plan, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 12 Plan, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 12 Plan, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 12 Plan, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 12 Plan, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 13, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 13, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 13, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 13, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 13, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 13, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 18, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 18, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 18, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 18, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 18, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 18, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 24 Plan, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 24 Plan, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 24 Plan, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power on 24 Plan, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 24 Plan, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 24 Plan, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 7 Plan, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 7 Plan, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 7 Plan, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 7 Plan, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 7 Plan, Oncor | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| Reliant | Reliant Power On 7 Plan, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
 | Rhode Island Energy | Rhode Island Energy Last Resort Service, residential | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Rhode Island Energy | Rhode Island Energy delivery, residential A-16 | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
 | Roanoke Electric Member Corp | Residential Service | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
@@ -159,6 +452,27 @@ Last updated: 2026-12-06
 | Sierra Pacific Power Co (Nevada) | OD-REVRR- Residential Electric Vehicle Recharge Rider - Bundled | import | Current | 2025-09-30 | open | 1 | 2025-09-30 | openei-urdb-us |
 | South Carolina Pub Serv Auth | RESIDENTIAL TIME-OF-USE RATE SCHEDULE RT-25 | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | openei-urdb-us |
 | South Kentucky RECC | Schedule A Residential, Farm and Non-Farm Service | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | us-utility-rate-sheets |
+| Southern Federal Power Llc | SoFed Better Rate - 18, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Better Rate - 18, AEP Texas North | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Better Rate - 18, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Better Rate - 18, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Better Rate - 36, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Better Rate - 36, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Better Rate - 36, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Digital Saver Plus - 12, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Digital Saver Plus - 12, AEP Texas North | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Digital Saver Plus - 12, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Digital Saver Plus - 12, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Easy Out Fixed - 6, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Easy Out Fixed - 6, AEP Texas North | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Easy Out Fixed - 6, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Easy Out Fixed - 6, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Try Us Out - 3, AEP Texas North | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Try Us Out - 3, CenterPoint Houston | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Try Us Out - 3, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | SoFed Try Us Out- 3, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | Variable Advantage, Oncor | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
+| Southern Federal Power Llc | Variable Advantage, TNMP | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | tx-electricity-facts-labels |
 | Southern Pine Electric Power Association | Residential Service Rate Schedule A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | St Croix Electric Coop | Residential | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Superior Water, Light and Power Co | Residential Service Time-of-Day (Single-Phase) ERTD | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
@@ -167,6 +481,21 @@ Last updated: 2026-12-06
 | Town of Belmont, Massachusetts (Utility Company) | RESIDENTIAL TIME OF USE RATE A TOU | import | Current | 2025-06-01 | open | 1 | 2025-06-01 | openei-urdb-us |
 | Tri-County Elec Member Corp | Residential Prepay - Single Phase | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | openei-urdb-us |
 | Tri-County Elec Member Corp | Residential Service - Single Phase | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | openei-urdb-us |
+| True Power | True Value 12, AEP Texas Central | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | tx-electricity-facts-labels |
+| True Power | True Value 12, AEP Texas North | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| True Power | True Value 12, Lubbock Power and Light | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| True Power | True Value 12, Oncor | import | Current | 2026-11-12 | open | 1 | 2026-11-12 | tx-electricity-facts-labels |
+| True Power | True Value 12, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
+| True Power | True Value 24, AEP Texas Central | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | tx-electricity-facts-labels |
+| True Power | True Value 24, AEP Texas North | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| True Power | True Value 24, Lubbock Power and Light | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| True Power | True Value 24, Oncor | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | tx-electricity-facts-labels |
+| True Power | True Value 24, TNMP | import | Current | 2026-11-06 | open | 1 | 2026-11-06 | tx-electricity-facts-labels |
+| True Power | True Value 36, AEP Texas Central | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| True Power | True Value 36, AEP Texas North | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| True Power | True Value 36, Lubbock Power and Light | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | tx-electricity-facts-labels |
+| True Power | True Value 36, Oncor | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | tx-electricity-facts-labels |
+| True Power | True Value 36, TNMP | import | Current | 2026-11-10 | open | 1 | 2026-11-10 | tx-electricity-facts-labels |
 | Tucson Electric Power Company | Residential Service Basic (TRRES) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
 | Tupelo Water and Light Department | Residential Electric Rates | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | us-utility-rate-sheets |
 | Unitil (Fitchburg Gas and Electric Light) | Unitil Massachusetts Basic Service, Standard Residential Rate R1 fixed price | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | us-utility-rate-sheets |

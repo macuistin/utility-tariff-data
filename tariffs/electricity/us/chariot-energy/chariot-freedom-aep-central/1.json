@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Chariot Freedom, AEP Texas Central",
+  "provider": "Chariot Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://signup.chariotenergy.com//Home/EFl?productId=48677"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.1033"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "name": "Variable Advantage, TNMP",
+  "provider": "Southern Federal Power Llc",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-06",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://bit.ly/4yB02S5"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "base": {
+          "amount": "4.95",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        },
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.021275"
+      },
+      "standing": "0"
+    }
+  }
+}

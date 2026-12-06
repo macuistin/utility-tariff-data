@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Simple Switch 7, Oncor",
+  "provider": "Constellation Newenergy Inc",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://www.constellation.com/bin/residential/GetContractVersionPDF?versionNum=5064301"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0552"
+      },
+      "standing": "0"
+    }
+  }
+}

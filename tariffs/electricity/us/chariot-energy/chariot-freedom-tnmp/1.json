@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Chariot Freedom, TNMP",
+  "provider": "Chariot Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-11-02",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://signup.chariotenergy.com//Home/EFl?productId=48090"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.1042"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -197,6 +197,361 @@
     }
   },
   "providers": {
+    "abundance-energy": {
+      "name": "Abundance Energy",
+      "tariffs": {
+        "confident-renter-12-aep-central": {
+          "component": "supply",
+          "name": "Confident Renter 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7c8de12ae0721b5c1fb7ae0b71cd2b2b445f6dacf95597852373bc0995bb02a3",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "confident-renter-12-aep-north": {
+          "component": "supply",
+          "name": "Confident Renter 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:87e151a7b71c878785ea2eeb784752adad563dec2110eef5073720b07bf823f4",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "confident-renter-12-lubbock": {
+          "component": "supply",
+          "name": "Confident Renter 12, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:799f0a5c3f529131aac127e5d8a5aee1e3fb9b8e358caac7b13244cfe1d88da8",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "confident-renter-12-oncor": {
+          "component": "supply",
+          "name": "Confident Renter 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:90236e68a081c9548bd4f50e193ca0d0d9ed0d192635acab183a1cd22009ae1a",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "confident-renter-12-tnmp": {
+          "component": "supply",
+          "name": "Confident Renter 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f72284024cabe389a0e44e3703d6e075a19d1f1d3b377c2b180036c75c50887f",
+              "effective_from": "2026-11-23",
+              "effective_to": null
+            }
+          }
+        },
+        "confident-renter-3-aep-central": {
+          "component": "supply",
+          "name": "Confident Renter 3, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ec4cfd3b3ed7eb958f6b43e7aed576f92df2a89a2b74d14141cf16dc266097dc",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "confident-renter-6-aep-north": {
+          "component": "supply",
+          "name": "Confident Renter 6, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d094cbcf75e19b351fa3168c8facf26cc37de10e91ac380af3b3c875239fda91",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "confident-renter-6-lubbock": {
+          "component": "supply",
+          "name": "Confident Renter 6, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:502ea4c170808f3d7a8742c840bd7fc24e7bc568127d73ac968bb0db0545a4bc",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "confident-renter-6-oncor": {
+          "component": "supply",
+          "name": "Confident Renter 6, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bc6ee3260fc004c44565fc6143897f80b44daeaf5b49c1df8e40d7f499ffa840",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "confident-renter-6-tnmp": {
+          "component": "supply",
+          "name": "Confident Renter 6, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9e8e49407f90a44decc31e16f0e01401d6f1bbfbaf0f965322b71785465a8850",
+              "effective_from": "2026-11-23",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-12-aep-central": {
+          "component": "supply",
+          "name": "Straight Forward 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:da9a8000e308b099f6b525d40c7d82260c82b8762763f7accb39ba95807ed3e7",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-12-aep-north": {
+          "component": "supply",
+          "name": "Straight Forward 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:492c88c5806794e2d334669fec34998062ed709362e05853e3fa73fa8bd4f82c",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-12-lubbock": {
+          "component": "supply",
+          "name": "Straight Forward 12, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ebe1093d3aa72652269c57bad10a19848e896150c2faf4509c73db8f59f4a370",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-12-oncor": {
+          "component": "supply",
+          "name": "Straight Forward 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3f31380b612fa32449c9ed5923c931db2a1704e6eb31d7df62dca8896ce18fe8",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-12-tnmp": {
+          "component": "supply",
+          "name": "Straight Forward 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eb56e1aa9863435e9694b7f6b85441c4111c378505e570634addae0fb074b555",
+              "effective_from": "2026-11-23",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-24-aep-central": {
+          "component": "supply",
+          "name": "Straight Forward 24, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b6e07027c1ee33dc234b9c47259a7f7d2056291620199bbdd9395ed610eccc58",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-24-aep-north": {
+          "component": "supply",
+          "name": "Straight Forward 24, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:105ef5299f17723e1569f23fc81bb3b7175f1f598b8f47030377ed2f8121661c",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-24-lubbock": {
+          "component": "supply",
+          "name": "Straight Forward 24, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f8acfb321f949cc643b8422ef7fc0d7ea82207f3c816146e2f0291f9d457ad5b",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-24-oncor": {
+          "component": "supply",
+          "name": "Straight Forward 24, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d90f2f7806afa2540819e50d8dabf745c189459b6224d1977af62435b99fde30",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-24-tnmp": {
+          "component": "supply",
+          "name": "Straight Forward 24, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4f97603ff10ae7219edc3334e0a09ecd4d403e16e13c457083267f955c1ddb3f",
+              "effective_from": "2026-11-23",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-36-aep-central": {
+          "component": "supply",
+          "name": "Straight Forward 36, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:03641aaa635aeb61ae43ec8e8e4cd819072d5eefb4257ba15c57b4eab85e7109",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-36-aep-north": {
+          "component": "supply",
+          "name": "Straight Forward 36, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b35bbe0137142639e8e90c64afa62f277ed3e1e592de3fd917c28dc8360ddcca",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-36-lubbock": {
+          "component": "supply",
+          "name": "Straight Forward 36, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1a74bb2f1e9a464c9669b674db2124227908507ad7a814eec38f72cf7d086735",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-36-oncor": {
+          "component": "supply",
+          "name": "Straight Forward 36, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bc1d976fcdc1123d710f1bb1c4dc2de84689811c65d291809ff733ff6f0906f3",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "straight-forward-36-tnmp": {
+          "component": "supply",
+          "name": "Straight Forward 36, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2ac3d19d359465949a3ee9b3da63a3c0a01b777f6a906e80897ff7a3d879752c",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "aes-ohio-default-supply": {
       "name": "AES Ohio (Dayton Power and Light)",
       "tariffs": {
@@ -412,6 +767,389 @@
         }
       }
     },
+    "bkv-energy": {
+      "name": "BKV Energy",
+      "tariffs": {
+        "daisy-12-aep-central": {
+          "component": "supply",
+          "name": "Daisy 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1cf6442472198bb92198ce0404adbfdd32e751feb84f47d6055c81566e76d79b",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-12-aep-north": {
+          "component": "supply",
+          "name": "Daisy 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3cccad04a2c46a9a26efae9adbeea94b6687d8eb1b9c44383119308c98eccc0a",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-12-centerpoint": {
+          "component": "supply",
+          "name": "Daisy 12, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f3713273456fc8581bcddfb7bbe26a0d6d6b21ff6af31cb7e7bfa5a20a12d6e5",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-12-lubbock": {
+          "component": "supply",
+          "name": "Daisy 12, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:86137dd32aeeec6452f49ce9f7bb3fb24184d526f01181c7b0e17fc91b979b26",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-12-oncor": {
+          "component": "supply",
+          "name": "Daisy 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8d08274359bae70e0978d3367058da801f68f262afa728982926bdae32a2d5c1",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-12-tnmp": {
+          "component": "supply",
+          "name": "Daisy 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f4fe6aca041beac2eb864de079042634d192b41e94853e338b31b63bd3b18e9c",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-24-aep-central": {
+          "component": "supply",
+          "name": "Daisy 24, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c2ab8f97f87d57b197c43e86a8f563f8ca7847977dc4c1adcccf13866735dd00",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-24-aep-north": {
+          "component": "supply",
+          "name": "Daisy 24, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:23c313fbd5cf4f708aaa4524e05f4e63295bd9e811d6ffb9aa30a9b800c3d1ee",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-24-centerpoint": {
+          "component": "supply",
+          "name": "Daisy 24, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:06d45d9f8bc6225ecc6472e9c042908e959e4b2cd0ed20acf1752379d8f25df1",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-24-oncor": {
+          "component": "supply",
+          "name": "Daisy 24, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a39a15763428cc0ddccbc03e39bfb6fcf5e619b22a97fafd8e019c405216075f",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-24-tnmp": {
+          "component": "supply",
+          "name": "Daisy 24, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7a1bf3cabda89caee342f7bd5e5a7f87af144112e85742d11befbb833f771da4",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-6-aep-central": {
+          "component": "supply",
+          "name": "Daisy 6, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c04cc28f5d09180ac5ddfb7859ea687bc6a47cc52e320fbd6dc76cc467156db7",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-6-aep-north": {
+          "component": "supply",
+          "name": "Daisy 6, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f3a50b579bb244d005c1659c1f7a744af014a6edd05ac85de71d96892a0cac0a",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-6-centerpoint": {
+          "component": "supply",
+          "name": "Daisy 6, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bfa0cfb10949ad2b5020355ae778cfb816d0bbad1a52e9aa94b62039a24b67f9",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-6-lubbock": {
+          "component": "supply",
+          "name": "Daisy 6, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ddf5dc85ccf2a810c88926521272d181af8edd030ac23a233ffba87ef7309bc3",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-6-oncor": {
+          "component": "supply",
+          "name": "Daisy 6, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c736509193d975f385e99589b2be75c52d252b0422f5ee243cc236ae5da3ace0",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-6-tnmp": {
+          "component": "supply",
+          "name": "Daisy 6, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:31517dcc42125cf69e942efcf0f8cbf93487f3b2c704e6861aca9183089281ce",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-9-aep-central": {
+          "component": "supply",
+          "name": "Daisy 9, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bdca4ab583ccc35e1c71476273f38695185e62777c4efe912466742b83d0806f",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-9-aep-north": {
+          "component": "supply",
+          "name": "Daisy 9, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f00c7cccf7f99dd0f3b1dfe43aa70e68889b37b4561248f20e9699be16ee8093",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-9-centerpoint": {
+          "component": "supply",
+          "name": "Daisy 9, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8fed156bcec3633ec3a754bbeb52b058ec9894871c4535a72235f0a7b50307c0",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-9-lubbock": {
+          "component": "supply",
+          "name": "Daisy 9, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:64fbaabd9ddeefddd0bc2d4c474bef5e463e613fc3806495b21c18d22e3cbb90",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-9-oncor": {
+          "component": "supply",
+          "name": "Daisy 9, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7095fbe5a388c72188edbb24161abaaec7de9eb4e35185c02b95c9b7543207ba",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-9-tnmp": {
+          "component": "supply",
+          "name": "Daisy 9, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b3abd8b716d2d0f23e357029c5420b182468652ae1d58aa29ed010da1d033b6e",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-green-12-aep-north": {
+          "component": "supply",
+          "name": "Daisy Green 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:413d2465bc9a0b0b97d9433d00f6248b56dc1da4036e2ef31a89e13af6fde2f0",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-green-12-centerpoint": {
+          "component": "supply",
+          "name": "Daisy Green 12, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cc276b5417573ea97dee2d674457bc28ca82e60ab56ae9066e19610baa4d466c",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-green-12-oncor": {
+          "component": "supply",
+          "name": "Daisy Green 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0b936a302d96000de535ad5bebe6a8ee9a6396a7de9c1ba41052541f21768968",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "daisy-green-12-tnmp": {
+          "component": "supply",
+          "name": "Daisy Green 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:44b8c3b8e562fd627fd8430aabd774f93a9f177758f773e030fbe8a9dd777ba1",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "black-hills-power-south-dakota": {
       "name": "Black Hills Power",
       "tariffs": {
@@ -504,6 +1242,193 @@
             "1": {
               "checksum": "sha256:cd2cb1594f5b031ded9709dab4665346066e0eae3cac0f271fa7dfd89a2fb039",
               "effective_from": "2026-05-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "budget-power": {
+      "name": "Budget Power",
+      "tariffs": {
+        "no-gimmicks-12-aep-central": {
+          "component": "supply",
+          "name": "No Gimmicks 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4aada59296db710435157aec388c8b58996cb7c71143c6e3eca6845de388a1e2",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-gimmicks-12-oncor": {
+          "component": "supply",
+          "name": "No Gimmicks 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:98655ae95458e8d72549ea41a787b18e701d109fcaeb4566439e74d6b9b695ce",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-gimmicks-12-tnmp": {
+          "component": "supply",
+          "name": "No Gimmicks 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:76bda498dcd9170cbbc65e75b74dd2b505ab3494f2079f4becef29783f2b12ae",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-gimmicks-18-aep-central": {
+          "component": "supply",
+          "name": "No Gimmicks 18, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bf67db67ed7d4c315390ba72fc55c2a8700990558918aceb0368142503da2408",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-gimmicks-18-oncor": {
+          "component": "supply",
+          "name": "No Gimmicks 18, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1aed8d7001d5bc66f07e254448950c11ae7f9971ab072a9498f1c4a3d0e1a4ae",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-gimmicks-18-tnmp": {
+          "component": "supply",
+          "name": "No Gimmicks 18, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6dbbe74f1547184898ba07403e76fe598145f35ce168f60db592309da762bdfb",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-gimmicks-24-aep-central": {
+          "component": "supply",
+          "name": "No Gimmicks 24, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:81d971bb3fcc18e48df9224812c73ad4b364456c52942e649229c52da8253ba4",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-gimmicks-24-oncor": {
+          "component": "supply",
+          "name": "No Gimmicks 24, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f6aebfb493542a60d7715d930c934505276ed575b62cceb7ca92244ea99b61aa",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-gimmicks-24-tnmp": {
+          "component": "supply",
+          "name": "No Gimmicks 24, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8818fea31fe4eff86d00c689b4cc2ee6dae97de25eecdbd70693a2533d37665e",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-gimmicks-36-aep-central": {
+          "component": "supply",
+          "name": "No Gimmicks 36, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7df627f7f1c80977f533e3378e221a51377ee6553eee126b9fa1ed5d75e3c0c6",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-gimmicks-36-oncor": {
+          "component": "supply",
+          "name": "No Gimmicks 36, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7f3d79a42eed3bd482b110c22778fe9324d85a9a65822e2e0d20181f7617ecbd",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-gimmicks-36-tnmp": {
+          "component": "supply",
+          "name": "No Gimmicks 36, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:48ce195639f1f1ec02a234e951cfdfb663e27c86c5c9289f794a622d34fdbbf0",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-gimmicks-6-aep-central": {
+          "component": "supply",
+          "name": "No Gimmicks 6, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:68722cd38f1db58fc62ba9ef4ec9423c025da312246711862f85da2392dbf090",
+              "effective_from": "2026-12-06",
               "effective_to": null
             }
           }
@@ -606,6 +1531,123 @@
         }
       }
     },
+    "chariot-energy": {
+      "name": "Chariot Energy",
+      "tariffs": {
+        "chariot-choice-24-oncor": {
+          "component": "supply",
+          "name": "Chariot Choice 24, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:004d4c2e75be8b0c099f299b33de1b07f3784b4764c9471f014258fcdc0781ff",
+              "effective_from": "2026-11-18",
+              "effective_to": null
+            }
+          }
+        },
+        "chariot-choice-36-oncor": {
+          "component": "supply",
+          "name": "Chariot Choice 36, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:88a28ec5c962c3c73538468e53db33a01a334d36d02e59eaefd3f2272cf47dd4",
+              "effective_from": "2026-11-02",
+              "effective_to": null
+            }
+          }
+        },
+        "chariot-freedom-aep-central": {
+          "component": "supply",
+          "name": "Chariot Freedom, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f29148607d9989a980aa94be0eca67dc9827c0b085217efe8da0615ce28cee1b",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "chariot-freedom-aep-north": {
+          "component": "supply",
+          "name": "Chariot Freedom, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:53cff8b5bbe3bc73d298c3d0c65cffa2b2eb4d9c499fbaaf7f921eeec333f834",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "chariot-freedom-centerpoint": {
+          "component": "supply",
+          "name": "Chariot Freedom, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5521c63a45d4841e8aaa8d86998a7571b7f606d98f3f62c2339d9d383312ab07",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "chariot-freedom-lubbock": {
+          "component": "supply",
+          "name": "Chariot Freedom, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3416bfcf565e219175b3afc34ce9d3242a62a380d7ff3e192eef2fa9e7994d87",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "chariot-freedom-oncor": {
+          "component": "supply",
+          "name": "Chariot Freedom, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:40c9744282031bac493925e14b6c302a66521eb78828bf8dd95917925faa29ed",
+              "effective_from": "2026-11-02",
+              "effective_to": null
+            }
+          }
+        },
+        "chariot-freedom-tnmp": {
+          "component": "supply",
+          "name": "Chariot Freedom, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:398a302fcf9cb4194ba6500a11e585f89e54936a7d4f50b0c1f1c1506a6fb0be",
+              "effective_from": "2026-11-02",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "chugach-electric-association": {
       "name": "Chugach Electric Association (South District)",
       "tariffs": {
@@ -618,6 +1660,431 @@
             "1": {
               "checksum": "sha256:af602b0787c22bea6e55e93f9466f293057d6771572a3e9e17114e68e0ce3460",
               "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "cirro-energy": {
+      "name": "Cirro Energy",
+      "tariffs": {
+        "smart-simple-12-aep-central": {
+          "component": "supply",
+          "name": "Smart Simple 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9e6c253b720337103eafdc506e161c892347b8380427fe34bc0d53598e95c291",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-12-aep-north": {
+          "component": "supply",
+          "name": "Smart Simple 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5f2d6f397dbf9f49dac94ea91a2a2b1b29cb495547b530d6e37cd88efacc0094",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-12-centerpoint": {
+          "component": "supply",
+          "name": "Smart Simple 12, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:68912171765e402158cd1582b53926de678d3538996e3114521f855ad9d25929",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-12-lubbock": {
+          "component": "supply",
+          "name": "Smart Simple 12, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2d8eee846baea86ae171688226d8bb4bf1a9e25929b9d06dace6040cf3963162",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-12-oncor": {
+          "component": "supply",
+          "name": "Smart Simple 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c654728b8d9a4738369376632a8b52ebab9474d36425dc1b391b34956e8de290",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-12-tnmp": {
+          "component": "supply",
+          "name": "Smart Simple 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:567e2b4a1c85ec25f4b7c60b228b8bb4c07b0f418332b87944332420219f50e2",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-13-aep-central": {
+          "component": "supply",
+          "name": "Smart Simple 13, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:981ad463c8dcd7b91efa05a16720c8a5ff6e79a04a536ed859dc0d27b777a72f",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-13-aep-north": {
+          "component": "supply",
+          "name": "Smart Simple 13, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d8476a20198cd014d33f0920b033173a1ca35ca481208737bea0dd9d0c13b457",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-13-centerpoint": {
+          "component": "supply",
+          "name": "Smart Simple 13, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:da03c7e9dec89c63b34d4ae4e5cd490b2900ce49d6faab2aae316815d3ece86d",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-13-lubbock": {
+          "component": "supply",
+          "name": "Smart Simple 13, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:72918f6ef5d946057a5fdce5558c7b840c573fcd26333eae9cdaafc83849c27e",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-13-oncor": {
+          "component": "supply",
+          "name": "Smart Simple 13, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:943333ccbc0b2356ca61932dd2022ca691cf3f57a1d4a344969bcdf076049cbf",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-13-tnmp": {
+          "component": "supply",
+          "name": "Smart Simple 13, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ea0df7be183984c8ce6b758387e1c7e3642fd55c954be3cb295b9331971ff8f3",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-18-aep-central": {
+          "component": "supply",
+          "name": "Smart Simple 18, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:31cd4be14e2e4c05a0e1f825b279dbc3dd8acb98149a094b37ecf314ef29a9e6",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-18-aep-north": {
+          "component": "supply",
+          "name": "Smart Simple 18, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:26aed20e18d49236e70dc52b603d96c9b554638e7ac9d778b82c7240579a8fa7",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-18-centerpoint": {
+          "component": "supply",
+          "name": "Smart Simple 18, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d96a1379b91f12760b468d8e409cb33d07ca2d739a54fdcfa2d166d125611fae",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-18-lubbock": {
+          "component": "supply",
+          "name": "Smart Simple 18, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cca3557863c631de0e55810e3901277f5e5b6c00216f89ee7fc38e3d7e5e47a9",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-18-oncor": {
+          "component": "supply",
+          "name": "Smart Simple 18, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3fa6ca19067d53ff5a9a83f28e5f8e95bba24672eb47476ad5da439154622f51",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-18-tnmp": {
+          "component": "supply",
+          "name": "Smart Simple 18, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:42987bcfe9d37d33a1c6039a38b6ae9506cc313af5e81e442b966a6e6e1d8a0d",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-24-aep-central": {
+          "component": "supply",
+          "name": "Smart Simple 24, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5f4b02089bd79837b33b5600013c58042ec0fcf6c43f127373db4d66ca5e3eea",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-24-aep-north": {
+          "component": "supply",
+          "name": "Smart Simple 24, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b3f5ce4139d7b17de3974068318cb2fdcb4bda5ee7feea142c491fb3306d30ef",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-24-centerpoint": {
+          "component": "supply",
+          "name": "Smart Simple 24, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6cab21da3041d8ccac0391cb16d1b532490ba0b09a97ac0de4e39823a3ca562b",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-24-lubbock": {
+          "component": "supply",
+          "name": "Smart Simple 24, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7c99fb6cfcda46f27fc0c43acc5510861630fdee21bc7e1e76991b47eff03767",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-24-oncor": {
+          "component": "supply",
+          "name": "Smart Simple 24, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:df62b3486b56bb143ea857d2ae51201d67ddad9df7b165e496ea4f071efd6dea",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-24-tnmp": {
+          "component": "supply",
+          "name": "Smart Simple 24, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:acf2b16b359cab52a8fdb62c422246a891077c2e7b9460b4efeb09925cb60781",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-7-aep-central": {
+          "component": "supply",
+          "name": "Smart Simple 7, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f193fdec5c1399a296cda9877bff57c86ca9f046a2e5da3a7c21bb379080f2a5",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-7-aep-north": {
+          "component": "supply",
+          "name": "Smart Simple 7, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dcb8d2dac3b50a661f421407be70ab07915c8e82036233baf1574ca664089232",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-7-centerpoint": {
+          "component": "supply",
+          "name": "Smart Simple 7, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:17a5b8b5f33298448be820182cfc8ea26c13177215953051aba8097c48e3b89a",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-7-lubbock": {
+          "component": "supply",
+          "name": "Smart Simple 7, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:32ef9e1da71859e0028b9215a281d9da13e978a10c17f0deba749aee4f32a7b5",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-7-oncor": {
+          "component": "supply",
+          "name": "Smart Simple 7, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d04e07ec1f4932495a1abd6bea419d67c45cc731fe844ff0f36026dda7594051",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-simple-7-tnmp": {
+          "component": "supply",
+          "name": "Smart Simple 7, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0b839e45de69d5356c84bac4cd966cdbcfad7e1040895ab9b77ebc332832b7d4",
+              "effective_from": "2026-11-13",
               "effective_to": null
             }
           }
@@ -880,6 +2347,263 @@
         }
       }
     },
+    "companion-energy": {
+      "name": "Companion Energy",
+      "tariffs": {
+        "companion-perks-12-aep-central": {
+          "component": "supply",
+          "name": "Companion + Perks 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:42fd216c838703938e7953142ea3753a5a9a105657bfd2be8bb99c7059b9ff8f",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-perks-12-aep-north": {
+          "component": "supply",
+          "name": "Companion + Perks 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4873f86c0742541c956a5ae904e9681a7f4502c1143e7fb0ce0125c27b74a44d",
+              "effective_from": "2026-11-17",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-perks-12-centerpoint": {
+          "component": "supply",
+          "name": "Companion + Perks 12, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9d4be5901d2ebab57725035827fc9d61e0893201d901b001de189f8a8f2fa1d3",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-perks-12-lubbock": {
+          "component": "supply",
+          "name": "Companion + Perks 12, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7280e7de426f61d31df74eb64418c15e92471498b695502dc0517cfdb65ef6d0",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-perks-12-oncor": {
+          "component": "supply",
+          "name": "Companion + Perks 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:62ee657b713b29d4aeed0e7360c859f0a3665ad11fa19e1d40be5d108b5eaa40",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-perks-12-tnmp": {
+          "component": "supply",
+          "name": "Companion + Perks 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:25881ed02025878f44cf0fc071c0aeadb1a940702c454f7059827795a1ea8b54",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-perks-6-aep-central": {
+          "component": "supply",
+          "name": "Companion + Perks 6, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:13d851d1541b55d8fd8583e718cb6bd133f97d52bf9fe9e37e8e113bc30e4ae7",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-perks-6-aep-north": {
+          "component": "supply",
+          "name": "Companion + Perks 6, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9229beb2c6c0e1a48a2ebce3e89d356cdf633b15227d0f4257ecaea73b8a4d08",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-perks-6-centerpoint": {
+          "component": "supply",
+          "name": "Companion + Perks 6, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c1f0e7ceb110b1efeb47be29b5d78caf156d9810bae7d04a4863c41f13957f9a",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-perks-6-lubbock": {
+          "component": "supply",
+          "name": "Companion + Perks 6, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:37bd6f2e818e85f57ddca56ff524c69e821ada39945a4615ef71ab7d7054d0c7",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-perks-6-oncor": {
+          "component": "supply",
+          "name": "Companion + Perks 6, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9f969e3ef12adbb273ac77214283cb8d7a3d0e27af4413ffb5e4bc3d6a5bd553",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-perks-6-tnmp": {
+          "component": "supply",
+          "name": "Companion + Perks 6, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:642aa37387fa1197cb0259031d26f43d40bf765e381b5c9fcaf4f46750f333b3",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-pro-perks-3-aep-central": {
+          "component": "supply",
+          "name": "Companion Pro + Perks 3, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:08c1e2ddc6b4b2d3dbc6a1455b79b831b0640dffbf82ca6d43cea61e0f6de89e",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-pro-perks-3-aep-north": {
+          "component": "supply",
+          "name": "Companion Pro + Perks 3, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c6f53ef0389893a890109c8b81c1d93cb1c079ab3b8af530b99fb910bf334cf0",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-pro-perks-3-centerpoint": {
+          "component": "supply",
+          "name": "Companion Pro + Perks 3, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8ae8059da53abc7cb91f5b0a5c01ced760e88f152355b642d5e21d13eee075f9",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-pro-perks-3-lubbock": {
+          "component": "supply",
+          "name": "Companion Pro + Perks 3, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:36fcb96f86766601e050c9bc2c70ab05bd2036b60765dd526c619fef76c4ecfe",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-pro-perks-3-oncor": {
+          "component": "supply",
+          "name": "Companion Pro + Perks 3, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3918cc9f43e6b55a5938f5034916a446cbe689c54d1184841a1ffb52fdbb2b6e",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "companion-pro-perks-3-tnmp": {
+          "component": "supply",
+          "name": "Companion Pro + Perks 3, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:913982eb6f4d4840d6f4c45c01d93980821869e1a965ce2ffcac3cbcc8ff0c7a",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "connexus-energy": {
       "name": "Connexus Energy",
       "tariffs": {
@@ -892,6 +2616,81 @@
             "1": {
               "checksum": "sha256:8da23df7d893d2a670cd1f8fa870a846ed79bec346daeabab765552953ec200a",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "constellation-newenergy-inc": {
+      "name": "Constellation Newenergy Inc",
+      "tariffs": {
+        "simple-switch-11-centerpoint": {
+          "component": "supply",
+          "name": "Simple Switch 11, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:992ac7755b2551398e85c9fb47eb1f6e7eca37656efc865c9f8815c1a108c8b7",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "simple-switch-6-centerpoint": {
+          "component": "supply",
+          "name": "Simple Switch 6, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ae47a3965aa2301f142b1bd26b3b70420b268ac19777ca66685fc8e99f1028d3",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "simple-switch-7-aep-central": {
+          "component": "supply",
+          "name": "Simple Switch 7, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5cf887c5ec793a5bcfe972a108836b962a20f1dd8b622c21ba1b2cff16a4bbae",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "simple-switch-7-oncor": {
+          "component": "supply",
+          "name": "Simple Switch 7, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:278980390b3580a6061c358b34f3f9297e5a6bb4414193313ce4e95739673afc",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "simple-switch-7-tnmp": {
+          "component": "supply",
+          "name": "Simple Switch 7, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9beaafa5f34d578a353f224beabf9ac24b5da41ad589781bd5dff78cb83bf554",
+              "effective_from": "2026-12-02",
               "effective_to": null
             }
           }
@@ -946,6 +2745,856 @@
             "1": {
               "checksum": "sha256:3f6933c35c266e4fc6f55014a9c1b648409a62a47ede51ebd26cd327ea2b65b0",
               "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "direct-energy": {
+      "name": "Direct Energy",
+      "tariffs": {
+        "autopay-texas-12-aep-central": {
+          "component": "supply",
+          "name": "Autopay Texas 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6b8fd9bf31deb7ecda0886fd841a1d18233443e9fa0c6806485467cb79bc24c5",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-12-aep-north": {
+          "component": "supply",
+          "name": "Autopay Texas 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7eafeaaeea30dbbc7bbe21be80595b505a1dcd41316d81aa91789b8337608420",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-12-centerpoint": {
+          "component": "supply",
+          "name": "Autopay Texas 12, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4ad8fefc4f33a7629092337bb82bfc76bede122251537504d9e92b53da872eb8",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-12-lubbock": {
+          "component": "supply",
+          "name": "Autopay Texas 12, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1401e47532f1715f1d5b1d8875aa63da4d71ca5c736936f206e1f7224df4e5dd",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-12-oncor": {
+          "component": "supply",
+          "name": "Autopay Texas 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:44decc88ce726e565494c99b2bbd1d1496f78277a7fd41575fe859c6afdaab39",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-12-tnmp": {
+          "component": "supply",
+          "name": "Autopay Texas 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:247c25ff3331c96b8ab1e5479271c3c974f0b4761489f09007f5fe54dc6a8f23",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-13-aep-central": {
+          "component": "supply",
+          "name": "Autopay Texas 13, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b721d3e5a7885a24c30ef68a2309c5a63a3c99c315c3fdab17ef903ccee6e981",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-13-aep-north": {
+          "component": "supply",
+          "name": "Autopay Texas 13, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e45d248b5a936746f478cb3402a2275b44819536d4c2c4c974fdd0231ad73bb9",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-13-centerpoint": {
+          "component": "supply",
+          "name": "Autopay Texas 13, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a10795be3e979947b7d2f114ebf07c2922a693c7b277c92f50018e7dad2c362e",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-13-lubbock": {
+          "component": "supply",
+          "name": "Autopay Texas 13, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:569ea7483b9766b1f3b5ec43e3fc3e73ada1e698a0a5d4b7eaf75d00a487752e",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-13-oncor": {
+          "component": "supply",
+          "name": "Autopay Texas 13, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:22ff3ced45adce2694bdbbbd3ab56db70fa9ddf9e7363966700258f124d3e516",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-13-tnmp": {
+          "component": "supply",
+          "name": "Autopay Texas 13, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3b4c2959020629f920c643d70364a37ddca84b32265de3914c223fe829697c26",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-18-aep-central": {
+          "component": "supply",
+          "name": "Autopay Texas 18, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e5f5ca274a5fdb274d274e19810345377e1f2265c709e0657a915888db686b42",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-18-aep-north": {
+          "component": "supply",
+          "name": "Autopay Texas 18, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:456bf706e5d7d74680e8cc52bb3ded66411fe990a06c391045830bf55a56dcf0",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-18-centerpoint": {
+          "component": "supply",
+          "name": "Autopay Texas 18, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2e4b06606f4dac6cf892732f93280768a9559bb7947778dcbb205890e99f1aca",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-18-lubbock": {
+          "component": "supply",
+          "name": "Autopay Texas 18, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f78d8b81cb6deb0b3db1c987bb65f9d4a4aaa948bb50a7a3ed321ac0e0b0b163",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-18-oncor": {
+          "component": "supply",
+          "name": "Autopay Texas 18, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dfbdf98d439a1f843270cee7c5ce756494c1f7aad099aafbed7670f1bcc1271b",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-18-tnmp": {
+          "component": "supply",
+          "name": "Autopay Texas 18, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9bf27aff984023d1316b8584edda2c66278ac25034d39d4453a808e680c2e455",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-24-aep-central": {
+          "component": "supply",
+          "name": "Autopay Texas 24, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:136354bad1ed816ea4f0ce64ba351afbef5f33c63b549b4bcd77070ecbd2a7ac",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-24-aep-north": {
+          "component": "supply",
+          "name": "Autopay Texas 24, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4b1d5abe7cb71f8e4c90268671853f42e08934af5f66aee671e6cfeebbeefd15",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-24-centerpoint": {
+          "component": "supply",
+          "name": "Autopay Texas 24, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a79340cc78b25860ffea79ac9d2abd2da0ffcd4bc049bc434fc883099114567d",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-24-lubbock": {
+          "component": "supply",
+          "name": "Autopay Texas 24, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cb6085457ba22d62a4c1e8d3f4d2cb7c471d169759f05fe2bf324c109d4ab3ac",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-24-oncor": {
+          "component": "supply",
+          "name": "Autopay Texas 24, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:be2baa5dc912043899ddf2fdfe20e0f491403e6a32a2847cf839ff2705ba14c3",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-24-tnmp": {
+          "component": "supply",
+          "name": "Autopay Texas 24, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6dc5d673063986cb1e978d06d691089a6f352768a8f70a339652895b3afc2488",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-7-aep-central": {
+          "component": "supply",
+          "name": "Autopay Texas 7, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:090012dfbf220a95632f37aff886c778114bcbc37ecdaf2554ea104a8dbee355",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-7-aep-north": {
+          "component": "supply",
+          "name": "Autopay Texas 7, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4d078f30d268266be66df18d3d28f61c88ed37ee5aaae9550b35d2583a7e9811",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-7-centerpoint": {
+          "component": "supply",
+          "name": "Autopay Texas 7, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:47bcad44582b03dc721af16ce47b1288081f65dc2c27f9bce3d9cb096935fa9c",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-7-lubbock": {
+          "component": "supply",
+          "name": "Autopay Texas 7, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3d89d0a94d157447e79156f4e92c00017c2f198d5540cbe178ee3c52ecd47e22",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-7-oncor": {
+          "component": "supply",
+          "name": "Autopay Texas 7, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:072920c1d234d8c7320d7942a5d64661064594c602f144f3253b6a650fd4d8c1",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "autopay-texas-7-tnmp": {
+          "component": "supply",
+          "name": "Autopay Texas 7, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:127619f323bd648aa5d79611204a8fdf62584d89821fcef9cb15072ac73db4d6",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "discount-power": {
+      "name": "Discount Power",
+      "tariffs": {
+        "saver-12-aep-central": {
+          "component": "supply",
+          "name": "Saver 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:adb185d01f2db907765c47e33d3fe8baea79a698d25e4a3586934f118ff9c238",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-12-aep-north": {
+          "component": "supply",
+          "name": "Saver 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:40586aa7a5332d412212659972472fb91e04d79b8c2b518fce1ea429c0ae5333",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-12-centerpoint": {
+          "component": "supply",
+          "name": "Saver 12, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:207540b6c3200695d3b4547ec5c6d9e46d208b43f9080b177fc553557f673cd9",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-12-lubbock": {
+          "component": "supply",
+          "name": "Saver 12, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7cec021938426efc4f2c5e3c8e6f8950466e1eb79b6ee66cd65a3678818403e3",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-12-oncor": {
+          "component": "supply",
+          "name": "Saver 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:349f41be5b951a261fe4f097efc34e038f10a083c9b26854b866b09b7acded85",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-12-tnmp": {
+          "component": "supply",
+          "name": "Saver 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:935d2b261093ad1a594488aa03a7a52d73b8dbe78d43f8dbec900790534625b7",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-13-aep-central": {
+          "component": "supply",
+          "name": "Saver 13, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:90bb455719b91671e8b93d29ca00f2abb65aff6535b9d3b9ecdffa4e5c59e363",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-13-aep-north": {
+          "component": "supply",
+          "name": "Saver 13, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ec62b9af83ef9c45a96e96ad612713018cbfe4a7427b76323f17623479aff1b3",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-13-centerpoint": {
+          "component": "supply",
+          "name": "Saver 13, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:819ab1d5df167ce6c5e78cdba522b3c4ac096eef005b5c7e5ddb2c3d32ec1e0a",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-13-lubbock": {
+          "component": "supply",
+          "name": "Saver 13, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:77ee6ff960cc7894affc7bd4de26e9d83f0cf16ae32a74b09325388d49d2a310",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-13-oncor": {
+          "component": "supply",
+          "name": "Saver 13, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3d3a986fa5d7090083b12752dbf14bfaf9f36ab3f47fac5c88423788b22db7eb",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-13-tnmp": {
+          "component": "supply",
+          "name": "Saver 13, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:57922f8c0ef62d7c2f0ae1c43823bf81ae328cafece446f0cc4c44ea016e2887",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-18-aep-central": {
+          "component": "supply",
+          "name": "Saver 18, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:66f586fbad83c85befa19d0cfabc84f2b2629cd0a360e1dec3623034e2f0915c",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-18-aep-north": {
+          "component": "supply",
+          "name": "Saver 18, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f339ed6ad300282e254b0856e2d6b8fd0266f9a734f502f8fac4c0da62debfe1",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-18-centerpoint": {
+          "component": "supply",
+          "name": "Saver 18, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:188d34f61ff20d94f91a197fed7173eb6304bc08155f8f468161cd03655cbfb1",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-18-lubbock": {
+          "component": "supply",
+          "name": "Saver 18, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5e7e3f75746cb166c10c91154e96487d6af309ccc00b37e33de456280d3f7577",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-18-oncor": {
+          "component": "supply",
+          "name": "Saver 18, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2ded9b6cb8770e1b1c93a1447c633acc208454fa2af38adc57887dbb620966c4",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-18-tnmp": {
+          "component": "supply",
+          "name": "Saver 18, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bbf402a50a252a4b9df8423ca1e09011c6d8ffab4066224e64bee475fdca4eef",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-24-aep-central": {
+          "component": "supply",
+          "name": "Saver 24, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c5ba9ff1407bb2145688efd3fabfd9e2c61db83d0e019e154c8078aaf485a9e2",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-24-aep-north": {
+          "component": "supply",
+          "name": "Saver 24, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:530d614ee6b3dfbb64822e226b01c8cc03a398601d8281a7d050b97905308be5",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-24-centerpoint": {
+          "component": "supply",
+          "name": "Saver 24, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:897057ff6ced1dc2a7a0b03cf108990caf100ae33522b79d68d4721a235536bf",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-24-lubbock": {
+          "component": "supply",
+          "name": "Saver 24, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:38d1c781dc6761caff05ce815bc246e5c555e57f70c247984f9d3276a2595b50",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-24-oncor": {
+          "component": "supply",
+          "name": "Saver 24, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0f2036f70564d6a8b9124d000c9479b2c5272fded1c7535a5a306c1317f3a227",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-24-tnmp": {
+          "component": "supply",
+          "name": "Saver 24, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:533b974e5bc5227e97bad181c76e699e3b8fae37c44a690292cee52878149b46",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-7-aep-central": {
+          "component": "supply",
+          "name": "Saver 7, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e039e797030340024eeb80938a9747e90c118cd375ae2d849654e7702f6fa4fc",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-7-aep-north": {
+          "component": "supply",
+          "name": "Saver 7, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7bef1e90f4d2cd972b24fa65377cb506b99bff9489870acec3652a52390682e4",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-7-centerpoint": {
+          "component": "supply",
+          "name": "Saver 7, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:90e944320177f9283647586b9ed01f92b32da74df90e2bb09351b5e1a8230434",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-7-lubbock": {
+          "component": "supply",
+          "name": "Saver 7, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f37021ea55668c65a3d870657cdf6091c0c4541bb877da04f5fe74e0104c2dcd",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-7-oncor": {
+          "component": "supply",
+          "name": "Saver 7, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2f4c54d1c7c1db828ef9694edfb15f70fb242e8cb8420669da1eb0dd0ac2ac06",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "saver-7-tnmp": {
+          "component": "supply",
+          "name": "Saver 7, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0744a7d60b250dbf903ca8ec20e880d7bce7a5e7b2ead4f2549d561dff0e85e4",
+              "effective_from": "2026-11-13",
               "effective_to": null
             }
           }
@@ -1127,6 +3776,263 @@
         }
       }
     },
+    "frontier-utilities": {
+      "name": "Frontier Utilities",
+      "tariffs": {
+        "frontier-power-saver-12-aep-central": {
+          "component": "supply",
+          "name": "Frontier Power Saver 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c8afe8149959da4a1a542f6ab321b1e2f1bf93af6b07ce8334b61998c12b65c5",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-12-aep-north": {
+          "component": "supply",
+          "name": "Frontier Power Saver 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:18275c0574e2803f57df45c5f5edaea93f2fc92ccaec420ee9ab28a6f31f226b",
+              "effective_from": "2026-11-17",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-12-centerpoint": {
+          "component": "supply",
+          "name": "Frontier Power Saver 12, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6a07e5c8f57684aead138195d1696c934e716c9a2f7648d9fad3e731b2f34d55",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-12-lubbock": {
+          "component": "supply",
+          "name": "Frontier Power Saver 12, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ceb2b00a1d62a2879c0e2288ef6fad8a78960661d5b2adebf42649f146a7c039",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-12-oncor": {
+          "component": "supply",
+          "name": "Frontier Power Saver 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b951146c2af6cedf413e023d87d3d0d5aa8048c0d6f4dccc1bf095067cf21a78",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-12-tnmp": {
+          "component": "supply",
+          "name": "Frontier Power Saver 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6e6306c5728e331321badb8740f2f219cc2fec6f64f0442b71b524bf8ddab8c4",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-3-aep-central": {
+          "component": "supply",
+          "name": "Frontier Power Saver 3, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4d0cb0b750cb14973e045bb34f1a3a8d9fd55568fea0386fcecdff90d7c17726",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-3-aep-north": {
+          "component": "supply",
+          "name": "Frontier Power Saver 3, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c0af1d95e7c3656e79f022f710385ab968d5acd74de636a9297f003dc0851402",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-3-centerpoint": {
+          "component": "supply",
+          "name": "Frontier Power Saver 3, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8e1b7b1574dc736752f424abd0dc76656d53571df485be2e67b9bea0f54b3f79",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-3-lubbock": {
+          "component": "supply",
+          "name": "Frontier Power Saver 3, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cddec43975e21d54c4acf51d6f4066b97ea8d5b601fc4a9db1211ca7496b3f4a",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-3-oncor": {
+          "component": "supply",
+          "name": "Frontier Power Saver 3, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b96c61ce43a8e602c8ed46967496aedd65ce44dc2e00d819e55182e75955dea4",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-3-tnmp": {
+          "component": "supply",
+          "name": "Frontier Power Saver 3, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f0b73321142e4e1f9686eef9f889059db035f8fb6b1fcfe6177ae16353bbce5a",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-6-aep-central": {
+          "component": "supply",
+          "name": "Frontier Power Saver 6, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dbe213766a8bfe01963a5b2c57ae42b8c76d6d20253735d2730e3a77b63dfa99",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-6-aep-north": {
+          "component": "supply",
+          "name": "Frontier Power Saver 6, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:032dd6fd23f1af6f670d669180d039c93f0264feb12f1cb288ff50acb0f40b66",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-6-centerpoint": {
+          "component": "supply",
+          "name": "Frontier Power Saver 6, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ee26656bde6af24d61c01fcd73544a2de08127130557581e6107d6bb7d856f0d",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-6-lubbock": {
+          "component": "supply",
+          "name": "Frontier Power Saver 6, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:502d5dc55c94cbab7770ddb350427b256585d35b59996b24e18ed0a8da3c2027",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-6-oncor": {
+          "component": "supply",
+          "name": "Frontier Power Saver 6, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b65b4e8eccc9eeee6b68d738f89220baea37a1d03dcf68ae95145fe1fcf4370c",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "frontier-power-saver-6-tnmp": {
+          "component": "supply",
+          "name": "Frontier Power Saver 6, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:aeb3eb7d09361df8f7726c6eb55839fdaeb1367c2d503742bbbb9921f26b64e2",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "georgia-power": {
       "name": "Georgia Power",
       "tariffs": {
@@ -1144,6 +4050,366 @@
             "2": {
               "checksum": "sha256:489e3c98a7a88aceecfc9ebb2c812062a785acc9e9a6c4fb94728dcbf980c3c7",
               "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gexa-energy": {
+      "name": "Gexa Energy",
+      "tariffs": {
+        "gexa-eco-choice-12-aep-central": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7fd0c7b791a7d9b42ef1fb4cee65fc9e2c64a33375dac86e0177b300ac71ed41",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-12-aep-north": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:96048e2f05aff0d9048ff95193eb021fb018d290f975173a58b81b81abfd5106",
+              "effective_from": "2026-11-17",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-12-centerpoint": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 12, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b079c39a4115e010e278c8e0539c4cacbfcad9fbe40b446157d49fb9126e4ac2",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-12-lubbock": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 12, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:52c58e67ee8198daed3a814b82025310fa1982915dcf2f107c125b1bbd1619cb",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-12-oncor": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d7e0e4df77eb3ab30658a476b2dea6a9561ddc65a852ab5942a1e9c59aa46d30",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-12-tnmp": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2f99517eeb41d44da8f6f277e9966dee1b76d5eda8b5a5560cca33711bc9da40",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-3-aep-central": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 3, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:04cf02440b61d62be56a2affccfc6116850d8b5d0042e1584b353a34d7d54f90",
+              "effective_from": "2026-10-30",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-3-aep-north": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 3, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9741285c1f90228e38eca5a6adb7a57b3a5ef5a90fd81b4c651541ce8afd59a5",
+              "effective_from": "2026-10-30",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-3-centerpoint": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 3, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:293c61aa74697ff233221140e13a9b6502fc411fa94e4440e5b4510cd56d5548",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-3-lubbock": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 3, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:990bbd001fd3fe67b7e3d176647c539bd8ac34eaf838c21536103c4cf9fceb41",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-3-oncor": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 3, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:72405d10559867efb3523388bc562a6a8bec88758b8c82add3c0341d88d67242",
+              "effective_from": "2026-10-30",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-3-tnmp": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 3, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ee9ffe54e926d2442efd6c9df5bbbba0d9a61bb00b4888a489ef1bcf2837cb50",
+              "effective_from": "2026-10-30",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-6-aep-central": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 6, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0371d1cfd549a764bea03c1889622c7164acdf2da7003c1c1bc4de4017f5ad16",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-6-aep-north": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 6, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:527ab31f9d14bcae71ced8ff340e88b2067b5804a90ca885c426fd073f0f394b",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-6-centerpoint": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 6, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:410c23d61adacc2f15b3b46173512c55483bf3c44c272dc9ad63a68b71dd64b0",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-6-lubbock": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 6, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:42f103afbe38be4cf9430a080774e522c46611de567adb6ab808bacfcec4dd7c",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-6-oncor": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 6, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:02c0b146b1e6b6838276fcf6fdf8f185c49e975035c98d9f399b5714817986a4",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "gexa-eco-choice-6-tnmp": {
+          "component": "supply",
+          "name": "Gexa Eco Choice 6, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:70c96191885bf53f110f9a094c94a4585b8430eccf8560b7034381cbdf165994",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "good-charlie-co-llc": {
+      "name": "Good Charlie & Co Llc",
+      "tariffs": {
+        "goodenergy-12-aep-central": {
+          "component": "supply",
+          "name": "GoodEnergy 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:89754d7268e3d570feb72b12e2ef65958b92854b71c3213fd662a828acef880c",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "goodenergy-12-aep-north": {
+          "component": "supply",
+          "name": "GoodEnergy 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4f4c7ff3ee06f0050a69374ca012e8979798eed540f30436471a7b7b552a9067",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "goodenergy-12-centerpoint": {
+          "component": "supply",
+          "name": "GoodEnergy 12, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5dcbc5f05c5e4fba0c64e62e568a363d5e03110f0f63a1dc9453508c230aed75",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "goodenergy-12-oncor": {
+          "component": "supply",
+          "name": "GoodEnergy 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c4db1fdaba78bf172346f8ed2f5123e7d0da8ad3357ebc5a1a006bedbd41a39b",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "goodenergy-36-aep-north": {
+          "component": "supply",
+          "name": "GoodEnergy 36, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:19abde8cfe6ee0c71bc8ed7b0770d3b0f523fb5b78eb81784aa30bca0629c95f",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "goodenergy-36-centerpoint": {
+          "component": "supply",
+          "name": "GoodEnergy 36, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:94f860978d460c3428b3ba045b9977e2981160d12b1303397978d77e1c7f5246",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "goodenergy-36-oncor": {
+          "component": "supply",
+          "name": "GoodEnergy 36, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3a9352c7831cbff88715cf7805fc12071d4d1cc1b4a8a83d7da50cd3323722b2",
+              "effective_from": "2026-12-06",
               "effective_to": null
             }
           }
@@ -2114,6 +5380,179 @@
         }
       }
     },
+    "payless-power": {
+      "name": "Payless Power",
+      "tariffs": {
+        "ptc-12-month-postpaid-aep-central": {
+          "component": "supply",
+          "name": "PTC 12 Month - Postpaid, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c426f6699672ad524bf9f45734682636736a23741e7892d7e1aa251c9116a8e5",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ptc-12-month-postpaid-aep-north": {
+          "component": "supply",
+          "name": "PTC 12 Month - Postpaid, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f3a9689be2581da6317e58c583caf6a6a8cf14c3c428c05b4b4a927c87fd38df",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ptc-12-month-postpaid-centerpoint": {
+          "component": "supply",
+          "name": "PTC 12 Month - Postpaid, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b6f17d7baec9989d0adc2aa4ce2d092b22b04480ef2283bbaec5281ff304c32d",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ptc-12-month-postpaid-oncor": {
+          "component": "supply",
+          "name": "PTC 12 Month - Postpaid, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:470b9254d6a06674bcc41c69757452863a7ad49c507b3e1ffda2c8a7aa689aba",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ptc-3-month-postpaid-aep-central": {
+          "component": "supply",
+          "name": "PTC 3 Month - Postpaid, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7ebd976d897a05bad5c3bbed8c548fe79fd60fea63ff8c7468602a27749d79cd",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ptc-3-month-postpaid-aep-north": {
+          "component": "supply",
+          "name": "PTC 3 Month - Postpaid, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a122eb0917998a7d1e2c460d13ffc00551e947c2e775e4d9095158cfe45cf0a8",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ptc-3-month-postpaid-centerpoint": {
+          "component": "supply",
+          "name": "PTC 3 Month - Postpaid, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4881147244cf2e9bc9585673fe1bbd7889d66159487ecf54a38f297d3159f734",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ptc-3-month-postpaid-oncor": {
+          "component": "supply",
+          "name": "PTC 3 Month - Postpaid, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0616bc545ae8957b622fb13be203f7b0c3224987645e2a8f1342be462eb2b412",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ptc-6-month-postpaid-aep-central": {
+          "component": "supply",
+          "name": "PTC 6 Month - Postpaid, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:10fc27b61b01b7489e5b9d8bfb2e49240398706c4047c1d05100e3352816047b",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ptc-6-month-postpaid-aep-north": {
+          "component": "supply",
+          "name": "PTC 6 Month - Postpaid, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:29ecee86cfae1a58c74feecc1e7e1d28d8b6ee6ee4f52139d188302f78d847b8",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ptc-6-month-postpaid-centerpoint": {
+          "component": "supply",
+          "name": "PTC 6 Month - Postpaid, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:95ed20cc3d013d45b072a01c3cc4a83a1237c9092282753a872d22daf5d3390c",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ptc-6-month-postpaid-oncor": {
+          "component": "supply",
+          "name": "PTC 6 Month - Postpaid, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:14c31f53a577920e8d0b6051e00c3dc1288013034d6899c6014a76b499b2645f",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "peco-default-supply": {
       "name": "PECO Energy Company",
       "tariffs": {
@@ -2413,6 +5852,319 @@
         }
       }
     },
+    "ranchero-power": {
+      "name": "Ranchero Power",
+      "tariffs": {
+        "no-contract-advantage-oncor": {
+          "component": "supply",
+          "name": "No Contract Advantage, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:75fa5f44ae206a13f797161d19f281282f43f61a45ee048ab84be7fe681f8cd8",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "no-contract-advantage-tnmp": {
+          "component": "supply",
+          "name": "No Contract Advantage, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5cb8ed2a91b389ba88c91349857627466f39e9ab1d806ccf2948648bdfa9105c",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-cheapskate-3-aep-north": {
+          "component": "supply",
+          "name": "Ranchero Cheapskate - 3, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:833355704ddb2cbc32510340fd937b1a3df25e40bc1cbc89fbe81fb9507be5fc",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-cheapskate-3-centerpoint": {
+          "component": "supply",
+          "name": "Ranchero Cheapskate - 3, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:18142a9d700f323547dd323856be1cee1821a281a0525308017bf470014c6783",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-cheapskate-3-oncor": {
+          "component": "supply",
+          "name": "Ranchero Cheapskate - 3, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0d7352ef3a1bc1416e93ebc8e03971d56cca6f3d6a639257105965d5dd278ae5",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-cheapskate-3-tnmp": {
+          "component": "supply",
+          "name": "Ranchero Cheapskate - 3, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c74acb4cbbd5e361704631c893d05b8b2436430a006e910c7df86297c138674e",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-fixed-prime-48-aep-central": {
+          "component": "supply",
+          "name": "Ranchero Fixed Prime - 48, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:69b0865e2b6c133a80992880c61dedd2a685dcb7600f4639174eac51a1999635",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-fixed-prime-48-aep-north": {
+          "component": "supply",
+          "name": "Ranchero Fixed Prime - 48, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d8e53cbfec1edf5081e22c52a64508ce5db6683709814f289c380f29dc1fd1e1",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-fixed-prime-48-centerpoint": {
+          "component": "supply",
+          "name": "Ranchero Fixed Prime - 48, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:50c38ff0c5875a91fd2ff6128f9f828fe4b71b8b3c0c409485d582418d789358",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-fixed-prime-48-oncor": {
+          "component": "supply",
+          "name": "Ranchero Fixed Prime - 48, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:03b46e397772d7fe67761e7454445ea75c34e29aaf67e0a8db7b31a479922041",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-fixed-prime-48-tnmp": {
+          "component": "supply",
+          "name": "Ranchero Fixed Prime - 48, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f7d8d1c5f9f487fe91fb5ace8e9d53aeb8354efbd60532550e21a817d06bdeb4",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-no-worries-6-aep-central": {
+          "component": "supply",
+          "name": "Ranchero No Worries - 6, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2308e5deaef1e4eda7e8e5a9244b6a46723ff9daa4543755ee4884f5f342c686",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-no-worries-6-aep-north": {
+          "component": "supply",
+          "name": "Ranchero No Worries - 6, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ff28e9630e0ab08f9064cbba1947e625aff19411cf28e1b56ca29cc4612d33b2",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-no-worries-6-oncor": {
+          "component": "supply",
+          "name": "Ranchero No Worries - 6, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e3da3f82cfd01260a464369572293288b3219cc81ffd2b58badf4d430b336996",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-no-worries-6-tnmp": {
+          "component": "supply",
+          "name": "Ranchero No Worries - 6, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7476ba7560c748b6cd3dc29eea836bc3f319c945bda9c23e21c572660b90430f",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-smart-fixed-12-aep-central": {
+          "component": "supply",
+          "name": "Ranchero Smart & Fixed - 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cd1ae024faf19a2b0acab082baf15f49dcd61258feac6f1f08f12ea3eb44df8c",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-smart-fixed-12-aep-north": {
+          "component": "supply",
+          "name": "Ranchero Smart & Fixed - 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3e2f460e40ffb92eee77595d927fc728043c1757928af81ee5522d67ccd45c73",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ranchero-smart-fixed-12-tnmp": {
+          "component": "supply",
+          "name": "Ranchero Smart & Fixed - 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:14496b065faf7f1bda1a0dcb9b9fb9050d03c41cba1383c5bcf8551adefe2e63",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-fixed-36-aep-central": {
+          "component": "supply",
+          "name": "Smart & Fixed - 36, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2ad809bcace7b82b7519a00485a09356e937ea9e00a4fa337b795249041ba02e",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-fixed-36-aep-north": {
+          "component": "supply",
+          "name": "Smart & Fixed - 36, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0a0afc54cbd490881fcf9a482235949d617459ddf0756d593836c466e514fa4a",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-fixed-36-oncor": {
+          "component": "supply",
+          "name": "Smart & Fixed - 36, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:beaf0606a049d3bc1554bb77fe4e25b8ef694a5e107b594911d371b4df3f2fbd",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "smart-fixed-36-tnmp": {
+          "component": "supply",
+          "name": "Smart & Fixed - 36, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d296701aa3b26dfeabe80c22721ed583e68a7425cd3e4e2a686765032d506641",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "randolph-electric-member-corp": {
       "name": "Randolph Electric Member Corp",
       "tariffs": {
@@ -2451,6 +6203,431 @@
             "1": {
               "checksum": "sha256:f844fbbe441d8d40e0a3cf94ba711ca2571acbd212f06ba0eba84ce6c1f92642",
               "effective_from": "2025-05-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "reliant": {
+      "name": "Reliant",
+      "tariffs": {
+        "reliant-power-on-12-plan-aep-central": {
+          "component": "supply",
+          "name": "Reliant Power On 12 Plan, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:81d5f2ed22a22148a37baaf8a2ba238eee93ccd21736703a7ff9f6aae08ccff0",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-12-plan-aep-north": {
+          "component": "supply",
+          "name": "Reliant Power On 12 Plan, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b5f8ab25d64bdf77f4bdf5ed910decae12c6a8809091e50e00e94b59af76b284",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-12-plan-centerpoint": {
+          "component": "supply",
+          "name": "Reliant Power On 12 Plan, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:30fb733b8a2b706a2389b56fac687caec958662b973ae468bdfb50e9302b20fa",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-12-plan-lubbock": {
+          "component": "supply",
+          "name": "Reliant Power On 12 Plan, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6336a4bb165e925b1340e37832e266b28766cd6a57543da1cb6e7af6538999ec",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-12-plan-oncor": {
+          "component": "supply",
+          "name": "Reliant Power On 12 Plan, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d4aaf3215fe8f6f0cd5634c643874bb74f39bd3f83ec2627f25027b5e310b97a",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-12-plan-tnmp": {
+          "component": "supply",
+          "name": "Reliant Power On 12 Plan, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cbb50b068e55d5e17cc0ed4155fba8e92a34fba79b9b0a07cca838fd7a225522",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-13-aep-central": {
+          "component": "supply",
+          "name": "Reliant Power On 13, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d13f04d9a90d9b4179ee47683f9f4b9a13e12b372af7975eb4feae4ad58dd372",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-13-aep-north": {
+          "component": "supply",
+          "name": "Reliant Power On 13, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:018986d38d3008816a15bf122e381a76ac94b1be0a264f3ff2c9a61aef24aa1f",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-13-centerpoint": {
+          "component": "supply",
+          "name": "Reliant Power On 13, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:12b3d18a3dfa9ff5f1bbd031143a4e0404076ca2e4854959c3b29398de6a67c8",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-13-lubbock": {
+          "component": "supply",
+          "name": "Reliant Power On 13, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c3ca9eb795482141bd655005f02cface362e61c54bf6034c07db6d254f14c3f0",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-13-oncor": {
+          "component": "supply",
+          "name": "Reliant Power On 13, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:de6ddc645d88a07c2add8a63e2d5e1d045041ad052384a60870962d1f86a3786",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-13-tnmp": {
+          "component": "supply",
+          "name": "Reliant Power On 13, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7be3aff15914aee27335177e7eecb5262c1cb7d06bafe0e89a109529f979b98d",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-18-aep-central": {
+          "component": "supply",
+          "name": "Reliant Power On 18, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f9cddf0fa8d12dca76d7eafcf4490514b97d155360bdf25dd31b978c6c191098",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-18-aep-north": {
+          "component": "supply",
+          "name": "Reliant Power On 18, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0e7dd4b6bbb047705f82839d3ef2e5a4e1d085096b528a4c6a2a25706a6d4923",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-18-centerpoint": {
+          "component": "supply",
+          "name": "Reliant Power On 18, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bcf781cc971432dc9546cab3c40f11726a0df89189fe7f7788f8accf81bbe63b",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-18-lubbock": {
+          "component": "supply",
+          "name": "Reliant Power On 18, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e57e5a39b7fa453831f500c89a174dffeaa4a37fa65ed7c7c670a7b12e14e95f",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-18-oncor": {
+          "component": "supply",
+          "name": "Reliant Power On 18, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:312ba309dae3f24f879d98c3c12e5dbf43bb1c4ef9d4916712e0389c05101c64",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-18-tnmp": {
+          "component": "supply",
+          "name": "Reliant Power On 18, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ba156640d4cf96272d53f683358fba7b42469176217dfe4ab8c4b95f2b267ab5",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-24-plan-aep-central": {
+          "component": "supply",
+          "name": "Reliant Power On 24 Plan, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d382dfa45710db945299517de76f40cd95ffb6eb054afdee929ce1f9b2a0b220",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-24-plan-aep-north": {
+          "component": "supply",
+          "name": "Reliant Power On 24 Plan, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:212aeefdb9296b09d2d157ffe70787c5c38015f33da78510eb115d0ad7670b38",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-24-plan-centerpoint": {
+          "component": "supply",
+          "name": "Reliant Power On 24 Plan, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a0433ec80cd5ae51cabec0e07c4741e5c73faacf3fa4f38633964a4967d72f0c",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-24-plan-lubbock": {
+          "component": "supply",
+          "name": "Reliant Power on 24 Plan, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:16f5fe65c864317afbcdc01e95f4a5fc53773d5a7d6bf418726d2a9563ccc858",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-24-plan-oncor": {
+          "component": "supply",
+          "name": "Reliant Power On 24 Plan, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ec03e82771043ab7c1b99f3e29facbee9e4e638df20f866c339b3a888f82dd7c",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-24-plan-tnmp": {
+          "component": "supply",
+          "name": "Reliant Power On 24 Plan, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c3d4e68a1773fc318892e487c34f060a572c6aef730171b2b21c61365352c902",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-7-plan-aep-central": {
+          "component": "supply",
+          "name": "Reliant Power On 7 Plan, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d936172438863d8b43d9109a6d1698ff0d0979f4d89559751715231813ec81da",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-7-plan-aep-north": {
+          "component": "supply",
+          "name": "Reliant Power On 7 Plan, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ebe5854d47130976c639ebbf52b35b63a0e3a2ff970f6dc38a2b5d38a5c8420c",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-7-plan-centerpoint": {
+          "component": "supply",
+          "name": "Reliant Power On 7 Plan, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:80dbd2d4537a299405f2e9af276feb66e7c949fd04ba64ffb5eb216515ac5736",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-7-plan-lubbock": {
+          "component": "supply",
+          "name": "Reliant Power On 7 Plan, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f59f8c0d9a6cd09e62b74c8b3f62cc6140d6f45c7c528144408e432b607efa19",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-7-plan-oncor": {
+          "component": "supply",
+          "name": "Reliant Power On 7 Plan, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:23506bf56c201dd25ec9a3660286691f7c0e6eedad55e63a179afdf895316bba",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "reliant-power-on-7-plan-tnmp": {
+          "component": "supply",
+          "name": "Reliant Power On 7 Plan, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f6df7ab407d7b0d3f236ebadf86f728675c6ed5259b1ef23dcd827a4f6c68497",
+              "effective_from": "2026-11-13",
               "effective_to": null
             }
           }
@@ -2813,6 +6990,305 @@
         }
       }
     },
+    "southern-federal-power-llc": {
+      "name": "Southern Federal Power Llc",
+      "tariffs": {
+        "sofed-better-rate-18-aep-central": {
+          "component": "supply",
+          "name": "SoFed Better Rate - 18, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:41e613dc7bc35e5bcf4e4aea21e4456a668dc354e9b5dfb62ee2d6bb88a2f9ea",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-better-rate-18-aep-north": {
+          "component": "supply",
+          "name": "SoFed Better Rate - 18, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6dc7b708e2df5491abca6e80d5c9d561c933110db48ee5c90d16603c407c6b8b",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-better-rate-18-oncor": {
+          "component": "supply",
+          "name": "SoFed Better Rate - 18, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8011ff6fd3bdd6f775250e3cf95ed21a06d57165cac377a98b8363cbd4508fac",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-better-rate-18-tnmp": {
+          "component": "supply",
+          "name": "SoFed Better Rate - 18, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8d29204d075f5e53f85cdfcbe015daddd8e5009c54157b059a7314192dfdaf8f",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-better-rate-36-aep-central": {
+          "component": "supply",
+          "name": "SoFed Better Rate - 36, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2c604085f85784277f1c10c1f8e36cd4283f14a4a8990ecbd87655372f6af12a",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-better-rate-36-oncor": {
+          "component": "supply",
+          "name": "SoFed Better Rate - 36, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f8f46467f79bdfbf733a4584baee9c27a6ce55b11596a527a0ef9851ceb1f483",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-better-rate-36-tnmp": {
+          "component": "supply",
+          "name": "SoFed Better Rate - 36, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:637a8edef053a0a05c23f26794c84d3cb43226c1fbf3e73d63a0c1d3583a485b",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-digital-saver-plus-12-aep-central": {
+          "component": "supply",
+          "name": "SoFed Digital Saver Plus - 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:610d2820d98eb73fe09433835707ec6e15743e4e5615bdc6b44bffe7dfe3ae9b",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-digital-saver-plus-12-aep-north": {
+          "component": "supply",
+          "name": "SoFed Digital Saver Plus - 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1b9674fed5539e53c01f727f61d523ded47a9664f2125e16090aed34d79d4698",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-digital-saver-plus-12-oncor": {
+          "component": "supply",
+          "name": "SoFed Digital Saver Plus - 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:14b7ff5a08c844c55985ccca565149eba2676c8d5318ede0d00375346a451c47",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-digital-saver-plus-12-tnmp": {
+          "component": "supply",
+          "name": "SoFed Digital Saver Plus - 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6690150e4ce29f3fe34e37869f585e54cbc17eb0492e43c705feef10875ed7c1",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-easy-out-fixed-6-aep-central": {
+          "component": "supply",
+          "name": "SoFed Easy Out Fixed - 6, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:157d4b5092bdeaeb35cf0b0bf24d4d80debf32d76c8232322388cdec51a7d8d1",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-easy-out-fixed-6-aep-north": {
+          "component": "supply",
+          "name": "SoFed Easy Out Fixed - 6, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f26b16f64cec6645b47520a4720fe87187fbe8456a50036b7d575852e9ff7d1b",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-easy-out-fixed-6-oncor": {
+          "component": "supply",
+          "name": "SoFed Easy Out Fixed - 6, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:11785a5661468e4fffd4c2e70b74e9ce5c2950b08262757a3fc6d5f3d5f58386",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-easy-out-fixed-6-tnmp": {
+          "component": "supply",
+          "name": "SoFed Easy Out Fixed - 6, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a64ebf4c07bba83918b38f46bb65ab9b93b01e415b3860844103a972e2512b3d",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-try-us-out-3-aep-north": {
+          "component": "supply",
+          "name": "SoFed Try Us Out - 3, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:845af06ab34ae49ee07ff0fb1ff056c2d9280f9bb703544df046b7c8e6ac3a48",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-try-us-out-3-centerpoint": {
+          "component": "supply",
+          "name": "SoFed Try Us Out - 3, CenterPoint Houston",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:11a7b08743543dc692cc5941bcea9265d904185630724a71b4da781e4c8f625e",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-try-us-out-3-oncor": {
+          "component": "supply",
+          "name": "SoFed Try Us Out - 3, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e49b06f14d60b1972fd633bc7118a38a232e50de6b36054841e049ac6d51cb0d",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "sofed-try-us-out-3-tnmp": {
+          "component": "supply",
+          "name": "SoFed Try Us Out- 3, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:74291b52b450fab4de4a48b674b5337986116cb1e69483b456d995c3a223f4ea",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "variable-advantage-oncor": {
+          "component": "supply",
+          "name": "Variable Advantage, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:07f672e07ce1ac9f347ee54543384fd0c365d29a621c87c7d884ccc1011c51bf",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        },
+        "variable-advantage-tnmp": {
+          "component": "supply",
+          "name": "Variable Advantage, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3f9a64390e3b679edeeb0cb49b14ce2f4911d234fcf12427758d7075b38c9599",
+              "effective_from": "2026-12-06",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "southern-pine-electric-power-association": {
       "name": "Southern Pine Electric Power Association",
       "tariffs": {
@@ -2947,6 +7423,221 @@
             "1": {
               "checksum": "sha256:cd0ac280ddd577c18a1241f33c5b56539f41d71dc4343952c686acba0393db63",
               "effective_from": "2025-03-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "true-power": {
+      "name": "True Power",
+      "tariffs": {
+        "true-value-12-aep-central": {
+          "component": "supply",
+          "name": "True Value 12, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ff5a46faba4852f2623f3a630e96ca44a75b5d9bbde24f8e03d13d25f5914178",
+              "effective_from": "2026-11-25",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-12-aep-north": {
+          "component": "supply",
+          "name": "True Value 12, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:50ade1918299294a073beb3f4bffab1385ada68167784ab26b8dd54eb91e38a8",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-12-lubbock": {
+          "component": "supply",
+          "name": "True Value 12, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ceeed2e4456cee0dd064dbee25cd3fe4dce1ecdc96baa3dfaa8e738ca44f9843",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-12-oncor": {
+          "component": "supply",
+          "name": "True Value 12, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:512ca533574cee93aea65cf002289433993fb172510326ad7d386b28fc1466a8",
+              "effective_from": "2026-11-12",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-12-tnmp": {
+          "component": "supply",
+          "name": "True Value 12, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:13b558d7116c186919f1dbe05709a584ab6e0c337ffa7f6133c1755a40469430",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-24-aep-central": {
+          "component": "supply",
+          "name": "True Value 24, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:58c0bdebc0c40f5633d2c0ec6327fb96f71177962f74f5eb0cdbd335d11b53b1",
+              "effective_from": "2026-11-16",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-24-aep-north": {
+          "component": "supply",
+          "name": "True Value 24, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e6e1c802c33347d354119a27212ce960041b7f1deced5cbf9a84746bb17e7598",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-24-lubbock": {
+          "component": "supply",
+          "name": "True Value 24, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cfce7b439ee0eee8bbef58235361e6d0404bdf83c69589a81e6038ab0d16fb1e",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-24-oncor": {
+          "component": "supply",
+          "name": "True Value 24, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0bc76d08785308a2087728bca0064f88a3b730fd0261fdc3527841f50fdbceb1",
+              "effective_from": "2026-11-25",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-24-tnmp": {
+          "component": "supply",
+          "name": "True Value 24, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d0756041c07b2eb57e71b8e6d15620f608b6822d47818eb167bbebdab285b3aa",
+              "effective_from": "2026-11-06",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-36-aep-central": {
+          "component": "supply",
+          "name": "True Value 36, AEP Texas Central",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d4b6c6c28ed5277dd21fcd59323c1ccdb19b71e47b8609cbb1dd830c62092522",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-36-aep-north": {
+          "component": "supply",
+          "name": "True Value 36, AEP Texas North",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a72be4c4c192be74270f460ad7f43be97f1e324f13bfa7d6e9694cec36b8d565",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-36-lubbock": {
+          "component": "supply",
+          "name": "True Value 36, Lubbock Power and Light",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a3c6f80e296fcea791f7423e23068e5e1ed076228affae57a9c8188a94d7c337",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-36-oncor": {
+          "component": "supply",
+          "name": "True Value 36, Oncor",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4d3805be0e1d5193850f9d8a6b7c3b5184849912ff43b3eedfe181f6c4834d67",
+              "effective_from": "2026-11-25",
+              "effective_to": null
+            }
+          }
+        },
+        "true-value-36-tnmp": {
+          "component": "supply",
+          "name": "True Value 36, TNMP",
+          "regions": [
+            "US-TX"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b1d7be2992c8c1d96c24858a5044ef14e70c86bd9847dc585f770603f912a9df",
+              "effective_from": "2026-11-10",
               "effective_to": null
             }
           }

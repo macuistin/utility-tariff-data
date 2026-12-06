@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Frontier Power Saver 3, Oncor",
+  "provider": "Frontier Utilities",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-10-27",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=FPOWSVR3&tdspcode=ONCOR_ELEC"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0287"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "True Value 12, TNMP",
+  "provider": "True Power",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-11-13",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/admin/efls/60318E26DDDFD964E063E9F2000A9335/view"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0497"
+      },
+      "standing": "0"
+    }
+  }
+}

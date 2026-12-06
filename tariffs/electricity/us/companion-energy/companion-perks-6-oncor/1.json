@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Companion + Perks 6, Oncor",
+  "provider": "Companion Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-04",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://eflviewer.companionenergy.com/eflviewer.aspx?lang=EN&prodcode=CEPERK6&tdspcode=ONCOR_ELEC"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0367"
+      },
+      "standing": "0"
+    }
+  }
+}

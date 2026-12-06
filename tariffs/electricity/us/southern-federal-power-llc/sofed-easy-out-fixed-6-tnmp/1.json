@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "name": "SoFed Easy Out Fixed - 6, TNMP",
+  "provider": "Southern Federal Power Llc",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-06",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://bit.ly/4B8omN7"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "base": {
+          "amount": "4.95",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        },
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.041605"
+      },
+      "standing": "0"
+    }
+  }
+}

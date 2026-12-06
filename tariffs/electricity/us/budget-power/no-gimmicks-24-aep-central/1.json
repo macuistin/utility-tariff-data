@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "No Gimmicks 24, AEP Texas Central",
+  "provider": "Budget Power",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-06",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://signup.budgetpowertx.com/Home/EFL?productId=35425&Promo="
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0543"
+      },
+      "standing": "0"
+    }
+  }
+}

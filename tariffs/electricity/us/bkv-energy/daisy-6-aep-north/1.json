@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Daisy 6, AEP Texas North",
+  "provider": "BKV Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00085560&promo=&term=6"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.05704"
+      },
+      "standing": "0"
+    }
+  }
+}

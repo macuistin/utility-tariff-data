@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Chariot Freedom, Lubbock Power and Light",
+  "provider": "Chariot Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://signup.chariotenergy.com//Home/EFl?productId=48394"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.1069"
+      },
+      "standing": "0"
+    }
+  }
+}

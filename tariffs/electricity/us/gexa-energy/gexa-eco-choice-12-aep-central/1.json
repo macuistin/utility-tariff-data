@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Gexa Eco Choice 12, AEP Texas Central",
+  "provider": "Gexa Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-11-05",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://eflviewer.gexaenergy.com/eflviewer.aspx?lang=EN&prodcode=GXAECOCHI12&tdspcode=AEP_CENT"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0513"
+      },
+      "standing": "0"
+    }
+  }
+}

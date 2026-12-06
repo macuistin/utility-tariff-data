@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Saver 7, Oncor",
+  "provider": "Discount Power",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-11-13",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://www.discountpowertx.com/defl/M1F00201708816A.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.050796"
+      },
+      "standing": "0"
+    }
+  }
+}

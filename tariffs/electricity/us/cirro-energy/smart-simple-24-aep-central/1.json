@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Smart Simple 24, AEP Texas Central",
+  "provider": "Cirro Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-11-13",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://www.cirroenergy.com/defl/M1F00200275903A.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.060981"
+      },
+      "standing": "0"
+    }
+  }
+}

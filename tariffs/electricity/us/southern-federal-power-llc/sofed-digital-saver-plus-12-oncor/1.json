@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "SoFed Digital Saver Plus - 12, Oncor",
+  "provider": "Southern Federal Power Llc",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-06",
+  "source": {
+    "id": "tx-electricity-facts-labels",
+    "url": "https://bit.ly/4z0HhaY"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.05463"
+      },
+      "standing": "0"
+    }
+  }
+}
