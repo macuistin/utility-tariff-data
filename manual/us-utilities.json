@@ -4390,6 +4390,418 @@
    "tiers": [],
    "riders": "base rate only, the environmental control charges, vegetation management surcharge and other charges on the sheet excluded",
    "skipped": "Sheet 8-1 of P.S.C. W. Va. No. 3, issued 2026-08-06."
+  },
+  {
+   "read_on": "2026-12-03",
+   "check_by": "2027-05-31",
+   "fixed_monthly": "5.63",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       null,
+       "0.04568"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       "600",
+       "0.078649"
+      ],
+      [
+       "600",
+       null,
+       "0.08247"
+      ]
+     ]
+    }
+   ],
+   "skipped": "Delivery only; pair with the BGS supply price to compare. Summer over 600 kWh is 0.08247. Time-of-use RS-TOU 3P is its own entry.",
+   "provider_id": "pseg-delivery",
+   "provider": "Public Service Electric and Gas Company (PSE&G)",
+   "tariff_id": "rs-delivery",
+   "name": "PSE&G delivery, Rate Schedule RS Residential Service",
+   "regions": [
+    "US-NJ"
+   ],
+   "page": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx",
+   "effective_from": "2026-10-01",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.04568",
+    "Summer": "0.078649"
+   },
+   "riders": "distribution charges as printed before sales tax (the sheet also prints figures with NJ sales tax); societal benefits, non-utility generation, solar pilot and other rider sheets excluded",
+   "extra": {
+    "component": "network"
+   }
+  },
+  {
+   "read_on": "2026-12-03",
+   "check_by": "2027-05-31",
+   "fixed_monthly": null,
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       null,
+       "0.185604"
+      ]
+     ]
+    },
+    {
+     "limits": "month",
+     "bands": [
+      "Summer"
+     ],
+     "blocks": [
+      [
+       "0",
+       "600",
+       "0.183375"
+      ],
+      [
+       "600",
+       null,
+       "0.192281"
+      ]
+     ]
+    }
+   ],
+   "skipped": "Summer over 600 kWh is energy 0.127774 plus transmission 0.064507. Time-of-use supply is its own entry.",
+   "provider_id": "pseg-default-supply",
+   "provider": "Public Service Electric and Gas Company (PSE&G)",
+   "tariff_id": "rs-bgs-price-to-compare",
+   "name": "PSE&G Basic Generation Service price to compare, Residential RS",
+   "regions": [
+    "US-NJ"
+   ],
+   "page": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-ptc-website--2026-06-01--bgs-final.ashx",
+   "effective_from": "2026-07-15",
+   "bands": [
+    {
+     "name": "All day"
+    },
+    {
+     "name": "Summer",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "All day": "0.185604",
+    "Summer": "0.183375"
+   },
+   "riders": "energy charge plus transmission charge as printed before sales tax, rates effective on and after 15 July 2026; the BGS reconciliation charge is excluded",
+   "extra": {
+    "component": "supply"
+   }
+  },
+  {
+   "read_on": "2026-12-03",
+   "check_by": "2027-05-31",
+   "fixed_monthly": "5.63",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Delivery only; pair with the BGS supply price to compare for RS-TOU 3P.",
+   "provider_id": "pseg-delivery",
+   "provider": "Public Service Electric and Gas Company (PSE&G)",
+   "tariff_id": "rs-tou-3p-delivery",
+   "name": "PSE&G delivery, Rate Schedule RS-TOU Three Period",
+   "regions": [
+    "US-NJ"
+   ],
+   "page": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx",
+   "effective_from": "2026-10-01",
+   "bands": [
+    {
+     "name": "Winter mid-peak"
+    },
+    {
+     "name": "Summer mid-peak",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Winter off-peak",
+     "hours": "00:00-06:00",
+     "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "name": "Summer off-peak",
+     "hours": "00:00-06:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Winter on-peak",
+     "hours": "16:00-21:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "name": "Summer on-peak",
+     "hours": "16:00-21:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "Winter mid-peak": "0.04057",
+    "Summer mid-peak": "0.04057",
+    "Winter off-peak": "0.020285",
+    "Summer off-peak": "0.020285",
+    "Winter on-peak": "0.147014",
+    "Summer on-peak": "0.200236"
+   },
+   "riders": "distribution charges as printed before sales tax; societal benefits, non-utility generation, solar pilot and other rider sheets excluded; on-peak weekdays exclude PJM holidays, which this entry prices as ordinary weekdays",
+   "extra": {
+    "component": "network"
+   },
+   "timezone": "America/New_York"
+  },
+  {
+   "read_on": "2026-12-03",
+   "check_by": "2027-05-31",
+   "fixed_monthly": null,
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Off-peak transmission is printed as nil.",
+   "provider_id": "pseg-default-supply",
+   "provider": "Public Service Electric and Gas Company (PSE&G)",
+   "tariff_id": "rs-tou-3p-bgs-price-to-compare",
+   "name": "PSE&G Basic Generation Service price to compare, RS-TOU Three Period",
+   "regions": [
+    "US-NJ"
+   ],
+   "page": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-ptc-website--2026-06-01--bgs-final.ashx",
+   "effective_from": "2026-07-15",
+   "bands": [
+    {
+     "name": "Winter mid-peak"
+    },
+    {
+     "name": "Summer mid-peak",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Winter off-peak",
+     "hours": "00:00-06:00",
+     "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "name": "Summer off-peak",
+     "hours": "00:00-06:00",
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "Winter on-peak",
+     "hours": "16:00-21:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "name": "Summer on-peak",
+     "hours": "16:00-21:00",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "months": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "rates": {
+    "Winter mid-peak": "0.197104",
+    "Summer mid-peak": "0.202878",
+    "Winter off-peak": "0.069199",
+    "Summer off-peak": "0.062748",
+    "Winter on-peak": "0.205725",
+    "Summer on-peak": "0.359864"
+   },
+   "riders": "energy charge plus transmission charge for each period as printed before sales tax, rates effective on and after 15 July 2026; the BGS reconciliation charge is excluded",
+   "extra": {
+    "component": "supply"
+   },
+   "timezone": "America/New_York"
+  },
+  {
+   "read_on": "2026-12-03",
+   "check_by": "2027-05-31",
+   "fixed_monthly": "11.29",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Delivery only; pair with the price to compare. Time-of-use Rate R-TOU and heating rate RH are separate and not read.",
+   "provider_id": "peco-delivery",
+   "provider": "PECO Energy Company",
+   "tariff_id": "rate-r-delivery",
+   "name": "PECO delivery, Rate R Residence Service",
+   "regions": [
+    "US-PA"
+   ],
+   "page": "https://www.peco.com/cdn/assets/v3/assets/blt1b5616c79bacadb4/bltc70b88d49d2a1491/6abbe397d463362a37c0f102/Current_Electric_tariff_eff_Oct_1_2026_(003).pdf",
+   "effective_from": "2026-07-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.10236"
+   },
+   "riders": "variable distribution service charge as printed; transmission, state tax adjustment, DSIC, universal service and other riders listed on the sheet excluded",
+   "extra": {
+    "component": "network"
+   }
+  },
+  {
+   "read_on": "2026-12-03",
+   "check_by": "2027-05-31",
+   "fixed_monthly": null,
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Time-of-use default service not read.",
+   "provider_id": "peco-default-supply",
+   "provider": "PECO Energy Company",
+   "tariff_id": "rate-r-price-to-compare",
+   "name": "PECO default service price to compare, Residential",
+   "regions": [
+    "US-PA"
+   ],
+   "page": "https://www.puc.pa.gov/press-release/2026/puc-encourages-consumers-to-prepare-for-rising-winter-electric-costs-as-december-1-brings-price-changes-11132026",
+   "effective_from": "2026-12-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.12965"
+   },
+   "riders": "residential Price to Compare as published by the Pennsylvania Public Utility Commission for 1 December 2026, a single figure for default supply (11.759 cents before the change); no end date is printed, the next change is expected 1 June 2027",
+   "extra": {
+    "component": "supply"
+   }
   }
  ]
 }
