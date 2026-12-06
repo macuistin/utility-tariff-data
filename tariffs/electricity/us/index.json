@@ -3619,6 +3619,24 @@
         }
       }
     },
+    "dominion-energy-virginia": {
+      "name": "Virginia Electric and Power Company (Dominion Energy Virginia)",
+      "tariffs": {
+        "schedule-1-residential": {
+          "name": "Schedule 1 Residential Service",
+          "regions": [
+            "US-VA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ed291c39490ea732308df2378ce259d2ec2c90802eae7090813f5d4bf3d08377",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "duke-energy-florida": {
       "name": "Duke Energy Florida",
       "tariffs": {
