@@ -4802,6 +4802,238 @@
    "extra": {
     "component": "supply"
    }
+  },
+  {
+   "read_on": "2026-12-06",
+   "check_by": "2027-01-31",
+   "fixed_monthly": "16.78",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Delivery only; pair with the price to compare. Electric space heat class and multi-family are separate and not read.",
+   "provider_id": "comed-delivery",
+   "provider": "Commonwealth Edison (ComEd)",
+   "tariff_id": "residential-single-family-delivery",
+   "name": "ComEd delivery, residential single family without electric space heat",
+   "regions": [
+    "US-IL"
+   ],
+   "page": "https://www.comed.com/current-rates-tariffs",
+   "effective_from": "2026-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.05822"
+   },
+   "riders": "customer charge 13.26 plus standard metering 3.52 a month, distribution facilities 0.05698 plus Illinois electricity distribution tax 0.00124 a kWh, as printed in the 2026 ratebook column; each is marked &ADJ so rider adjustments are excluded",
+   "extra": {
+    "component": "network"
+   }
+  },
+  {
+   "read_on": "2026-12-06",
+   "check_by": "2027-05-31",
+   "fixed_monthly": null,
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Time-of-use and hourly supply not read.",
+   "provider_id": "comed-default-supply",
+   "provider": "Commonwealth Edison (ComEd)",
+   "tariff_id": "price-to-compare",
+   "name": "ComEd price to compare, residential",
+   "regions": [
+    "US-IL"
+   ],
+   "page": "https://plugin.illinois.gov/understanding-the-price-to-compare/price-to-compare-comed.html",
+   "effective_from": "2026-10-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.10103"
+   },
+   "riders": "residential Price to Compare published by the Illinois Commerce Commission for 1 October 2026 to 31 May 2027, a single figure for default supply",
+   "extra": {
+    "component": "supply"
+   }
+  },
+  {
+   "read_on": "2026-12-06",
+   "check_by": "2027-03-31",
+   "fixed_monthly": "11.25",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Delivery only; pair with the Last Resort Service price. Low-income rate A-60 and time-of-use not read.",
+   "provider_id": "rie-delivery",
+   "provider": "Rhode Island Energy",
+   "tariff_id": "a-16-delivery",
+   "name": "Rhode Island Energy delivery, residential A-16",
+   "regions": [
+    "US-RI"
+   ],
+   "page": "https://rienergy.com/site/ways-to-save/rates-and-shopping/service-rates/residential-service-rates",
+   "effective_from": "2026-12-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.13774"
+   },
+   "riders": "Summary of Rates 2095: customer charge 7.47 plus renewable energy growth 3.00 plus LIHEAP 0.78 a month; per kWh total 0.13774 covering distribution, renewable energy distribution, transmission, transition and energy efficiency as the summary totals them",
+   "extra": {
+    "component": "network"
+   }
+  },
+  {
+   "read_on": "2026-12-06",
+   "check_by": "2027-03-31",
+   "fixed_monthly": null,
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "The price is reset every six months; the next period starts 1 April 2027.",
+   "provider_id": "rie-default-supply",
+   "provider": "Rhode Island Energy",
+   "tariff_id": "a-16-last-resort-service",
+   "name": "Rhode Island Energy Last Resort Service, residential",
+   "regions": [
+    "US-RI"
+   ],
+   "page": "https://rienergy.com/site/ways-to-save/rates-and-shopping/service-rates/residential-service-rates",
+   "effective_from": "2026-10-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.17029"
+   },
+   "riders": "Last Resort Service for A-16 and A-60, October 2026 to March 2027: base 0.14725, adjustment 0.00350, administrative cost factor 0.00350, renewable energy standard 0.01604",
+   "extra": {
+    "component": "supply"
+   }
+  },
+  {
+   "read_on": "2026-12-06",
+   "check_by": "2027-04-15",
+   "fixed_monthly": "4.20",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Delivery only; pair with the supply price. Net-metering and time-of-use options not read.",
+   "provider_id": "northwestern-delivery",
+   "provider": "NorthWestern Energy",
+   "tariff_id": "reds-1-delivery",
+   "name": "NorthWestern Energy delivery, Montana residential REDS-1",
+   "regions": [
+    "US-MT"
+   ],
+   "page": "https://northwesternenergy.com/billing-payment/rates-tariffs/rates-tariffs-montana/electric-rates-tariffs",
+   "effective_from": "2026-10-15",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.055067"
+   },
+   "riders": "REDS-1 78th Revised Sheet 10.1: customer charge 4.20 a month; energy 0.057200 including its tax portion, less the BPA residential exchange credit of 0.002133 a kWh",
+   "extra": {
+    "component": "network"
+   }
+  },
+  {
+   "read_on": "2026-12-06",
+   "check_by": "2027-04-15",
+   "fixed_monthly": null,
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Sheets are scans; figures read visually from the page images.",
+   "provider_id": "northwestern-default-supply",
+   "provider": "NorthWestern Energy",
+   "tariff_id": "ess-1-supply",
+   "name": "NorthWestern Energy default supply, Montana residential ESS-1",
+   "regions": [
+    "US-MT"
+   ],
+   "page": "https://northwesternenergy.com/billing-payment/rates-tariffs/rates-tariffs-montana/electric-rates-tariffs",
+   "effective_from": "2026-10-15",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.080115"
+   },
+   "riders": "ESS-1 234th Revised Sheet 60.1: residential supply total 0.067939 plus the supply deferred charge 0.012176 a kWh",
+   "extra": {
+    "component": "supply"
+   }
+  },
+  {
+   "read_on": "2026-12-06",
+   "check_by": "2027-01-01",
+   "fixed_monthly": "21.39",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Delivery only; pair with the standard offer. Read from the commission's summary table, not CMP's own Rate A sheet, which did not load.",
+   "provider_id": "cmp-delivery",
+   "provider": "Central Maine Power",
+   "tariff_id": "residential-delivery",
+   "name": "Central Maine Power delivery, residential",
+   "regions": [
+    "US-ME"
+   ],
+   "page": "https://www.maine.gov/mpuc/regulated-utilities/electricity/delivery-rates",
+   "effective_from": "2026-07-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.11959"
+   },
+   "riders": "Maine PUC delivery-rate table as of 1 July 2026: fixed charge 27.37 a month that includes the first 50 kWh, then 0.119590 a kWh above 50 kWh. Written as 21.39 a month (27.37 less 50 kWh at 0.11959) and 0.11959 a kWh, which prices any use of 50 kWh or more exactly; below 50 kWh it reads 21.39 too low",
+   "extra": {
+    "component": "network"
+   }
+  },
+  {
+   "read_on": "2026-12-06",
+   "check_by": "2027-01-01",
+   "fixed_monthly": null,
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "The standard offer is reset each year on 1 January.",
+   "provider_id": "cmp-default-supply",
+   "provider": "Central Maine Power",
+   "tariff_id": "standard-offer",
+   "name": "Central Maine Power standard offer, residential",
+   "regions": [
+    "US-ME"
+   ],
+   "page": "https://www.maine.gov/mpuc/regulated-utilities/electricity/delivery-rates",
+   "effective_from": "2026-07-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.12721"
+   },
+   "riders": "standard offer service price printed for the Central Maine Power territory, as of 1 July 2026",
+   "extra": {
+    "component": "supply"
+   }
   }
  ]
 }
