@@ -1,4 +1,4 @@
-Last updated: 2026-11-19
+Last updated: 2026-12-06
 
 # Iceland: electricity tariff status
 
@@ -11,6 +11,6 @@ Last updated: 2026-11-19
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Orkusalan | Engin orkuleið valin | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | is-orkusalan |
 | Orkusalan | GrænOrka | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | is-orkusalan |
-| Orkusalan | HleðsluOrka | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | is-orkusalan |
+| Orkusalan | HleðsluOrka | import | Current | 2026-05-01 | open | 2 | 2026-12-06 | is-orkusalan |
 | Orkusalan | NæturOrka | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | is-orkusalan |
-| Orkusalan | SparOrka | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | is-orkusalan |
+| Orkusalan | SparOrka | import | Current | 2026-05-01 | open | 2 | 2026-12-06 | is-orkusalan |
