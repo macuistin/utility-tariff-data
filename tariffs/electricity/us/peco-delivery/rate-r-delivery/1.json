@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "PECO delivery, Rate R Residence Service",
+  "provider": "PECO Energy Company",
+  "component": "network",
+  "regions": [
+    "US-PA"
+  ],
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.peco.com/cdn/assets/v3/assets/blt1b5616c79bacadb4/bltc70b88d49d2a1491/6abbe397d463362a37c0f102/Current_Electric_tariff_eff_Oct_1_2026_(003).pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "11.29",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.10236"
+      },
+      "standing": "0"
+    }
+  }
+}

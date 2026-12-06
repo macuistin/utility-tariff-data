@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "name": "PSE&G delivery, Rate Schedule RS-TOU Three Period",
+  "provider": "Public Service Electric and Gas Company (PSE&G)",
+  "component": "network",
+  "timezone": "America/New_York",
+  "regions": [
+    "US-NJ"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "5.63",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Winter mid-peak"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer mid-peak"
+    },
+    {
+      "hours": "00:00-06:00",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        11,
+        12
+      ],
+      "name": "Winter off-peak"
+    },
+    {
+      "hours": "00:00-06:00",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer off-peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "16:00-21:00",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        11,
+        12
+      ],
+      "name": "Winter on-peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "16:00-21:00",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer on-peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Summer mid-peak": "0.04057",
+        "Summer off-peak": "0.020285",
+        "Summer on-peak": "0.200236",
+        "Winter mid-peak": "0.04057",
+        "Winter off-peak": "0.020285",
+        "Winter on-peak": "0.147014"
+      },
+      "standing": "0"
+    }
+  }
+}

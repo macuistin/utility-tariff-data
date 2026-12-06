@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "name": "PSE&G Basic Generation Service price to compare, Residential RS",
+  "provider": "Public Service Electric and Gas Company (PSE&G)",
+  "component": "supply",
+  "regions": [
+    "US-NJ"
+  ],
+  "effective_from": "2026-07-15",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-ptc-website--2026-06-01--bgs-final.ashx"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.185604"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "energy_2": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.183375",
+              "upto_kwh": "600"
+            },
+            "block2": {
+              "from_kwh": "600",
+              "price": "0.192281"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.185604",
+        "Summer": "0.183375"
+      },
+      "standing": "0"
+    }
+  }
+}

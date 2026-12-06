@@ -1,11 +1,11 @@
-Last updated: 2026-12-04
+Last updated: 2026-12-06
 
 # United States: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.
-- Held: 127 providers and 158 tariffs. 158 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 139 providers and 172 tariffs. 172 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -40,9 +40,13 @@ Last updated: 2026-12-04
 | City of Santa Clara, California (Utility Company) | DOMESTIC SERVICE | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Cleco Power | Rate Schedule RS Residential Electric Service | import | Current | 2026-06-01 | open | 2 | 2026-12-02 | us-utility-rate-sheets |
 | Cleco Power LLC | TOUCH Program Residential (TOU) | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | openei-urdb-us |
+| Central Maine Power | Central Maine Power standard offer, residential | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | us-utility-rate-sheets |
+| Central Maine Power | Central Maine Power delivery, residential | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | us-utility-rate-sheets |
 | Cobb Electric Membership Corporation | Residential Service Schedule R-12 (Rate 10) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Colorado Springs Utilities | Fixed Seasonal Option (ETR-F) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Colorado Springs Utilities | Energy Wise Standard Time-of-Day Option (ETR) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Commonwealth Edison (ComEd) | ComEd price to compare, residential | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Commonwealth Edison (ComEd) | ComEd delivery, residential single family without electric space heat | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Connexus Energy | Section III Residential and Single Phase | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
 | Cuivre River Electric Coop Inc | Residential | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Cullman Electric Cooperative | Residential Rate Class | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | us-utility-rate-sheets |
@@ -96,6 +100,8 @@ Last updated: 2026-12-04
 | Northern States Power (Xcel Energy) North Dakota | Residential Services rate codes D01 and D03 | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | us-utility-rate-sheets |
 | Northern States Power (Xcel Energy) South Dakota | Residential Service rate codes E01 and E03 | import | Current | 2026-07-01 | open | 2 | 2026-12-02 | us-utility-rate-sheets |
 | Northern Virginia Elec Coop | Schedule R1-EV, Residential Electric Vehicle | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
+| NorthWestern Energy | NorthWestern Energy default supply, Montana residential ESS-1 | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | us-utility-rate-sheets |
+| NorthWestern Energy | NorthWestern Energy delivery, Montana residential REDS-1 | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | us-utility-rate-sheets |
 | NorthWestern Energy | Rate 10: Residential Electric | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
 | NorthWestern Energy | Rate 11: Residential Service with Space Heating | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
 | NorthWestern Energy | Rate 14: Residential Space Heating and Cooling | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
@@ -111,6 +117,8 @@ Last updated: 2026-12-04
 | Pacific Power (PacifiCorp) | Schedule 4 Residential, single family (Oregon) | import | Current | 2026-10-31 | open | 1 | 2026-10-31 | us-utility-rate-sheets |
 | Pacific Power (PacifiCorp) | Schedule 16 Residential Service | import | Current | 2026-11-07 | open | 1 | 2026-11-07 | us-utility-rate-sheets |
 | Pacific Power (PacifiCorp) | Schedule 19 Optional Residential Service Time of Use Pilot Program | import | Current | 2026-11-07 | open | 1 | 2026-11-07 | us-utility-rate-sheets |
+| PECO Energy Company | PECO default service price to compare, Residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
+| PECO Energy Company | PECO delivery, Rate R Residence Service | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | us-utility-rate-sheets |
 | Peninsula Light Company | Residential | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | openei-urdb-us |
 | Piedmont Electric Membership Corporation | Residential Service Schedule RS | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | us-utility-rate-sheets |
 | Potomac Edison Maryland | Potomac Edison Maryland Residential SOS, Schedule R electric supply charge | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | us-utility-rate-sheets |
@@ -119,12 +127,18 @@ Last updated: 2026-12-04
 | The Potomac Edison Company (West Virginia) | Residential Service Rate Schedule R | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | us-utility-rate-sheets |
 | PPL Electric Utilities | PPL Electric default service (price to compare), Residential RS | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
 | PPL Electric Utilities | PPL Electric Utilities delivery, Residential Service RS | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Public Service Electric and Gas Company (PSE&G) | PSE&G Basic Generation Service price to compare, Residential RS | import | Current | 2026-07-15 | open | 1 | 2026-07-15 | us-utility-rate-sheets |
+| Public Service Electric and Gas Company (PSE&G) | PSE&G Basic Generation Service price to compare, RS-TOU Three Period | import | Current | 2026-07-15 | open | 1 | 2026-07-15 | us-utility-rate-sheets |
+| Public Service Electric and Gas Company (PSE&G) | PSE&G delivery, Rate Schedule RS Residential Service | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Public Service Electric and Gas Company (PSE&G) | PSE&G delivery, Rate Schedule RS-TOU Three Period | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Public Service Co of NM | 1A (Residential Service) | import | Current | 2025-11-15 | open | 1 | 2025-11-15 | openei-urdb-us |
 | Public Service Co of NM | 1A (Residential Whole House Electric Vehicle Rate Pilot) | import | Current | 2025-11-15 | open | 1 | 2025-11-15 | openei-urdb-us |
 | Public Service Co of NM | 1B (Residential Service Time-Of-Use) | import | Current | 2025-11-15 | open | 1 | 2025-11-15 | openei-urdb-us |
 | Randolph Electric Member Corp | Residential A28 - SINGLE-PHASE SERVICE | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
 | Randolph Electric Member Corp | Residential A28EE - SINGLE-PHASE ENERGY EFFICIENT HOME SERVICE | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
 | Randolph Electric Member Corp | Residential A28TOU - SINGLE-PHASE TIME OF USE SERVICE | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
+| Rhode Island Energy | Rhode Island Energy Last Resort Service, residential | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Rhode Island Energy | Rhode Island Energy delivery, residential A-16 | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | us-utility-rate-sheets |
 | Roanoke Electric Member Corp | Residential Service | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Rochester Gas & Electric Corp | SERVICE CLASSIFICATION NO. 1 - RESIDENTIAL SERVICE RSS | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |
 | Rochester Gas & Electric Corp | SERVICE CLASSIFICATION NO. 1 - RESIDENTIAL SERVICE RSS (Non-Retail Access Choice) | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | openei-urdb-us |

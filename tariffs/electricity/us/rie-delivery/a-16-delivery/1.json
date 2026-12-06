@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Rhode Island Energy delivery, residential A-16",
+  "provider": "Rhode Island Energy",
+  "component": "network",
+  "regions": [
+    "US-RI"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://rienergy.com/site/ways-to-save/rates-and-shopping/service-rates/residential-service-rates"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "11.25",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.13774"
+      },
+      "standing": "0"
+    }
+  }
+}

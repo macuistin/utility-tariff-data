@@ -755,6 +755,44 @@
         }
       }
     },
+    "cmp-default-supply": {
+      "name": "Central Maine Power",
+      "tariffs": {
+        "standard-offer": {
+          "component": "supply",
+          "name": "Central Maine Power standard offer, residential",
+          "regions": [
+            "US-ME"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5513b328dcb134a7a886c458f93893334dd90016599f627eec4aa1c8f8574c21",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "cmp-delivery": {
+      "name": "Central Maine Power",
+      "tariffs": {
+        "residential-delivery": {
+          "component": "network",
+          "name": "Central Maine Power delivery, residential",
+          "regions": [
+            "US-ME"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fa26ebb040a42e192e886be3af037438e25bf34cc3f0fd0d194d970066adb5fb",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "cobb-emc": {
       "name": "Cobb Electric Membership Corporation",
       "tariffs": {
@@ -798,6 +836,44 @@
             "1": {
               "checksum": "sha256:c517d2518376eb91a29d045014eff13596d190a0e317db9b09ec03d0f0aa1222",
               "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "comed-default-supply": {
+      "name": "Commonwealth Edison (ComEd)",
+      "tariffs": {
+        "price-to-compare": {
+          "component": "supply",
+          "name": "ComEd price to compare, residential",
+          "regions": [
+            "US-IL"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4899471e72d928a7241f43783bc5f30170ff6ddc0c957a3a8e232539b03c58b6",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "comed-delivery": {
+      "name": "Commonwealth Edison (ComEd)",
+      "tariffs": {
+        "residential-single-family-delivery": {
+          "component": "network",
+          "name": "ComEd delivery, residential single family without electric space heat",
+          "regions": [
+            "US-IL"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:191caaac51891ba05c99c269c789b3ad3ec4615336ba4e39ae136f2ca8c4ec75",
+              "effective_from": "2026-01-01",
               "effective_to": null
             }
           }
@@ -1754,6 +1830,44 @@
         }
       }
     },
+    "northwestern-default-supply": {
+      "name": "NorthWestern Energy",
+      "tariffs": {
+        "ess-1-supply": {
+          "component": "supply",
+          "name": "NorthWestern Energy default supply, Montana residential ESS-1",
+          "regions": [
+            "US-MT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2690338cb1fa25798d161ebd242337c6fd7ada65b8a69c137280991f24ff464f",
+              "effective_from": "2026-10-15",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "northwestern-delivery": {
+      "name": "NorthWestern Energy",
+      "tariffs": {
+        "reds-1-delivery": {
+          "component": "network",
+          "name": "NorthWestern Energy delivery, Montana residential REDS-1",
+          "regions": [
+            "US-MT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b3cf5545386abf19ea88cc4ec75ad3aa83443ea9644ae43bd5f3b5061a55e398",
+              "effective_from": "2026-10-15",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "northwestern-energy": {
       "name": "NorthWestern Energy",
       "tariffs": {
@@ -2000,6 +2114,44 @@
         }
       }
     },
+    "peco-default-supply": {
+      "name": "PECO Energy Company",
+      "tariffs": {
+        "rate-r-price-to-compare": {
+          "component": "supply",
+          "name": "PECO default service price to compare, Residential",
+          "regions": [
+            "US-PA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:202a4771a940660610cab62c0d5af5133324f15e93833c490a62b20f49b1a6e0",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "peco-delivery": {
+      "name": "PECO Energy Company",
+      "tariffs": {
+        "rate-r-delivery": {
+          "component": "network",
+          "name": "PECO delivery, Rate R Residence Service",
+          "regions": [
+            "US-PA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:16cb0d41dd38f6efe61337c881e6806aead637b20011a8903e1e5b7e1bc0627e",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "peninsula-light-company": {
       "name": "Peninsula Light Company",
       "tariffs": {
@@ -2148,6 +2300,72 @@
         }
       }
     },
+    "pseg-default-supply": {
+      "name": "Public Service Electric and Gas Company (PSE&G)",
+      "tariffs": {
+        "rs-bgs-price-to-compare": {
+          "component": "supply",
+          "name": "PSE&G Basic Generation Service price to compare, Residential RS",
+          "regions": [
+            "US-NJ"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8dcfc125759f65d4d4322978a0645fe773cadb96994c1f1670f40b5d4b94302f",
+              "effective_from": "2026-07-15",
+              "effective_to": null
+            }
+          }
+        },
+        "rs-tou-3p-bgs-price-to-compare": {
+          "component": "supply",
+          "name": "PSE&G Basic Generation Service price to compare, RS-TOU Three Period",
+          "regions": [
+            "US-NJ"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:16e34055d34c50d5e64c82fec8e3b3768364b579562581bb2ba26b045f6d809c",
+              "effective_from": "2026-07-15",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "pseg-delivery": {
+      "name": "Public Service Electric and Gas Company (PSE&G)",
+      "tariffs": {
+        "rs-delivery": {
+          "component": "network",
+          "name": "PSE&G delivery, Rate Schedule RS Residential Service",
+          "regions": [
+            "US-NJ"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6f78223d719f90bae524d702ec9c40b9d93bc8ebdefa1093316d80f8bc462e6c",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "rs-tou-3p-delivery": {
+          "component": "network",
+          "name": "PSE&G delivery, Rate Schedule RS-TOU Three Period",
+          "regions": [
+            "US-NJ"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:002dce65a97d5083feda78fb40382a90c0a7c3c581c834f86fcfb8719a97163e",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "public-service-co-of-nm": {
       "name": "Public Service Co of NM",
       "tariffs": {
@@ -2233,6 +2451,44 @@
             "1": {
               "checksum": "sha256:f844fbbe441d8d40e0a3cf94ba711ca2571acbd212f06ba0eba84ce6c1f92642",
               "effective_from": "2025-05-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "rie-default-supply": {
+      "name": "Rhode Island Energy",
+      "tariffs": {
+        "a-16-last-resort-service": {
+          "component": "supply",
+          "name": "Rhode Island Energy Last Resort Service, residential",
+          "regions": [
+            "US-RI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:030120b29930429336e1a5a84d3b2ab00394ae540da4776fcadbfb4cec9da1cc",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "rie-delivery": {
+      "name": "Rhode Island Energy",
+      "tariffs": {
+        "a-16-delivery": {
+          "component": "network",
+          "name": "Rhode Island Energy delivery, residential A-16",
+          "regions": [
+            "US-RI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5e98a5369f994cdfeb0e7f803149f9242769eb832c6ec3acc4aea19b7d77c5e8",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }

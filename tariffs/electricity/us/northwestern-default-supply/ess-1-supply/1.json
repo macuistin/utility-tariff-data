@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "name": "NorthWestern Energy default supply, Montana residential ESS-1",
+  "provider": "NorthWestern Energy",
+  "component": "supply",
+  "regions": [
+    "US-MT"
+  ],
+  "effective_from": "2026-10-15",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://northwesternenergy.com/billing-payment/rates-tariffs/rates-tariffs-montana/electric-rates-tariffs"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.080115"
+      },
+      "standing": "0"
+    }
+  }
+}

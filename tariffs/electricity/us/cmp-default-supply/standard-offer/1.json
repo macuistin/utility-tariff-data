@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "name": "Central Maine Power standard offer, residential",
+  "provider": "Central Maine Power",
+  "component": "supply",
+  "regions": [
+    "US-ME"
+  ],
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.maine.gov/mpuc/regulated-utilities/electricity/delivery-rates"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.12721"
+      },
+      "standing": "0"
+    }
+  }
+}
