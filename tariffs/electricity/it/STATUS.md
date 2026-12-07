@@ -15,8 +15,8 @@ Last updated: 2026-12-07
 | ARERA, regulated service (tutele graduali) | Tutele graduali, single rate, Other homes | import | Current | 2026-10-01 | open | 2 | 2026-11-01 | it-arera |
 | ARERA, regulated service (tutele graduali) | Tutele graduali, single rate, Residence, registered home | import | Current | 2026-10-01 | open | 2 | 2026-11-01 | it-arera |
 | GSE | Ritiro dedicato, guaranteed minimum price for solar (a floor, the zonal price is paid when higher) | export | Current | 2026-01-01 | open | 1 | 2026-01-01 | it-gse-export |
-| Octopus Energy Italia | Octopus Fissa 12M, Residence, registered home | import | Current | 2026-11-26 | open | 3 | 2026-11-29 | it-octopus |
-| Octopus Energy Italia | Octopus Fissa 12M, Other homes | import | Current | 2026-11-29 | open | 1 | 2026-11-29 | it-octopus |
+| Octopus Energy Italia | Octopus Fissa 12M, Residence, registered home | import | Current | 2026-11-26 | open | 4 | 2026-12-07 | it-octopus |
+| Octopus Energy Italia | Octopus Fissa 12M, Other homes | import | Current | 2026-11-29 | open | 2 | 2026-12-07 | it-octopus |
 | Octopus Energy Italia | Octopus Fissa 24M, Residence, registered home | import | Current | 2026-11-26 | open | 3 | 2026-11-29 | it-octopus |
 | Octopus Energy Italia | Octopus Fissa 24M, Other homes | import | Current | 2026-11-29 | open | 1 | 2026-11-29 | it-octopus |
 | Octopus Energy Italia | PLACET Fissa Domestico, Residence, registered home | import | Current | 2026-11-26 | open | 2 | 2026-11-29 | it-octopus |
