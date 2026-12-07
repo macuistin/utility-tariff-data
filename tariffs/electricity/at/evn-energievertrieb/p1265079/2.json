@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Optima Aktiv",
+  "provider": "EVN Energievertrieb",
+  "effective_from": "2026-12-07",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "netz-niederosterreich-gmbh": {
+      "label": "Grid area of Netz Niederösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.43864"
+      },
+      "standing": "0.463605"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Mein Strom Stabil",
+  "provider": "LINZ STROM Vertrieb",
+  "effective_from": "2026-12-07",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "linz-netz-gmbh": {
+      "label": "Grid area of LINZ NETZ GmbH, grid costs included",
+      "rates": {
+        "All day": "0.25767"
+      },
+      "standing": "0.559934"
+    }
+  }
+}

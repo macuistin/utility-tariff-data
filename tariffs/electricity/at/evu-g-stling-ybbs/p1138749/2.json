@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Ybbstal Optima - Haushalt",
+  "provider": "EVU-Göstling/Ybbs",
+  "effective_from": "2026-12-07",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "licht-und-kraftstromvertrieb-der-marktgemeinde-gostling-an-der-ybbs": {
+      "label": "Grid area of Licht- und Kraftstromvertrieb der Marktgemeinde Göstling an der Ybbs, grid costs included",
+      "rates": {
+        "All day": "0.278953"
+      },
+      "standing": "0.453742"
+    }
+  }
+}

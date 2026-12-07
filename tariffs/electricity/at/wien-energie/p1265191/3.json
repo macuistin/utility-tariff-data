@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "OPTIMA Aktiv Basismix ungebunden",
+  "provider": "Wien Energie",
+  "effective_from": "2026-12-07",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Supplier's part only, without grid costs",
+      "rates": {
+        "All day": "0.302415"
+      },
+      "standing": "0.137113"
+    },
+    "wiener-netze-gmbh": {
+      "label": "Grid area of Wiener Netze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.391791"
+      },
+      "standing": "0.434612"
+    }
+  }
+}

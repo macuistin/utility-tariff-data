@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Optima",
+  "provider": "LKV Opponitz",
+  "effective_from": "2026-12-07",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "licht-und-kraftstromvertrieb-der-gemeinde-opponitz": {
+      "label": "Grid area of Licht- und Kraftstromvertrieb der Gemeinde Opponitz, grid costs included",
+      "rates": {
+        "All day": "0.27894"
+      },
+      "standing": "0.453742"
+    }
+  }
+}

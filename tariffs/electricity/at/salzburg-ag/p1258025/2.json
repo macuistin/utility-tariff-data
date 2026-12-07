@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Strom Index Privat",
+  "provider": "Salzburg AG",
+  "effective_from": "2026-12-07",
+  "source": {
+    "id": "at-econtrol",
+    "url": "https://www.e-control.at/tarifkalkulator"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "salzburg-netz-gmbh": {
+      "label": "Grid area of Salzburg Netz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.213504"
+      },
+      "standing": "0.368263"
+    }
+  }
+}
