@@ -726,11 +726,11 @@
     },
     "SM": {
       "availability": "partial",
-      "checksum": "sha256:40d5eb4892af67cb833b9ecac1887402f7ac62a58d048c63d15b06c2b6e34e21",
+      "checksum": "sha256:ea2fe93898a70d57208931e672a07e5fe8289701d5e93915939ad5ee59135232",
       "path": "sm/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the domestic tariff of AASS for committed power up to 4.5 kW: a price per kW of power a month and an energy price made of the monthly average Italian wholesale price (PUN) plus a fixed amount, in two steps of the month's use (first 200 kWh, then above). Each month is a revision made from the newest PUN the page lists, about a month late. The page does not say whether the prices include VAT or network use, and its worked example matches the plan without either, so the block adds no VAT. Other powers and uses, time-band tariffs and the fixed-price offer are not held.",
-      "tariffs": 0
+      "tariffs": 1
     },
     "SN": {
       "availability": "partial",

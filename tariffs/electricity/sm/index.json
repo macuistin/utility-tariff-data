@@ -32,5 +32,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "aass": {
+      "name": "AASS (San Marino state utility)",
+      "tariffs": {
+        "domestic-up-to-4-5-kw": {
+          "name": "Domestic, up to 4.5 kW, indexed to the monthly PUN",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f0dd0c98353960291f3d729c53fe7d28ca8fc2fd241bffbbba96bc72fe23cb13",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "Domestic, up to 4.5 kW, indexed to the monthly PUN",
+  "provider": "AASS (San Marino state utility)",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "sm-aass",
+    "url": "https://www.aass.sm/site/home/tariffe/servizio-energia-elettrica.html"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "blocks": {
+            "above": {
+              "from_kwh": "200",
+              "price": "0.284299"
+            },
+            "first": {
+              "from_kwh": "0",
+              "price": "0.2461",
+              "upto_kwh": "200"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month",
+          "pricing": "marginal"
+        },
+        "power": {
+          "bands": {
+            "all": {
+              "price": "0.880033"
+            }
+          },
+          "kind": "connected_load",
+          "load": "committed_power",
+          "per": "month"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.2461"
+      },
+      "standing": "0"
+    }
+  }
+}

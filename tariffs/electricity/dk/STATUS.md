@@ -1,11 +1,11 @@
-Last updated: 2026-12-03
+Last updated: 2026-12-07
 
 # Denmark: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.
-- Held: 45 providers and 68 tariffs. 65 current, 0 upcoming, 3 ended, as of the date above.
+- Held: 45 providers and 68 tariffs. 64 current, 0 upcoming, 4 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ Last updated: 2026-12-03
 | NRGi Elhandel | NRGi Kvartal med klima | import | Current | 2025-11-07 | 2027-04-09 | 2 | 2026-12-02 | dk-elpris |
 | Ørsted Erhverv | Fast MånedsEl +Vind | import | Current | 2026-11-01 | 2026-12-31 | 2 | 2026-12-01 | dk-elpris |
 | Ørsted Erhverv | Flexpris | import | Current | 2026-11-01 | 2026-12-31 | 2 | 2026-12-01 | dk-elpris |
-| OK | OK El Fastpris | import | Current | 2026-11-23 | 2026-12-07 | 2 | 2026-11-30 | dk-elpris |
+| OK | OK El Fastpris | import | Ended | 2026-11-23 | 2026-12-07 | 2 | 2026-11-30 | dk-elpris |
 | Radius Elnet A/S | Nettarif C (DT_C_01), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | RAH Net A/S | Nettarif C (RAH-C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | Ravdex A/S | Nettarif C (NT-C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | dk-energinet-datahub-pricelist |
