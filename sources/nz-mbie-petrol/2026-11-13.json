@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "service": "motor-fuel",
+  "source": "nz-mbie-petrol",
+  "fuel": "regular petrol (91), MBIE adjusted retail price, modelled, with taxes",
+  "currency": "NZD",
+  "unit": "l",
+  "price_date": "2026-11-13",
+  "fetched": "2026-12-07",
+  "source_url": "https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-statistics-and-modelling/energy-statistics/weekly-fuel-price-monitoring",
+  "credit": "Source: Ministry of Business, Innovation and Employment, weekly fuel price monitoring. Licensed under Creative Commons Attribution 4.0 New Zealand.",
+  "conversion": {
+    "from_unit": "cent per l",
+    "litres_per_unit": "1",
+    "note": "MBIE publishes New Zealand cents per litre. This store divides by 100 for dollars."
+  },
+  "rows": [
+    {
+      "label": "average",
+      "scope": {
+        "country": "NZ"
+      },
+      "price": "3.3721",
+      "source_price": "337.21"
+    }
+  ]
+}
