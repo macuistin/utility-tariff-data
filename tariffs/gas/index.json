@@ -3,7 +3,7 @@
   "countries": {
     "AU": {
       "availability": "partial",
-      "checksum": "sha256:c3f5b6fd971e750e0fb6a9267f32cee229ccfad93012e7895078948ae1b429cb",
+      "checksum": "sha256:3d7a9170f7b47246d99bf33ee6880687a62c34216866255a4500565a3324c22b",
       "path": "au/index.json",
       "providers": 3,
       "reason": "Retailer gas plans, added by hand for chosen retailers. Plans with seasonal periods, banded supply charges or tiers quoted for different periods are skipped. Each plan is one area of a retailer, named by its distributor.",
@@ -11,7 +11,7 @@
     },
     "CA": {
       "availability": "partial",
-      "checksum": "sha256:06279fb9395bd0b2357342691b3f9b926a5dc9b252e5163c3309bd4d993c1f77",
+      "checksum": "sha256:dfe879f418fd482dcc98b19449ada24e38a82167886b932d590827f6ce1c7ff4",
       "path": "ca/index.json",
       "providers": 1,
       "reason": "Only FortisBC's residential natural gas rates in British Columbia are held, for Mainland and Vancouver Island and for Fort Nelson, from its rates page. The charges per gigajoule are held per kWh. Sales tax differs by province and is not in the prices, so a bill carries no tax line. Canada spans six time zones, so a tariff names its own where it differs.",
@@ -23,7 +23,7 @@
     },
     "DK": {
       "availability": "partial",
-      "checksum": "sha256:5d720b5de7525568cfe7125f145b4e9fca4e8be2e0b9d7d72b5c27561838be42",
+      "checksum": "sha256:bc981dfa9ee2041767e462602d144ca8d8856dd2120251fe98648b03db466536",
       "path": "dk/index.json",
       "providers": 9,
       "reason": "Household and small business gas products of every supplier, from the regulator's gas price portal, for a yearly use up to 6,000 m3. Each plan is a whole bill including VAT: the unit rate holds the gas price, the distribution tariff, the emergency supply tariff and the gas taxes, and the standing charge holds the distributor's system tariff, the meter charge and the supplier's fees. Most products have a price that changes each month, and a plan holds the price listed on the day it was read. Introductory offers and spot products are not held.",
@@ -35,7 +35,7 @@
     },
     "ES": {
       "availability": "partial",
-      "checksum": "sha256:8928c6f1ec9aa6d5b3f7ea22c82773c4299947045dd82c78e6116e6227da894d",
+      "checksum": "sha256:3ede534dcb3f480deab70099eadfd8bd7e442a35ef87c15c29ff13ca529ae5d0",
       "path": "es/index.json",
       "providers": 1,
       "reason": "The regulated household gas tariff (TUR) for the three groups by yearly use, from the CNMC comparator, with VAT and the special tax on hydrocarbons per kWh. The fixed term is per customer per month. The meter rental is not held, so a bill is short of it. Gas offers on the free market are not held, because the comparator gives their prices as free text only.",
@@ -47,14 +47,14 @@
     },
     "GB": {
       "availability": "available",
-      "checksum": "sha256:82d77e00529e34bca11598c8c7e7ae1b55ff6d152b907d5c28258c0a6edc0b4e",
+      "checksum": "sha256:a18670c878a89e43afdb2f9177b43110307b7f9fb6b13f967f727be4837053e7",
       "path": "gb/index.json",
       "providers": 9,
       "tariffs": 81
     },
     "HK": {
       "availability": "partial",
-      "checksum": "sha256:a3dc6662c27c8af35870a86207e397467bd6811ee1b2041e6dbd6a63fdb5732c",
+      "checksum": "sha256:e5771bb917cd439850d816fa8e2ee5253852041203b65bf62136020669d73e9e",
       "path": "hk/index.json",
       "providers": 1,
       "reason": "The town gas tariff for households. The fuel cost adjustment, which changes each month and is added to every unit of gas, is not held, so a bill is the basic tariff only. Concession schemes and business tariffs are not held.",
@@ -66,7 +66,7 @@
     },
     "HR": {
       "availability": "partial",
-      "checksum": "sha256:8301ae75457aa5448d85698af635e3557b6973678485dbf5fd5dbd89d39a82bf",
+      "checksum": "sha256:e6b03c1cc43a3882a19b50aca2c38ab8b1b4fe6175d2f0272cbcaac45848213d",
       "path": "hr/index.json",
       "providers": 1,
       "reason": "The public service gas supply price set by the regulator (HERA) for households, in each of the distribution areas, for each of the twelve tariff models by yearly use. Each tariff model is a tariff and each distribution area an area. The price per kWh is the end price without VAT: the price of gas, the distribution cost and the supply cost. The fixed monthly fee includes the extra charge for a dwelling. VAT is the reduced rate on gas, which the government has extended to 31 March 2027. The government's subsidy of the end price per kWh in each area is not held, so a bill is above what households pay. Gas offers on the free market are not held.",
@@ -78,14 +78,14 @@
     },
     "IE": {
       "availability": "available",
-      "checksum": "sha256:c25e472c24263a1ec08ecf835e8872ffbc89e2249ae8c34838cec91882269cd5",
+      "checksum": "sha256:8bc5b17d3afd4f110379633342b901023cb42b6e14bf739857a3c9afbf666881",
       "path": "ie/index.json",
       "providers": 3,
       "tariffs": 9
     },
     "MX": {
       "availability": "partial",
-      "checksum": "sha256:929d249aca3d88b2ee9b61f8dd7047bc58a0b3a952e7cb9ce79343310dede637",
+      "checksum": "sha256:c6591efe7743b86dd36b1e20f61ce0c1780dc583210397b69caa791c73fde672",
       "path": "mx/index.json",
       "providers": 1,
       "reason": "Piped natural gas for households in the Ecogas Chihuahua zone: the regulator's maximum service and distribution charges plus Ecogas's monthly gas price, before 16% IVA. Transport, storage and import charges, which a distributor may pass through, are not held. Other distributors and zones are not held: most publish no monthly gas price. Most homes use LP gas, which is in the heating oil series.",
@@ -97,7 +97,7 @@
     },
     "PL": {
       "availability": "partial",
-      "checksum": "sha256:fdb9eff5a4b742e2a2f89ac387e0a34e7ad137252469cabf1e3dcfc857486202",
+      "checksum": "sha256:9aab1154c802b659a1b16fd82dbd01f5823b49e75c21ed9a784988eadd7af539",
       "path": "pl/index.json",
       "providers": 1,
       "reason": "One supplier's gas tariff approved by the regulator, for household groups by yearly use, each group an area, and the prepayment group. These are supply prices only: the price of gas and the supplier's subscription, excluding VAT and at the excise exempt rate for households. The distribution charges are set by the distribution system operator's own tariff and are not held, so a bill needs both and a bill priced from one plan is not a real bill.",
@@ -109,7 +109,7 @@
     },
     "PT": {
       "availability": "partial",
-      "checksum": "sha256:a2310e552aefc545038a25eba58fdf3f703e092d28d801a7aa7d8829b7e99ef8",
+      "checksum": "sha256:d80c03140663a96ca69ba05262566fcd549f78853f17897ff13b6f2f3b99e49a",
       "path": "pt/index.json",
       "providers": 12,
       "reason": "Household gas offers of every supplier and the regulated tariff, from the regulator's price simulator, for low-pressure supplies up to 10,000 m3 a year. Each consumption step is an area. VAT and levies are not in the prices and the VAT rate depends on the supply, so a bill carries no tax line. Offers indexed to the wholesale price, offers that include a paid service, dual fuel bundles and prices the simulator lists to more than six decimal places are not held.",
@@ -121,7 +121,7 @@
     },
     "SG": {
       "availability": "available",
-      "checksum": "sha256:fe2e3cb364450c444cd9417bba315ef84dbb84538ce7c012785bf5cae8bde482",
+      "checksum": "sha256:7a741bc9925d71628d6e672e14b7ed25d73c5f79fa81d70e0a23eb8e25041a64",
       "path": "sg/index.json",
       "providers": 1,
       "tariffs": 1
