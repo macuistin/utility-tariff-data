@@ -1,19 +1,19 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-07
 
 # Portugal: gas tariff status
 
 - Coverage: partial. Household gas offers of every supplier and the regulated tariff, from the regulator's price simulator, for low-pressure supplies up to 10,000 m3 a year. Each consumption step is an area. VAT and levies are not in the prices and the VAT rate depends on the supply, so a bill carries no tax line. Offers indexed to the wholesale price, offers that include a paid service, dual fuel bundles and prices the simulator lists to more than six decimal places are not held.
-- Held: 12 providers and 71 tariffs. 71 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 12 providers and 75 tariffs. 75 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audax Renovables | TOP T1 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers-gas |
 | Audax Renovables | TOP T2 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers-gas |
 | Audax Renovables | TOP T3 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | pt-erse-offers-gas |
-| Dourogás | Gás Natural - MAIS POUPANÇA | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | pt-erse-offers-gas |
-| Dourogás | TARIFARIO_MAISLEVE | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | pt-erse-offers-gas |
-| Dourogás | TARIFARIO_SIMPLES | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | pt-erse-offers-gas |
-| Dourogás | Gás Natural - Termo Fixo Zero | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | pt-erse-offers-gas |
+| Dourogás | Gás Natural - MAIS POUPANÇA | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | pt-erse-offers-gas |
+| Dourogás | TARIFARIO_MAISLEVE | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | pt-erse-offers-gas |
+| Dourogás | TARIFARIO_SIMPLES | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | pt-erse-offers-gas |
+| Dourogás | Gás Natural - Termo Fixo Zero | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | pt-erse-offers-gas |
 | EDP Comercial | Gás | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | pt-erse-offers-gas |
 | EDP Comercial | Gás DD+FE (desconto por débito direto e fatura eletrónica) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | pt-erse-offers-gas |
 | EDP Comercial | Gás DD ou FE (desconto por débito direto ou fatura eletrónica) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | pt-erse-offers-gas |
@@ -52,9 +52,13 @@ Last updated: 2026-12-02
 | Iberdrola | Mais Casa Gás - FE ou DDC (Com adesão a Fatura eletrónica ou domiciliação bancária) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | pt-erse-offers-gas |
 | JAF Plus | Mais Energia (Mais Energia) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | pt-erse-offers-gas |
 | Nossa Energia | Tarifa Digital (Faturação mensal) | import | Current | 2026-11-09 | open | 1 | 2026-11-09 | pt-erse-offers-gas |
+| Plenitude | TARIFA ENERGY (GAS) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | pt-erse-offers-gas |
 | Plenitude | TARIFA ENERGY (GAS) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | pt-erse-offers-gas |
+| Plenitude | TARIFA FÁCIL PLUS GAS (GAS) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | pt-erse-offers-gas |
 | Plenitude | TARIFA POWER (GAS) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | pt-erse-offers-gas |
+| Plenitude | TARIFA POWER (GAS) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | pt-erse-offers-gas |
 | Plenitude | TARIFA TS FÁCIL PLUS GAS (GAS) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | pt-erse-offers-gas |
+| Plenitude | TARIFA TS FÁCIL PLUS GAS (GAS) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | pt-erse-offers-gas |
 | Plenitude | TARIFA WEB FACIL PLUS GAS (GAS) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | pt-erse-offers-gas |
 | Plenitude | TARIFA FÁCIL PLUS GAS (GAS) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | pt-erse-offers-gas |
 | Plenitude | TARIFA FÁCIL PLUS GAS (GAS) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | pt-erse-offers-gas |

@@ -101,6 +101,11 @@
             "1": {
               "checksum": "sha256:41b4952284f907a795990d29a68e5691476dfd38e0de46829e877ab71cc3affc",
               "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01"
+            },
+            "2": {
+              "checksum": "sha256:a49d8885eeb096739d0839d711cbcd2c7a2f5e8fc02b12bab7af37fe977eca38",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
@@ -111,6 +116,11 @@
             "1": {
               "checksum": "sha256:d85a5345b5de5bbeaaecf5811dbd4e1decc5af56a2df362bba602f6f94086fb5",
               "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01"
+            },
+            "2": {
+              "checksum": "sha256:6334001770bcbb73e8a774aa6fc99f281ead54fef4099a1c1384dcf09d0943b0",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
@@ -121,6 +131,11 @@
             "1": {
               "checksum": "sha256:98e29209d327e22f086ae9744406894fb13f2c577a85f52a24deb473e4406ded",
               "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01"
+            },
+            "2": {
+              "checksum": "sha256:09f79d4b77b35abc6139777c0c50c004f9df2ef8d900c8a9be0749ca2afafea1",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
@@ -131,6 +146,11 @@
             "1": {
               "checksum": "sha256:52c32fc55bb5ebca1c95b27de91bb96db4e59997817597fb5b38e0d885a4b93c",
               "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01"
+            },
+            "2": {
+              "checksum": "sha256:e8ebed4598624d83b192b4df2b5c29e901260c859a5b9049d4a713308c97a2ad",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
@@ -560,12 +580,32 @@
     "plenitude": {
       "name": "Plenitude",
       "tariffs": {
+        "eniplenitude-07": {
+          "name": "TARIFA ENERGY (GAS)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8ab4e8571483358dfbf9be5ef30f23b83d076c7465f3e55ab39adbab5345395b",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
         "eniplenitude-09": {
           "name": "TARIFA ENERGY (GAS)",
           "revisions": {
             "1": {
               "checksum": "sha256:b46484f16d9b38492670f6ca5fb001eb1cc94e8e8804ffe4741558f368de0a0e",
               "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "eniplenitude-11": {
+          "name": "TARIFA FÁCIL PLUS GAS (GAS)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:848458df9a6164d11e44489c891da597485472e52f0b9ff772025a2bedccb685",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
@@ -580,12 +620,32 @@
             }
           }
         },
+        "eniplenitude-15": {
+          "name": "TARIFA POWER (GAS)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5c03da7321510f71023e21283f296bc69959345b04b72b0ea58ca324db9cab06",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
         "eniplenitude-17": {
           "name": "TARIFA TS FÁCIL PLUS GAS (GAS)",
           "revisions": {
             "1": {
               "checksum": "sha256:be65c4fbc6fa02a4a50e1a81175d6760b9abf21050ff12b453eaf537f7c451ce",
               "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "eniplenitude-18": {
+          "name": "TARIFA TS FÁCIL PLUS GAS (GAS)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:be50f69e8901274fcc5177f75b6a3dc1d6534620410f4b4a4f418415ebd2f79c",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
