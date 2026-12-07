@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "service": "equipment-incentive",
+  "source": "ca-on-home-renovation-savings",
+  "period": "2026",
+  "fetched": "2026-12-06",
+  "source_url": "https://saveonenergy.ca/For-Your-Home/Home-Renovation-Savings",
+  "credit": "Source: Save on Energy, Home Renovation Savings Program (Ontario).",
+  "rows": [
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "CA",
+        "region": "Ontario"
+      },
+      "currency": "CAD",
+      "amount": "7500",
+      "means_tested": false,
+      "size": "cold climate air source heat pump",
+      "note": "Rebate of up to this amount. The page says two or more upgrades are needed to receive rebates."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "heat-pump-installed",
+      "scope": {
+        "country": "CA",
+        "region": "Ontario"
+      },
+      "currency": "CAD",
+      "amount": "12000",
+      "means_tested": false,
+      "size": "ground source heat pump",
+      "note": "Rebate of up to this amount. The page says two or more upgrades are needed to receive rebates."
+    },
+    {
+      "kind": "grant-fixed",
+      "item": "solar-installed",
+      "scope": {
+        "country": "CA",
+        "region": "Ontario"
+      },
+      "currency": "CAD",
+      "amount": "10000",
+      "means_tested": false,
+      "size": "solar panels and battery storage together",
+      "note": "Rebate of up to this amount for solar panels and battery storage, one figure for both. The page says two or more upgrades are needed to receive rebates."
+    }
+  ]
+}
