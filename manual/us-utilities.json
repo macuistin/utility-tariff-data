@@ -1094,9 +1094,9 @@
     "US-FL"
    ],
    "page": "https://www.floridapsc.com/library/filings/2026/03866-2026/03866-2026.pdf",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "effective_from": "2026-09-01",
-   "check_by": "2027-04-30",
+   "check_by": "2027-03-31",
    "bands": [
     {
      "name": "All day"
@@ -1154,8 +1154,46 @@
      ]
     }
    ],
-   "riders": "non-fuel energy charge only, the cost recovery factors on Sheets 6.105 and 6.106 and the fuel and securitisation factors excluded",
-   "skipped": "Read from the clean copy tariff in a PSC filing, not from the utility site. The off-peak EV credit of $7.50 a month is left out."
+   "riders": "fuel, energy conservation, capacity, environmental, storm protection and asset securitisation factors of Rate Schedule BA-1 (Sheet 6.105 effective 2026-09-01, in PSC document 04530-2026) included as their own lines; gross receipts tax, regulatory assessment fee, franchise fee and municipal tax excluded",
+   "skipped": "Read from the clean copy tariff in a PSC filing, not from the utility site. The off-peak EV credit of $7.50 a month is left out. A later Sheet 6.105 may change the fuel factor: read it and add a revision.",
+   "charges": [
+    {
+     "name": "fuel",
+     "limits": "month",
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.03465"
+      ],
+      [
+       "1000",
+       null,
+       "0.04535"
+      ]
+     ]
+    },
+    {
+     "name": "energy_conservation",
+     "amount": "0.00386"
+    },
+    {
+     "name": "capacity",
+     "amount": "0.00133"
+    },
+    {
+     "name": "environmental",
+     "amount": "0.0004"
+    },
+    {
+     "name": "storm_protection",
+     "amount": "0.00936"
+    },
+    {
+     "name": "asset_securitisation",
+     "amount": "0.00238"
+    }
+   ]
   },
   {
    "provider_id": "tampa-electric",
@@ -5133,6 +5171,172 @@
     "Summer": "0.172653"
    },
    "riders": "Schedule 1 base distribution, generation and transmission kWh charges (effective 1 July 2026) plus the per kWh riders that apply to Schedule 1, 9.6051 cents in all: A fuel 3.7648, C1A 0.0454, C4A 0.1322, CCR 0.1765, CE 0.6054, CERC 0.0754, DIST 0.7685, E 0.0696, GEN 0.5729, OSW 1.1362, PIPP 0.0158, RPS 0.5520, SMR 0.0147, SNA 0.4027, T1 1.2730, RGGI 0. From the filed tariff as read on 6 Dec 2026; the riders took effect between 1 Jan and 1 Nov 2026"
+  },
+  {
+   "provider_id": "florida-power-and-light",
+   "provider": "Florida Power & Light",
+   "tariff_id": "residential-rs-1",
+   "name": "Residential Service RS-1",
+   "regions": [
+    "US-FL"
+   ],
+   "page": "https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/residential-rates-oct2026.pdf",
+   "read_on": "2026-12-07",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-03-31",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.07865"
+   },
+   "fixed_monthly": "10.52",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.07865"
+      ],
+      [
+       "1000",
+       null,
+       "0.08865"
+      ]
+     ]
+    }
+   ],
+   "charges": [
+    {
+     "name": "fuel",
+     "limits": "month",
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.02893"
+      ],
+      [
+       "1000",
+       null,
+       "0.03893"
+      ]
+     ]
+    },
+    {
+     "name": "conservation",
+     "amount": "0.00148"
+    },
+    {
+     "name": "capacity",
+     "amount": "0.00052"
+    },
+    {
+     "name": "environmental",
+     "amount": "0.00345"
+    },
+    {
+     "name": "storm_protection",
+     "amount": "0.00995"
+    },
+    {
+     "name": "transition",
+     "amount": "-0.0004"
+    }
+   ],
+   "riders": "fuel, conservation, capacity, environmental, storm protection and the transition credit included as their own lines; gross receipts tax, regulatory assessment fee, franchise fee and municipal tax excluded",
+   "skipped": "The minimum base bill of $30 a month, the time-of-use rider RTR-1 and the EV programmes are left out. The sheet prints the month it applies from, not a day."
+  },
+  {
+   "provider_id": "florida-power-and-light",
+   "provider": "Florida Power & Light",
+   "tariff_id": "residential-rs-1-northwest-florida",
+   "name": "Residential Service RS-1 (Northwest Florida)",
+   "regions": [
+    "US-FL"
+   ],
+   "page": "https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/residential-rates-oct2026-nw.pdf",
+   "read_on": "2026-12-07",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-03-31",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.07865"
+   },
+   "fixed_monthly": "10.52",
+   "standing_daily": null,
+   "tiers": [
+    {
+     "limits": "month",
+     "bands": [
+      "All day"
+     ],
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.07865"
+      ],
+      [
+       "1000",
+       null,
+       "0.08865"
+      ]
+     ]
+    }
+   ],
+   "charges": [
+    {
+     "name": "fuel",
+     "limits": "month",
+     "blocks": [
+      [
+       "0",
+       "1000",
+       "0.02893"
+      ],
+      [
+       "1000",
+       null,
+       "0.03893"
+      ]
+     ]
+    },
+    {
+     "name": "conservation",
+     "amount": "0.00148"
+    },
+    {
+     "name": "capacity",
+     "amount": "0.00052"
+    },
+    {
+     "name": "environmental",
+     "amount": "0.00345"
+    },
+    {
+     "name": "storm_protection",
+     "amount": "0.00995"
+    },
+    {
+     "name": "transition",
+     "amount": "0.00421"
+    }
+   ],
+   "riders": "fuel, conservation, capacity, environmental, storm protection and the transition rider included as their own lines; gross receipts tax, regulatory assessment fee, franchise fee and municipal tax excluded",
+   "skipped": "The minimum base bill of $30 a month, the time-of-use rider RTR-1 and the EV programmes are left out. The sheet prints the month it applies from, not a day."
   }
  ]
 }
