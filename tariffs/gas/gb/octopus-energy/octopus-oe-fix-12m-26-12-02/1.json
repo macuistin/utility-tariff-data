@@ -4,11 +4,13 @@
   "provider": "Octopus Energy",
   "service": "gas",
   "effective_from": "2026-12-02",
+  "effective_to": "2026-12-06",
   "source": {
     "id": "octopus-energy-gb-gas",
     "url": "https://api.oegb-kraken.energy/v1/products/OE-FIX-12M-26-12-02/"
   },
   "replaces": "octopus-energy/octopus-oe-fix-12m-26-11-27",
+  "replaced_by": "octopus-energy/octopus-oe-fix-12m-26-12-05",
   "bands": [
     {
       "name": "Single rate"

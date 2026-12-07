@@ -1,21 +1,25 @@
-Last updated: 2026-12-05
+Last updated: 2026-12-07
 
 # United Kingdom: gas tariff status
 
 - Coverage: available.
-- Held: 9 providers and 75 tariffs. 42 current, 0 upcoming, 33 ended, as of the date above.
+- Held: 9 providers and 81 tariffs. 42 current, 0 upcoming, 39 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Co-op Energy | Co-op 12M Fixed November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | octopus-energy-gb-gas |
-| Co-op Energy | Co-op 12M Fixed December 2026 v2 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | octopus-energy-gb-gas |
+| Co-op Energy | Co-op 12M Fixed December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | octopus-energy-gb-gas |
+| Co-op Energy | Co-op 12M Fixed December 2026 v4 | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | octopus-energy-gb-gas |
 | Co-op Energy | Co-op 18M Fixed November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | octopus-energy-gb-gas |
-| Co-op Energy | Co-op 18M Fixed December 2026 v2 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | octopus-energy-gb-gas |
+| Co-op Energy | Co-op 18M Fixed December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | octopus-energy-gb-gas |
+| Co-op Energy | Co-op 18M Fixed December 2026 v4 | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | octopus-energy-gb-gas |
 | Co-op Energy | Co-op Flexible | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | octopus-energy-gb-gas |
 | Co-op Energy | Co-op Community Power November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | octopus-energy-gb-gas |
-| Co-op Energy | Co-op Community Power December 2026 v2 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | octopus-energy-gb-gas |
+| Co-op Energy | Co-op Community Power December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | octopus-energy-gb-gas |
+| Co-op Energy | Co-op Community Power December 2026 v4 | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | octopus-energy-gb-gas |
 | Co-op Energy | Co-op Community Power 18M Fixed November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | octopus-energy-gb-gas |
-| Co-op Energy | Co-op Community Power 18M Fixed December 2026 v2 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | octopus-energy-gb-gas |
+| Co-op Energy | Co-op Community Power 18M Fixed December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | octopus-energy-gb-gas |
+| Co-op Energy | Co-op Community Power 18M Fixed December 2026 v4 | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | octopus-energy-gb-gas |
 | EDF | Simply Fixed 2Yr Jan29 | import | Current | 2026-12-05 | open | 1 | 2026-12-05 | kraken-gas-gb |
 | EDF | Simply Fixed 2Yr Nov28v5 | import | Ended | 2026-11-24 | 2026-11-27 | 1 | 2026-11-24 | kraken-gas-gb |
 | EDF | Simply Fixed 2Yr Nov28v6 | import | Current | 2026-11-27 | open | 1 | 2026-11-27 | kraken-gas-gb |
@@ -52,10 +56,12 @@ Last updated: 2026-12-05
 | my london | my london flexible plan | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | octopus-energy-gb-gas |
 | Octopus Energy | Octopus 12M Fixed November 2026 v2 | import | Current | 2026-11-21 | open | 1 | 2026-11-21 | octopus-energy-gb-gas |
 | Octopus Energy | Octopus 12M Fixed November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | octopus-energy-gb-gas |
-| Octopus Energy | Octopus 12M Fixed December 2026 v2 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | octopus-energy-gb-gas |
+| Octopus Energy | Octopus 12M Fixed December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | octopus-energy-gb-gas |
+| Octopus Energy | Octopus 12M Fixed December 2026 v4 | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | octopus-energy-gb-gas |
 | Octopus Energy | Octopus 18M Fixed November 2026 v2 | import | Current | 2026-11-21 | open | 1 | 2026-11-21 | octopus-energy-gb-gas |
 | Octopus Energy | Octopus 18M Fixed November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | octopus-energy-gb-gas |
-| Octopus Energy | Octopus 18M Fixed December 2026 v2 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | octopus-energy-gb-gas |
+| Octopus Energy | Octopus 18M Fixed December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | octopus-energy-gb-gas |
+| Octopus Energy | Octopus 18M Fixed December 2026 v4 | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | octopus-energy-gb-gas |
 | Octopus Energy | Flexible Octopus | import | Current | 2026-11-22 | open | 1 | 2026-11-22 | octopus-energy-gb-gas |
 | Ofgem price cap | Gas price cap, direct debit and other | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | ofgem-price-cap-gas |
 | Ofgem price cap | Gas price cap, prepayment | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | ofgem-price-cap-gas |
