@@ -38,7 +38,7 @@ Last updated: 2026-12-07
 | Hammel Elforsyning Net A/S | Nettarif C (C-Tarif), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | dk-energinet-datahub-pricelist |
 | Jysk Energi | Fast Grøn Strøm | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | dk-elpris |
 | Jysk Energi | Fast Strøm | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | dk-elpris |
-| Jysk Energi | Tryg Vedvarende Strøm | import | Current | 2026-11-04 | 2026-12-31 | 1 | 2026-11-04 | dk-elpris |
+| Jysk Energi | Tryg Vedvarende Strøm | import | Current | 2026-11-04 | 2027-01-15 | 2 | 2026-11-04 | dk-elpris |
 | Konstant Net A/S - 151 | Nettarif C (C_FBTNTR_B), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | Konstant Net A/S - 245 | Nettarif C (C_FBTNTR_B), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
 | L-Net A/S | Nettarif C (3000), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | dk-energinet-datahub-pricelist |
