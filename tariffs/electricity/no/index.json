@@ -579,6 +579,11 @@
             "1": {
               "checksum": "sha256:bb13cb1d0dbf01751743c4e322d6265be23d20576e66d0d5b268fa6e881ae4a3",
               "effective_from": "2026-11-19",
+              "effective_to": "2026-12-04"
+            },
+            "2": {
+              "checksum": "sha256:6d46ebd13aa4e0e92f8f46d1c1c1b40158b5e7644bdbf825e1dff93c367e420d",
+              "effective_from": "2026-12-04",
               "effective_to": null
             }
           }
@@ -1621,6 +1626,11 @@
             "1": {
               "checksum": "sha256:11df9ffff32b56a81fe9005e829be9281e3d40e1558c1647276ef64f71582bef",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-07"
+            },
+            "2": {
+              "checksum": "sha256:0aa95ca0a1db3bee31288aea43c0b35a1d56fadad2f995213b0ed3c8590e7764",
+              "effective_from": "2026-12-07",
               "effective_to": null
             }
           }
@@ -3277,6 +3287,11 @@
             "1": {
               "checksum": "sha256:3bbfa45ad93dd389054790ce085bfa64cf336d2ac5838677ce6cbc96c4d0e8ec",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-07"
+            },
+            "2": {
+              "checksum": "sha256:f4586f7b8f7106d22c3d7ae35bcc5e70da1165b529859c015fe49bdcad09a849",
+              "effective_from": "2026-12-07",
               "effective_to": null
             }
           }
@@ -3288,6 +3303,11 @@
             "1": {
               "checksum": "sha256:12d8fe455311f12413486d013f901702388c391c001d18fc394158802295f710",
               "effective_from": "2026-11-09",
+              "effective_to": "2026-12-04"
+            },
+            "2": {
+              "checksum": "sha256:bbd6ecf4d420580610ad94a8f80f0620a56b3d2b896e1e5408bb2472d90b3484",
+              "effective_from": "2026-12-04",
               "effective_to": null
             }
           }
@@ -3299,6 +3319,11 @@
             "1": {
               "checksum": "sha256:85380cbfe91792d0c9be0d43de3b53bdfca86f5acd8ac20d89bac799007e9048",
               "effective_from": "2026-11-09",
+              "effective_to": "2026-12-04"
+            },
+            "2": {
+              "checksum": "sha256:c67821361aa1ea7c2e77b321624074389d8116227d0b87e13e65d044e10d7ecf",
+              "effective_from": "2026-12-04",
               "effective_to": null
             }
           }
@@ -3310,6 +3335,11 @@
             "1": {
               "checksum": "sha256:8ee1c1bbbe45ac5cd99323f175c1dd4466f09b45a136c34a9a39e82ac62bf05f",
               "effective_from": "2026-11-09",
+              "effective_to": "2026-12-04"
+            },
+            "2": {
+              "checksum": "sha256:03b618243f0b2890b80214c000b0c251ea1d3bc36f5ab08c81ca9ed7c90b4839",
+              "effective_from": "2026-12-04",
               "effective_to": null
             }
           }
@@ -4173,6 +4203,17 @@
     "sodvin-as": {
       "name": "Sodvin AS",
       "tariffs": {
+        "fastpris-1-ar-12684": {
+          "component": "supply",
+          "name": "Fastpris 1 år",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:012e3a386402c226301dd79bd2b9f9a2768e7945cb08f70e48946c1c022630c3",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
         "fastprisavtale-private-no3-12-mnd-12757": {
           "component": "supply",
           "name": "Fastprisavtale Private NO3 12 mnd",
@@ -4185,6 +4226,11 @@
             "2": {
               "checksum": "sha256:8727576984eba265f130d24475443d4d77fbd129c88d82b5fa1c270270dc47fb",
               "effective_from": "2026-11-30",
+              "effective_to": "2026-12-07"
+            },
+            "3": {
+              "checksum": "sha256:777f9930c8b42c3edda0eb79c50114bac09c121ceefc35c8bb8a5e0ca7ec49a1",
+              "effective_from": "2026-12-07",
               "effective_to": null
             }
           }
@@ -4199,8 +4245,19 @@
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:42d252ca68bd2d0cd0fc4d8284f48600650778fa5bfbc0c427896b22e26e8bad",
+              "checksum": "sha256:b3eb8de2c9c44dcf72762b269491122fb157822e6b732a645d92a47f30c5d977",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-07"
+            }
+          }
+        },
+        "fastprisavtale-private-no3-6-mnd-12768": {
+          "component": "supply",
+          "name": "Fastprisavtale Private NO3 6 mnd",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:81abc0c54ed9750b09e0e077ee66d48138e68a31900fab8cb1dc6c7188f9a82f",
+              "effective_from": "2026-12-07",
               "effective_to": null
             }
           }
@@ -4595,6 +4652,11 @@
             "1": {
               "checksum": "sha256:2fec099026454f176968fc89fb41d9f54799ea2af2b3e9dc576a06dbcfd04599",
               "effective_from": "2026-11-28",
+              "effective_to": "2026-12-07"
+            },
+            "2": {
+              "checksum": "sha256:63540f7c5d183f2613fec96d0dbb795eee4998e9e67b219b5ad9c81088afea51",
+              "effective_from": "2026-12-07",
               "effective_to": null
             }
           }
@@ -4604,9 +4666,9 @@
           "name": "Smart Strømavtale",
           "revisions": {
             "1": {
-              "checksum": "sha256:4fa53b1bdbce2a3e446442e0659bf75dc9b1d29698634327b0d15ca664aa2415",
+              "checksum": "sha256:3a0914800ac7260ef187a008a21f22b6d2ce5c24be5b5f2e0cad43ed637931d6",
               "effective_from": "2026-11-28",
-              "effective_to": null
+              "effective_to": "2026-12-07"
             }
           }
         },

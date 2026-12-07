@@ -1,11 +1,11 @@
-Last updated: 2026-12-04
+Last updated: 2026-12-07
 
 # Norway: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Two kinds of plan are held, and a bill needs one of each. The suppliers' plans hold the energy price and monthly fee of fixed, variable and hourly spot price contracts, from Forbrukerrådet's price comparison. The grid companies' plans (NVE) hold the grid charge for households: energy by hour on a weekday and at the weekend, a monthly fixed part by the household's own peak in kW (the bill needs the peaks of the month), the electricity tax and VAT, but not another season's price or public holidays. An hourly spot contract is priced on the hourly spot price of its price area plus the supplier's markup. A supplier's plan alone leaves out the grid tariff and the electricity tax, so a bill priced from it is below a real bill. Monthly spot price contracts, Norgespris and surplus buy-back are not held. Prices include 25% VAT; the VAT-free prices of Nordland, Troms and Finnmark are not held.
-- Held: 129 providers and 417 tariffs. 415 current, 0 upcoming, 2 ended, as of the date above.
+- Held: 129 providers and 419 tariffs. 415 current, 0 upcoming, 4 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ Last updated: 2026-12-04
 | BØMLO KRAFTNETT AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | BREHEIM NETT AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Cheap Energy Norge AS | Alltid Cheap | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
-| Cheap Energy Norge AS | Cheap fast 12 | import | Current | 2026-11-19 | open | 1 | 2026-11-19 | no-forbrukerradet |
+| Cheap Energy Norge AS | Cheap fast 12 | import | Current | 2026-11-19 | open | 2 | 2026-12-04 | no-forbrukerradet |
 | Cheap Energy Norge AS | Cheap spot 12 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Cheap Energy Norge AS | Cheap spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Cheap Energy Norge AS | Cheap spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
@@ -132,7 +132,7 @@ Last updated: 2026-12-04
 | Fortum | Spotpris Kampanje 6 mnd - inngått før 02.06.26 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Fortum | Spotpris Kampanje - inngått før 02.06.26 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Fortum | Strøm til spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
-| Fortum | Variabelpris | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | no-forbrukerradet |
+| Fortum | Variabelpris | import | Current | 2026-11-24 | open | 2 | 2026-12-07 | no-forbrukerradet |
 | FosenKraft Energi | Fastkraft | import | Current | 2026-04-29 | open | 1 | 2026-04-29 | no-forbrukerradet |
 | FosenKraft Energi | Kystkraft | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | FosenKraft Energi | Markedskraft | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
@@ -263,10 +263,10 @@ Last updated: 2026-12-04
 | MIDTNETT AS | Nettleie husholdning, Buskerud | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | MOSTRAUM NETT AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | Motkraft AS | Motkraft Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
-| NEAS AS | NEAS Basis | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | no-forbrukerradet |
-| NEAS AS | NEAS Fast 1 år | import | Current | 2026-11-09 | open | 1 | 2026-11-09 | no-forbrukerradet |
-| NEAS AS | NEAS Fast 3 år | import | Current | 2026-11-09 | open | 1 | 2026-11-09 | no-forbrukerradet |
-| NEAS AS | NEAS Fast 6 mnd | import | Current | 2026-11-09 | open | 1 | 2026-11-09 | no-forbrukerradet |
+| NEAS AS | NEAS Basis | import | Current | 2026-11-24 | open | 2 | 2026-12-07 | no-forbrukerradet |
+| NEAS AS | NEAS Fast 1 år | import | Current | 2026-11-09 | open | 2 | 2026-12-04 | no-forbrukerradet |
+| NEAS AS | NEAS Fast 3 år | import | Current | 2026-11-09 | open | 2 | 2026-12-04 | no-forbrukerradet |
+| NEAS AS | NEAS Fast 6 mnd | import | Current | 2026-11-09 | open | 2 | 2026-12-04 | no-forbrukerradet |
 | NEAS AS | NEAS Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | NEAS AS | NEAS Spot Lokal Fornybar | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | NEAS AS | Plusskunde spotpris (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | no-forbrukerradet |
@@ -336,8 +336,10 @@ Last updated: 2026-12-04
 | Smart Energi | Smart Strøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Smart Energi | Spot Time | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Smart Energi | Varmepumpestrøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
-| Sodvin AS | Fastprisavtale Private NO3 12 mnd | import | Current | 2026-11-23 | open | 2 | 2026-11-30 | no-forbrukerradet |
-| Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Current | 2026-11-23 | open | 2 | 2026-12-01 | no-forbrukerradet |
+| Sodvin AS | Fastpris 1 år | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | no-forbrukerradet |
+| Sodvin AS | Fastprisavtale Private NO3 12 mnd | import | Current | 2026-11-23 | open | 3 | 2026-12-07 | no-forbrukerradet |
+| Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Ended | 2026-11-23 | 2026-12-07 | 2 | 2026-12-01 | no-forbrukerradet |
+| Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Current | 2026-12-07 | open | 1 | 2026-12-07 | no-forbrukerradet |
 | Sodvin AS | Sodvin Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | Sodvin AS | VIP timespot  | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | SØR AURDAL ENERGI AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
@@ -366,8 +368,8 @@ Last updated: 2026-12-04
 | TENSIO TN AS | Nettleie husholdning, Trøndelag | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | TENSIO TS AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | TENSIO TS AS | Nettleie husholdning, Trøndelag | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
-| Tibber | Smart Strømavtale | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
-| Tibber | Smart Strømavtale | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
+| Tibber | Smart Strømavtale | import | Current | 2026-11-28 | open | 2 | 2026-12-07 | no-forbrukerradet |
+| Tibber | Smart Strømavtale | import | Ended | 2026-11-28 | 2026-12-07 | 1 | 2026-11-28 | no-forbrukerradet |
 | Tibber | Smart strømavtale - Elbil | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-forbrukerradet |
 | TINFOS AS | Nettleie husholdning, Telemark | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
 | TINFOS AS | Nettleie husholdning, Agder | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | no-nve-nettleie |
