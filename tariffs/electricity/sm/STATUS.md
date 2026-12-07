@@ -9,4 +9,4 @@ Last updated: 2026-12-07
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AASS (San Marino state utility) | Domestic, up to 4.5 kW, indexed to the monthly PUN | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | sm-aass |
+| AASS (San Marino state utility) | Domestic, up to 4.5 kW, indexed to the monthly PUN | import | Current | 2026-10-01 | open | 2 | 2026-11-01 | sm-aass |
