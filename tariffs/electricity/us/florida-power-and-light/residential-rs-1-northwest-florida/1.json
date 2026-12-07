@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "name": "Residential Service RS-1 (Northwest Florida)",
+  "provider": "Florida Power & Light",
+  "regions": [
+    "US-FL"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "us-utility-rate-sheets",
+    "url": "https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/residential-rates-oct2026-nw.pdf"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "capacity": {
+          "amount": "0.00052",
+          "kind": "per_kwh"
+        },
+        "conservation": {
+          "amount": "0.00148",
+          "kind": "per_kwh"
+        },
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.07865",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "from_kwh": "1000",
+              "price": "0.08865"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "environmental": {
+          "amount": "0.00345",
+          "kind": "per_kwh"
+        },
+        "fixed": {
+          "amount": "10.52",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        },
+        "fuel": {
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.02893",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "from_kwh": "1000",
+              "price": "0.03893"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "storm_protection": {
+          "amount": "0.00995",
+          "kind": "per_kwh"
+        },
+        "transition": {
+          "amount": "0.00421",
+          "kind": "per_kwh"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.07865"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -5,7 +5,7 @@ Last updated: 2026-12-07
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.
-- Held: 157 providers and 503 tariffs. 502 current, 0 upcoming, 1 ended, as of the date above.
+- Held: 158 providers and 505 tariffs. 504 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -240,7 +240,7 @@ Last updated: 2026-12-07
 | Discount Power | Saver 7, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
 | Dominion Energy South Carolina | Rate 8 Residential Service | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | us-utility-rate-sheets |
 | Virginia Electric and Power Company (Dominion Energy Virginia) | Schedule 1 Residential Service | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | us-utility-rate-sheets |
-| Duke Energy Florida | Rate Schedule RS-1 Residential Service (Sheet 6.120) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | us-utility-rate-sheets |
+| Duke Energy Florida | Rate Schedule RS-1 Residential Service (Sheet 6.120) | import | Current | 2026-09-01 | open | 2 | 2026-12-07 | us-utility-rate-sheets |
 | Duke Energy Kentucky | Rate RS Residential Service (Sheet 30) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | us-utility-rate-sheets |
 | Entergy Mississippi Inc | Residential Service Single Phase (RS-40C) | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | openei-urdb-us |
 | Entergy Mississippi Inc | Residential Service Three Phase (RS-40C) | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | openei-urdb-us |
@@ -249,6 +249,8 @@ Last updated: 2026-12-07
 | Evergy Missouri West | Residential Standard Tier Service | import | Current | 2026-02-04 | open | 1 | 2026-02-04 | us-utility-rate-sheets |
 | Fayetteville Public Works Commission | Electric Rate Schedule RL Residential Service | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | us-utility-rate-sheets |
 | Florida Keys El Coop Assn, Inc | Rate Code 1 - Residential Service | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | openei-urdb-us |
+| Florida Power & Light | Residential Service RS-1 | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
+| Florida Power & Light | Residential Service RS-1 (Northwest Florida) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Frontier Utilities | Frontier Power Saver 12, AEP Texas Central | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | tx-electricity-facts-labels |
 | Frontier Utilities | Frontier Power Saver 12, AEP Texas North | import | Current | 2026-11-17 | open | 1 | 2026-11-17 | tx-electricity-facts-labels |
 | Frontier Utilities | Frontier Power Saver 12, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |

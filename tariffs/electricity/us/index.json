@@ -3662,6 +3662,11 @@
             "1": {
               "checksum": "sha256:5c9d41bca720cd82315def28b293499d918ce1eea5acf7b3d4d978e1f815dad2",
               "effective_from": "2026-09-01",
+              "effective_to": "2026-12-07"
+            },
+            "2": {
+              "checksum": "sha256:fb141bc3552896b0225085072397807b6f18c61fcffc8d2fe148477a14cc02ae",
+              "effective_from": "2026-12-07",
               "effective_to": null
             }
           }
@@ -3801,6 +3806,37 @@
             "1": {
               "checksum": "sha256:a7254067aae7890c8e4405f6590e9670cfb09200a22b60e9899d0e4e84acfbaa",
               "effective_from": "2025-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "florida-power-and-light": {
+      "name": "Florida Power & Light",
+      "tariffs": {
+        "residential-rs-1": {
+          "name": "Residential Service RS-1",
+          "regions": [
+            "US-FL"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9f28695cfa4f2babf08d6b149d399ccf7ba95c6786e9c01bc1c7303d81c7935d",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residential-rs-1-northwest-florida": {
+          "name": "Residential Service RS-1 (Northwest Florida)",
+          "regions": [
+            "US-FL"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0cfaf02fb34f6d6ea207ab8abf94629daae0251d2fb8bd2e96d55f5557f98b8f",
+              "effective_from": "2026-10-01",
               "effective_to": null
             }
           }
