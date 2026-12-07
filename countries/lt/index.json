@@ -5,15 +5,19 @@
     "eu-weekly-oil-bulletin": {
       "fuel": "heating gas oil, with taxes",
       "currency": "EUR",
-      "latest": "2026-11-23",
+      "latest": "2026-11-30",
       "weeks": {
         "2026-11-16": {
           "path": "sources/eu-weekly-oil-bulletin/2026-11-16.json",
-          "checksum": "sha256:5583d8102c983ba79d45b6d60f77c9ebbbd805f6ad15b2e5275acd0fe5c28d59"
+          "checksum": "sha256:ac0a283dd4b7fcd29ce467d1a857bad3325a50bb344147e9749627b70d1f9711"
         },
         "2026-11-23": {
           "path": "sources/eu-weekly-oil-bulletin/2026-11-23.json",
-          "checksum": "sha256:4fd1f61b59cfa3e5595058d42be10b9269e1e45316c1d657f1dd44e888f07836"
+          "checksum": "sha256:7112058d5aacaa13d6137c8e5ae27b7c510c98594394fdfe55fbe80f1da84f6c"
+        },
+        "2026-11-30": {
+          "path": "sources/eu-weekly-oil-bulletin/2026-11-30.json",
+          "checksum": "sha256:6edad64e93ccfd7d4a6f7af762fcd49d082f7a721cd94d136458dfd26bd39843"
         }
       }
     }
