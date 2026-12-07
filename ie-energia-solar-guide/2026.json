@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "ie-energia-solar-guide",
+  "period": "2026",
+  "fetched": "2026-12-05",
+  "source_url": "https://www.energia.ie/about-energia/latest-news/solar-panels-cost",
+  "credit": "Source: Energia, Solar panel cost in Ireland: a 2026 guide (published 13 July 2026).",
+  "rows": [
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "low": "1773",
+      "high": "1909",
+      "basis": "typical",
+      "vat": "incl",
+      "size": "4.4 kWp, band 4 to 4.8 kW",
+      "size_min": "4",
+      "size_max": "4.8",
+      "size_unit": "kw",
+      "note": "The page puts a 4.4 kWp system (10 panels) at 6000 to 6600 euro after the SEAI grant. The grant is 1800 euro at this size, so the price before it is 7800 to 8400 euro, divided by 4.4. Priced at the 0% VAT rate the page names."
+    }
+  ]
+}

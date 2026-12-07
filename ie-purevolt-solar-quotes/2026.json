@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "ie-purevolt-solar-quotes",
+  "period": "2026",
+  "fetched": "2026-12-05",
+  "source_url": "https://www.purevolt.ie/domestic-solar/solar-panels-cost-and-returns.php",
+  "credit": "Source: Purevolt, Solar panels cost and returns in Ireland (example installer quotes).",
+  "rows": [
+    {
+      "item": "battery-installed",
+      "unit": "per-kwh",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "low": "245",
+      "high": "275",
+      "basis": "typical",
+      "vat": "incl",
+      "size": "5.1 to 5.3 kWh added to a solar quote, band 3 to 8 kWh",
+      "size_min": "3",
+      "size_max": "8",
+      "size_unit": "kwh",
+      "note": "Installer says a standard storage battery of about 5.1 kWh adds 1300 to 1400 euro to a solar installation, including the hybrid inverter it needs, so it is the extra cost beside panels, divided by 5.3 kWh and 5.1 kWh."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "typical": "1959",
+      "basis": "typical",
+      "vat": "incl",
+      "size": "3.88 kWp example quote, band 0 to 4.4 kW",
+      "size_min": "0",
+      "size_max": "4.4",
+      "size_unit": "kw",
+      "note": "Installer's example quote for a 3.88 kWp system: system price 7600 euro before the SEAI grant, at the 0% VAT rate the page states, divided by the size. The band is the sizes around this example."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "typical": "1649",
+      "basis": "typical",
+      "vat": "incl",
+      "size": "4.85 kWp example quote, band 4.4 to 5.3 kW",
+      "size_min": "4.4",
+      "size_max": "5.3",
+      "size_unit": "kw",
+      "note": "Installer's example quote for a 4.85 kWp system: system price 8000 euro before the SEAI grant, at the 0% VAT rate the page states, divided by the size. The band is the sizes around this example."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "typical": "1443",
+      "basis": "typical",
+      "vat": "incl",
+      "size": "5.82 kWp example quote, band 5.3 to 6.8 kW",
+      "size_min": "5.3",
+      "size_max": "6.8",
+      "size_unit": "kw",
+      "note": "Installer's example quote for a 5.82 kWp system: system price 8400 euro before the SEAI grant, at the 0% VAT rate the page states, divided by the size. The band is the sizes around this example."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "typical": "1186",
+      "basis": "typical",
+      "vat": "incl",
+      "size": "7.76 kWp example quote, band 6.8 to 10 kW",
+      "size_min": "6.8",
+      "size_max": "10",
+      "size_unit": "kw",
+      "note": "Installer's example quote for a 7.76 kWp system: system price 9200 euro before the SEAI grant, at the 0% VAT rate the page states, divided by the size. The band is the sizes around this example."
+    }
+  ]
+}

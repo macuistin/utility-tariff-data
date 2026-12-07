@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "za-greencape-energy-mir",
+  "period": "2026",
+  "fetched": "2026-12-06",
+  "source_url": "https://greencape.co.za/wp-content/uploads/2026/03/Energy-MIR_2026.pdf",
+  "credit": "Source: GreenCape, Renewable Energy Market Intelligence Report 2026, Table 3 and Table 4.",
+  "rows": [
+    {
+      "item": "battery-installed",
+      "unit": "per-kwh",
+      "scope": {
+        "country": "ZA"
+      },
+      "currency": "ZAR",
+      "low": "4000",
+      "high": "7000",
+      "basis": "typical",
+      "vat": "unknown",
+      "size": "behind-the-meter lithium-ion storage",
+      "note": "Investment cost per kWh of capacity for lithium-ion batteries, Table 4 of the same report. Western Cape benchmark, not a count of sales."
+    },
+    {
+      "item": "solar-installed",
+      "unit": "per-kw",
+      "scope": {
+        "country": "ZA"
+      },
+      "currency": "ZAR",
+      "low": "13500",
+      "high": "15500",
+      "basis": "typical",
+      "vat": "unknown",
+      "size": "behind-the-meter systems under 100 kWp",
+      "size_min": "0",
+      "size_max": "100",
+      "size_unit": "kw",
+      "note": "Outright purchase benchmark for the Western Cape, R13.50 to R15.50 per Wp installed, shown here per kW. Table 3, 2025/26. The report does not say whether VAT is included."
+    }
+  ]
+}

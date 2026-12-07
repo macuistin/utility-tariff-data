@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "service": "equipment-price",
+  "source": "ie-energia-battery-guide",
+  "period": "2026",
+  "fetched": "2026-12-05",
+  "source_url": "https://www.energia.ie/about-energia/latest-news/solar-panel-batteries",
+  "credit": "Source: Energia, Solar panel batteries (published 18 March 2026).",
+  "rows": [
+    {
+      "item": "battery-installed",
+      "unit": "per-kwh",
+      "scope": {
+        "country": "IE"
+      },
+      "currency": "EUR",
+      "low": "340",
+      "high": "600",
+      "basis": "typical",
+      "vat": "incl",
+      "size": "5 kWh, band 3 to 6.5 kWh",
+      "size_min": "3",
+      "size_max": "6.5",
+      "size_unit": "kwh",
+      "note": "The page says a 5 kWh battery in Ireland costs 1700 to 3000 euro on average, divided by 5. VAT treatment is not stated on the page."
+    }
+  ]
+}
