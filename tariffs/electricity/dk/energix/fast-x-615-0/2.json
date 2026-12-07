@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Fast X+",
+  "provider": "EnergiX",
+  "component": "supply",
+  "effective_from": "2026-12-03",
+  "effective_to": "2027-09-30",
+  "source": {
+    "id": "dk-elpris",
+    "url": "https://elpris.dk/"
+  },
+  "prices_include_tax": false,
+  "reprices": 1,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "2.392"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Fastpris",
+  "provider": "Energidrift",
+  "component": "supply",
+  "effective_from": "2026-12-03",
+  "effective_to": "2027-02-28",
+  "source": {
+    "id": "dk-elpris",
+    "url": "https://elpris.dk/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.992"
+      },
+      "standing": "0"
+    }
+  }
+}
