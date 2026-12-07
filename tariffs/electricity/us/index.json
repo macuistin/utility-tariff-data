@@ -669,9 +669,9 @@
           "name": "Residential",
           "revisions": {
             "1": {
-              "checksum": "sha256:968ceaa2808c27a89dfb375746d47d7427526bd3840c7027775abedd4ee61315",
+              "checksum": "sha256:f4c3207ab81e7e485a105970603afd7f0e34fbd888b4e095abbcabd4cf905528",
               "effective_from": "2025-07-01",
-              "effective_to": null
+              "effective_to": "2026-10-01"
             }
           }
         }
@@ -1651,6 +1651,19 @@
     "chugach-electric-association": {
       "name": "Chugach Electric Association (South District)",
       "tariffs": {
+        "residential-service-north-district": {
+          "name": "Residential Service, North District",
+          "regions": [
+            "US-AK"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8ee345ca8803541daf7df3bf173b9534826cf8a743e9638b008cfeaa8fc014d9",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "residential-service-south-district": {
           "name": "Residential Service, South District",
           "regions": [

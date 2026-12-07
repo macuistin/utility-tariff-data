@@ -2241,7 +2241,7 @@
    "fixed_monthly": "12.79",
    "standing_daily": null,
    "tiers": [],
-   "skipped": "North District has its own page and is not entered. Rates change each quarter.",
+   "skipped": "Rates change each quarter. The North District has its own entry.",
    "provider_id": "chugach-electric-association",
    "provider": "Chugach Electric Association (South District)",
    "tariff_id": "residential-service-south-district",
@@ -2261,6 +2261,32 @@
     "All day": "0.242488"
    },
    "riders": "total per kWh as printed: energy, fuel, purchased power, Fire Island wind, BRU surcharge, regulatory cost, electric reliability organisation and gross revenue tax; the 2% Anchorage undergrounding surcharge is not included"
+  },
+  {
+   "read_on": "2026-12-07",
+   "fixed_monthly": "12.79",
+   "standing_daily": null,
+   "tiers": [],
+   "skipped": "Rates change each quarter. North District is the former Municipal Light and Power area.",
+   "provider_id": "chugach-electric-association",
+   "provider": "Chugach Electric Association (North District)",
+   "tariff_id": "residential-service-north-district",
+   "name": "Residential Service, North District",
+   "regions": [
+    "US-AK"
+   ],
+   "page": "https://www.chugachelectric.com/your-cooperative/regulatory-affairs/north-district",
+   "effective_from": "2026-10-01",
+   "check_by": "2027-01-01",
+   "bands": [
+    {
+     "name": "All day"
+    }
+   ],
+   "rates": {
+    "All day": "0.210338"
+   },
+   "riders": "total per kWh as printed (energy 16.182, fuel 5.095, purchased power 1.662, Fire Island wind 0.128, BRU rebate -2.286, regulatory cost 0.1338, electric reliability organisation 0.069, gross revenue tax 0.05 cents); the 2% Anchorage undergrounding surcharge is not included"
   },
   {
    "read_on": "2026-12-01",

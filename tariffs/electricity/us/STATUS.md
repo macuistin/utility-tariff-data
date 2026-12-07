@@ -1,11 +1,11 @@
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 # United States: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.
-- Held: 157 providers and 502 tariffs. 502 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 157 providers and 503 tariffs. 502 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Last updated: 2026-12-06
 | Alabama Power Co | Large Farm Service | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Alabama Power Co | Rate RTA Energy | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | openei-urdb-us |
 | Ameren Missouri | Service Classification 1(M) Residential Anytime Service | import | Current | 2025-06-01 | open | 2 | 2026-12-02 | us-utility-rate-sheets |
-| Anchorage Municipal Light and Power | Residential | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | openei-urdb-us |
+| Anchorage Municipal Light and Power | Residential | import | Ended | 2025-07-01 | 2026-10-01 | 1 | 2025-07-01 | openei-urdb-us |
 | Appalachian Power Company (Virginia) | Residential Standard Schedule 15 (R.S.) | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | us-utility-rate-sheets |
 | Austin Energy | Residential Service (inside city limits) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Austin Utilities | Residential Service (110) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | us-utility-rate-sheets |
@@ -105,6 +105,7 @@ Last updated: 2026-12-06
 | Chariot Energy | Chariot Freedom, Lubbock Power and Light | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | tx-electricity-facts-labels |
 | Chariot Energy | Chariot Freedom, Oncor | import | Current | 2026-11-02 | open | 1 | 2026-11-02 | tx-electricity-facts-labels |
 | Chariot Energy | Chariot Freedom, TNMP | import | Current | 2026-11-02 | open | 1 | 2026-11-02 | tx-electricity-facts-labels |
+| Chugach Electric Association (South District) | Residential Service, North District | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Chugach Electric Association (South District) | Residential Service, South District | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | us-utility-rate-sheets |
 | Cirro Energy | Smart Simple 12, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
 | Cirro Energy | Smart Simple 12, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | tx-electricity-facts-labels |
