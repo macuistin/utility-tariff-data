@@ -350,6 +350,21 @@
           }
         }
       }
+    },
+    "tryg-energi": {
+      "name": "Tryg Energi",
+      "tariffs": {
+        "gas-variabel-pris": {
+          "name": "Gas variabel pris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d79a5c41750e4035382d2809b3d6031d85d3111f5f6b59d212006dcb8d317997",
+              "effective_from": "2026-12-08",
+              "effective_to": null
+            }
+          }
+        }
+      }
     }
   }
 }
