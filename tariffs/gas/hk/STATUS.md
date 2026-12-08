@@ -1,4 +1,4 @@
-Last updated: 2026-11-24
+Last updated: 2026-12-08
 
 # HK: gas tariff status
 
@@ -7,4 +7,4 @@ Last updated: 2026-11-24
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Towngas | Household town gas tariff | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | hk-towngas |
+| Towngas | Household town gas tariff | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | ld493f677a0 |

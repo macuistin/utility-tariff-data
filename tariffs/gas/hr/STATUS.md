@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Croatia: gas tariff status
 
@@ -7,15 +7,15 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Public service gas supply (HERA) | Public service gas, tariff model TM1 (up to 5,000 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hera-gas |
-| Public service gas supply (HERA) | Public service gas, tariff model TM10 (25 to 50 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hera-gas |
-| Public service gas supply (HERA) | Public service gas, tariff model TM11 (50 to 100 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hera-gas |
-| Public service gas supply (HERA) | Public service gas, tariff model TM12 (over 100 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hera-gas |
-| Public service gas supply (HERA) | Public service gas, tariff model TM2 (5,000 to 25,000 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hera-gas |
-| Public service gas supply (HERA) | Public service gas, tariff model TM3 (25,000 to 50,000 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hera-gas |
-| Public service gas supply (HERA) | Public service gas, tariff model TM4 (50,000 to 100,000 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hera-gas |
-| Public service gas supply (HERA) | Public service gas, tariff model TM5 (100,000 to 1,000,000 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hera-gas |
-| Public service gas supply (HERA) | Public service gas, tariff model TM6 (1 to 2.5 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hera-gas |
-| Public service gas supply (HERA) | Public service gas, tariff model TM7 (2.5 to 5 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hera-gas |
-| Public service gas supply (HERA) | Public service gas, tariff model TM8 (5 to 10 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hera-gas |
-| Public service gas supply (HERA) | Public service gas, tariff model TM9 (10 to 25 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hera-gas |
+| Public service gas supply (HERA) | Public service gas, tariff model TM1 (up to 5,000 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8d9c740289 |
+| Public service gas supply (HERA) | Public service gas, tariff model TM10 (25 to 50 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8d9c740289 |
+| Public service gas supply (HERA) | Public service gas, tariff model TM11 (50 to 100 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8d9c740289 |
+| Public service gas supply (HERA) | Public service gas, tariff model TM12 (over 100 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8d9c740289 |
+| Public service gas supply (HERA) | Public service gas, tariff model TM2 (5,000 to 25,000 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8d9c740289 |
+| Public service gas supply (HERA) | Public service gas, tariff model TM3 (25,000 to 50,000 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8d9c740289 |
+| Public service gas supply (HERA) | Public service gas, tariff model TM4 (50,000 to 100,000 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8d9c740289 |
+| Public service gas supply (HERA) | Public service gas, tariff model TM5 (100,000 to 1,000,000 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8d9c740289 |
+| Public service gas supply (HERA) | Public service gas, tariff model TM6 (1 to 2.5 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8d9c740289 |
+| Public service gas supply (HERA) | Public service gas, tariff model TM7 (2.5 to 5 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8d9c740289 |
+| Public service gas supply (HERA) | Public service gas, tariff model TM8 (5 to 10 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8d9c740289 |
+| Public service gas supply (HERA) | Public service gas, tariff model TM9 (10 to 25 million kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8d9c740289 |

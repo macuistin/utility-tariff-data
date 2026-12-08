@@ -1,4 +1,4 @@
-Last updated: 2026-11-26
+Last updated: 2026-12-08
 
 # Mexico: gas tariff status
 
@@ -7,4 +7,4 @@ Last updated: 2026-11-26
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ecogas | Residencial Chihuahua | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | mx-ecogas-gas |
+| Ecogas | Residencial Chihuahua | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | l94648c0a3a |

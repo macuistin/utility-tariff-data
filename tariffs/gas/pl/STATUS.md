@@ -1,4 +1,4 @@
-Last updated: 2026-11-26
+Last updated: 2026-12-08
 
 # Poland: gas tariff status
 
@@ -7,5 +7,5 @@ Last updated: 2026-11-26
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Energa Obrót | Gas tariff, groups W-1 to W-4 | import | Current | 2026-03-21 | open | 1 | 2026-03-21 | pl-energa-gas |
-| Energa Obrót | Gas tariff, group W-0 (prepayment meter) | import | Current | 2026-03-21 | open | 1 | 2026-03-21 | pl-energa-gas |
+| Energa Obrót | Gas tariff, groups W-1 to W-4 | import | Current | 2026-03-21 | open | 1 | 2026-03-21 | lc2fc93117b |
+| Energa Obrót | Gas tariff, group W-0 (prepayment meter) | import | Current | 2026-03-21 | open | 1 | 2026-03-21 | lc2fc93117b |
