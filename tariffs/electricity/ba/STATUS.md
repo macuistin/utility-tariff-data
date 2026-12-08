@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Bosnia and Herzegovina: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Elektroprivreda BiH (EPBiH) | Household, one rate (public supply) | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | ba-epbih |
+| Elektroprivreda BiH (EPBiH) | Household, one rate (public supply) | import | Current | 2025-09-01 | open | 1 | 2025-09-01 | l699db59196 |

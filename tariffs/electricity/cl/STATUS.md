@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Chile: electricity tariff status
 
@@ -10,4 +10,4 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Empresa Eléctrica Puente Alto | BT1 residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | cl-eepa |
+| Empresa Eléctrica Puente Alto | BT1 residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | la4fda2b8d1 |

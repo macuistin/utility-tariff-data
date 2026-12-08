@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Oman: electricity tariff status
 
@@ -9,5 +9,5 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Authority for Public Services Regulation | Additional residential account | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | om-apsr |
-| Authority for Public Services Regulation | Primary residential account | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | om-apsr |
+| Authority for Public Services Regulation | Additional residential account | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | leb04387bc4 |
+| Authority for Public Services Regulation | Primary residential account | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | leb04387bc4 |

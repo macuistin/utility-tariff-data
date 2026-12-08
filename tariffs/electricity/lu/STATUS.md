@@ -1,4 +1,4 @@
-Last updated: 2026-12-04
+Last updated: 2026-12-08
 
 # Luxembourg: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-12-04
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Creos, Diekirch, Ettelbruck and Sudstroum | Network, smart meter, standard client (no overshoot supplement) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lu-creos-network |
+| Creos, Diekirch, Ettelbruck and Sudstroum | Network, smart meter, standard client (no overshoot supplement) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l9e5952d0db |

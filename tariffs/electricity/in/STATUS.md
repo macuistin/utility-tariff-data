@@ -1,4 +1,4 @@
-Last updated: 2026-11-25
+Last updated: 2026-12-08
 
 # India: electricity tariff status
 
@@ -9,21 +9,21 @@ Last updated: 2026-11-25
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BESCOM | Domestic | import | Current | 2026-04-01 | 2027-04-01 | 1 | 2026-04-01 | in-openbijli |
-| BRPL | Domestic | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | in-openbijli |
-| BYPL | Domestic | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | in-openbijli |
-| CESC Mysore | Domestic | import | Current | 2026-04-01 | 2027-04-01 | 1 | 2026-04-01 | in-openbijli |
-| DVVNL | Domestic rural | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | in-openbijli |
-| DVVNL | Domestic urban | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | in-openbijli |
-| GESCOM | Domestic | import | Current | 2026-04-01 | 2027-04-01 | 1 | 2026-04-01 | in-openbijli |
-| HESCOM | Domestic | import | Current | 2026-04-01 | 2027-04-01 | 1 | 2026-04-01 | in-openbijli |
-| KESCO | Domestic rural | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | in-openbijli |
-| KESCO | Domestic urban | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | in-openbijli |
-| MESCOM | Domestic | import | Current | 2026-04-01 | 2027-04-01 | 1 | 2026-04-01 | in-openbijli |
-| MVVNL | Domestic rural | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | in-openbijli |
-| MVVNL | Domestic urban | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | in-openbijli |
-| PuVVNL | Domestic rural | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | in-openbijli |
-| PuVVNL | Domestic urban | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | in-openbijli |
-| PVVNL | Domestic rural | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | in-openbijli |
-| PVVNL | Domestic urban | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | in-openbijli |
-| TPDDL | Domestic | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | in-openbijli |
+| BESCOM | Domestic | import | Current | 2026-04-01 | 2027-04-01 | 1 | 2026-04-01 | l7516a4363f |
+| BRPL | Domestic | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l8d6063343b |
+| BYPL | Domestic | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l8d6063343b |
+| CESC Mysore | Domestic | import | Current | 2026-04-01 | 2027-04-01 | 1 | 2026-04-01 | l7516a4363f |
+| DVVNL | Domestic rural | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | lf5a49259d7 |
+| DVVNL | Domestic urban | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | lf5a49259d7 |
+| GESCOM | Domestic | import | Current | 2026-04-01 | 2027-04-01 | 1 | 2026-04-01 | l7516a4363f |
+| HESCOM | Domestic | import | Current | 2026-04-01 | 2027-04-01 | 1 | 2026-04-01 | l7516a4363f |
+| KESCO | Domestic rural | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | lf5a49259d7 |
+| KESCO | Domestic urban | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | lf5a49259d7 |
+| MESCOM | Domestic | import | Current | 2026-04-01 | 2027-04-01 | 1 | 2026-04-01 | l7516a4363f |
+| MVVNL | Domestic rural | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | lf5a49259d7 |
+| MVVNL | Domestic urban | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | lf5a49259d7 |
+| PuVVNL | Domestic rural | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | lf5a49259d7 |
+| PuVVNL | Domestic urban | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | lf5a49259d7 |
+| PVVNL | Domestic rural | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | lf5a49259d7 |
+| PVVNL | Domestic urban | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | lf5a49259d7 |
+| TPDDL | Domestic | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l8d6063343b |

@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Moldova: electricity tariff status
 
@@ -9,5 +9,5 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Premier Energy | Universal service, day and night (interval meter) | import | Current | 2026-11-27 | open | 1 | 2026-11-27 | md-premier-energy |
-| Premier Energy | Universal service, one price | import | Current | 2026-11-27 | open | 1 | 2026-11-27 | md-premier-energy |
+| Premier Energy | Universal service, day and night (interval meter) | import | Current | 2026-11-27 | open | 1 | 2026-11-27 | l047cd58631 |
+| Premier Energy | Universal service, one price | import | Current | 2026-11-27 | open | 1 | 2026-11-27 | l047cd58631 |

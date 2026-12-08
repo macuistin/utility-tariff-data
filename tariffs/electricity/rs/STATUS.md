@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Serbia: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EPS Snabdevanje (guaranteed supply) | Household, single-rate meter | import | Current | 2025-10-01 | open | 1 | 2025-10-01 | rs-eps |
+| EPS Snabdevanje (guaranteed supply) | Household, single-rate meter | import | Current | 2025-10-01 | open | 1 | 2025-10-01 | l617eb1c00c |

@@ -1,4 +1,4 @@
-Last updated: 2026-11-24
+Last updated: 2026-12-08
 
 # Taiwan: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-24
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taiwan Power Company (Taipower) | Residential, non-time-of-use | import | Current | 2025-10-01 | open | 1 | 2025-10-01 | tw-taipower |
+| Taiwan Power Company (Taipower) | Residential, non-time-of-use | import | Current | 2025-10-01 | open | 1 | 2025-10-01 | l9b8cadbfae |

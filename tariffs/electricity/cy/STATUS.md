@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Cyprus: electricity tariff status
 
@@ -9,5 +9,5 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Electricity Authority of Cyprus | Domestic single rate (code 01) | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | cy-eac |
-| Electricity Authority of Cyprus | Domestic two rate (code 02) | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | cy-eac |
+| Electricity Authority of Cyprus | Domestic single rate (code 01) | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | l2a68438723 |
+| Electricity Authority of Cyprus | Domestic two rate (code 02) | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | l2a68438723 |

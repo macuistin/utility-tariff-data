@@ -1,4 +1,4 @@
-Last updated: 2026-11-18
+Last updated: 2026-12-08
 
 # Singapore: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-18
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SP Group | Regulated electricity tariff | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | sg-sp-group |
+| SP Group | Regulated electricity tariff | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8c15a50b31 |

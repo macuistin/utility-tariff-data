@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-08
 
 # Switzerland: electricity tariff status
 
@@ -9,225 +9,225 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AEW Energie AG | AEW Energie classic + AEW Classic | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Alpen Energie Dorfgemeinde Meiringen | Easy | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Arni Energie AG | Standard Energie (GV) + Standard (Haushalt) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Azienda Elettrica Grevasalvas | Tarif 1, NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Azienda energia comunale | Tariffa per consumo permanente | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| BKW Energie AG | Energy Blue + Einheitstarif // Tarif unique | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-strompreise-schweiz |
-| Burgergemeinde Eischoll, Elektrizitätswerk | Niederspannung (NS) kleiner 40 A (Haushaltungen) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Comune di Bregaglia, Azienda Elettrica | Tariffa 1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Comune di Buseno, Azienda Elettrica | Categoria A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Dorfkorporation Mosnang, Elektrizitäts- und Wasserversorgung | Haushalt < 50 MWh | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einheitsgemeinde Ermatingen, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einheitsgemeinde Müllheim, Elektrizitätsversorgung | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einheitsgemeinde Raperswilen, Elektrizität | Einheitstarif Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohner- & Ortsbürgergemeinde Niederwil AG, Elektrizitätsversorgung | Kleinbezüger | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Aarwangen, Elektrizitätsversorgung | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Aegerten, Elektroversorgung | Energie Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Bellmund, Elektrizitätsversorgung | Energie Bellmund + Netz Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Bettwil, Elektrizitätsversorgung | Classic Normal | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Biglen, Stromversorgung | Standard Energie (GV) + Standard (Haushalt) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Birmenstorf AG, Elektrizitätsversorgung | HG (E) + HG (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Brügg, Elektrizitätsversorgung | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Büetigen, Elektroversorgung | Elektrizität Abgabe Energie + Elektrizität Abgabe Netz | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Dintikon, Elektrizitätswerk | Dintikon GRÜN (E) + HG (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Ins, Elektrizitätsversorgung | Energie Standard + NS Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Madiswil, Elektrizitätsversorgung | Energie + Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Melchnau, Elektrizitätsversorgung | Blau + Haushalt Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Nidau, Elektrizitätsversorgung | Energie Nidau + Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Niederbipp, Elektrizitätsversorgung | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Pieterlen, Stromverkauf | Energie Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Port, Elektrizitätversorgung | Energie Port + Netztarif Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Roggwil, Elektrizitätswerk | BasisStrom < 50MWh + NS T1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Safnern, Elektroversorgung | gbsaf.haushalt + gbsaf.ns.et | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Schafisheim, Elektrizitätsversorgung | KN.basic (E) + KN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Siselen, Elektrizitätsversorgung | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Unterlunkhofen, Elektrizitätsversorgung | E (E) + E (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Villigen, Elektrizitätsversorgung | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Wilderswil, Elektrizitätsversorgung | Kleinbezüger + NS Kleinbezüger | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Windisch, Elektrizitätsversorgung | KN J | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Wohlenschwil, Elektrizitätsversorgung | Energiepreis + Netznutzungspreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Einwohnergemeinde Zeihen, Elektra, Elektrizitätsversorgung | ST (E) + ST (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| EKZ (Elektrizitätswerke des Kantons Zürich) | EKZ Energie Erneuerbar + EKZ Netz 400ST | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-strompreise-schweiz |
-| Elektra Andwil Stromversorgung | Basis-Einfachtarif <50'000 kWh | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Berg SG, Stromversorgung | Haushalt (Leistungstarif < 50‘000 kWh) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Berneck, Stromversorgung | Einheitstarif (T01) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Böttstein | KN-26 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Fulenbach (EFU) | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Gams Genossenschaft | E-DT 02 + N-DT 02 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| ELEKTRA Genossenschaft Abtwil | HN | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Genossenschaft Arni-Islisberg | classic Haushalt (E) + classic Haushalt und Gewerbe (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra-Genossenschaft, Fischbach-Göslikon | Basis (E) + Basis (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Genossenschaft Kaiserstuhl | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Genossenschaft Leibstadt | Classic (E) + Classic (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Genossenschaft Rietheim | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra-Genossenschaft Rottenschwil-Werd | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Hergiswil-Dorf Genossenschaft | Basistarif Energie + Basistarif Netznutzung | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Kesswil | Haushalt/ Kleingewerbe (E) - ELK01 + Haushalt/ Kleingewerbe (N) - ELK01 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Korporation EKW | EKW basic Energie + EKW basic Netz | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Niederbuchsiten (ENI) | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| ELEKTRA REMETSCHWIL, Genossenschaft | NSN  (E) + NSN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Seeberg-Grasswil-Riedtwil Genossenschaft | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Steinebrunn | ELS 01 Haushalt(Basistarif) E + ELS 01 Haushalt(Basistarif) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| ELEKTRA UFHUSEN Genossenschaft | Kern / Sonne | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Untereggen | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Walzenhausen | Haushalt und Gewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Widen Betriebs AG | Widen Grüen (E) + Haushalt / Gewerbe (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Wolfwil AG | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektra Zihlschlacht-Riet | eigenes Netz Haushalt GV + Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektragenossenschaft Mellikon | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| ELEKTRAGENOSSENSCHAFT OLSBERG | EH/GH (E) + EH/GH (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrakorporation Wagerswil Wagerswil | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizität Wasser Neuenhof ewn | primastrom + Netz - OL7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitäts-Genossenschaft Benzenschwil | Privat und Gewerbekunden bis 50'000 kWh Jahresverbrauch | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitäts-Genossenschaft Boswil-Bünzen | KN (E) + KN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitäts-Genossenschaft (EGO) Oberwil i.S. | ego power + NS ego power | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitäts- und Wasserwerk (EW Sevelen) | easy | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätsgenossenschaft Binn | easy light + NS ET1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätsgenossenschaft Brüschwil-Sonnenberg | Tarif B | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätsgenossenschaft Hermetschwil-Staffeln | EHS pow (E) + EHS pow (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätsgenossenschaft Jonen | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätsgenossenschaft Otelfingen | WT Opt / Naturstrom basic Zert + Wahltarif WT Opt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätsgenossenschaft Schangnau | easy light + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätsgenossenschaft Schüpbach | Einheitstarif + NS Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätsgenossenschaft Sins | Sins Regenbogen (E) + Kleinbezüger Niederspannung 0.4kV (Netz) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätsversorgung Egerkingen | Energie_Haushalt + Gewerbe + ÖB + Netz_Haushalt + Gewerbe + ÖB | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätsversorgung Ried-St. Stephan AG | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätswerk Göschenen | Energie Basis + Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitaetswerk Langrickenbach | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätswerk Obergoms AG | H - Einfachtarifzähler ohne Leistungsabrechnung | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrizitätswerk Sennwald Genossenschaft | Standard 01 E + Standard 01 NN | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektro-Genossenschaft Ulisbach | Haushalt Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrogenossenschaft Bisisthal | Haushalt + Hauhalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrogenossenschaft Moos-Dieselbach | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Elektrokorporation Wald - St. Peterzell | Haushalt H1N7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| EnerCom Kirchberg AG | EnerCom fix blau + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Energie AG Sumiswald | Energie ET + Standard NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Energie Grosshöchstetten AG | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Energie Hunzenschwil AG (ENH) | KN-S + KN-S (c + n + n+) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Energie Kestenholz | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Energie Münchenbuchsee AG | S EMAG Wasser + S EMAG NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Energie Service Biel/Bienne (ESB) | Classique Seeland + Classique | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Energie Thun AG | Grundpfuus + Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Energie Versorgung Riggisberg (EVR) AG | Haushalt erneuerbar + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Energie Wasser Bern | ewb.Natur.STROM Einfachtarif + Home | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Energie Wettingen AG | WASSERSTROM + BASIC | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Energiegenossenschaft Diemtigtal | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Energieversorgung Büren AG | evb.haushalt.blau + evb.ns.et | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| EV Gebenstorf AG | KN 26 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Evolon AG | Einheitstarif + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| EW Oftringen AG | EWO Energie small + EWO Netz home & business | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| EW Rothrist AG | EWR.Energie S Basis + EWR.Netz S | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| EW WALD AG | Haushalt & Kleingewerbe ecco + Haushalt & Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| EWD | EWD Basis + NST 4 nicht steuerbar | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| EWS Energie AG | EWS Basic Energie + EWS Basic Netz | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Feuerschaugemeinde Appenzell, Energie- und Wasserversorgung | Basis + SDN400 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| GEBNET AG | Standard Energie (GV) + Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Albula/Alvra | Tarif A NS, Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Amlikon-Bissegg, Stromversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Bargen BE, Elektrizitätsversorgung | Energie Bargen + Standard NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Berikon, Elektrizitätsversorgung | EVB Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Besenbüren, Elektrizitätsversorgung | KN (E) + KN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Büttikon, Abt. Elektrizitätsversorgung | Kleinbezüger (E) + Kleinbezüger (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Diessenhofen, Elektrizitätsversorgung | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Eriswil, Elektrizitätsversorgung | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Erlen, Elektrizitätsversorgung | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Fehraltorf, Elektrizität | Fehraltorfer Strom ET E + Fehraltorfer Strom ET N | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Güttingen, Elektrizitätswerk | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Lantsch/Lenz, Elektrizitätsversorgung | Privat | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Mellingen, Elektrizitätsversorgung | primastrom + OL7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Murgenthal, Elektrizitätsversorgung | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Oberwil bei Büren, Energieversorgung | Energie Haushalte + Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Rheinwald, Elektrizitätsversorgung | Tarif NE 7 , Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Rupperswil, Elektrizitätsversorgung | KN (Energie) + KN (Netz) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Salenstein, Stromversorgung | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Scharans, Elektrizitätswerk | Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Schmitten, Stromversorgung | EWS Tarif 1, Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Schöftland, Elektrizitätsversorgung | a.ns comfort / classic (E) + a.ns comfort / classic (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Simplon Dorf, Elektrizitätsversorgung | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Surses, Elektrizitätsversorgung | Tarif 1 NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Teufenthal, Elektrizitätsversorgung | Basic (E) + Basic (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Thusis, Energieversorgung | Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Ueken, Elektrizitätsversorgung | KN (E) + KN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Wagenhausen, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Wangen SZ, Elektrizitätswerk | EMN 050 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeinde Warth-Weiningen, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeindebetriebe Lotzwil, Elektrizitätsversorgung | Energie ET + Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Gemeindewerke Rüti (ZH) | GWR Wasserenergie HGL | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| genossenschaft elektra busslingen | KN-E + KN-N | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Genossenschaft Elektra Ehrendingen | Lägerestrom Basic | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Genossenschaft ELEKTRA Fislisbach | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Genossenschaft Elektra, Jegenstorf | elektraaqua+ + elektra b | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Genossenschaft Elektra Koppigen-Willadingen | easy + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Genossenschaft Elektra Neukirch-Egnach | Basistarif EE 01 Haushalt / Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Genossenschaft ELEKTRA Oberrohrdorf | PK (E) + PK (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Genossenschaft Elektra Roggwil-Freidorf | ST - Haushalt < 50'000 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Genossenschaft Elektra Thal | ET Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Genossenschaft Elektra Vogelsang | Normaltarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Genossenschaft Elektrizitätswerk Räterschen EWR | Haushalt & Gewerbe (HGT / GWT) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Genossenschaft EW Romanshorn | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Genossenschaft Werk Bichelsee-Balterswil | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| IB Langenthal AG | BasisStrom + NS T1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| IBB Strom AG | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| IBC Energie Wasser Chur (IBC) | VivaPower Grischa + Strom Netz H | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Impianti elettrici Bivio società cooperativa | Tarif 1 NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Industrielle Betriebe Huttwil AG | Energie Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Industrielle Betriebe Interlaken (IBI) AG | E IBI + N IBI Mini | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| InfraWerkeMünsingen (IWM) | BASIS INFRABLAU + BASIS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Localnet AG | Standard + NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| LST Energie AG | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Media Mesolcina Energia | Categoria A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Munizipalgemeinde Eisten, Stromversorgung | NS Kunden mit Einheitstarifzähler < 60A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Polit. Gemeinde Münsterlingen, Elektra | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Basadingen-Schlattingen , Elektrizität | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Benken ZH, Elektrizitätsversorgung | Haushalt Tarif Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Berlingen, Elektizitätsversorgung | Haushalt DT | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Bettwiesen, Elektra | Haushalt Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Birwinken, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Bottighofen, Elektrizitätsversorgung | N7 - Grundtarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Bürglen TG, Elektrizitätsversorgung | Tarif Allgemein (E) + Tarif Allgemein (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Bussnang, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Eggersriet, Elektra | Haushaltstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Gottlieben, Elektrizitätsversorgung | Haushalttarif Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde, Häggenschwil, Elektrizitätsversorgung | (Basistarif) ELH02 Haushalt E + (Basistarif) ELH02 Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Herdern Abwasser, Wasser- & Elektragen. Technische Werke | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Hohentannen, Stromversorgung | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Hüttlingen, Elektrizitätswerk | Aqua Solar (Standardprodukt) + Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Hüttwilen, Elektrizitätswerk | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Kradolf-Schönenberg, Elektrizität | Basic | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Lengwil, Elektrizitätswerk | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Märstetten, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Mammern, Elektrizität | Haushalte und Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Marbach SG, Elektrizitätsversorgung | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Mels, Elektrizitäts- & Wasserwerk | Privatkunden & KMU | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Neunforn, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Niederhelfenschwil, Elektra / Stromversorgung | Haushalt < 50'000 kWh | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Pfyn | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Rorschacherberg, Elektrizitätsversorgung | Haushalt (< 50'000 kWh) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Schlatt, Elektrizitätversorgung | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Steckborn | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Tägerwilen, Elektrizitätswerk | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Tübach, Elektrizitätsversorgung | ELT 02 Grundpreis < 50 MWh Standard-Lief. NATURSTROM BASIC | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Uesslingen-Buch, Elektrizitätswerk | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Wigoltingen, Elektrizitätswerk | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Politische Gemeinde Wilen b. Wil, Elektrizitätsversorgung | Haushalt & Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Regio Energie Amriswil (REA) | Strom Small Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Regionalwerke AG Baden | primastrom + Netz - OL7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Services Industriels de Lausanne | Duo | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Sinergy Infrastructure SA | Catégorie 1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Société des Forces Électriques de La Goule SA | La Goule Energy Blue, Tarif unique + BT TU | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Società Semplice Tra I Comuni, Concedenti Elin, Prestazioni di Servizio | Categoria A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| StWZ Energie AG | ECO + Haushalt & Gewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| tba energie ag | energie small + tba private | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Technische Betriebe Altstätten | Energie Basis + Einfachtarif 01 Netz | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Technische Betriebe Glarus | tb.grid mix | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Technische Betriebe Glarus Nord (TBGN) | Der Blaue + NE 7 Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Technische Betriebe Kemmental, Stromverkauf | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Technische Gemeindebetriebe Hauptwil-Gottshaus, Elektrizitätsversorgung | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Thurplus | Tarif 1 Basistarif + Tarif 1 Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Werkbetrieb der Dorfgemeinde Matzingen | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Werkbetriebe Wynau (WBW) | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Werke Rheineck, Elektrizitätsversorgung | Haushalt und Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| Werke Wangen-Brüttisellen, Elektrizitätswerk | Acqua-Energie + Netz 400 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
-| WWZ Energie AG | GV-Basis NaturStrom (Standard) + Basis NE 7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ch-elcom |
+| AEW Energie AG | AEW Energie classic + AEW Classic | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l422155cc0e |
+| Alpen Energie Dorfgemeinde Meiringen | Easy | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7897a8616b |
+| Arni Energie AG | Standard Energie (GV) + Standard (Haushalt) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf9aac7ed66 |
+| Azienda Elettrica Grevasalvas | Tarif 1, NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8e5f58ea68 |
+| Azienda energia comunale | Tariffa per consumo permanente | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc5df5ad9ee |
+| BKW Energie AG | Energy Blue + Einheitstarif // Tarif unique | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l59d28d06e4 |
+| Burgergemeinde Eischoll, Elektrizitätswerk | Niederspannung (NS) kleiner 40 A (Haushaltungen) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l71bc1b8dbb |
+| Comune di Bregaglia, Azienda Elettrica | Tariffa 1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la8ae7f2e70 |
+| Comune di Buseno, Azienda Elettrica | Categoria A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lcde4da9547 |
+| Dorfkorporation Mosnang, Elektrizitäts- und Wasserversorgung | Haushalt < 50 MWh | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l99519e8735 |
+| Einheitsgemeinde Ermatingen, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l134db0c582 |
+| Einheitsgemeinde Müllheim, Elektrizitätsversorgung | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l4dc7087ec7 |
+| Einheitsgemeinde Raperswilen, Elektrizität | Einheitstarif Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l541f76f684 |
+| Einwohner- & Ortsbürgergemeinde Niederwil AG, Elektrizitätsversorgung | Kleinbezüger | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf651893a3d |
+| Einwohnergemeinde Aarwangen, Elektrizitätsversorgung | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le40f05a8ee |
+| Einwohnergemeinde Aegerten, Elektroversorgung | Energie Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8419693f73 |
+| Einwohnergemeinde Bellmund, Elektrizitätsversorgung | Energie Bellmund + Netz Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l974d17d1a9 |
+| Einwohnergemeinde Bettwil, Elektrizitätsversorgung | Classic Normal | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l931b86f528 |
+| Einwohnergemeinde Biglen, Stromversorgung | Standard Energie (GV) + Standard (Haushalt) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l52062fb6c4 |
+| Einwohnergemeinde Birmenstorf AG, Elektrizitätsversorgung | HG (E) + HG (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7a9e1dbf4d |
+| Einwohnergemeinde Brügg, Elektrizitätsversorgung | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lea32755f68 |
+| Einwohnergemeinde Büetigen, Elektroversorgung | Elektrizität Abgabe Energie + Elektrizität Abgabe Netz | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l726ff96acb |
+| Einwohnergemeinde Dintikon, Elektrizitätswerk | Dintikon GRÜN (E) + HG (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l5e380c9cd5 |
+| Einwohnergemeinde Ins, Elektrizitätsversorgung | Energie Standard + NS Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l3c61882ebd |
+| Einwohnergemeinde Madiswil, Elektrizitätsversorgung | Energie + Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ladd659af0d |
+| Einwohnergemeinde Melchnau, Elektrizitätsversorgung | Blau + Haushalt Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l6a4a47fe31 |
+| Einwohnergemeinde Nidau, Elektrizitätsversorgung | Energie Nidau + Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le42bb5c8a7 |
+| Einwohnergemeinde Niederbipp, Elektrizitätsversorgung | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc2dcb05a67 |
+| Einwohnergemeinde Pieterlen, Stromverkauf | Energie Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l6d305c4cb8 |
+| Einwohnergemeinde Port, Elektrizitätversorgung | Energie Port + Netztarif Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l039bd45de2 |
+| Einwohnergemeinde Roggwil, Elektrizitätswerk | BasisStrom < 50MWh + NS T1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | laecfec6f23 |
+| Einwohnergemeinde Safnern, Elektroversorgung | gbsaf.haushalt + gbsaf.ns.et | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ldce093f6a0 |
+| Einwohnergemeinde Schafisheim, Elektrizitätsversorgung | KN.basic (E) + KN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l859a801a33 |
+| Einwohnergemeinde Siselen, Elektrizitätsversorgung | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l51680a59f1 |
+| Einwohnergemeinde Unterlunkhofen, Elektrizitätsversorgung | E (E) + E (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l1aef2f9044 |
+| Einwohnergemeinde Villigen, Elektrizitätsversorgung | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l86c34439c4 |
+| Einwohnergemeinde Wilderswil, Elektrizitätsversorgung | Kleinbezüger + NS Kleinbezüger | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb779d8ea06 |
+| Einwohnergemeinde Windisch, Elektrizitätsversorgung | KN J | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | leb5024597d |
+| Einwohnergemeinde Wohlenschwil, Elektrizitätsversorgung | Energiepreis + Netznutzungspreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l201865fd0c |
+| Einwohnergemeinde Zeihen, Elektra, Elektrizitätsversorgung | ST (E) + ST (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l6e7026098e |
+| EKZ (Elektrizitätswerke des Kantons Zürich) | EKZ Energie Erneuerbar + EKZ Netz 400ST | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8e42bfe888 |
+| Elektra Andwil Stromversorgung | Basis-Einfachtarif <50'000 kWh | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l766766cbad |
+| Elektra Berg SG, Stromversorgung | Haushalt (Leistungstarif < 50‘000 kWh) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb6cf5a2aa5 |
+| Elektra Berneck, Stromversorgung | Einheitstarif (T01) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l1b97e5cb1f |
+| Elektra Böttstein | KN-26 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l6a625a9114 |
+| Elektra Fulenbach (EFU) | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l00c87ee161 |
+| Elektra Gams Genossenschaft | E-DT 02 + N-DT 02 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb957d62a4a |
+| ELEKTRA Genossenschaft Abtwil | HN | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc528fec61c |
+| Elektra Genossenschaft Arni-Islisberg | classic Haushalt (E) + classic Haushalt und Gewerbe (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8e8eeb3e26 |
+| Elektra-Genossenschaft, Fischbach-Göslikon | Basis (E) + Basis (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc3243e4d47 |
+| Elektra Genossenschaft Kaiserstuhl | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lda56109272 |
+| Elektra Genossenschaft Leibstadt | Classic (E) + Classic (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l4a2e7d06ef |
+| Elektra Genossenschaft Rietheim | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld03bb24952 |
+| Elektra-Genossenschaft Rottenschwil-Werd | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb4051aa4c0 |
+| Elektra Hergiswil-Dorf Genossenschaft | Basistarif Energie + Basistarif Netznutzung | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf82eeccba6 |
+| Elektra Kesswil | Haushalt/ Kleingewerbe (E) - ELK01 + Haushalt/ Kleingewerbe (N) - ELK01 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8c5e840664 |
+| Elektra Korporation EKW | EKW basic Energie + EKW basic Netz | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l944cbb99d3 |
+| Elektra Niederbuchsiten (ENI) | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld1b68a4dda |
+| ELEKTRA REMETSCHWIL, Genossenschaft | NSN  (E) + NSN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8a61774c3c |
+| Elektra Seeberg-Grasswil-Riedtwil Genossenschaft | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb1d6f83c73 |
+| Elektra Steinebrunn | ELS 01 Haushalt(Basistarif) E + ELS 01 Haushalt(Basistarif) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l87bd4ee4c2 |
+| ELEKTRA UFHUSEN Genossenschaft | Kern / Sonne | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l32bd38144c |
+| Elektra Untereggen | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld6a0860038 |
+| Elektra Walzenhausen | Haushalt und Gewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc397673380 |
+| Elektra Widen Betriebs AG | Widen Grüen (E) + Haushalt / Gewerbe (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l0f58d61cd6 |
+| Elektra Wolfwil AG | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l2dce830b9c |
+| Elektra Zihlschlacht-Riet | eigenes Netz Haushalt GV + Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld5c357cc0d |
+| Elektragenossenschaft Mellikon | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le7b7fe5bb5 |
+| ELEKTRAGENOSSENSCHAFT OLSBERG | EH/GH (E) + EH/GH (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | laf25b5db07 |
+| Elektrakorporation Wagerswil Wagerswil | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7c6e39c1e6 |
+| Elektrizität Wasser Neuenhof ewn | primastrom + Netz - OL7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb1f9d51c03 |
+| Elektrizitäts-Genossenschaft Benzenschwil | Privat und Gewerbekunden bis 50'000 kWh Jahresverbrauch | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc5e75c2951 |
+| Elektrizitäts-Genossenschaft Boswil-Bünzen | KN (E) + KN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l4fbdadcf7d |
+| Elektrizitäts-Genossenschaft (EGO) Oberwil i.S. | ego power + NS ego power | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l4810e912e6 |
+| Elektrizitäts- und Wasserwerk (EW Sevelen) | easy | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l1f928385f5 |
+| Elektrizitätsgenossenschaft Binn | easy light + NS ET1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la611d0da75 |
+| Elektrizitätsgenossenschaft Brüschwil-Sonnenberg | Tarif B | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l025f492842 |
+| Elektrizitätsgenossenschaft Hermetschwil-Staffeln | EHS pow (E) + EHS pow (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l6348bc540b |
+| Elektrizitätsgenossenschaft Jonen | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l90a1f5a30c |
+| Elektrizitätsgenossenschaft Otelfingen | WT Opt / Naturstrom basic Zert + Wahltarif WT Opt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lfdcba16ae1 |
+| Elektrizitätsgenossenschaft Schangnau | easy light + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l65ae853b9f |
+| Elektrizitätsgenossenschaft Schüpbach | Einheitstarif + NS Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l784f59e92d |
+| Elektrizitätsgenossenschaft Sins | Sins Regenbogen (E) + Kleinbezüger Niederspannung 0.4kV (Netz) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la694807370 |
+| Elektrizitätsversorgung Egerkingen | Energie_Haushalt + Gewerbe + ÖB + Netz_Haushalt + Gewerbe + ÖB | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l62e14688b8 |
+| Elektrizitätsversorgung Ried-St. Stephan AG | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8277aaedc9 |
+| Elektrizitätswerk Göschenen | Energie Basis + Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l1f0e1c6707 |
+| Elektrizitaetswerk Langrickenbach | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l918772816b |
+| Elektrizitätswerk Obergoms AG | H - Einfachtarifzähler ohne Leistungsabrechnung | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l391798bbd4 |
+| Elektrizitätswerk Sennwald Genossenschaft | Standard 01 E + Standard 01 NN | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l65d7934cd9 |
+| Elektro-Genossenschaft Ulisbach | Haushalt Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7e47c90303 |
+| Elektrogenossenschaft Bisisthal | Haushalt + Hauhalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lee71088f17 |
+| Elektrogenossenschaft Moos-Dieselbach | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l129daeff60 |
+| Elektrokorporation Wald - St. Peterzell | Haushalt H1N7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ldaaf60c3d2 |
+| EnerCom Kirchberg AG | EnerCom fix blau + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | led5eaf7812 |
+| Energie AG Sumiswald | Energie ET + Standard NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le7c4770c2e |
+| Energie Grosshöchstetten AG | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la6e1b07a6b |
+| Energie Hunzenschwil AG (ENH) | KN-S + KN-S (c + n + n+) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l54246cffa3 |
+| Energie Kestenholz | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l0ba2ee4cdc |
+| Energie Münchenbuchsee AG | S EMAG Wasser + S EMAG NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l4fda741321 |
+| Energie Service Biel/Bienne (ESB) | Classique Seeland + Classique | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf0a8510ba3 |
+| Energie Thun AG | Grundpfuus + Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lfaac4b408f |
+| Energie Versorgung Riggisberg (EVR) AG | Haushalt erneuerbar + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7e95e909a9 |
+| Energie Wasser Bern | ewb.Natur.STROM Einfachtarif + Home | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf58a70a8f3 |
+| Energie Wettingen AG | WASSERSTROM + BASIC | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lad6d2f967e |
+| Energiegenossenschaft Diemtigtal | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb2ea7ffb09 |
+| Energieversorgung Büren AG | evb.haushalt.blau + evb.ns.et | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ldaa96398bd |
+| EV Gebenstorf AG | KN 26 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la86128f3ec |
+| Evolon AG | Einheitstarif + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lcb178eac2f |
+| EW Oftringen AG | EWO Energie small + EWO Netz home & business | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la6987f7873 |
+| EW Rothrist AG | EWR.Energie S Basis + EWR.Netz S | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l20f1784ac3 |
+| EW WALD AG | Haushalt & Kleingewerbe ecco + Haushalt & Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l0e7950f7d0 |
+| EWD | EWD Basis + NST 4 nicht steuerbar | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l3737b2f6d2 |
+| EWS Energie AG | EWS Basic Energie + EWS Basic Netz | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le8ed02c06a |
+| Feuerschaugemeinde Appenzell, Energie- und Wasserversorgung | Basis + SDN400 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7331b2a1de |
+| GEBNET AG | Standard Energie (GV) + Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la0d580dcbc |
+| Gemeinde Albula/Alvra | Tarif A NS, Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc10d6a2ba0 |
+| Gemeinde Amlikon-Bissegg, Stromversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l538590a274 |
+| Gemeinde Bargen BE, Elektrizitätsversorgung | Energie Bargen + Standard NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la6ebd8c636 |
+| Gemeinde Berikon, Elektrizitätsversorgung | EVB Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le08c31966e |
+| Gemeinde Besenbüren, Elektrizitätsversorgung | KN (E) + KN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l47b99ca7a1 |
+| Gemeinde Büttikon, Abt. Elektrizitätsversorgung | Kleinbezüger (E) + Kleinbezüger (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l478720b65c |
+| Gemeinde Diessenhofen, Elektrizitätsversorgung | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l316ebea520 |
+| Gemeinde Eriswil, Elektrizitätsversorgung | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l3ae448b5f3 |
+| Gemeinde Erlen, Elektrizitätsversorgung | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ledd4ce3246 |
+| Gemeinde Fehraltorf, Elektrizität | Fehraltorfer Strom ET E + Fehraltorfer Strom ET N | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l961724f91c |
+| Gemeinde Güttingen, Elektrizitätswerk | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l3fdc4ec87b |
+| Gemeinde Lantsch/Lenz, Elektrizitätsversorgung | Privat | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc5f089203d |
+| Gemeinde Mellingen, Elektrizitätsversorgung | primastrom + OL7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l90cbdd8c13 |
+| Gemeinde Murgenthal, Elektrizitätsversorgung | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l9aa2b5a6b0 |
+| Gemeinde Oberwil bei Büren, Energieversorgung | Energie Haushalte + Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld4ff050d16 |
+| Gemeinde Rheinwald, Elektrizitätsversorgung | Tarif NE 7 , Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb2c16ae5b5 |
+| Gemeinde Rupperswil, Elektrizitätsversorgung | KN (Energie) + KN (Netz) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | laa9054b788 |
+| Gemeinde Salenstein, Stromversorgung | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7dea05da4b |
+| Gemeinde Scharans, Elektrizitätswerk | Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l5d4c53cd47 |
+| Gemeinde Schmitten, Stromversorgung | EWS Tarif 1, Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8b7cfadbeb |
+| Gemeinde Schöftland, Elektrizitätsversorgung | a.ns comfort / classic (E) + a.ns comfort / classic (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf66ffc98b5 |
+| Gemeinde Simplon Dorf, Elektrizitätsversorgung | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l08c618e6d9 |
+| Gemeinde Surses, Elektrizitätsversorgung | Tarif 1 NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l39c7a01238 |
+| Gemeinde Teufenthal, Elektrizitätsversorgung | Basic (E) + Basic (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l5260e49c5e |
+| Gemeinde Thusis, Energieversorgung | Einheitstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8b95e06d88 |
+| Gemeinde Ueken, Elektrizitätsversorgung | KN (E) + KN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le5e9e8c6ea |
+| Gemeinde Wagenhausen, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l9e5c8c0a88 |
+| Gemeinde Wangen SZ, Elektrizitätswerk | EMN 050 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l462cb48edd |
+| Gemeinde Warth-Weiningen, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ledfde2656f |
+| Gemeindebetriebe Lotzwil, Elektrizitätsversorgung | Energie ET + Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l3662868c86 |
+| Gemeindewerke Rüti (ZH) | GWR Wasserenergie HGL | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc787b04f27 |
+| genossenschaft elektra busslingen | KN-E + KN-N | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l928dc8c600 |
+| Genossenschaft Elektra Ehrendingen | Lägerestrom Basic | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l126eff2aed |
+| Genossenschaft ELEKTRA Fislisbach | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l68201d5ec0 |
+| Genossenschaft Elektra, Jegenstorf | elektraaqua+ + elektra b | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l5335827f1f |
+| Genossenschaft Elektra Koppigen-Willadingen | easy + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ledbb17ede8 |
+| Genossenschaft Elektra Neukirch-Egnach | Basistarif EE 01 Haushalt / Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l1e57223bd2 |
+| Genossenschaft ELEKTRA Oberrohrdorf | PK (E) + PK (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ldad42f74fc |
+| Genossenschaft Elektra Roggwil-Freidorf | ST - Haushalt < 50'000 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l3ea8edd351 |
+| Genossenschaft Elektra Thal | ET Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la279072055 |
+| Genossenschaft Elektra Vogelsang | Normaltarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lefa4eca384 |
+| Genossenschaft Elektrizitätswerk Räterschen EWR | Haushalt & Gewerbe (HGT / GWT) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l6f6593c11a |
+| Genossenschaft EW Romanshorn | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7e24352c20 |
+| Genossenschaft Werk Bichelsee-Balterswil | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l9874dc7a85 |
+| IB Langenthal AG | BasisStrom + NS T1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l29236c6b8a |
+| IBB Strom AG | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l32ae7fd5d9 |
+| IBC Energie Wasser Chur (IBC) | VivaPower Grischa + Strom Netz H | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l65f07e56bc |
+| Impianti elettrici Bivio società cooperativa | Tarif 1 NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ldcbd9f51ec |
+| Industrielle Betriebe Huttwil AG | Energie Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l3283c0f5ed |
+| Industrielle Betriebe Interlaken (IBI) AG | E IBI + N IBI Mini | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l20a44807a4 |
+| InfraWerkeMünsingen (IWM) | BASIS INFRABLAU + BASIS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l767d146714 |
+| Localnet AG | Standard + NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lecc70bf693 |
+| LST Energie AG | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l0673251878 |
+| Media Mesolcina Energia | Categoria A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l30bd2b061a |
+| Munizipalgemeinde Eisten, Stromversorgung | NS Kunden mit Einheitstarifzähler < 60A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf11c6e3f2e |
+| Polit. Gemeinde Münsterlingen, Elektra | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l3bbc929502 |
+| Politische Gemeinde Basadingen-Schlattingen , Elektrizität | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l83bc5fc992 |
+| Politische Gemeinde Benken ZH, Elektrizitätsversorgung | Haushalt Tarif Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lec55591191 |
+| Politische Gemeinde Berlingen, Elektizitätsversorgung | Haushalt DT | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb3b52422b4 |
+| Politische Gemeinde Bettwiesen, Elektra | Haushalt Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l9335f65fb5 |
+| Politische Gemeinde Birwinken, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l216f323c91 |
+| Politische Gemeinde Bottighofen, Elektrizitätsversorgung | N7 - Grundtarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lfce4e57622 |
+| Politische Gemeinde Bürglen TG, Elektrizitätsversorgung | Tarif Allgemein (E) + Tarif Allgemein (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lcac6d06049 |
+| Politische Gemeinde Bussnang, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l5d2ccadedc |
+| Politische Gemeinde Eggersriet, Elektra | Haushaltstarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld0ba979980 |
+| Politische Gemeinde Gottlieben, Elektrizitätsversorgung | Haushalttarif Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7585b3fd43 |
+| Politische Gemeinde, Häggenschwil, Elektrizitätsversorgung | (Basistarif) ELH02 Haushalt E + (Basistarif) ELH02 Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l4b664f9d22 |
+| Politische Gemeinde Herdern Abwasser, Wasser- & Elektragen. Technische Werke | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lfd59cb8e91 |
+| Politische Gemeinde Hohentannen, Stromversorgung | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l0362df056d |
+| Politische Gemeinde Hüttlingen, Elektrizitätswerk | Aqua Solar (Standardprodukt) + Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | leadc9bf818 |
+| Politische Gemeinde Hüttwilen, Elektrizitätswerk | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb7372740a4 |
+| Politische Gemeinde Kradolf-Schönenberg, Elektrizität | Basic | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lbb098f5769 |
+| Politische Gemeinde Lengwil, Elektrizitätswerk | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lebec41b7a1 |
+| Politische Gemeinde Märstetten, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc6f9edf0c9 |
+| Politische Gemeinde Mammern, Elektrizität | Haushalte und Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lda5e8fcbd4 |
+| Politische Gemeinde Marbach SG, Elektrizitätsversorgung | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc7d031db8c |
+| Politische Gemeinde Mels, Elektrizitäts- & Wasserwerk | Privatkunden & KMU | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l08984fa87f |
+| Politische Gemeinde Neunforn, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l284ab41a09 |
+| Politische Gemeinde Niederhelfenschwil, Elektra / Stromversorgung | Haushalt < 50'000 kWh | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la29cafa16a |
+| Politische Gemeinde Pfyn | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ldf7da36f53 |
+| Politische Gemeinde Rorschacherberg, Elektrizitätsversorgung | Haushalt (< 50'000 kWh) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l88527172e8 |
+| Politische Gemeinde Schlatt, Elektrizitätversorgung | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le380fa808b |
+| Politische Gemeinde Steckborn | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l472bbbf10c |
+| Politische Gemeinde Tägerwilen, Elektrizitätswerk | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf16e2f48e3 |
+| Politische Gemeinde Tübach, Elektrizitätsversorgung | ELT 02 Grundpreis < 50 MWh Standard-Lief. NATURSTROM BASIC | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8c2a0685f4 |
+| Politische Gemeinde Uesslingen-Buch, Elektrizitätswerk | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l30e4212bf1 |
+| Politische Gemeinde Wigoltingen, Elektrizitätswerk | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l3867bd2dd6 |
+| Politische Gemeinde Wilen b. Wil, Elektrizitätsversorgung | Haushalt & Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lbf40c8d8de |
+| Regio Energie Amriswil (REA) | Strom Small Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb9d6a75583 |
+| Regionalwerke AG Baden | primastrom + Netz - OL7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf6640acd45 |
+| Services Industriels de Lausanne | Duo | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l41a3fe6ce5 |
+| Sinergy Infrastructure SA | Catégorie 1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8ab5b4fad9 |
+| Société des Forces Électriques de La Goule SA | La Goule Energy Blue, Tarif unique + BT TU | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l1d5e82fa11 |
+| Società Semplice Tra I Comuni, Concedenti Elin, Prestazioni di Servizio | Categoria A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l6eb5ed87e1 |
+| StWZ Energie AG | ECO + Haushalt & Gewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le05e81eb6d |
+| tba energie ag | energie small + tba private | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc693268de3 |
+| Technische Betriebe Altstätten | Energie Basis + Einfachtarif 01 Netz | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lbc438b15a2 |
+| Technische Betriebe Glarus | tb.grid mix | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8551acb92d |
+| Technische Betriebe Glarus Nord (TBGN) | Der Blaue + NE 7 Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | leb9a7581cc |
+| Technische Betriebe Kemmental, Stromverkauf | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l087322ed1d |
+| Technische Gemeindebetriebe Hauptwil-Gottshaus, Elektrizitätsversorgung | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le5531f69fe |
+| Thurplus | Tarif 1 Basistarif + Tarif 1 Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l99f75ce51c |
+| Werkbetrieb der Dorfgemeinde Matzingen | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld921f5fd80 |
+| Werkbetriebe Wynau (WBW) | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l83249972b6 |
+| Werke Rheineck, Elektrizitätsversorgung | Haushalt und Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7f5ba16a6e |
+| Werke Wangen-Brüttisellen, Elektrizitätswerk | Acqua-Energie + Netz 400 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb5cf0b9981 |
+| WWZ Energie AG | GV-Basis NaturStrom (Standard) + Basis NE 7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le19f9d71a1 |

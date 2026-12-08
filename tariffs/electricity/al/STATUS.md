@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Albania: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Universal Service Supplier (FSHU) | Household | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | al-ere |
+| Universal Service Supplier (FSHU) | Household | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l9f64e0fc7b |

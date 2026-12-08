@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-08
 
 # Kenya: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Kenya Power | Domestic, with the month's surcharges | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | ke-stimatracker |
+| Kenya Power | Domestic, with the month's surcharges | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l01065d97ff |

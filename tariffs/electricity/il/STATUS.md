@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Israel: electricity tariff status
 
@@ -9,5 +9,5 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Israel Electric Corporation | Household uniform tariff, single-phase meter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | il-electricity-authority |
-| Israel Electric Corporation | Household uniform tariff, three-phase meter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | il-electricity-authority |
+| Israel Electric Corporation | Household uniform tariff, single-phase meter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l4bcbefdabc |
+| Israel Electric Corporation | Household uniform tariff, three-phase meter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l4bcbefdabc |

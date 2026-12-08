@@ -1,4 +1,4 @@
-Last updated: 2026-12-04
+Last updated: 2026-12-08
 
 # Ecuador: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-12-04
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Empresa Electrica Regional Centro Sur | Residential | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ec-arconel-tariff-book |
+| Empresa Electrica Regional Centro Sur | Residential | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lef46a8595b |

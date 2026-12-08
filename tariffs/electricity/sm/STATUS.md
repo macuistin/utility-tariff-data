@@ -1,4 +1,4 @@
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 # San Marino: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-12-07
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AASS (San Marino state utility) | Domestic, up to 4.5 kW, indexed to the monthly PUN | import | Current | 2026-10-01 | open | 2 | 2026-11-01 | sm-aass |
+| AASS (San Marino state utility) | Domestic, up to 4.5 kW, indexed to the monthly PUN | import | Current | 2026-10-01 | open | 2 | 2026-11-01 | ld020a6a5e1 |

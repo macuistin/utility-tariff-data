@@ -1,4 +1,4 @@
-Last updated: 2026-12-06
+Last updated: 2026-12-08
 
 # Iceland: electricity tariff status
 
@@ -9,8 +9,8 @@ Last updated: 2026-12-06
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Orkusalan | Engin orkuleið valin | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | is-orkusalan |
-| Orkusalan | GrænOrka | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | is-orkusalan |
-| Orkusalan | HleðsluOrka | import | Current | 2026-05-01 | open | 2 | 2026-12-06 | is-orkusalan |
-| Orkusalan | NæturOrka | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | is-orkusalan |
-| Orkusalan | SparOrka | import | Current | 2026-05-01 | open | 2 | 2026-12-06 | is-orkusalan |
+| Orkusalan | Engin orkuleið valin | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | la8521b3a0c |
+| Orkusalan | GrænOrka | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | la8521b3a0c |
+| Orkusalan | HleðsluOrka | import | Current | 2026-05-01 | open | 2 | 2026-12-06 | la8521b3a0c |
+| Orkusalan | NæturOrka | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | la8521b3a0c |
+| Orkusalan | SparOrka | import | Current | 2026-05-01 | open | 2 | 2026-12-06 | la8521b3a0c |

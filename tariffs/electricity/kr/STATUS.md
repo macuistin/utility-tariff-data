@@ -1,4 +1,4 @@
-Last updated: 2026-11-30
+Last updated: 2026-12-08
 
 # South Korea: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-30
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| KEPCO (Korea Electric Power Corporation) | Residential, low voltage, progressive tariff | import | Current | 2026-11-28 | open | 2 | 2026-11-30 | kr-kepco |
+| KEPCO (Korea Electric Power Corporation) | Residential, low voltage, progressive tariff | import | Current | 2026-11-28 | open | 2 | 2026-11-30 | l44f4b66e2a |

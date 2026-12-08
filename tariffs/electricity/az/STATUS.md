@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Azerbaijan: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Azerishiq | Household | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | az-aera |
+| Azerishiq | Household | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lec9ccb9216 |

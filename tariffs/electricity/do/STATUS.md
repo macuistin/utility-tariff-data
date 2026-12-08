@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Dominican Republic: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Edesur Dominicana | Household BTS1 | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | do-edesur |
+| Edesur Dominicana | Household BTS1 | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | l8bc43b442c |

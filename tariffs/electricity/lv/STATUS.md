@@ -1,4 +1,4 @@
-Last updated: 2026-12-04
+Last updated: 2026-12-08
 
 # Latvia: electricity tariff status
 
@@ -9,6 +9,6 @@ Last updated: 2026-12-04
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sadales tikls | Basic (Pamata), network charge only | import | Current | 2024-01-01 | open | 2 | 2024-01-01 | lv-sadales-tikls-network |
-| Sadales tikls | Powerful (Jaudīgais), network charge only | import | Upcoming | 2027-01-01 | open | 1 | 2027-01-01 | lv-sadales-tikls-network |
-| Sadales tikls | Special (Speciālais), network charge only | import | Current | 2024-01-01 | open | 2 | 2024-01-01 | lv-sadales-tikls-network |
+| Sadales tikls | Basic (Pamata), network charge only | import | Current | 2024-01-01 | open | 2 | 2024-01-01 | lb81304abd9 |
+| Sadales tikls | Powerful (Jaudīgais), network charge only | import | Upcoming | 2027-01-01 | open | 1 | 2027-01-01 | lb81304abd9 |
+| Sadales tikls | Special (Speciālais), network charge only | import | Current | 2024-01-01 | open | 2 | 2024-01-01 | lb81304abd9 |

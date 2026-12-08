@@ -1,4 +1,4 @@
-Last updated: 2026-11-19
+Last updated: 2026-12-08
 
 # Cameroon: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-19
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Eneo Cameroon | Residential low voltage | import | Current | 2012-06-01 | open | 1 | 2012-06-01 | cm-arsel |
+| Eneo Cameroon | Residential low voltage | import | Current | 2012-06-01 | open | 1 | 2012-06-01 | la935c31b7d |

@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-08
 
 # Czechia: electricity tariff status
 
@@ -9,9 +9,9 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ČEZ Distribuce (distributor) | Regulated charges, D01d, single tariff, small use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | cz-eru-regulated-charges |
-| ČEZ Distribuce (distributor) | Regulated charges, D02d, single tariff, medium use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | cz-eru-regulated-charges |
-| EG.D (distributor) | Regulated charges, D01d, single tariff, small use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | cz-eru-regulated-charges |
-| EG.D (distributor) | Regulated charges, D02d, single tariff, medium use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | cz-eru-regulated-charges |
-| PREdistribuce (distributor) | Regulated charges, D01d, single tariff, small use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | cz-eru-regulated-charges |
-| PREdistribuce (distributor) | Regulated charges, D02d, single tariff, medium use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | cz-eru-regulated-charges |
+| ČEZ Distribuce (distributor) | Regulated charges, D01d, single tariff, small use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lab9365eeba |
+| ČEZ Distribuce (distributor) | Regulated charges, D02d, single tariff, medium use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lab9365eeba |
+| EG.D (distributor) | Regulated charges, D01d, single tariff, small use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lab9365eeba |
+| EG.D (distributor) | Regulated charges, D02d, single tariff, medium use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lab9365eeba |
+| PREdistribuce (distributor) | Regulated charges, D01d, single tariff, small use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lab9365eeba |
+| PREdistribuce (distributor) | Regulated charges, D02d, single tariff, medium use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lab9365eeba |

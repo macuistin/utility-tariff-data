@@ -1,4 +1,4 @@
-Last updated: 2026-11-21
+Last updated: 2026-12-08
 
 # Bahrain: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-21
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Electricity and Water Authority | Domestic, other accounts and non-Bahraini | import | Current | 2026-11-18 | open | 1 | 2026-11-18 | bh-ewa |
+| Electricity and Water Authority | Domestic, other accounts and non-Bahraini | import | Current | 2026-11-18 | open | 1 | 2026-11-18 | l08ebfd56b3 |

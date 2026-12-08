@@ -1,4 +1,4 @@
-Last updated: 2026-11-20
+Last updated: 2026-12-08
 
 # North Macedonia: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-20
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EVN Home | Household | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | mk-evn |
+| EVN Home | Household | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l1e91dc9692 |

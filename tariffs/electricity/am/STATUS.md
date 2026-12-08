@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Armenia: electricity tariff status
 
@@ -9,5 +9,5 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Electric Networks of Armenia (ENA) | Household, by the size of the month | import | Current | 2026-02-01 | open | 1 | 2026-02-01 | am-psrc |
-| Electric Networks of Armenia (ENA) | Household in the register of vulnerable families | import | Current | 2026-02-01 | open | 1 | 2026-02-01 | am-psrc |
+| Electric Networks of Armenia (ENA) | Household, by the size of the month | import | Current | 2026-02-01 | open | 1 | 2026-02-01 | l36ecb22c9f |
+| Electric Networks of Armenia (ENA) | Household in the register of vulnerable families | import | Current | 2026-02-01 | open | 1 | 2026-02-01 | l36ecb22c9f |

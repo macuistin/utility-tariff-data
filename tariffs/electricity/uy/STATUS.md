@@ -1,4 +1,4 @@
-Last updated: 2026-11-29
+Last updated: 2026-12-08
 
 # Uruguay: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-29
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| UTE | Residencial Simple | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | uy-ute-decree |
+| UTE | Residencial Simple | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l38759ca13e |

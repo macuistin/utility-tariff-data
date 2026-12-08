@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-08
 
 # Ghana: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Public Utilities Regulatory Commission | Residential end-user tariff | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | gh-purc |
+| Public Utilities Regulatory Commission | Residential end-user tariff | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lb22be82170 |

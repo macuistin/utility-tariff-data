@@ -1,4 +1,4 @@
-Last updated: 2026-11-30
+Last updated: 2026-12-08
 
 # South Africa: electricity tariff status
 
@@ -10,9 +10,9 @@ Last updated: 2026-11-30
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Eskom | Homelight 20A | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | za-eskom-tariff-book |
-| Eskom | Homelight 60A | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | za-eskom-tariff-book |
-| Eskom | Homepower 1 | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | za-eskom-tariff-book |
-| Eskom | Homepower 2 | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | za-eskom-tariff-book |
-| Eskom | Homepower 3 | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | za-eskom-tariff-book |
-| Eskom | Homepower 4 | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | za-eskom-tariff-book |
+| Eskom | Homelight 20A | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l12220b857d |
+| Eskom | Homelight 60A | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l12220b857d |
+| Eskom | Homepower 1 | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l12220b857d |
+| Eskom | Homepower 2 | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l12220b857d |
+| Eskom | Homepower 3 | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l12220b857d |
+| Eskom | Homepower 4 | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l12220b857d |

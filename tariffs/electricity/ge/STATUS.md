@@ -1,4 +1,4 @@
-Last updated: 2026-12-04
+Last updated: 2026-12-08
 
 # Georgia: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-12-04
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tbilisi Electricity Supply and Telasi | Household in Tbilisi, 220/380 V | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | ge-gnerc |
+| Tbilisi Electricity Supply and Telasi | Household in Tbilisi, 220/380 V | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lcfe54155c9 |

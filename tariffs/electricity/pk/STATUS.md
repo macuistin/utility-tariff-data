@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Pakistan: electricity tariff status
 
@@ -9,5 +9,5 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| NEPRA uniform tariff (distribution companies) | Protected residential (A-1, up to 5 kW) | import | Current | 2026-02-01 | open | 1 | 2026-02-01 | pk-nepra-discos |
-| NEPRA uniform tariff (distribution companies) | Unprotected residential (A-1, up to 5 kW) | import | Current | 2026-02-01 | open | 1 | 2026-02-01 | pk-nepra-discos |
+| NEPRA uniform tariff (distribution companies) | Protected residential (A-1, up to 5 kW) | import | Current | 2026-02-01 | open | 1 | 2026-02-01 | lfca8b22ddf |
+| NEPRA uniform tariff (distribution companies) | Unprotected residential (A-1, up to 5 kW) | import | Current | 2026-02-01 | open | 1 | 2026-02-01 | lfca8b22ddf |

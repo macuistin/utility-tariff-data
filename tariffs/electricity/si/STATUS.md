@@ -1,4 +1,4 @@
-Last updated: 2026-11-19
+Last updated: 2026-12-08
 
 # Slovenia: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-19
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| GEN-I | Regular price list, single tariff | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | si-geni |
+| GEN-I | Regular price list, single tariff | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | la044999910 |

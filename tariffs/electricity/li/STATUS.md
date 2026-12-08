@@ -1,4 +1,4 @@
-Last updated: 2026-12-04
+Last updated: 2026-12-08
 
 # Liechtenstein: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-12-04
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Liechtensteinische Kraftwerke (LKW) | Household under 10,000 kWh, LKWclassic single tariff | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | li-lkw |
+| Liechtensteinische Kraftwerke (LKW) | Household under 10,000 kWh, LKWclassic single tariff | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le538645640 |

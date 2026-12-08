@@ -1,4 +1,4 @@
-Last updated: 2026-11-29
+Last updated: 2026-12-08
 
 # Bulgaria: electricity tariff status
 
@@ -10,9 +10,9 @@ Last updated: 2026-11-29
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Electrohold Prodazhbi | Regulated household, day and night | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | bg-kevr |
-| Electrohold Prodazhbi | Regulated household, one rate | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | bg-kevr |
-| ENERGO-PRO Prodazhbi | Regulated household, day and night | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | bg-kevr |
-| ENERGO-PRO Prodazhbi | Regulated household, one rate | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | bg-kevr |
-| EVN Bulgaria Elektrosnabdyavane | Regulated household, day and night | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | bg-kevr |
-| EVN Bulgaria Elektrosnabdyavane | Regulated household, one rate | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | bg-kevr |
+| Electrohold Prodazhbi | Regulated household, day and night | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lc47066ef15 |
+| Electrohold Prodazhbi | Regulated household, one rate | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lc47066ef15 |
+| ENERGO-PRO Prodazhbi | Regulated household, day and night | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lc47066ef15 |
+| ENERGO-PRO Prodazhbi | Regulated household, one rate | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lc47066ef15 |
+| EVN Bulgaria Elektrosnabdyavane | Regulated household, day and night | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lc47066ef15 |
+| EVN Bulgaria Elektrosnabdyavane | Regulated household, one rate | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lc47066ef15 |

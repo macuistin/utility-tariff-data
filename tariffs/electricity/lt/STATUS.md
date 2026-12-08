@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Lithuania: electricity tariff status
 
@@ -10,8 +10,8 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ignitis (public supply) | Efficient, 1 time zone | import | Current | 2026-07-01 | 2027-07-01 | 2 | 2026-07-01 | lt-ignitis-public-supply |
-| Ignitis (public supply) | Efficient, 4 time zones | import | Current | 2026-07-01 | 2027-07-01 | 2 | 2026-07-01 | lt-ignitis-public-supply |
-| Ignitis (public supply) | Home, 1 time zone | import | Current | 2026-07-01 | 2027-07-01 | 2 | 2026-07-01 | lt-ignitis-public-supply |
-| Ignitis (public supply) | Standard, 1 time zone | import | Current | 2026-07-01 | 2027-07-01 | 2 | 2026-07-01 | lt-ignitis-public-supply |
-| Ignitis (public supply) | Standard, 4 time zones | import | Current | 2026-07-01 | 2027-07-01 | 2 | 2026-07-01 | lt-ignitis-public-supply |
+| Ignitis (public supply) | Efficient, 1 time zone | import | Current | 2026-07-01 | 2027-07-01 | 2 | 2026-07-01 | le359f610a5 |
+| Ignitis (public supply) | Efficient, 4 time zones | import | Current | 2026-07-01 | 2027-07-01 | 2 | 2026-07-01 | le359f610a5 |
+| Ignitis (public supply) | Home, 1 time zone | import | Current | 2026-07-01 | 2027-07-01 | 2 | 2026-07-01 | le359f610a5 |
+| Ignitis (public supply) | Standard, 1 time zone | import | Current | 2026-07-01 | 2027-07-01 | 2 | 2026-07-01 | le359f610a5 |
+| Ignitis (public supply) | Standard, 4 time zones | import | Current | 2026-07-01 | 2027-07-01 | 2 | 2026-07-01 | le359f610a5 |

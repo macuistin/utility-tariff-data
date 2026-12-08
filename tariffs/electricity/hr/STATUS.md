@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Croatia: electricity tariff status
 
@@ -9,5 +9,5 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| HEP | Household, one rate (Blue) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hep |
-| HEP | Household, two rates (White) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | hr-hep |
+| HEP | Household, one rate (Blue) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l9a9d32347f |
+| HEP | Household, two rates (White) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l9a9d32347f |

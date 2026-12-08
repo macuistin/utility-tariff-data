@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-08
 
 # Sri Lanka: electricity tariff status
 
@@ -9,5 +9,5 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PUCSL approved tariff (CEB and LECO) | Domestic, by block of monthly use | import | Current | 2026-05-11 | open | 1 | 2026-05-11 | lk-pucsl-tariff-decision |
-| PUCSL approved tariff (CEB and LECO) | Domestic, time of use | import | Current | 2026-05-11 | open | 1 | 2026-05-11 | lk-pucsl-tariff-decision |
+| PUCSL approved tariff (CEB and LECO) | Domestic, by block of monthly use | import | Current | 2026-05-11 | open | 1 | 2026-05-11 | lfa6aa0b268 |
+| PUCSL approved tariff (CEB and LECO) | Domestic, time of use | import | Current | 2026-05-11 | open | 1 | 2026-05-11 | lfa6aa0b268 |

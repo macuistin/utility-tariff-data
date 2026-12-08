@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-08
 
 # Indonesia: electricity tariff status
 
@@ -9,8 +9,8 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PLN (Perusahaan Listrik Negara) | Residential R-1/TR 1,300 VA, regular (postpaid) | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | id-pln-tariff-adjustment |
-| PLN (Perusahaan Listrik Negara) | Residential R-1/TR 2,200 VA, regular (postpaid) | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | id-pln-tariff-adjustment |
-| PLN (Perusahaan Listrik Negara) | Residential R-1/TR 900 VA-RTM, regular (postpaid) | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | id-pln-tariff-adjustment |
-| PLN (Perusahaan Listrik Negara) | Residential R-2/TR 3,500 VA s,d, 5,500 VA, regular (postpaid) | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | id-pln-tariff-adjustment |
-| PLN (Perusahaan Listrik Negara) | Residential R-3/TR, TM 6,600 VA ke atas, regular (postpaid) | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | id-pln-tariff-adjustment |
+| PLN (Perusahaan Listrik Negara) | Residential R-1/TR 1,300 VA, regular (postpaid) | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | lcb327530ce |
+| PLN (Perusahaan Listrik Negara) | Residential R-1/TR 2,200 VA, regular (postpaid) | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | lcb327530ce |
+| PLN (Perusahaan Listrik Negara) | Residential R-1/TR 900 VA-RTM, regular (postpaid) | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | lcb327530ce |
+| PLN (Perusahaan Listrik Negara) | Residential R-2/TR 3,500 VA s,d, 5,500 VA, regular (postpaid) | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | lcb327530ce |
+| PLN (Perusahaan Listrik Negara) | Residential R-3/TR, TM 6,600 VA ke atas, regular (postpaid) | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | lcb327530ce |

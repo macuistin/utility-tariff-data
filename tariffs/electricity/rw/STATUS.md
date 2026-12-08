@@ -1,4 +1,4 @@
-Last updated: 2026-11-30
+Last updated: 2026-12-08
 
 # Rwanda: electricity tariff status
 
@@ -10,5 +10,5 @@ Last updated: 2026-11-30
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RURA regulated end-user tariff (REG) | Non-residential, by block of monthly use | import | Current | 2025-10-01 | open | 2 | 2026-11-30 | rw-rura-end-user-tariff |
-| RURA regulated end-user tariff (REG) | Residential (households), by block of monthly use | import | Current | 2025-10-01 | open | 2 | 2026-11-30 | rw-rura-end-user-tariff |
+| RURA regulated end-user tariff (REG) | Non-residential, by block of monthly use | import | Current | 2025-10-01 | open | 2 | 2026-11-30 | l654c9d34d3 |
+| RURA regulated end-user tariff (REG) | Residential (households), by block of monthly use | import | Current | 2025-10-01 | open | 2 | 2026-11-30 | l654c9d34d3 |

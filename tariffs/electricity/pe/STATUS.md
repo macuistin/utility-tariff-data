@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-08
 
 # Peru: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Luz del Sur (Lima Sur) | Residential BT5B, simple energy metering | import | Current | 2026-11-04 | open | 1 | 2026-11-04 | pe-luz-del-sur-pliego |
+| Luz del Sur (Lima Sur) | Residential BT5B, simple energy metering | import | Current | 2026-11-04 | open | 1 | 2026-11-04 | l5bb91971a3 |

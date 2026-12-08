@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Senegal: electricity tariff status
 
@@ -9,7 +9,7 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Senelec | Household, medium power (DMP) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | sn-crse |
-| Senelec | Household prepaid (Woyofal), medium power (DMP) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | sn-crse |
-| Senelec | Household, small power (DPP) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | sn-crse |
-| Senelec | Household prepaid (Woyofal), small power (DPP) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | sn-crse |
+| Senelec | Household, medium power (DMP) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l23a7e8df7d |
+| Senelec | Household prepaid (Woyofal), medium power (DMP) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l23a7e8df7d |
+| Senelec | Household, small power (DPP) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l23a7e8df7d |
+| Senelec | Household prepaid (Woyofal), small power (DPP) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l23a7e8df7d |

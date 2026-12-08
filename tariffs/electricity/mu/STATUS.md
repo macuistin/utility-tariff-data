@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-08
 
 # Mauritius: electricity tariff status
 
@@ -9,7 +9,7 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Central Electricity Board (CEB) | Residential tariff 110, load up to 300 W, by block of monthly use | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | mu-ceb-tariff-notice |
-| Central Electricity Board (CEB) | Residential tariff 120, load of 301 to 5000 W, by block of monthly use | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | mu-ceb-tariff-notice |
-| Central Electricity Board (CEB) | Residential tariff 140, load above 5000 W, by block of monthly use | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | mu-ceb-tariff-notice |
-| Central Electricity Board (CEB) | Residential tariff 150C, time of use | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | mu-ceb-tariff-notice |
+| Central Electricity Board (CEB) | Residential tariff 110, load up to 300 W, by block of monthly use | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | le9cf934781 |
+| Central Electricity Board (CEB) | Residential tariff 120, load of 301 to 5000 W, by block of monthly use | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | le9cf934781 |
+| Central Electricity Board (CEB) | Residential tariff 140, load above 5000 W, by block of monthly use | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | le9cf934781 |
+| Central Electricity Board (CEB) | Residential tariff 150C, time of use | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | le9cf934781 |

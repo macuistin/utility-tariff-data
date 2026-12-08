@@ -1,4 +1,4 @@
-Last updated: 2026-11-30
+Last updated: 2026-12-08
 
 # Ethiopia: electricity tariff status
 
@@ -10,5 +10,5 @@ Last updated: 2026-11-30
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ethiopian Electric Utility | Residential, postpaid meter | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | et-eeu |
-| Ethiopian Electric Utility | Residential, prepaid meter | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | et-eeu |
+| Ethiopian Electric Utility | Residential, postpaid meter | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l0dcfee6f0c |
+| Ethiopian Electric Utility | Residential, prepaid meter | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l0dcfee6f0c |

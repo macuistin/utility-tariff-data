@@ -1,4 +1,4 @@
-Last updated: 2026-12-04
+Last updated: 2026-12-08
 
 # Hungary: electricity tariff status
 
@@ -9,7 +9,7 @@ Last updated: 2026-12-04
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MVM Next (universal service) | Household A1, MVM Démász area | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | hu-mvm-next |
-| MVM Next (universal service) | Household A1, ELMŰ area | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | hu-mvm-next |
-| MVM Next (universal service) | Household A1, MVM Émász area | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | hu-mvm-next |
-| MVM Next (universal service) | Household A1, E.ON and OPUS TITÁSZ area | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | hu-mvm-next |
+| MVM Next (universal service) | Household A1, MVM Démász area | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | l18c74303a9 |
+| MVM Next (universal service) | Household A1, ELMŰ area | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | l18c74303a9 |
+| MVM Next (universal service) | Household A1, MVM Émász area | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | l18c74303a9 |
+| MVM Next (universal service) | Household A1, E.ON and OPUS TITÁSZ area | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | l18c74303a9 |

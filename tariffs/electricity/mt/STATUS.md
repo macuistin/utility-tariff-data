@@ -1,4 +1,4 @@
-Last updated: 2026-11-19
+Last updated: 2026-12-08
 
 # Malta: electricity tariff status
 
@@ -9,5 +9,5 @@ Last updated: 2026-11-19
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enemalta | Domestic consumption tariff | import | Current | 2026-02-06 | open | 1 | 2026-02-06 | mt-enemalta |
-| Enemalta | Residential consumption tariff | import | Current | 2026-02-06 | open | 1 | 2026-02-06 | mt-enemalta |
+| Enemalta | Domestic consumption tariff | import | Current | 2026-02-06 | open | 1 | 2026-02-06 | l6ad9b28dee |
+| Enemalta | Residential consumption tariff | import | Current | 2026-02-06 | open | 1 | 2026-02-06 | l1d46c93395 |

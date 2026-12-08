@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Montenegro: electricity tariff status
 
@@ -9,6 +9,6 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EPCG Snabdijevanje (universal supplier) | Household, basic model, single-rate meter, 8 to 16 kW approved power | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | me-epcg |
-| EPCG Snabdijevanje (universal supplier) | Household, basic model, single-rate meter, 16 to 34.5 kW approved power | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | me-epcg |
-| EPCG Snabdijevanje (universal supplier) | Household, basic model, single-rate meter, 0 to 8 kW approved power | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | me-epcg |
+| EPCG Snabdijevanje (universal supplier) | Household, basic model, single-rate meter, 8 to 16 kW approved power | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l0a915bbc52 |
+| EPCG Snabdijevanje (universal supplier) | Household, basic model, single-rate meter, 16 to 34.5 kW approved power | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l0a915bbc52 |
+| EPCG Snabdijevanje (universal supplier) | Household, basic model, single-rate meter, 0 to 8 kW approved power | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l0a915bbc52 |

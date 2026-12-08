@@ -1,4 +1,4 @@
-Last updated: 2026-11-30
+Last updated: 2026-12-08
 
 # Uganda: electricity tariff status
 
@@ -10,6 +10,6 @@ Last updated: 2026-11-30
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Uganda Electricity Distribution Company | Commercial (code 10.2) | import | Current | 2026-10-01 | open | 2 | 2026-11-29 | ug-era |
-| Uganda Electricity Distribution Company | Domestic (code 10.1) | import | Current | 2026-10-01 | open | 3 | 2026-11-30 | ug-era |
-| Uganda Electricity Distribution Company | Domestic with lifeline (code 10.1) | import | Current | 2026-10-01 | open | 2 | 2026-11-30 | ug-era |
+| Uganda Electricity Distribution Company | Commercial (code 10.2) | import | Current | 2026-10-01 | open | 2 | 2026-11-29 | l03ffae92e4 |
+| Uganda Electricity Distribution Company | Domestic (code 10.1) | import | Current | 2026-10-01 | open | 3 | 2026-11-30 | l03ffae92e4 |
+| Uganda Electricity Distribution Company | Domestic with lifeline (code 10.1) | import | Current | 2026-10-01 | open | 2 | 2026-11-30 | l03ffae92e4 |

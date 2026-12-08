@@ -1,4 +1,4 @@
-Last updated: 2026-11-19
+Last updated: 2026-12-08
 
 # Trinidad and Tobago: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-19
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Trinidad and Tobago Electricity Commission | Residential Rate A | import | Current | 2009-09-01 | open | 1 | 2009-09-01 | tt-ttec |
+| Trinidad and Tobago Electricity Commission | Residential Rate A | import | Current | 2009-09-01 | open | 1 | 2009-09-01 | l83108b7b25 |

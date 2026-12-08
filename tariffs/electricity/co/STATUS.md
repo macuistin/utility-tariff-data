@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-08
 
 # Colombia: electricity tariff status
 
@@ -9,11 +9,11 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 1, nivel 1, altitude below 1,000 m (subsistence 173 kWh) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | co-chec-tarifas |
-| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 1, nivel 1, altitude at or above 1,000 m (subsistence 130 kWh) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | co-chec-tarifas |
-| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 2, nivel 1, altitude below 1,000 m (subsistence 173 kWh) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | co-chec-tarifas |
-| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 2, nivel 1, altitude at or above 1,000 m (subsistence 130 kWh) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | co-chec-tarifas |
-| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 3, nivel 1, altitude below 1,000 m (subsistence 173 kWh) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | co-chec-tarifas |
-| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 3, nivel 1, altitude at or above 1,000 m (subsistence 130 kWh) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | co-chec-tarifas |
-| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 4, nivel 1 | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | co-chec-tarifas |
-| CHEC (Central Hidroeléctrica de Caldas) | Residencial estratos 5 y 6, nivel 1 (with contribution) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | co-chec-tarifas |
+| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 1, nivel 1, altitude below 1,000 m (subsistence 173 kWh) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l5edd699e2f |
+| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 1, nivel 1, altitude at or above 1,000 m (subsistence 130 kWh) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l5edd699e2f |
+| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 2, nivel 1, altitude below 1,000 m (subsistence 173 kWh) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l5edd699e2f |
+| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 2, nivel 1, altitude at or above 1,000 m (subsistence 130 kWh) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l5edd699e2f |
+| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 3, nivel 1, altitude below 1,000 m (subsistence 173 kWh) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l5edd699e2f |
+| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 3, nivel 1, altitude at or above 1,000 m (subsistence 130 kWh) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l5edd699e2f |
+| CHEC (Central Hidroeléctrica de Caldas) | Residencial estrato 4, nivel 1 | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l5edd699e2f |
+| CHEC (Central Hidroeléctrica de Caldas) | Residencial estratos 5 y 6, nivel 1 (with contribution) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l5edd699e2f |

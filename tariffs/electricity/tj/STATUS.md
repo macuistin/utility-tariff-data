@@ -1,4 +1,4 @@
-Last updated: 2026-11-19
+Last updated: 2026-12-08
 
 # Tajikistan: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-11-19
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Government of Tajikistan, decree tariff | Household tariff (population) | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | tj-mewr |
+| Government of Tajikistan, decree tariff | Household tariff (population) | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | lb10847d028 |

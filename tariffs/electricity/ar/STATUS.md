@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-08
 
 # Argentina: electricity tariff status
 
@@ -9,7 +9,7 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Edenor | Tarifa 1 residential with a subsidy, by category of monthly use | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | ar-enre-cuadro-tarifario |
-| Edenor | Tarifa 1 residential without a subsidy, by category of monthly use | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | ar-enre-cuadro-tarifario |
-| Edesur | Tarifa 1 residential with a subsidy, by category of monthly use | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | ar-enre-cuadro-tarifario |
-| Edesur | Tarifa 1 residential without a subsidy, by category of monthly use | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | ar-enre-cuadro-tarifario |
+| Edenor | Tarifa 1 residential with a subsidy, by category of monthly use | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | la31e35f8e5 |
+| Edenor | Tarifa 1 residential without a subsidy, by category of monthly use | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | la31e35f8e5 |
+| Edesur | Tarifa 1 residential with a subsidy, by category of monthly use | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | la31e35f8e5 |
+| Edesur | Tarifa 1 residential without a subsidy, by category of monthly use | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | la31e35f8e5 |
