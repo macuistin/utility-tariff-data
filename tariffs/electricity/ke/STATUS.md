@@ -9,4 +9,4 @@ Last updated: 2026-12-08
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Kenya Power | Domestic, with the month's surcharges | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l01065d97ff |
+| Kenya Power | Domestic, with the month's surcharges | import | Current | 2026-10-01 | open | 2 | 2026-11-01 | l01065d97ff |

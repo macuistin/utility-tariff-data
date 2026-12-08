@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "name": "Domestic, with the month's surcharges",
+  "provider": "Kenya Power",
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "l01065d97ff"
+  },
+  "bill": {
+    "total": {
+      "cases": {
+        "above_100": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "18.57",
+                "kind": "per_kwh"
+              },
+              "foreign_exchange": {
+                "amount": "1",
+                "kind": "per_kwh"
+              },
+              "fuel_cost": {
+                "amount": "3.54",
+                "kind": "per_kwh"
+              },
+              "inflation": {
+                "amount": "0.48",
+                "kind": "per_kwh"
+              },
+              "regulator_levy": {
+                "amount": "0.08",
+                "kind": "per_kwh"
+              },
+              "rural_electrification": {
+                "amount": "0.9285",
+                "kind": "per_kwh"
+              },
+              "vat": {
+                "amount": "3.5376",
+                "kind": "per_kwh"
+              },
+              "water_levy": {
+                "amount": "0.01",
+                "kind": "per_kwh"
+              }
+            }
+          }
+        },
+        "up_to_100": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "16.5",
+                "kind": "per_kwh"
+              },
+              "foreign_exchange": {
+                "amount": "1",
+                "kind": "per_kwh"
+              },
+              "fuel_cost": {
+                "amount": "3.54",
+                "kind": "per_kwh"
+              },
+              "inflation": {
+                "amount": "0.48",
+                "kind": "per_kwh"
+              },
+              "regulator_levy": {
+                "amount": "0.08",
+                "kind": "per_kwh"
+              },
+              "rural_electrification": {
+                "amount": "0.825",
+                "kind": "per_kwh"
+              },
+              "vat": {
+                "amount": "3.2064",
+                "kind": "per_kwh"
+              },
+              "water_levy": {
+                "amount": "0.01",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "upto_kwh": "100"
+        },
+        "up_to_30": {
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "amount": "12.14",
+                "kind": "per_kwh"
+              },
+              "foreign_exchange": {
+                "amount": "1",
+                "kind": "per_kwh"
+              },
+              "fuel_cost": {
+                "amount": "3.54",
+                "kind": "per_kwh"
+              },
+              "inflation": {
+                "amount": "0.48",
+                "kind": "per_kwh"
+              },
+              "regulator_levy": {
+                "amount": "0.08",
+                "kind": "per_kwh"
+              },
+              "rural_electrification": {
+                "amount": "0.607",
+                "kind": "per_kwh"
+              },
+              "vat": {
+                "amount": "2.5088",
+                "kind": "per_kwh"
+              },
+              "water_levy": {
+                "amount": "0.01",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "upto_kwh": "30"
+        }
+      },
+      "kind": "by_total",
+      "limits": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "28.1461"
+      },
+      "standing": "0"
+    }
+  }
+}

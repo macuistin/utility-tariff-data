@@ -428,7 +428,7 @@
     },
     "KE": {
       "availability": "partial",
-      "checksum": "sha256:a5d632f147c3816b0183b459232cb01d099a277ddbec8c9c824313c7150e18ef",
+      "checksum": "sha256:661826f03d58002836f584207756ac62139cbd01eefebfbae31d39c13d5d3268",
       "path": "ke/index.json",
       "providers": 1,
       "reason": "Only Kenya Power's domestic tariff, with the month's surcharges, read from the independent site Stima Tracker because the Kenya Gazette and the regulator's pages cannot be read by a script. The class (up to 30 kWh, 31 to 100 kWh, over 100 kWh) is chosen by the month's use, where Kenya Power uses the average of recent months. Prices include the fuel cost, foreign exchange, inflation and water surcharges, the regulator's and rural electrification levies and 16% VAT. The surcharges are those of the newest month the site holds, which can be the month before. Small commercial, commercial, industrial, e-mobility and time-of-use tariffs are not held.",
