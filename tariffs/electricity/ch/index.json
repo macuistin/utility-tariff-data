@@ -658,6 +658,21 @@
         }
       }
     },
+    "ekz-einsiedeln": {
+      "name": "EKZ Einsiedeln AG",
+      "tariffs": {
+        "standard": {
+          "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8585fdd41f4ebc5750f9ad404e8c4162c37117b346dd629041c597be537db212",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektra-andwil-stromversorgung": {
       "name": "Elektra Andwil Stromversorgung",
       "tariffs": {
@@ -681,6 +696,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:0ad617003848bffa75016bddcec41d272ecb6ab30480026356efbf37e43e9805",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektra-berneck": {
+      "name": "Elektra Berneck",
+      "tariffs": {
+        "standard": {
+          "name": "E - Basis Einfachtarif bis 50'000 kWh - 2026 + N - Basis Einfachtarif bis 50'000 kWh - 2026",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a9683345ad758ec81ec90a7ebcd5632cb6c1d5db04a450be902ba7f005445fb3",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -898,6 +928,36 @@
         }
       }
     },
+    "elektra-korporation-wolfhalden": {
+      "name": "Elektra-Korporation Wolfhalden EKW",
+      "tariffs": {
+        "standard": {
+          "name": "EKw-Basic Energie 2026 + EKw-Basic Netz 2026",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fe930fa150e3110212b98e07a73732c1bd23e24789a989c38a83ce87187d1c74",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektra-mettauertal-und-umgebung": {
+      "name": "Elektra Mettauertal und Umgebung",
+      "tariffs": {
+        "standard": {
+          "name": "E EMU-Flex 2026 + N EMU-Flex 2026",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6902dbf2ce9a4191d17312e9b754f4697138bbab00b881a062ca08eb6c333b8d",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektra-niederbuchsiten-eni": {
       "name": "Elektra Niederbuchsiten (ENI)",
       "tariffs": {
@@ -1026,6 +1086,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:20831b87ad6c6cec5c31b348300697ff08ede563c6524a14bbfa49403dcdf3e3",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektra-zihlschlacht": {
+      "name": "Elektra Zihlschlacht",
+      "tariffs": {
+        "standard": {
+          "name": "Tarif H - Haushalt + Tarif H - Haushalt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2ddf04a744e2a9f05e6f59ab4948cd062b44292f95219c1ec7f8f3995f9ddbad",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -1611,6 +1686,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:a30395958ec9485f15e25cf3d66ff589a6dba0e7747773a49bed228c33d553f4",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "energieversorgung-biberist": {
+      "name": "EV Energieversorgung Biberist",
+      "tariffs": {
+        "standard": {
+          "name": "Biberstrom 2026 + Netznutzung Basistarif < 50'000 kWh 2026",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d01d231e45bceeb4bdc80e499bcb9bcaf88273a22b35f2a855be8c547cd01aad",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -2226,6 +2316,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:af9b032a4ddceddbd45161df93e38ba2583a5afc6b3540c7a2c2555ecf5fc8e6",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "genedis": {
+      "name": "Genedis",
+      "tariffs": {
+        "standard": {
+          "name": "S1 Energie + S1 Acheminement",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:02780284e3b25732da48f7356d500d19a697380e9b61d16219a0fff5dab6fe6e",
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -3133,6 +3238,36 @@
         }
       }
     },
+    "services-industriels-fully": {
+      "name": "Services Industriels de la Commune de Fully",
+      "tariffs": {
+        "standard": {
+          "name": "S1 Energie + S1 Acheminement",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:061133e23a90f1ef5a633482868759058ad7a661d171cdbd662051a80365aa53",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "services-industriels-nyon": {
+      "name": "Services Industriels de Nyon",
+      "tariffs": {
+        "standard": {
+          "name": "Energie Utilisation Modérée Simple Tarif + Réseau Utilisation Modérée Simple Tarif",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c0b37e058bafebafd7d6fe217b27b227ef27bcc437955dfdf3bda12466a04d6f",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "sinergy-infrastructure-sa": {
       "name": "Sinergy Infrastructure SA",
       "tariffs": {
@@ -3366,6 +3501,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:1bc72e4e866d14b676db5803d036701b09e77ca8154e11944a5b4dac7fd9ad8f",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "yverdon-energies": {
+      "name": "Yverdon-les-bains Energies",
+      "tariffs": {
+        "standard": {
+          "name": "BT Simple - Énergie + BT Simple - Réseau",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a7fddc01c222f5ff146e5ce2c807497ac5b1937a85cc17af680bb448bfcbccc4",
               "effective_from": "2026-01-01",
               "effective_to": null
             }

@@ -5,7 +5,7 @@ Last updated: 2026-12-08
 [All countries](../STATUS.md)
 
 - Coverage: partial. Grid operators' standard household tariffs are held where the regulator's figures show one rate for all hours, with energy, grid, metering, the federal levy and the municipal charge included. Where an operator prices day and night apart or by season, the tariff is held only when the operator's own tariff file gives the hours and the regulator's figures confirm it. The others are not held. Two utilities are held from their own tariff files without metering and municipal charges, so a bill priced from them is below a real bill.
-- Held: 222 providers and 222 tariffs. 222 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 232 providers and 232 tariffs. 232 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -50,8 +50,10 @@ Last updated: 2026-12-08
 | Einwohnergemeinde Wohlenschwil, Elektrizitätsversorgung | Energiepreis + Netznutzungspreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l201865fd0c |
 | Einwohnergemeinde Zeihen, Elektra, Elektrizitätsversorgung | ST (E) + ST (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l6e7026098e |
 | EKZ (Elektrizitätswerke des Kantons Zürich) | EKZ Energie Erneuerbar + EKZ Netz 400ST | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8e42bfe888 |
+| EKZ Einsiedeln AG | EKZ Energie Erneuerbar + EKZ Netz 400ST + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | s2cabe343e2 |
 | Elektra Andwil Stromversorgung | Basis-Einfachtarif <50'000 kWh | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l766766cbad |
 | Elektra Berg SG, Stromversorgung | Haushalt (Leistungstarif < 50‘000 kWh) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb6cf5a2aa5 |
+| Elektra Berneck | E - Basis Einfachtarif bis 50'000 kWh - 2026 + N - Basis Einfachtarif bis 50'000 kWh - 2026 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | s2cabe343e2 |
 | Elektra Berneck, Stromversorgung | Einheitstarif (T01) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l1b97e5cb1f |
 | Elektra Böttstein | KN-26 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l6a625a9114 |
 | Elektra Fulenbach (EFU) | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l00c87ee161 |
@@ -66,6 +68,8 @@ Last updated: 2026-12-08
 | Elektra Hergiswil-Dorf Genossenschaft | Basistarif Energie + Basistarif Netznutzung | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf82eeccba6 |
 | Elektra Kesswil | Haushalt/ Kleingewerbe (E) - ELK01 + Haushalt/ Kleingewerbe (N) - ELK01 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8c5e840664 |
 | Elektra Korporation EKW | EKW basic Energie + EKW basic Netz | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l944cbb99d3 |
+| Elektra-Korporation Wolfhalden EKW | EKw-Basic Energie 2026 + EKw-Basic Netz 2026 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | s2cabe343e2 |
+| Elektra Mettauertal und Umgebung | E EMU-Flex 2026 + N EMU-Flex 2026 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | s2cabe343e2 |
 | Elektra Niederbuchsiten (ENI) | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld1b68a4dda |
 | ELEKTRA REMETSCHWIL, Genossenschaft | NSN  (E) + NSN (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8a61774c3c |
 | Elektra Seeberg-Grasswil-Riedtwil Genossenschaft | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb1d6f83c73 |
@@ -75,6 +79,7 @@ Last updated: 2026-12-08
 | Elektra Walzenhausen | Haushalt und Gewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc397673380 |
 | Elektra Widen Betriebs AG | Widen Grüen (E) + Haushalt / Gewerbe (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l0f58d61cd6 |
 | Elektra Wolfwil AG | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l2dce830b9c |
+| Elektra Zihlschlacht | Tarif H - Haushalt + Tarif H - Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | s2cabe343e2 |
 | Elektra Zihlschlacht-Riet | eigenes Netz Haushalt GV + Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld5c357cc0d |
 | Elektragenossenschaft Mellikon | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le7b7fe5bb5 |
 | ELEKTRAGENOSSENSCHAFT OLSBERG | EH/GH (E) + EH/GH (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | laf25b5db07 |
@@ -114,6 +119,7 @@ Last updated: 2026-12-08
 | Energie Wasser Bern | ewb.Natur.STROM Einfachtarif + Home | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf58a70a8f3 |
 | Energie Wettingen AG | WASSERSTROM + BASIC | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lad6d2f967e |
 | Energiegenossenschaft Diemtigtal | Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb2ea7ffb09 |
+| EV Energieversorgung Biberist | Biberstrom 2026 + Netznutzung Basistarif < 50'000 kWh 2026 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | s2cabe343e2 |
 | Energieversorgung Büren AG | evb.haushalt.blau + evb.ns.et | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ldaa96398bd |
 | EV Gebenstorf AG | KN 26 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la86128f3ec |
 | Evolon AG | Einheitstarif + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lcb178eac2f |
@@ -155,6 +161,7 @@ Last updated: 2026-12-08
 | Gemeinde Warth-Weiningen, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ledfde2656f |
 | Gemeindebetriebe Lotzwil, Elektrizitätsversorgung | Energie ET + Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l3662868c86 |
 | Gemeindewerke Rüti (ZH) | GWR Wasserenergie HGL | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc787b04f27 |
+| Genedis | S1 Energie + S1 Acheminement | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | s2cabe343e2 |
 | genossenschaft elektra busslingen | KN-E + KN-N | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l928dc8c600 |
 | Genossenschaft Elektra Ehrendingen | Lägerestrom Basic | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l126eff2aed |
 | Genossenschaft ELEKTRA Fislisbach | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l68201d5ec0 |
@@ -215,6 +222,8 @@ Last updated: 2026-12-08
 | Regio Energie Amriswil (REA) | Strom Small Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb9d6a75583 |
 | Regionalwerke AG Baden | primastrom + Netz - OL7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf6640acd45 |
 | Services Industriels de Lausanne | Duo | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l41a3fe6ce5 |
+| Services Industriels de la Commune de Fully | S1 Energie + S1 Acheminement | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | s2cabe343e2 |
+| Services Industriels de Nyon | Energie Utilisation Modérée Simple Tarif + Réseau Utilisation Modérée Simple Tarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | s2cabe343e2 |
 | Sinergy Infrastructure SA | Catégorie 1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8ab5b4fad9 |
 | Société des Forces Électriques de La Goule SA | La Goule Energy Blue, Tarif unique + BT TU | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l1d5e82fa11 |
 | Società Semplice Tra I Comuni, Concedenti Elin, Prestazioni di Servizio | Categoria A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l6eb5ed87e1 |
@@ -231,3 +240,4 @@ Last updated: 2026-12-08
 | Werke Rheineck, Elektrizitätsversorgung | Haushalt und Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7f5ba16a6e |
 | Werke Wangen-Brüttisellen, Elektrizitätswerk | Acqua-Energie + Netz 400 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb5cf0b9981 |
 | WWZ Energie AG | GV-Basis NaturStrom (Standard) + Basis NE 7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le19f9d71a1 |
+| Yverdon-les-bains Energies | BT Simple - Énergie + BT Simple - Réseau | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | s2cabe343e2 |

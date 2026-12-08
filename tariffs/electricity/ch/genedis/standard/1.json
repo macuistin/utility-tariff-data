@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "S1 Energie + S1 Acheminement",
+  "provider": "Genedis",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "s2cabe343e2"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All year"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All year": "0.1705"
+      },
+      "standing": "0.361644"
+    }
+  }
+}
