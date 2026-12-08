@@ -3,7 +3,7 @@
   "countries": {
     "AD": {
       "availability": "partial",
-      "checksum": "sha256:5fb59018f066925cbb89ddcc686f9b2b357888890a6c00fc0a227fc36b79b9b4",
+      "checksum": "sha256:18563ad23d75da3faa544c7e4fb84e9f4292eb3c77b82fcf41fc399868747e85",
       "path": "ad/index.json",
       "providers": 1,
       "reason": "Only the flat household tariff (BDP) of FEDA, the one retail supplier, is held, from the government tariff decree. Prices exclude the general indirect tax (IGI), which is added at 4.5%. The bill needs the contracted power in kW. The day and night option, the social tariff, the minimum consumption charge and the meter rental are not held, so a bill can be short of those.",
@@ -15,7 +15,7 @@
     },
     "AL": {
       "availability": "partial",
-      "checksum": "sha256:f6a191c94f56c16bb69fd5f7b22570dcd3ac46920c61bc52227ab41da20754cf",
+      "checksum": "sha256:5012faf41456645fd10e90bfc5b4f2fc536e5eb7525cf6662f0a5f78a5d8ff58",
       "path": "al/index.json",
       "providers": 1,
       "reason": "Only the household price of the Universal Service Supplier (FSHU), from the Energy Regulatory Entity's price list for 2026: one price per kWh, and above 700 kWh a month the higher price applies to the whole month. The list states no VAT, so the bill adds the standard rate of 20%, which is not confirmed from a tax authority page or a household bill. It holds no fixed charge. Business, place of worship and electric vehicle charging prices are not held.",
@@ -23,7 +23,7 @@
     },
     "AM": {
       "availability": "partial",
-      "checksum": "sha256:8d22ea2a2224906b0949221c1a487c45e754f839b1bb77c261c9e7950d6aa88b",
+      "checksum": "sha256:12a31e0540871f8a4c2d7d394216b8cc5ab76cc3925447c084ddbc07e5e65239",
       "path": "am/index.json",
       "providers": 1,
       "reason": "Only the household tariffs of Electric Networks of Armenia, the one supplier, from the Public Services Regulatory Commission's table: an ordinary household by the size of its month (up to 200 kWh, 201 to 400 kWh, above 400 kWh, every kWh at its group's price) with a day and a night price, and the vulnerable-family tariff. The table says the prices include VAT. The night hours (23:00 to 07:00) are not on the table and are not confirmed. Other voltage levels and non-household customers are not held.",
@@ -31,7 +31,7 @@
     },
     "AR": {
       "availability": "partial",
-      "checksum": "sha256:4da1ade0d1a262789cd3959d41f0a244ccfa535920ba72fb9f99d5b9d8a00074",
+      "checksum": "sha256:3d4ab9a025f437414a8f0b73b30a66a046f5435319404093f9d197df861161fe",
       "path": "ar/index.json",
       "providers": 2,
       "reason": "Only the residential Tarifa 1 of Edenor and Edesur (the two distributors of Buenos Aires under national regulation), from ENRE's monthly tariff table: the category (R1 to R6) is chosen by the month's use, with a fixed charge a month and a variable charge on every kWh, in a plan without a subsidy and one with a subsidy (a lower charge up to the base consumption of 150 or 300 kWh). The prices change every month. The table states no tax, and a real bill adds VAT and other taxes, so a bill is below a real one. Who is subsidised is not in the table. General, public lighting and large user tariffs, and provincial distributors, are not held.",
@@ -43,7 +43,7 @@
     },
     "AT": {
       "availability": "partial",
-      "checksum": "sha256:66a871979ecaef9ad412fdeac23cd4d6a186167a984cc2f288d553a873f8ac4d",
+      "checksum": "sha256:9aa76dc91d334be60435c6e8e22ba3883d61ed507823a597475f60dbe3f1a8a3",
       "path": "at/index.json",
       "providers": 106,
       "reason": "The electricity products of E-Control's tariff calculator. The area all holds the supplier's energy price and base charge alone. For 16 grid operators (Vienna, Lower and Upper Austria, Linz, Styria, Graz, Carinthia, Burgenland, Salzburg, Tyrol, Innsbruck, Vorarlberg, Klagenfurt, Ried and Reutte) an area of the operator's name adds the grid charges, the levies and the municipal tax on the grid, so a bill is complete apart from VAT and any discounts. The 94 smaller grid operators and discounts are not held.",
@@ -55,7 +55,7 @@
     },
     "AU": {
       "availability": "partial",
-      "checksum": "sha256:9bc2c78ed6c8ffe76338704016c612444401d30ccd6c7ca74f6cac8f08634e58",
+      "checksum": "sha256:aec82e6c9a2c9893e73ec217e1ede62b8d412a5eff05e355d0480d484a6b51b2",
       "path": "au/index.json",
       "providers": 18,
       "reason": "Retailer plans, about 8 per retailer for 17 of 20 retailers. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped. Retailer plans are held for New South Wales, Victoria, ACT and Tasmania, and none yet for Queensland and South Australia. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.",
@@ -63,7 +63,7 @@
     },
     "AZ": {
       "availability": "partial",
-      "checksum": "sha256:ac52079aec40ea4013c71bc9537db1f222bc2be6a4810dc8d7f9b7849a6e28a0",
+      "checksum": "sha256:bb0a1d55c96df74763327deb094474cf6b3bd679576cb03cee37436fc1220e85",
       "path": "az/index.json",
       "providers": 1,
       "reason": "Only the national household tariff of the Tariff (Price) Council, billed by Azerishiq, from the Energy Regulatory Agency's tariff page: three blocks of a month's use and, from 1 January 2026, a fixed 1 manat a month. The prices include VAT. Non-residential tariffs are not held.",
@@ -71,7 +71,7 @@
     },
     "BA": {
       "availability": "partial",
-      "checksum": "sha256:f70f57e50c1fee421ba608cbf14c999b243dfff013249fd79d97f41df23dcd20",
+      "checksum": "sha256:8d981133230d90d48940b2f7d6dd29985cd720cefb379d2f08749f48fbce0646",
       "path": "ba/index.json",
       "providers": 1,
       "reason": "Only the household single rate price of the public supplier Elektroprivreda BiH (EPBiH) in the Federation, from its bill calculator and the regulator's decision in the official gazette 57/25 (from 1 September 2025): three monthly blocks of 0 to 350, 350 to 1,000 and over 1,000 kWh with energy and network in each price, a metering point charge, the renewable energy fee and the public service levy. The bill adds VAT at 17%, the rate EPBiH's calculator applies, which was not read from the tax authority. The two rate household meter, EP HZHB, Republika Srpska and Brcko District are not held.",
@@ -83,7 +83,7 @@
     },
     "BE": {
       "availability": "partial",
-      "checksum": "sha256:69c6a16fc1feb5a4e5e113a39e37bd35094585a65c11acc7c59835bdbf714789",
+      "checksum": "sha256:8128baf9cab8a9d0bd6cf4e3d34a3bcbfab01624a6ec480b429e190363cabfdc",
       "path": "be/index.json",
       "providers": 12,
       "reason": "Only the fixed-price single-rate plans of Mega, TotalEnergies, Eneco and Elegant are held, from their monthly tariff cards. A bill also has network costs, levies and the green-power contribution, and a product may carry a sign-up discount, none of which are in these plans, so a bill priced from them is below a real bill. The one exception is TotalEnergies, whose card price already includes the green-power contribution. Indexed and dynamic products are not held. Flanders' network operators are held as their own plans (a capacity tariff on the monthly peak for a digital meter, a fixed term for an analogue meter), not added to the supplier plans.",
@@ -95,7 +95,7 @@
     },
     "BG": {
       "availability": "partial",
-      "checksum": "sha256:22aef4787674c218754a1f2bf4992b3e4b361ed3cad0c873a6f6ebb2908f69d9",
+      "checksum": "sha256:0dd64a9099abf712119847126848141cf9b009601c155b52067f84dbd17077bd",
       "complete_bill": true,
       "path": "bg/index.json",
       "providers": 3,
@@ -108,7 +108,7 @@
     },
     "BH": {
       "availability": "partial",
-      "checksum": "sha256:9c8e31ee1db7a7b38d6ad9cb64358c35c65af4646fc087983fdfe24eceb25c30",
+      "checksum": "sha256:991eb631fd9869bffe845dfa65623e1e8ef18cedf39d3b15f77c2c5e65562848",
       "path": "bh/index.json",
       "providers": 1,
       "reason": "Only EWA's domestic electricity tariffs are held. The page states no VAT, no fixed charge and no billing period for the thresholds, so the thresholds are read as monthly.",
@@ -116,7 +116,7 @@
     },
     "BM": {
       "availability": "partial",
-      "checksum": "sha256:38121ab878376ec4f03a1dbbe3033c43c3928e34215a2f50d2892bf091c5cfdf",
+      "checksum": "sha256:255d9e70de313a90ab484329c953509ee7a75e2c49566d02c57f93587c566a7d",
       "path": "bm/index.json",
       "providers": 1,
       "reason": "BELCO's residential energy charge, fuel adjustment rate, Regulatory Authority fee and the monthly Graduated Facilities Charge (by average daily use) are held. Commercial rates, the feed-in tariff and the distributed generation customer rate are not.",
@@ -124,7 +124,7 @@
     },
     "BR": {
       "availability": "partial",
-      "checksum": "sha256:27344b360fd3e202cf70c4676080d7637d21006cb0c41f94c5d8cf69531d7f76",
+      "checksum": "sha256:43b12474bbaf6b2edbc5263735941c017ac79a3ac90eec73f0cf98083f287100",
       "path": "br/index.json",
       "providers": 42,
       "reason": "Each distributor's residential conventional tariff. Taxes (ICMS, PIS and COFINS) and the monthly tariff flag surcharge are not in the prices, so a bill priced from them is below a real bill, except for Enel SP, whose plan adds ICMS by consumption and the mean PIS and COFINS rate from its own tax page. The white tariff, low-income and pre-paid tariffs are not held.",
@@ -136,7 +136,7 @@
     },
     "CA": {
       "availability": "partial",
-      "checksum": "sha256:435ad2734be748aecbfca38910106a75786a69f8980013b8c11fabac67993012",
+      "checksum": "sha256:51b764f89794c8f593217c69f3056a0675be6d4b59716ca5959f3b334903a24b",
       "path": "ca/index.json",
       "providers": 5,
       "reason": "Only Hydro-Québec's domestic Rate D, Manitoba Hydro's residential standard rates and NB Power's residential rates are held, each from its own rate page or book. Sales tax differs by province. NB Power's plans add the HST that the province states, Hydro-Québec's rate adds GST and QST held by hand from Revenu Québec's table, and Manitoba Hydro's plans add GST, with its provincial sales tax and the City of Winnipeg tax not held. Canada spans six time zones, so a tariff names its own where it differs.",
@@ -148,7 +148,7 @@
     },
     "CH": {
       "availability": "partial",
-      "checksum": "sha256:c06700d29e2d28806a4aee5a08377ac8abe08152a86c97e8a39f147f4ff4f87d",
+      "checksum": "sha256:7615d946ce0fbf7cd242bb768089e03ca805cf44b513f0878a1a3d8ebb0e27a5",
       "path": "ch/index.json",
       "providers": 232,
       "reason": "Grid operators' standard household tariffs are held where the regulator's figures show one rate for all hours, with energy, grid, metering, the federal levy and the municipal charge included. Where an operator prices day and night apart or by season, the tariff is held only when the operator's own tariff file gives the hours and the regulator's figures confirm it. The others are not held. Two utilities are held from their own tariff files without metering and municipal charges, so a bill priced from them is below a real bill.",
@@ -160,7 +160,7 @@
     },
     "CL": {
       "availability": "partial",
-      "checksum": "sha256:07e95e1e6b128c6adcde1a10ac4f43c04e73bc3434eb1fd9a36b06bb133d6299",
+      "checksum": "sha256:83c7da8f9d89c20dcae73377d6ec4418ae0fa4813f292f359d2443a0f2fde2c2",
       "complete_bill": true,
       "path": "cl/index.json",
       "providers": 1,
@@ -169,7 +169,7 @@
     },
     "CM": {
       "availability": "partial",
-      "checksum": "sha256:593cc69ec06d9a3f65c29a4a5309eef4479fac7a7a41f1b2e0234090c62d7685",
+      "checksum": "sha256:89ed32aa3fb6480cba7887a2ccafac257bb4e1755b3e63ef707019cab1a05291",
       "path": "cm/index.json",
       "providers": 1,
       "reason": "Only Eneo's residential low-voltage tariff is held, from a regulator decision dated 2012 that is the latest on its page. The tax rate is the general rate and the page states none.",
@@ -177,7 +177,7 @@
     },
     "CO": {
       "availability": "partial",
-      "checksum": "sha256:ba0cbf4b80646209d8febca9e26731dfe32a2d5d2556c848b370237bd3b629cd",
+      "checksum": "sha256:2d460800a1aff1da3639b8ad303056729e6fa24206f3dd021bc29888abf42643",
       "path": "co/index.json",
       "providers": 1,
       "reason": "Only the regulated residential tariffs of one distributor, CHEC (Central Hidroeléctrica de Caldas), from its monthly table, for voltage level 1 customers whose network assets are CHEC's: estratos 1 to 3 pay a subsidised price up to the subsistence consumption, which is 173 kWh a month below 1,000 m of altitude and 130 kWh at or above it (a plan for each altitude) and the unit cost above it, estrato 4 pays the unit cost, and estratos 5 and 6 the unit cost plus a 20% contribution. The prices change every month. The table has no tax: municipal public lighting taxes are not in it. Other Colombian distributors and other classes are not held.",
@@ -189,7 +189,7 @@
     },
     "CY": {
       "availability": "partial",
-      "checksum": "sha256:5cc738bd08c77d35d99d6ab55b6347ce78e58c1df31513b80997083a4f59b532",
+      "checksum": "sha256:13706379284d1f0bff15ba53d3cafc64fa205d58e92ecf5d9cf973b63dc524fc",
       "path": "cy/index.json",
       "providers": 1,
       "reason": "Only the Electricity Authority of Cyprus (EAC) domestic single rate (code 01) and two rate (code 02) tariffs, from its tariff PDF: energy and network in cent per kWh, the meter data and supply charges per bi-monthly bill, and the monthly low voltage fuel adjustment from the EAC fuel page. The bill adds VAT at 9%, the reduced rate on household electricity, which comes from press reports and was not read from the Tax Department. The renewable energy and public service obligation charges are not held, and nor are the vulnerable customer tariff (code 08), storage heater tariffs and medium or high voltage supplies.",
@@ -197,7 +197,7 @@
     },
     "CZ": {
       "availability": "partial",
-      "checksum": "sha256:e9eeb89d488766854d90565d1d5cfe096244c12b2cece0a32ed4512fdf3d1995",
+      "checksum": "sha256:0d945aac6f02694c1295716446b3af75905109b003fd8834d8e1ed6dcd4a465a",
       "path": "cz/index.json",
       "providers": 3,
       "reason": "Only the regulated charges of the three regional distributors (ČEZ Distribuce, EG.D and PREdistribuce) for the household single-tariff rates D01d and D02d, from ERÚ's price decisions for 2026: the distribution price per kWh plus the system services price, and a standing charge of the main circuit breaker price (eight sizes up to 3x63 A, an area for each) and the monthly supply point prices. The renewable support charge is zero for 2026. The supplier's energy price, the electricity tax and the ERÚ fee are not in the decisions and are not held, so a plan is a bill without the energy price and is for comparing distributors, not a bill. The two-tariff rates are not held.",
@@ -209,7 +209,7 @@
     },
     "DE": {
       "availability": "partial",
-      "checksum": "sha256:972c15c509cd0ed361a46ba4daffaa48960b10e3c454b2e351ffa8d32d0d35b8",
+      "checksum": "sha256:662506b148d2f0dc971ede84d3011cab961778629627707c73403d9f7df426fd",
       "complete_bill": true,
       "path": "de/index.json",
       "providers": 40,
@@ -222,7 +222,7 @@
     },
     "DK": {
       "availability": "partial",
-      "checksum": "sha256:6ee1552add99ca052cc956996cee48a36bec3c18ef6bc75325e2f80d5e3d8f5a",
+      "checksum": "sha256:2f55bfcd3f98572f5e130385c16cc0be99bae78f843a1588c30f0ae085285098",
       "path": "dk/index.json",
       "providers": 45,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.",
@@ -234,7 +234,7 @@
     },
     "DO": {
       "availability": "partial",
-      "checksum": "sha256:fab4a2dd89f3f47a80ebd008462b7cd85bb67850cfb55047d85402dfc16d65cf",
+      "checksum": "sha256:7e86bc3d81f9ae61af4a6cf1c88a8689219e7d3a39241d48c38325b3641048ed",
       "path": "do/index.json",
       "providers": 1,
       "reason": "Only the household tariff (BTS1, low voltage simple) of the monthly price list that the Superintendencia de Electricidad sets and Edesur Dominicana republishes: a fixed charge that steps at 100 kWh, and one energy price for the whole month set by the band of monthly use (0 to 200, 201 to 300, 301 to 700, and above 700 kWh). Household electricity supply carries no ITBIS (the tax authority's ruling of 31 May 2024), so the bill adds no tax. Whether Edenorte and Edeeste use the same list is not confirmed, so only Edesur is held. BTS2, demand and time of use classes and the electric vehicle tariff are not held.",
@@ -242,7 +242,7 @@
     },
     "EC": {
       "availability": "partial",
-      "checksum": "sha256:945c01e94b7722cbb2da38ed1c11e006f19f7afd692c616664a9058473e53780",
+      "checksum": "sha256:d4f75791c150cc6edadecfdc5ad3bceee064f90970b778d5d0548f9d11ab4f2e",
       "path": "ec/index.json",
       "providers": 1,
       "reason": "Only the residential tariff of the electricity regulator ARCONEL for 2026 (resolution 029/25) as it applies to one distributor, Centro Sur (Azuay, Cañar and Morona Santiago): a monthly commercialisation charge and 14 ranges of a month's use, each priced on the kWh inside it. The same table applies to seven other distributors (Ambato, Azogues, CNEL Bolivar, Cotopaxi, Norte, Riobamba and Sur), which are not held until a primary page names the provinces each serves. The tables state no tax, and VAT on residential electricity was not read from a primary source, so a bill carries no tax line. The coastal distributors with a seasonal table and the general category are not held. The figures are a transcription held in the repository.",
@@ -250,7 +250,7 @@
     },
     "EE": {
       "availability": "partial",
-      "checksum": "sha256:114621456deb2d36c0cfdc0bab13230e718a53d15826d627eb0cbc6f0eebce4a",
+      "checksum": "sha256:5f3024fd6485730e4bea44eb2c07f2129f646693dcdb67e272fd23a12f77bf61",
       "path": "ee/index.json",
       "providers": 1,
       "reason": "Only the household network price list of Elektrilevi, the network company for about 85% of customers: the transfer price and the monthly fee by main fuse, in four packages, with the state charges the network company collects (renewable energy fee, excise and security-of-supply charge). It holds no energy price, so pair it with a supplier's plan, and none is held yet (Estonian supply is market contracts). The 1 February 2027 list, other network companies, connections above 63 A and large customers are not held.",
@@ -258,7 +258,7 @@
     },
     "ES": {
       "availability": "partial",
-      "checksum": "sha256:86fe98e13f2c5c26e807dfbfc02906ec70a282bf42a68191746ec861de65e4f7",
+      "checksum": "sha256:bde5ad120d31aeddfd48e904c82b18ad1f72df72d5a465dff2e0127c4cdbbdd3",
       "path": "es/index.json",
       "providers": 30,
       "reason": "Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Only the energy prices by period are held, with VAT and the electricity tax on them. The power term, priced per kW of contracted power per year and billed by the day, is not held, nor are the meter rental, the social bonus financing and promotions, so a bill is short of those. Indexed offers (PVPC), offers with the supplier's own hours, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.",
@@ -270,7 +270,7 @@
     },
     "ET": {
       "availability": "partial",
-      "checksum": "sha256:78f741e9e543d3c639742e7b9ff5123d1443c97a08f10fb654e17e6351fc81ff",
+      "checksum": "sha256:3b2213683984399b14a828a874620b8ead8a28cf61a24ec5a37c05991c80c1cc",
       "complete_bill": true,
       "path": "et/index.json",
       "providers": 1,
@@ -283,7 +283,7 @@
     },
     "FI": {
       "availability": "partial",
-      "checksum": "sha256:24b9b5acd39556030cf61acaa7b55c97260879e520c88ed532386bf79dae8176",
+      "checksum": "sha256:53e4668c080b1dea44fb31cad7ffe589dc01a066cbe35694ae10c6bfa740f5a2",
       "complete_bill": "paired",
       "path": "fi/index.json",
       "providers": 2,
@@ -292,7 +292,7 @@
     },
     "FR": {
       "availability": "partial",
-      "checksum": "sha256:d890623fa9b46190a3ce57fbb3f87c6f64a14073b547c45ce42774d25aa912e4",
+      "checksum": "sha256:4a4f4b3d3c5b850bb5734e7ab0eb0fbaf94317d0900eb7ef1982dbd0b36a461c",
       "complete_bill": true,
       "path": "fr/index.json",
       "providers": 1,
@@ -305,14 +305,14 @@
     },
     "GB": {
       "availability": "available",
-      "checksum": "sha256:5b15937ec1c999e806c72598cac306409d9648a9966c784a01cb5f8d4f92d48d",
+      "checksum": "sha256:159123ae817a037bb56b1045ce6725444ad59cafa860beefa79bc11ea59cd9d0",
       "path": "gb/index.json",
       "providers": 11,
       "tariffs": 100
     },
     "GE": {
       "availability": "partial",
-      "checksum": "sha256:6cec3da4afbf0216f9e17e54d2d324a978d448c3abac1c37e008d1c3e81d810b",
+      "checksum": "sha256:82cb9316d8777a08c0cc46c3eb52cb663a5f31d82179f3485d2e3d43fca7d207",
       "path": "ge/index.json",
       "providers": 1,
       "reason": "Only the household price in Tbilisi (Tbilisi Electricity Supply and Telasi), from the regulator's resolution on electricity tariffs: supply plus distribution plus transmission, in three steps by the use of 30 days (up to 101 kWh, 101 to 301 kWh, above 301 kWh, the whole use at the step reached). The resolution's prices exclude VAT and the block adds it at 18 per cent, which is not confirmed from a bill. The steps are applied to the calendar month. Households outside Tbilisi (EP Georgia Supply and Energo-Pro Georgia), other voltages, enterprises and other suppliers are not held.",
@@ -320,7 +320,7 @@
     },
     "GH": {
       "availability": "partial",
-      "checksum": "sha256:fcfcc57637a6bc667d064e14a6e3370fda16c41a64f432de19a9a37e96b3f3d6",
+      "checksum": "sha256:12436d7b24b6ab6bacf212889a19cc49e4fde6ebdee0455a9e47e4e1a8337a5c",
       "path": "gh/index.json",
       "providers": 1,
       "reason": "Only the residential end-user tariff of the Public Utilities Regulatory Commission, from its quarterly publication: 0 to 300 kWh and over 300 kWh a month, with the monthly service charge. A month of 30 kWh or less is priced at the lifeline rate and service charge, whole. The publication does not say whether levies or VAT come on top, so the tax treatment is unconfirmed. Non-residential and special load tariffs are not held.",
@@ -328,7 +328,7 @@
     },
     "GR": {
       "availability": "partial",
-      "checksum": "sha256:e7c78e89f1e03e0dbee8a938665a9a78f99638d265a5131b5fe1df03604e6440",
+      "checksum": "sha256:89ce51977b4552a98c6a6241fb9be5eccda860e91a9241824a77905f409c5a37",
       "path": "gr/index.json",
       "providers": 1,
       "reason": "Only the household programmes of HERON that state one final price for the month, from its pages: Basic Home and Yellow One Home. The bill holds the supplier's energy price and monthly fixed charge and the regulated charges of a home with no hourly meter from HERON's price list of regulated charges (transmission, distribution, the renewables levy and the public service charge by the day use of four months), and needs the agreed power in kVA. Excise duty, the 0.5% special fee, VAT, the broadcasting fee and municipal charges are not in it, so a bill is lower than a real one. Night meters, programmes shown as a base charge plus a monthly adjustment, programmes with prices that depend on use or meter type, dynamic hourly programmes and every other supplier are not held. The regulator's site (raaey.gr) and the comparison site energycost.gr refuse automated requests.",
@@ -340,7 +340,7 @@
     },
     "HR": {
       "availability": "partial",
-      "checksum": "sha256:4a8cffee897dfa098b36aa4c7f5e12d9f4dcda34c17a55ec1c824cd3d8263562",
+      "checksum": "sha256:2f2e3c65a2cc170289d4dc8b765c0a00d51189febd8cc13f390cdab43a83ffff",
       "path": "hr/index.json",
       "providers": 1,
       "reason": "Only the household energy price and network charges of HEP: the energy price fixed by the Government's energy market decree for households (one rate, or a higher and a lower tariff), added to HEP ODS's distribution and transmission charges per kWh and its monthly metering point fee, with value added tax at 13 per cent. The decree does not say whether its price includes tax, so it is read as excluding it, as HEP's earlier price list showed. The renewable energy fee, the supplier's own monthly fee, the 35 per cent surcharge above 3,000 kWh in six months, the Red and Black tariff models, guaranteed supply and other suppliers are not held.",
@@ -348,7 +348,7 @@
     },
     "HU": {
       "availability": "partial",
-      "checksum": "sha256:2b076f24a7bf909188a647f61a24581467e336a8080b24acd7690d66b59c4ba6",
+      "checksum": "sha256:5f17e1832f473d48992285faa006d5f088f0e6e1f42d0bda410c78b6c1519946",
       "path": "hu/index.json",
       "providers": 1,
       "reason": "Only the household A1 price of the universal service (MVM Next), for each of the four distribution areas: the reduced price on the first 2,523 kWh a year at a metering point and the market price above it, plus the network charge and base fee. The limit is priced pro rata by day. The sheet is stamped 2025 and no 2026 revision was found. Other tariffs (A2, B, H, D), the free-market suppliers and non-household customers are not held.",
@@ -356,7 +356,7 @@
     },
     "ID": {
       "availability": "partial",
-      "checksum": "sha256:41531d472bf7cb6fa662f8b72df77935264781f91917654d18988bf6f8886ef5",
+      "checksum": "sha256:72a67c4ee7b71798c48ef0aa61bb31d19880fca02db104b48298e2b18d2a5a61",
       "path": "id/index.json",
       "providers": 1,
       "reason": "Only the residential tariffs PLN publishes each quarter in its tariff adjustment notice (R-1 at 900 VA-RTM, 1,300 VA and 2,200 VA, R-2 at 3,500 to 5,500 VA and R-3 from 6,600 VA): one price per kWh, with the minimum bill of 40 hours at the connected power for the three classes of fixed power. The notice is an image, so the figures are a transcription held in the repository and a person is asked to read the next quarter's notice when the quarter ends. The notice states no tax, so a bill carries no tax line (a street lighting tax and VAT are charged by region and class). Business, industrial, social and government classes are not held.",
@@ -368,14 +368,14 @@
     },
     "IE": {
       "availability": "available",
-      "checksum": "sha256:2437a16cf902e444472d7c9d199bf2d8a10fa9bbf5bd8ffd4553b220d0a5b74b",
+      "checksum": "sha256:d646cb431fcf95cbbaae584f810f625a334982115152070a8fbf1df53695722c",
       "path": "ie/index.json",
       "providers": 11,
       "tariffs": 87
     },
     "IL": {
       "availability": "partial",
-      "checksum": "sha256:a24092d61d0a0a540d46276b39c7f16526ff6a6596b2286b6d2aa549ecc03923",
+      "checksum": "sha256:5fba624a8ec869c4fd24396ddfdb12b43348c427d733471cf58f3b4174d05aa0",
       "path": "il/index.json",
       "providers": 1,
       "reason": "Only the household uniform tariff of the Electricity Authority's tariff book, the price every household pays whichever supplier it buys from, for a single-phase or a three-phase meter below 3 x 100 amp: agorot per kWh, the monthly distribution and supply charges, and a capacity charge per kVA of connection a year. The book excludes VAT, and the bill adds 18%, the rate the Israel Electric Corporation's own household page shows (53.83 agorot is 63.52 with VAT). The capacity charge needs the connection size in kVA. East Jerusalem's prices, the time of use options, larger connections and the income support discount are not held.",
@@ -383,7 +383,7 @@
     },
     "IN": {
       "availability": "partial",
-      "checksum": "sha256:b41fe66df90490af53486f334f3bc9b22e883993cd9bb9258578e847e140f397",
+      "checksum": "sha256:6b924ca0811c4faedc2041c5eec1a7e16df8289fda1d9657b70fa2f771a3a72d",
       "path": "in/index.json",
       "providers": 13,
       "reason": "Domestic tariffs of Karnataka, Delhi and Uttar Pradesh. Each needs the customer's sanctioned load in kW. Only values checked against the state's tariff order are held, so a monthly fuel adjustment or duty that has not been confirmed is missing and a bill priced from these is below a real one. Other states need charges per connection, two-month bills or conditions the format cannot hold yet.",
@@ -395,7 +395,7 @@
     },
     "IS": {
       "availability": "partial",
-      "checksum": "sha256:0434385f74cd9d9f2340786c0bddc1c5020484d64cef827475befcb4328b5d7d",
+      "checksum": "sha256:5fdf24bf7f9821502b3d517e3712558c8d2ec3febecdd284d87f226f4da8dcf2",
       "path": "is/index.json",
       "providers": 1,
       "reason": "Only Orkusalan's energy prices are held. The grid charge from the local network company and the 11% heating rate are not, so a bill priced from these plans is below a real bill.",
@@ -403,7 +403,7 @@
     },
     "IT": {
       "availability": "partial",
-      "checksum": "sha256:dd3c8c929c6ba1f9e84ebfab3dc916e9eb7196b29d9f2d8ffe18939e85776bb0",
+      "checksum": "sha256:044fe3b33355566c13aaba0bb6ca34ea6ef7df77569f8ed33ebd6e18f6e293a6",
       "complete_bill": true,
       "path": "it/index.json",
       "providers": 3,
@@ -416,7 +416,7 @@
     },
     "JP": {
       "availability": "partial",
-      "checksum": "sha256:d0f4bad0eddcef4b0271418cc5eaac2567eb1b05c48d4889923f52cd54111663",
+      "checksum": "sha256:98c092ef387f31ebef6c5ac3cb8d01b3367de7aa154b3741b7861673bdf65640",
       "path": "jp/index.json",
       "providers": 5,
       "reason": "The standard household tariffs (10 to 60 amperes) of Hokuriku Electric Power, which supplies Toyama and Ishikawa, from its price page. Prices include consumption tax. The newest monthly fuel cost adjustment and the renewable energy levy are added from the company's own table and notice, so each month's change is a new revision. A government subsidy in some months is not held. Other regions and suppliers are not held yet: several large utilities refuse automated requests.",
@@ -428,7 +428,7 @@
     },
     "KE": {
       "availability": "partial",
-      "checksum": "sha256:661826f03d58002836f584207756ac62139cbd01eefebfbae31d39c13d5d3268",
+      "checksum": "sha256:14f8c033f1acb54952956ded93c794d58ec98bd638ce1ba8fd583bfde8fc23da",
       "path": "ke/index.json",
       "providers": 1,
       "reason": "Only Kenya Power's domestic tariff, with the month's surcharges, read from the independent site Stima Tracker because the Kenya Gazette and the regulator's pages cannot be read by a script. The class (up to 30 kWh, 31 to 100 kWh, over 100 kWh) is chosen by the month's use, where Kenya Power uses the average of recent months. Prices include the fuel cost, foreign exchange, inflation and water surcharges, the regulator's and rural electrification levies and 16% VAT. The surcharges are those of the newest month the site holds, which can be the month before. Small commercial, commercial, industrial, e-mobility and time-of-use tariffs are not held.",
@@ -440,7 +440,7 @@
     },
     "KR": {
       "availability": "partial",
-      "checksum": "sha256:218b8d502a1e43406646fd1071da93bc3c26093697ffb036081e444a6f6d52d5",
+      "checksum": "sha256:a7a196ef65a9aa1921169b4935a93cf3e977ce9d80203f5ce8e03e07a832cfa0",
       "path": "kr/index.json",
       "providers": 1,
       "reason": "Only the residential low-voltage tariff of KEPCO: three steps by the month's kWh, the wider limits of July and August, and the super user rate above 1,000 kWh in summer and winter. The steps match KEPCO's page. VAT (10%) and the power industry fund (2.7%) are from the statutes. The climate charge comes from a blog and is not confirmed. The fuel cost adjustment (a few won per kWh, set each quarter), other tariffs and discounts are not held.",
@@ -452,7 +452,7 @@
     },
     "LI": {
       "availability": "partial",
-      "checksum": "sha256:9856ab0115ed84d2e1f3ddb220f9195ee67e39b833ff9cc80f45d97cca1fb695",
+      "checksum": "sha256:fed9c75aa47577749f271ca22b8a9d6b8fda2827228dbb565442203ce6859fd4",
       "path": "li/index.json",
       "providers": 1,
       "reason": "Only the 2026 household price of LKW (Liechtensteinische Kraftwerke): the LKWclassic single tariff energy price plus network use for a household under 10,000 kWh a year without feed-in, with summer and winter half-year prices, a fixed meter and base charge a month, the Swissgrid levies and the renewable levy. Prices exclude VAT and the block adds 8.1 per cent, the Swiss rate, which is not confirmed. The 2027 network structure (a charge per kW) is not held. Larger users, customers with feed-in, dynamic tariffs and other suppliers are not held.",
@@ -460,7 +460,7 @@
     },
     "LK": {
       "availability": "partial",
-      "checksum": "sha256:ec5c48d60e6417a27b569a2a84095a899d5d6a8b2fc5cfe2b3dd97a3b0e27986",
+      "checksum": "sha256:e1c252dab2ace801bb22692bf11f527efb6e136daa2fdd622ef0fdccf245d022",
       "path": "lk/index.json",
       "providers": 1,
       "reason": "Only the domestic tariffs the regulator PUCSL approved for CEB and LECO, from its tariff decision: the block tariff, priced by the month's use (up to 60 kWh, 61 to 180 kWh, above 180 kWh) with a fixed charge for the block the month ends in, and the domestic time-of-use tariff with day, peak and off-peak prices and a monthly fixed charge. The decision prices a 30 day billing cycle and states no tax, so a bill carries no tax line and may be below a real bill. Other customer classes, hotel, industrial, government and electric vehicle charging tariffs are not held.",
@@ -472,7 +472,7 @@
     },
     "LT": {
       "availability": "partial",
-      "checksum": "sha256:c78ef07a435c8638cec7f68cb7e68e1c3c4ca6a2b3c9a4fbfa747385f7463dad",
+      "checksum": "sha256:c40efebad4491605749d54522ad237cc13089dbb8bebb6de86343caec108129a",
       "complete_bill": true,
       "path": "lt/index.json",
       "providers": 1,
@@ -481,7 +481,7 @@
     },
     "LU": {
       "availability": "partial",
-      "checksum": "sha256:a6d47f12e983a2aa90805a112f38824bc4a02a5adcc17ec490ef6f4c099ce5d5",
+      "checksum": "sha256:388f51dfffb64763f7d4c0d4cc0325ced64013a7f008f7372d6273a98b101c92",
       "path": "lu/index.json",
       "providers": 1,
       "reason": "Only the network tariff for households with a smart meter, which the regulator sets for the whole country (Creos, Diekirch, Ettelbruck and Sudstroum apply it alike): the fixed fee by reference power (3 to 100 kW) and the volumetric fee. It holds no energy price, so pair it with a supplier's plan, and none is held yet. The supplement on the kWh above the reference power needs the load in each quarter hour, so it is not held and the plan understates the bill of a customer who often draws more than the reference power. The VAT rate of 8% is not confirmed from the tax authority. The storage heating variant, analogue meters and generation sites are not held.",
@@ -489,7 +489,7 @@
     },
     "LV": {
       "availability": "partial",
-      "checksum": "sha256:bcd7554474c322b7d0cf12a1ada3ddb8bffa3de9091bff32d8da81ff7bbdb39e",
+      "checksum": "sha256:23d881a761b0f427db330bbb1c5fbb35130b22ec1e985af337d6fe475c9df1de",
       "path": "lv/index.json",
       "providers": 1,
       "reason": "Only the network tariffs of Sadales tikls, the one distribution operator, for 0.4 kV connections: the fee per kWh and the fee per ampere of the main fuse a month, for the plans Basic, Special and (from 1 January 2027) Powerful. They hold no energy price, so pair one with a supplier's plan, and none is held yet. The national grid operator's transmission charge is billed on top and is not held. The VAT rate of 21% is the standard rate and is not read from a tax authority page. Tariffs for busbars, 6-20 kV, micro connections and producers are not held.",
@@ -497,7 +497,7 @@
     },
     "MC": {
       "availability": "partial",
-      "checksum": "sha256:7bf43f7970be0e9da0af593928c48dd43e9428daf44e7d2e4067392e99ff71c7",
+      "checksum": "sha256:e3a24bc17e2e0217e84caef6d063c74d5a5729cd7b95bda6593dba530473735e",
       "path": "mc/index.json",
       "providers": 1,
       "reason": "Only the household and small-business Tarif GO of SMEG, the supplier, base option, for each subscribed power from 3 to 36 kVA: a fixed part by month and one price per kWh, as in the August 2026 price booklet. The prices include VAT at 20 per cent. The off-peak option is not held because the booklet does not give its hours. Customers above 36 kVA, the monthly invoice and other offers are not held.",
@@ -505,7 +505,7 @@
     },
     "MD": {
       "availability": "partial",
-      "checksum": "sha256:2dbed4bc50696ca0e5b9935acd766284d8acc11a2156d7d5c67c9aecf02dbd06",
+      "checksum": "sha256:869c17e07689ced04dca50b41c90b1f8a15e95f81258ba3cf82b68e7acb49f77",
       "path": "md/index.json",
       "providers": 1,
       "reason": "Only the household price of Premier Energy, the universal service supplier for most of the country, from its notice of the ANRE decision of 25 November 2026: one price per kWh, and a day and night pair for customers with an interval meter. The price covers energy, transport and distribution and has no standing charge. The bill adds no VAT, because household electricity carries none today, which comes from press reports and an NGO study and was not read from the Tax Code. From 1 April 2027 the first 150 kWh a month stay free of VAT and the rest carries 20%, which is not modelled yet. The supplier of the north (FEE Nord) and the last resort supplier are not held.",
@@ -513,7 +513,7 @@
     },
     "ME": {
       "availability": "partial",
-      "checksum": "sha256:fdf831556c7444b26ef53d7f909e53ff7112d5c2a50e29f7eb2f80a298a670ce",
+      "checksum": "sha256:d29d384a92fc95381725f2b7a7bd141776516c45daf4bfca39c5bebf749ded2a",
       "path": "me/index.json",
       "providers": 1,
       "reason": "Only the household prices of EPCG Snabdijevanje, the universal supplier, for the basic model with a single-rate meter, typed from the two table images on its price page (from 1 January 2026): energy, network use, network losses and the renewable support fee added into one price per kWh, and a network capacity charge, one plan for each of three power bands. The period of the capacity charge is not stated and is taken as monthly. The page states no VAT, so the bill adds 21%, from memory and unconfirmed. The two-rate meter (no hours given), the blue, red and green models and other customers are not held.",
@@ -521,7 +521,7 @@
     },
     "MK": {
       "availability": "partial",
-      "checksum": "sha256:a20d20eded76194b8cd189699a5de8e993787ca9cc264c4a84accd419f47464e",
+      "checksum": "sha256:12279f81f2b7aed317822bb5185b95d4c3f58aa7119a73126270b219754db5a6",
       "path": "mk/index.json",
       "providers": 1,
       "reason": "The household supply prices of EVN Home, the universal supplier, from its website. The page states no VAT and the grid charge is separate, so a bill carries no tax line.",
@@ -529,7 +529,7 @@
     },
     "MT": {
       "availability": "partial",
-      "checksum": "sha256:c83489259ce8122c7ce9d8f3f5e4dbe4c7e7a58d7785c4b0aa23c386f141d9cb",
+      "checksum": "sha256:79c80baf483960a871d61e23d86b9d3e0497eb599f98a2debbb353cf1f5c16d9",
       "path": "mt/index.json",
       "providers": 1,
       "reason": "Only Enemalta's Residential and Domestic consumption tariffs on a single-phase supply are held. The Eco Reduction discount, the three-phase service charge and the maximum demand tariff are not, so a bill priced from them can differ from a real bill.",
@@ -537,7 +537,7 @@
     },
     "MU": {
       "availability": "partial",
-      "checksum": "sha256:547f7a27565ddae527caaf6dc57d6652b969e173ceeda7a471d190a76bc8f3b8",
+      "checksum": "sha256:551cc00c9e560c7f02f680c138af989ddc3dd8f45e282be38fa7e2d61c7edd26",
       "path": "mu/index.json",
       "providers": 1,
       "reason": "Only the residential tariffs the regulator, the Utility Regulatory Authority, approved for the Central Electricity Board in General Notice No. 473 of 2026, in force from 1 May 2026: tariffs 110, 120 and 140 (by declared load), which share eleven blocks of a month's use and differ in the minimum charge, and the time-of-use tariff 150C with day, evening and night prices and a minimum charge. The notice calls them temporary pending a final determination and states no tax, so a bill carries no tax line. Tariff 110A, commercial, industrial, prosumer and electric vehicle charger tariffs are not held. The notice PDF has no readable text, so the figures are a transcription held in the repository.",
@@ -554,7 +554,7 @@
     },
     "MY": {
       "availability": "partial",
-      "checksum": "sha256:1dc47f055b8a3945d62c9c61234c1d802f82e85302b822f8ead9b96f541df5c2",
+      "checksum": "sha256:8da8489b235f30e2550d2bbcac5e26d00243890fb199b06b1a124d50fd48d4ef",
       "complete_bill": true,
       "path": "my/index.json",
       "providers": 1,
@@ -567,7 +567,7 @@
     },
     "NA": {
       "availability": "partial",
-      "checksum": "sha256:5617ccf52f056951fc655b29a8c4357a94b65c35f2c5671d87559b0cec7cc55f",
+      "checksum": "sha256:059b0669fd43fa823370c2888c72524cb0aaa5dfb2aa898b26d7332d53afdeb5",
       "complete_bill": true,
       "path": "na/index.json",
       "providers": 27,
@@ -576,7 +576,7 @@
     },
     "NL": {
       "availability": "partial",
-      "checksum": "sha256:e8f30f5e35cf806c5661ea0b7611d55b8f0f50de645f0edcae3e971695aab153",
+      "checksum": "sha256:eb2d136df385999ce5856f22534cb884a531f156f7b186f272478d73a9b9d924",
       "path": "nl/index.json",
       "providers": 8,
       "reason": "Network charges of the three largest grid operators, Liander, Stedin and Enexis, for a metered connection of up to 1 x 10 A, up to 3 x 25 A, 3 x 35 or 3 x 40 A, 3 x 50 A, 3 x 63 A and 3 x 80 A, from each operator's 2026 tariff sheet, plus supply plans on their own: the Greenchoice variable model contract, and the dynamic contracts of Tibber, ANWB Energie, easyEnergy and SamSam, which add the supplier's purchasing fee to the day-ahead market price. A supply plan carries the energy tax and the yearly tax reduction. A network plan alone is a bill without the energy and must not be shown as a full bill; pair a supply plan with a network plan. Prices are before 21% VAT, which the country bill adds. Other suppliers, other operators, unmetered connections and connections above 3 x 80 A are not held.",
@@ -588,7 +588,7 @@
     },
     "NO": {
       "availability": "partial",
-      "checksum": "sha256:041fd26310153ec8d99b764c4d13f797a710cbb73cf19ac528d491c39c2d2962",
+      "checksum": "sha256:bfb7beb7736079e2788ac8686ff733f43301dd595f8caf216954e6504454eb4f",
       "path": "no/index.json",
       "providers": 129,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The suppliers' plans hold the energy price and monthly fee of fixed, variable and hourly spot price contracts, from Forbrukerrådet's price comparison. The grid companies' plans (NVE) hold the grid charge for households: energy by hour on a weekday and at the weekend, a monthly fixed part by the household's own peak in kW (the bill needs the peaks of the month), the electricity tax and VAT, but not another season's price or public holidays. An hourly spot contract is priced on the hourly spot price of its price area plus the supplier's markup. A supplier's plan alone leaves out the grid tariff and the electricity tax, so a bill priced from it is below a real bill. Monthly spot price contracts, Norgespris and surplus buy-back are not held. Prices include 25% VAT; the VAT-free prices of Nordland, Troms and Finnmark are not held.",
@@ -600,7 +600,7 @@
     },
     "OM": {
       "availability": "partial",
-      "checksum": "sha256:e6410bf14364d1c72026320ee2cd745da5b7d2f4734186417636d0232d621812",
+      "checksum": "sha256:580993f21420b2d9514a682f6947854e0c9a70d88057544514497ca31b787777",
       "path": "om/index.json",
       "providers": 1,
       "reason": "Only the residential tariff of the Authority for Public Services Regulation's Decision 44/2024, the national price every household pays whichever licensed supplier serves it: a primary account and an additional account, in three monthly bands, with no fixed charge. The decision does not mention VAT, and the VAT law does not exempt or zero-rate electricity, so the bill adds 5%. The connection fee, the national subsidy discount, the temporary summer 2026 reductions and the non-residential and agricultural tariffs are not held.",
@@ -608,7 +608,7 @@
     },
     "PE": {
       "availability": "partial",
-      "checksum": "sha256:0605130e2a39abe372ab1425095d8560855242780afc19fe01cc2920d034671d",
+      "checksum": "sha256:9bb5b3cd4898a56bc5cfd1ea1f89fe0f2907fd6071082ae44351876220f1a830",
       "path": "pe/index.json",
       "providers": 1,
       "reason": "Only the residential tariff BT5B (simple energy metering) of Luz del Sur for Lima Sur, from its published tariff schedule: a fixed monthly charge plus a price per kWh, where the month's use picks the rule (up to 30 kWh, 31 to 140 kWh with a flat amount for the first 30 kWh, above 140 kWh). Prices include IGV (18%) as the schedule prints them, so a bill carries no tax line, and public lighting and other levies are not in the schedule. Other distributors (Enel, Electro Sur and the regional companies), other options (BT5D, BT5E, BT5F, prepaid) and business tariffs are not held.",
@@ -620,7 +620,7 @@
     },
     "PH": {
       "availability": "partial",
-      "checksum": "sha256:189c57812bdbeaa89ba1c4c49759e9e213ad22f7b910c189c5b6a60bd45a2361",
+      "checksum": "sha256:65f4aaa74524c8f1ad2b1e4b2acf9dd3a16fa92bcad6de182181774fd8c2f136",
       "complete_bill": true,
       "path": "ph/index.json",
       "providers": 1,
@@ -629,7 +629,7 @@
     },
     "PK": {
       "availability": "partial",
-      "checksum": "sha256:32e84cf768fa1180151373d0f4fe9b4bf7b838253b51c9be1df9fe6fe47f2a10",
+      "checksum": "sha256:49e9cbdd4b35667d9ec221bb89082fb60f32ebb2654b783d1e65e12e90c20e20",
       "path": "pk/index.json",
       "providers": 1,
       "reason": "Only the residential tariff for homes with a sanctioned load up to 5 kW, protected or unprotected, from the notified uniform tariff that every distribution company applies (read from the table IESCO publishes, as the notification is a scanned image). Prices are rupees per kWh by the slab of the month's use, plus 18% general sales tax. The fixed charge per kW of sanctioned load, the quarterly and monthly fuel adjustments, electricity duty, the television fee, lifeline, time of use and prepaid tariffs, and K-Electric's own area are not held, so a bill is lower than the real one.",
@@ -637,7 +637,7 @@
     },
     "PL": {
       "availability": "partial",
-      "checksum": "sha256:4630caf44ed280197cc71f52438a75ec7547b7f833695fa1a8a5defc54c32570",
+      "checksum": "sha256:f29cb9cd1090593f3e08cacca6c53834ab42137c3bbb0e2aeac2f981af9534a4",
       "path": "pl/index.json",
       "providers": 4,
       "reason": "The household electricity tariff for the single-rate group G11 of three suppliers (Enea, Energa-Obrót and PGE Obrót), each with the charges of its own network operator (Enea Operator, Energa-Operator and PGE Dystrybucja), as net prices before 23% VAT: energy, excise, network, quality, renewable and cogeneration charges per kWh, and the fixed network charge, subscription and capacity charge as a daily standing charge, in an area for each supply (single or three phase) and yearly use step. A plan is valid only in its operator's network area. The two-zone groups (G12, G12w), the other suppliers (Tauron, Stoen) and prepayment meters are not held. The PGE Dystrybucja charges are a transcription of the tariff the regulator approved, which is published as page images.",
@@ -649,7 +649,7 @@
     },
     "PT": {
       "availability": "partial",
-      "checksum": "sha256:7514db2a1102eb57c490380d9e255a8791735ac74d6332657e2699d5356d95db",
+      "checksum": "sha256:5555afa619d04cecbfe9577277d945e66aad41229611097b06f031c1c447b173",
       "path": "pt/index.json",
       "providers": 15,
       "reason": "The regulated simple tariff of the last resort supplier for mainland supplies up to 20.7 kVA, from the regulator's workbook, and the household offers of every supplier from the regulator's price simulator, simple and two-rate on the daily cycle. Offers indexed to the wholesale price, offers with a paid service, dual fuel bundles, three-rate options and prices the simulator lists to more than six decimal places are not held. VAT is added at the standard 23%, with the first 200 kWh of every 30 days at 6% (Lei 38/2024, for a contracted power up to 6.9 kVA, which is assumed). A supply above 6.9 kVA pays 23% on all of it, and a supply up to 3.45 kVA also pays 6% on the fixed access charge, which is not split out here. The electricity duty (IEC, 0.001 EUR per kWh, with VAT at 23%) and the audiovisual contribution (CAV, 2.85 EUR a month, with VAT at 6%) are added from the regulator's simulator manual of June 2026. The social tariff, which is exempt from the duty and pays a lower contribution, is not held, and neither is the DGEG fee, so a bill is a few cents low.",
@@ -661,7 +661,7 @@
     },
     "RO": {
       "availability": "partial",
-      "checksum": "sha256:62586907b63efbfd57a760f611678a819863b7deb465b0bd2530464a6a231d1d",
+      "checksum": "sha256:8c13397f8c618ef67a4ea3010a5acf08a1b3771889be34a1c7a127b3b0122280",
       "complete_bill": true,
       "path": "ro/index.json",
       "providers": 1,
@@ -670,7 +670,7 @@
     },
     "RS": {
       "availability": "partial",
-      "checksum": "sha256:e8b14cd3a0b30e8d05b52d77393418b7b07144673f5bdd7d1f5b86324f046842",
+      "checksum": "sha256:97cb0d1ac4a528211815385b48af9c42745e081ba66687837d43d6156073c323",
       "path": "rs/index.json",
       "providers": 1,
       "reason": "Only the guaranteed-supply price of Elektroprivreda Srbije for a household with a single-rate meter, typed from the page images of its decision of 25 August 2025 (from 1 October 2025): three marginal zones of a month's use (green to 350 kWh, blue to 1,200 kWh, red above), a charge per kW of approved connection power given as the load approved_power, and a monthly supplier cost. The prices exclude duties and taxes, and the bill adds VAT at 20%, which is not confirmed. Excise and the renewable energy fee are not held. The two-rate meter, free-market suppliers and other customer groups are not held.",
@@ -678,7 +678,7 @@
     },
     "RW": {
       "availability": "partial",
-      "checksum": "sha256:df74f89330c87e069ea2801ea6013086a8989b004a766da5f176d17c2f268c38",
+      "checksum": "sha256:315e9b815886703e6e0c7a783749944255a0c7f4105266a32e2c47b6b65f7d5a",
       "complete_bill": true,
       "path": "rw/index.json",
       "providers": 1,
@@ -691,7 +691,7 @@
     },
     "SE": {
       "availability": "partial",
-      "checksum": "sha256:35d677647bc382491f1e2c586bdc8bfb321df289c06bb37c399270ee6597c238",
+      "checksum": "sha256:d0bed31286f0254dfdf436a75c9cc01a080b3b9d712f1bb6b6365146ba66c708",
       "path": "se/index.json",
       "providers": 7,
       "reason": "Only the grid charge of eight grid companies (Göteborg Energi Nät, Tekniska verken, Kraftringen, Skånska Energi, Falu Elnät, Nätkraft Borås, Norrtälje Energi, Halmstads Energi och Miljö), read from their Eltariff APIs (RISE's common format): fixed fees, a transfer fee per kWh, the electricity tax and, where there is one, a monthly power charge. Tariffs with a power price by hour or season, a day and night price or a spot price are not held, and no supplier price: many Swedish contracts are spot price plus a markup, which the format cannot express. A plan is a bill without the energy price. More grid companies are added as they publish.",
@@ -703,14 +703,14 @@
     },
     "SG": {
       "availability": "available",
-      "checksum": "sha256:7084e9f908c5417d15edd7611d071f8752c8f3f8c6b2b215fc7e7abb6d6749ee",
+      "checksum": "sha256:799ed8623fd55ed22a5c24da2cf1c72e07897eaab6479ce26a51ce7db175c7c8",
       "path": "sg/index.json",
       "providers": 1,
       "tariffs": 1
     },
     "SI": {
       "availability": "partial",
-      "checksum": "sha256:b5133d83463f5557e66f5997ab2fffd0a81c08f97f3f1662195b02024c3fdc00",
+      "checksum": "sha256:f88c3784b824401206d07973dd4b75f7d0e9f8e045003d2c0d976b714058f26d",
       "path": "si/index.json",
       "providers": 1,
       "reason": "Only GEN-I's single-tariff energy price and monthly fee are held. The network charge, levies and other suppliers are not, so a bill priced from this plan is below a real bill.",
@@ -718,7 +718,7 @@
     },
     "SK": {
       "availability": "partial",
-      "checksum": "sha256:f5c267568b5d9447b31497a3ddad7d8ab7b03ae53d50f54a87f0ed89b7234897",
+      "checksum": "sha256:d3c4414856b196def86ef915cbe27eb2e8f6abd18995dc528480720600f01a69",
       "path": "sk/index.json",
       "providers": 1,
       "reason": "Only ZSE's two single-rate household products are held, at the price for supplying the energy. The network charges, the monthly payments, the two-rate products and the targeted energy aid are not, so a bill priced from them differs from a real bill.",
@@ -726,7 +726,7 @@
     },
     "SM": {
       "availability": "partial",
-      "checksum": "sha256:a65acf64be7a09f11a8b19284e01fc7e576d29e2c6d983d1c2652d173b518344",
+      "checksum": "sha256:12aade86375c7e3b8f2462ad122a3da383081ca24e73bfa971d20a630097f42b",
       "path": "sm/index.json",
       "providers": 1,
       "reason": "Only the domestic tariff of AASS for committed power up to 4.5 kW: a price per kW of power a month and an energy price made of the monthly average Italian wholesale price (PUN) plus a fixed amount, in two steps of the month's use (first 200 kWh, then above). Each month is a revision made from the newest PUN the page lists, about a month late. The page does not say whether the prices include VAT or network use, and its worked example matches the plan without either, so the block adds no VAT. Other powers and uses, time-band tariffs and the fixed-price offer are not held.",
@@ -734,7 +734,7 @@
     },
     "SN": {
       "availability": "partial",
-      "checksum": "sha256:4d78f69866098182020022f7962497ddad514f25782308cf4c18f10a5d647feb",
+      "checksum": "sha256:69711543656ec0b4ea01799af4f8279752dc8bd356b2f1500e9647d4ba5b330f",
       "path": "sn/index.json",
       "providers": 1,
       "reason": "Only the household low voltage tariffs of Senelec, the national utility, from the regulator's grid: the small power (DPP) and medium power (DMP) options, each as a postpaid plan and a prepaid (Woyofal) plan, priced per kWh in three tranches of the month's use. The grid excludes VAT and states no VAT rule. A regulator announcement as reported by a news agency applies VAT only above 250 kWh a month for the small power option, so those plans tax none of the first 250 kWh. The medium power plans carry full VAT of 18% because no report of their rule was found. Professional, large power, medium and high voltage tariffs and the rural concessionaires are not held.",
@@ -755,7 +755,7 @@
     },
     "TJ": {
       "availability": "partial",
-      "checksum": "sha256:e4c7f65ce81c48de1a4c30ccf8db4848d81943050c753ae10e7bc3830ee92c6d",
+      "checksum": "sha256:1dc617d07d759406c73759a39bc6dc8a9bbf5355151457836afa3ef929961ad6",
       "path": "tj/index.json",
       "providers": 1,
       "reason": "Only the household tariff of the government decree is held. The decree does not say whether the price includes tax or any fixed charge, so a bill priced from it can differ from a real bill.",
@@ -763,7 +763,7 @@
     },
     "TR": {
       "availability": "partial",
-      "checksum": "sha256:02e175a50f6b248e082a4fb23d634ba2800112941884c178002b6c54dd85a161",
+      "checksum": "sha256:a140030519544259e7498b3d3834869f55d642935c9c86b99436b15b3c97ec4a",
       "complete_bill": true,
       "path": "tr/index.json",
       "providers": 1,
@@ -776,7 +776,7 @@
     },
     "TT": {
       "availability": "partial",
-      "checksum": "sha256:e099de013b8bd938af9d9d32ad3cae863da0ec3e3237eef0a8f9117200ec9cca",
+      "checksum": "sha256:66e15b367088d4b6d6be79428f8b3a5d2452c9f91cf31a7b6cf30de8f184042e",
       "path": "tt/index.json",
       "providers": 1,
       "reason": "Only T&TEC's residential Rate A is held, as published on its page with an effective date of September 2009. The minimum bill is not held. VAT on household electricity is not stated, so none is added.",
@@ -784,7 +784,7 @@
     },
     "TW": {
       "availability": "partial",
-      "checksum": "sha256:175de9e7390cddafe324f92cf7d7508bbec21aa6884ec14b5d402ec0ba84052b",
+      "checksum": "sha256:b3360eafb414cc47d4f769056b8c1418f681f30ff08e70beb465c42789b0ee07",
       "path": "tw/index.json",
       "providers": 1,
       "reason": "The residential non-time-of-use tariff of Taipower, from its open data file. The file states no tax, so a bill carries no tax line. The time-of-use tariffs are not held because their off-peak days follow the national holiday calendar.",
@@ -792,7 +792,7 @@
     },
     "UA": {
       "availability": "partial",
-      "checksum": "sha256:ada32d8898bda3a891a9b4bc22241c48bfc7eb787f4958c54c099c03a1722ebe",
+      "checksum": "sha256:0df871b69010978d205ea9c9872b4500aa233a7e3b1c845678c5d7009bdbc489",
       "path": "ua/index.json",
       "providers": 1,
       "reason": "The fixed household supply price is held, and a second plan holds the lower price for homes heated by electricity (October to April, a month of up to 2,000 kWh). The distribution tariff of each network company is not, so a bill priced from these plans is below a real bill.",
@@ -800,7 +800,7 @@
     },
     "UG": {
       "availability": "partial",
-      "checksum": "sha256:cf1d44b6d61d50f36aa8b08c9fe4bb8fc53e1a641fc105dfe12c9fe9e77dd535",
+      "checksum": "sha256:c835c6e24068eaa0eee7ab8ff77967ac5665bcc6f56da5c61ffba6dda1e78d83",
       "complete_bill": true,
       "path": "ug/index.json",
       "providers": 1,
@@ -809,7 +809,7 @@
     },
     "US": {
       "availability": "partial",
-      "checksum": "sha256:8d630e2bafdf47bd8e752f0d280a71138d6c13741cbc0cf2a8da5c03caa29b6d",
+      "checksum": "sha256:2c92ee834e7ea2cbdb0503a61ef90954f96faa88165f414c54d40a914501f564",
       "path": "us/index.json",
       "providers": 158,
       "reason": "Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.",
@@ -817,7 +817,7 @@
     },
     "UY": {
       "availability": "partial",
-      "checksum": "sha256:37a1747ea9b5c0717f50a9049a98bffb524242f5364494afc69d768568236156",
+      "checksum": "sha256:dd18b99dbed067464fe278dd02f73c6e51efa205a68135eaae3341e63ce26286",
       "path": "uy/index.json",
       "providers": 1,
       "reason": "UTE's Residencial Simple tariff from the yearly tariff decree. The optional time-of-use tariffs and the closed basic-consumption tariff are not held. The bill needs the customer's contracted power in kW.",
@@ -829,7 +829,7 @@
     },
     "VN": {
       "availability": "partial",
-      "checksum": "sha256:7438071beae591d8f4a10d20f47e3f1c2e230a72aa0e4208e228cf1513af090b",
+      "checksum": "sha256:2f5d1a9d6b585c34d2effaa271f49d130d751dc1c692a649eb64bb4b74b96889",
       "complete_bill": true,
       "path": "vn/index.json",
       "providers": 1,
@@ -842,7 +842,7 @@
     },
     "XK": {
       "availability": "partial",
-      "checksum": "sha256:43b15dda1ca879c77ab6abfe7e16001a5be8e8a58651e265a8a834dd2b13d2bc",
+      "checksum": "sha256:adea463cf760dbfd541bc8ce2cb0f50905fbc17b04a7985a1974d9394d677e0c",
       "path": "xk/index.json",
       "providers": 1,
       "reason": "Only the household tariff with a single-rate meter of the Universal Service Supplier (run by KESCO), from the Energy Regulatory Office's decision of 7 May 2026, typed from the page images: two marginal blocks of a month (up to 800 kWh, above 800 kWh) and a fixed charge a month. The decision states no VAT, so the bill adds the standard rate of 18%, which is not confirmed from a tax authority page or a bill. The two-rate household meter (the decision does not say how the 800 kWh splits between high and low rate use), households without a meter and commercial groups are not held.",
@@ -850,7 +850,7 @@
     },
     "ZA": {
       "availability": "partial",
-      "checksum": "sha256:07b66fe82cd689d5b96676576d136c11760c7aceeaece2632721c36d8cab4759",
+      "checksum": "sha256:bda60f306bb23cd004eada87be1c010e202b61d49ec21dea75b13cd9f643e934",
       "complete_bill": true,
       "path": "za/index.json",
       "providers": 1,
@@ -859,7 +859,7 @@
     },
     "ZM": {
       "availability": "partial",
-      "checksum": "sha256:a57115e913e331349660db6bbe65f42708fe1c8b0cf97ce8543efb88ba2bf0fb",
+      "checksum": "sha256:6bb539ac22871774aa3b664385384603d154d6810469d30c3f2f409220561d12",
       "complete_bill": true,
       "path": "zm/index.json",
       "providers": 1,
