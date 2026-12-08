@@ -5,7 +5,8 @@
     "desnz-road-fuel-diesel": {
       "fuel": "diesel (ULSD), pump price with VAT",
       "currency": "GBP",
-      "latest": "2026-11-30",
+      "source_url": "https://powercompare.org/country/gb/fuel/",
+      "latest": "2026-12-07",
       "weeks": {
         "2003-06-09": {
           "path": "sources/desnz-road-fuel-diesel/2003-06-09.json",
@@ -4910,12 +4911,17 @@
         "2026-11-30": {
           "path": "sources/desnz-road-fuel-diesel/2026-11-30.json",
           "checksum": "sha256:67b4a0289b876bb4db84872aa38cfe9868df37570d44a9b6f9a8bd35271a5394"
+        },
+        "2026-12-07": {
+          "path": "sources/desnz-road-fuel-diesel/2026-12-07.json",
+          "checksum": "sha256:da3bfe774ce54cde3bd2dab2de4859ea31c0918fd9fea7ba663939d6b9021383"
         }
       }
     },
     "desnz-road-fuel-petrol": {
       "fuel": "unleaded petrol (ULSP), pump price with VAT",
       "currency": "GBP",
+      "source_url": "https://powercompare.org/country/gb/fuel/",
       "latest": "2026-11-30",
       "weeks": {
         "2003-06-09": {
