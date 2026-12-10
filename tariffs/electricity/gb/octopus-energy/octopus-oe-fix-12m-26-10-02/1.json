@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "name": "Octopus 12M Fixed October 2026 v1",
+  "provider": "Octopus Energy",
+  "closed_to_new": true,
+  "effective_from": "2026-10-02",
+  "source": {
+    "id": "s3c54eaf39e",
+    "url": "https://powercompare.org/country/gb/electricity/"
+  },
+  "export": "octopus-energy/octopus-outgoing-var-24-10-26",
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "a": {
+      "label": "Eastern England (A)",
+      "rates": {
+        "Single rate": "0.275735"
+      },
+      "region": "GSP-A",
+      "standing": "0.505464"
+    },
+    "b": {
+      "label": "East Midlands (B)",
+      "rates": {
+        "Single rate": "0.263484"
+      },
+      "region": "GSP-B",
+      "standing": "0.502041"
+    },
+    "c": {
+      "label": "London (C)",
+      "rates": {
+        "Single rate": "0.270519"
+      },
+      "region": "GSP-C",
+      "standing": "0.413869"
+    },
+    "d": {
+      "label": "Merseyside and North Wales (D)",
+      "rates": {
+        "Single rate": "0.290459"
+      },
+      "region": "GSP-D",
+      "standing": "0.672708"
+    },
+    "e": {
+      "label": "West Midlands (E)",
+      "rates": {
+        "Single rate": "0.266698"
+      },
+      "region": "GSP-E",
+      "standing": "0.562712"
+    },
+    "f": {
+      "label": "North East England (F)",
+      "rates": {
+        "Single rate": "0.267103"
+      },
+      "region": "GSP-F",
+      "standing": "0.608011"
+    },
+    "g": {
+      "label": "North West England (G)",
+      "rates": {
+        "Single rate": "0.28186"
+      },
+      "region": "GSP-G",
+      "standing": "0.442119"
+    },
+    "h": {
+      "label": "Southern England (H)",
+      "rates": {
+        "Single rate": "0.275294"
+      },
+      "region": "GSP-H",
+      "standing": "0.463033"
+    },
+    "j": {
+      "label": "South East England (J)",
+      "rates": {
+        "Single rate": "0.279353"
+      },
+      "region": "GSP-J",
+      "standing": "0.510499"
+    },
+    "k": {
+      "label": "South Wales (K)",
+      "rates": {
+        "Single rate": "0.278001"
+      },
+      "region": "GSP-K",
+      "standing": "0.544444"
+    },
+    "l": {
+      "label": "South Western England (L)",
+      "rates": {
+        "Single rate": "0.281243"
+      },
+      "region": "GSP-L",
+      "standing": "0.544933"
+    },
+    "m": {
+      "label": "Yorkshire (M)",
+      "rates": {
+        "Single rate": "0.266837"
+      },
+      "region": "GSP-M",
+      "standing": "0.608903"
+    },
+    "n": {
+      "label": "Southern Scotland (N)",
+      "rates": {
+        "Single rate": "0.274483"
+      },
+      "region": "GSP-N",
+      "standing": "0.60686"
+    },
+    "p": {
+      "label": "Northern Scotland (P)",
+      "rates": {
+        "Single rate": "0.280378"
+      },
+      "region": "GSP-P",
+      "standing": "0.541481"
+    }
+  }
+}
