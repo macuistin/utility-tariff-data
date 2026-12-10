@@ -1,11 +1,11 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-10
 
 # United Kingdom: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 100 tariffs. 69 current, 0 upcoming, 31 ended, as of the date above.
+- Held: 11 providers and 101 tariffs. 70 current, 0 upcoming, 31 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -71,6 +71,7 @@ Last updated: 2026-12-08
 | Octopus Energy | Agile Octopus October 2024 v1 | import | Current | 2026-11-17 | open | 2 | 2026-11-21 | le42b7422b6 |
 | Octopus Energy | Agile Outgoing Octopus May 2019 | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | l3effd4a6b3 |
 | Octopus Energy | Octopus 12M Fixed November 2026 v2 | import | Current | 2026-11-09 | open | 2 | 2026-11-20 | le2fc0ac511 |
+| Octopus Energy | Octopus 18M Fixed September 2026 v1 | import | Current | 2026-09-05 | open | 1 | 2026-09-05 | lb94df8c492 |
 | Octopus Energy | Octopus 18M Fixed November 2026 v2 | import | Current | 2026-11-09 | open | 2 | 2026-11-20 | lb94df8c492 |
 | Octopus Energy | Prime Outgoing Octopus 12M Fixed June 2026 v1 | export | Current | 2026-06-23 | open | 1 | 2026-06-23 | lb330a1faad |
 | Octopus Energy | Octopus Outgoing Smart Export Guarantee July 2020 v1 | export | Current | 2026-11-09 | open | 1 | 2026-11-09 | l7ea0153f60 |
