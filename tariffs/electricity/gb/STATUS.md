@@ -1,11 +1,11 @@
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 # United Kingdom: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 101 tariffs. 70 current, 0 upcoming, 31 ended, as of the date above.
+- Held: 11 providers and 160 tariffs. 129 current, 0 upcoming, 31 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -70,9 +70,68 @@ Last updated: 2026-12-10
 | Good Energy | Zapmap Exclusive EV Bundle Nov26 | import | Ended | 2026-10-30 | 2026-11-25 | 1 | 2026-10-30 | l32bb1598f4 |
 | Octopus Energy | Agile Octopus October 2024 v1 | import | Current | 2026-11-17 | open | 2 | 2026-11-21 | le42b7422b6 |
 | Octopus Energy | Agile Outgoing Octopus May 2019 | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | l3effd4a6b3 |
+| Octopus Energy | Octopus 12M Fixed May 2026 v1 | import | Current | 2026-05-20 | open | 1 | 2026-05-20 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed May 2026 v2 | import | Current | 2026-05-19 | open | 1 | 2026-05-19 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed June 2026 v1 | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed June 2026 v2 | import | Current | 2026-06-06 | open | 1 | 2026-06-06 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed June 2026 v3 | import | Current | 2026-06-11 | open | 1 | 2026-06-11 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed June 2026 v4 | import | Current | 2026-06-18 | open | 1 | 2026-06-18 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed June 2026 v5 | import | Current | 2026-06-24 | open | 1 | 2026-06-24 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed June 2026 v6 | import | Current | 2026-06-29 | open | 1 | 2026-06-29 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed July 2026 v1 | import | Current | 2026-07-03 | open | 1 | 2026-07-03 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed July 2026 v2 | import | Current | 2026-07-09 | open | 1 | 2026-07-09 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed July 2026 v3 | import | Current | 2026-07-18 | open | 1 | 2026-07-18 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed July 2026 v4 | import | Current | 2026-07-25 | open | 1 | 2026-07-25 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed July 2026 v5 | import | Current | 2026-07-29 | open | 1 | 2026-07-29 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed August 2026 v1 | import | Current | 2026-08-03 | open | 1 | 2026-08-03 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed August 2026 v2 | import | Current | 2026-08-10 | open | 1 | 2026-08-10 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed August 2026 v3 | import | Current | 2026-08-15 | open | 1 | 2026-08-15 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed August 2026 v4 | import | Current | 2026-08-18 | open | 1 | 2026-08-18 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed August 2026 v5 | import | Current | 2026-08-22 | open | 1 | 2026-08-22 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed August 2026 v6 | import | Current | 2026-08-27 | open | 1 | 2026-08-27 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed September 2026 v1 | import | Current | 2026-09-05 | open | 1 | 2026-09-05 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed September 2026 v2 | import | Current | 2026-09-11 | open | 1 | 2026-09-11 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed October 2026 v1 | import | Current | 2026-10-02 | open | 1 | 2026-10-02 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed October 2026 v2 | import | Current | 2026-10-07 | open | 1 | 2026-10-07 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed October 2026 v3 | import | Current | 2026-10-09 | open | 1 | 2026-10-09 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed October 2026 v4 | import | Current | 2026-10-10 | open | 1 | 2026-10-10 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed October 2026 v5 | import | Current | 2026-10-17 | open | 1 | 2026-10-17 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed October 2026 v6 | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed October 2026 v7 | import | Current | 2026-10-27 | open | 1 | 2026-10-27 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed October 2026 v8 | import | Current | 2026-10-30 | open | 1 | 2026-10-30 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed November 2026 v1 | import | Current | 2026-11-03 | open | 1 | 2026-11-03 | s3c54eaf39e |
 | Octopus Energy | Octopus 12M Fixed November 2026 v2 | import | Current | 2026-11-09 | open | 2 | 2026-11-20 | le2fc0ac511 |
+| Octopus Energy | Octopus 12M Fixed November 2026 v3 | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed November 2026 v4 | import | Current | 2026-11-27 | open | 1 | 2026-11-27 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed December 2026 v1 | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed December 2026 v2 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed December 2026 v3 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed December 2026 v4 | import | Current | 2026-12-05 | open | 1 | 2026-12-05 | s3c54eaf39e |
+| Octopus Energy | Octopus 12M Fixed Low Standing Charge July 2026 v5 | import | Current | 2026-07-29 | open | 1 | 2026-07-29 | lb94df8c492 |
+| Octopus Energy | Octopus 12M Fixed Low Standing Charge August 2026 v1 | import | Current | 2026-08-03 | open | 1 | 2026-08-03 | lb94df8c492 |
+| Octopus Energy | Octopus 12M Fixed Low Standing Charge August 2026 v2 | import | Current | 2026-08-10 | open | 1 | 2026-08-10 | lb94df8c492 |
+| Octopus Energy | Octopus 12M Fixed Low Standing Charge August 2026 v3 | import | Current | 2026-08-15 | open | 1 | 2026-08-15 | lb94df8c492 |
+| Octopus Energy | Octopus 12M Fixed Low Standing Charge August 2026 v4 | import | Current | 2026-08-18 | open | 1 | 2026-08-18 | lb94df8c492 |
+| Octopus Energy | Octopus 12M Fixed Low Standing Charge August 2026 v5 | import | Current | 2026-08-22 | open | 1 | 2026-08-22 | lb94df8c492 |
+| Octopus Energy | Octopus 18M Fixed August 2026 v1 | import | Current | 2026-08-25 | open | 1 | 2026-08-25 | s3c54eaf39e |
 | Octopus Energy | Octopus 18M Fixed September 2026 v1 | import | Current | 2026-09-05 | open | 1 | 2026-09-05 | lb94df8c492 |
+| Octopus Energy | Octopus 18M Fixed September 2026 v2 | import | Current | 2026-09-08 | open | 1 | 2026-09-08 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed September 2026 v3 | import | Current | 2026-09-11 | open | 1 | 2026-09-11 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed October 2026 v1 | import | Current | 2026-10-02 | open | 1 | 2026-10-02 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed October 2026 v2 | import | Current | 2026-10-07 | open | 1 | 2026-10-07 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed October 2026 v3 | import | Current | 2026-10-09 | open | 1 | 2026-10-09 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed October 2026 v4 | import | Current | 2026-10-10 | open | 1 | 2026-10-10 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed October 2026 v5 | import | Current | 2026-10-17 | open | 1 | 2026-10-17 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed October 2026 v6 | import | Current | 2026-10-27 | open | 1 | 2026-10-27 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed October 2026 v7 | import | Current | 2026-10-30 | open | 1 | 2026-10-30 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed November 2026 v1 | import | Current | 2026-11-03 | open | 1 | 2026-11-03 | s3c54eaf39e |
 | Octopus Energy | Octopus 18M Fixed November 2026 v2 | import | Current | 2026-11-09 | open | 2 | 2026-11-20 | lb94df8c492 |
+| Octopus Energy | Octopus 18M Fixed November 2026 v3 | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed November 2026 v4 | import | Current | 2026-11-27 | open | 1 | 2026-11-27 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed December 2026 v1 | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed December 2026 v2 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed December 2026 v3 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | s3c54eaf39e |
+| Octopus Energy | Octopus 18M Fixed December 2026 v4 | import | Current | 2026-12-05 | open | 1 | 2026-12-05 | s3c54eaf39e |
 | Octopus Energy | Prime Outgoing Octopus 12M Fixed June 2026 v1 | export | Current | 2026-06-23 | open | 1 | 2026-06-23 | lb330a1faad |
 | Octopus Energy | Octopus Outgoing Smart Export Guarantee July 2020 v1 | export | Current | 2026-11-09 | open | 1 | 2026-11-09 | l7ea0153f60 |
 | Octopus Energy | Octopus Outgoing Smart Export Guarantee October 2026 v1 | export | Current | 2026-10-21 | open | 1 | 2026-10-21 | l44df5be99e |
