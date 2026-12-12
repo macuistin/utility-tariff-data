@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "SmartGen Premium (ScottishPower electricity customers)",
+  "provider": "ScottishPower",
+  "direction": "export",
+  "effective_from": "2026-08-26",
+  "source": {
+    "id": "s387f4e4c6b",
+    "url": "https://powercompare.org/country/gb/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Flat"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Flat": "0.12"
+      }
+    }
+  }
+}

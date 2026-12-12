@@ -1,11 +1,11 @@
-Last updated: 2026-12-11
+Last updated: 2026-12-12
 
 # United Kingdom: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 160 tariffs. 129 current, 0 upcoming, 31 ended, as of the date above.
+- Held: 12 providers and 163 tariffs. 132 current, 0 upcoming, 31 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -149,6 +149,9 @@ Last updated: 2026-12-11
 | Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v64 | import | Ended | 2026-11-24 | 2026-12-03 | 1 | 2026-11-24 | ldae8d530c4 |
 | Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v65 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l829b3c6221 |
 | Sainsbury's Energy | Sainsbury's Standard Variable | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | lc666499dda |
+| ScottishPower | SmartGen (anyone) | export | Current | 2026-08-26 | open | 1 | 2026-08-26 | s387f4e4c6b |
+| ScottishPower | SmartGen Premium (ScottishPower electricity customers) | export | Current | 2026-08-26 | open | 1 | 2026-08-26 | s387f4e4c6b |
+| ScottishPower | SmartGen Premium Plus (customers who installed solar or battery with ScottishPower) | export | Current | 2026-08-26 | open | 1 | 2026-08-26 | s387f4e4c6b |
 | Utility Warehouse | EV Double Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l6098564816 |
 | Utility Warehouse | EV Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l3647a3896a |
 | Utility Warehouse | EV Value | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | lf6ed523d5b |
