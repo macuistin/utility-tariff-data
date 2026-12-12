@@ -554,16 +554,16 @@
     },
     "MY": {
       "availability": "partial",
-      "checksum": "sha256:8da8489b235f30e2550d2bbcac5e26d00243890fb199b06b1a124d50fd48d4ef",
+      "checksum": "sha256:e825ef60bda77d1bd215e37b2462a7bd28f45377a558cd8eb6e783565bb8c4be",
       "complete_bill": true,
       "path": "my/index.json",
       "providers": 1,
-      "reason": "Only the general domestic tariff of Tenaga Nasional in Peninsular Malaysia, from the Energy Commission schedule. The energy price steps up for every unit once a month passes 1,500 kWh, and the 10 ringgit retail charge is waived at 600 kWh or less. The monthly fuel adjustment is added above the household exemption, read from the Single Buyer page. The bill adds the renewable energy fund surcharge (1.6% above 300 kWh a month) and the 8% service tax on use above the protection threshold (800 kWh while the government measure lasts, otherwise 600). The order of the surcharge and the service tax is not stated, and the other order moves a bill by under 0.13%. The domestic time-of-use tariff, Sabah and Sarawak, and non-domestic tariffs are not held.",
+      "reason": "The general and time-of-use domestic tariffs of Tenaga Nasional in Peninsular Malaysia, from the Energy Commission schedule. The energy price steps up for every unit once a month passes 1,500 kWh, and the 10 ringgit retail charge is waived at 600 kWh or less. The monthly fuel adjustment is added above the household exemption, read from the Single Buyer page. The bill adds the renewable energy fund surcharge (1.6% above 300 kWh a month) and the 8% service tax on use above the protection threshold (800 kWh while the government measure lasts, otherwise 600). The order of the surcharge and the service tax is not stated, and the other order moves a bill by under 0.13%. The time-of-use tariff counts 15 public holidays as off-peak. Sabah and Sarawak, and non-domestic tariffs are not held.",
       "reason_local": {
         "language": "ms",
-        "text": "Hanya tarif domestik am Tenaga Nasional di Semenanjung Malaysia, daripada jadual Suruhanjaya Tenaga. Caj tenaga naik bagi semua unit apabila penggunaan sebulan melebihi 1,500 kWj, dan caj peruncitan RM10 sebulan dikecualikan bagi penggunaan 600 kWj dan ke bawah. Pelarasan bahan api automatik bulanan ditambah bagi penggunaan melebihi pengecualian isi rumah, dibaca daripada laman Single Buyer. Bil termasuk Kumpulan Wang Tenaga Boleh Baharu (1.6% melebihi 300 kWj sebulan) dan cukai perkhidmatan 8% atas penggunaan melebihi ambang perlindungan (800 kWj sementara langkah kerajaan berlaku, jika tidak 600), Susunan surcaj dan cukai perkhidmatan tidak dinyatakan, dan susunan lain mengubah bil kurang daripada 0.13%. Tarif domestik ToU, Sabah dan Sarawak serta tarif bukan domestik tidak disimpan."
+        "text": "Hanya tarif domestik am dan ToU Tenaga Nasional di Semenanjung Malaysia, daripada jadual Suruhanjaya Tenaga. Caj tenaga naik bagi semua unit apabila penggunaan sebulan melebihi 1,500 kWj, dan caj peruncitan RM10 sebulan dikecualikan bagi penggunaan 600 kWj dan ke bawah. Pelarasan bahan api automatik bulanan ditambah bagi penggunaan melebihi pengecualian isi rumah, dibaca daripada laman Single Buyer. Bil termasuk Kumpulan Wang Tenaga Boleh Baharu (1.6% melebihi 300 kWj sebulan) dan cukai perkhidmatan 8% atas penggunaan melebihi ambang perlindungan (800 kWj sementara langkah kerajaan berlaku, jika tidak 600), Susunan surcaj dan cukai perkhidmatan tidak dinyatakan, dan susunan lain mengubah bil kurang daripada 0.13%. Tarif ToU mengira 15 cuti umum sebagai luar puncak. Sabah dan Sarawak serta tarif bukan domestik tidak disimpan."
       },
-      "tariffs": 1
+      "tariffs": 2
     },
     "NA": {
       "availability": "partial",

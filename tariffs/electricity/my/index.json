@@ -5,10 +5,10 @@
   "timezone": "Asia/Kuala_Lumpur",
   "vat_percent": "0",
   "availability": "partial",
-  "reason": "Only the general domestic tariff of Tenaga Nasional in Peninsular Malaysia, from the Energy Commission schedule. The energy price steps up for every unit once a month passes 1,500 kWh, and the 10 ringgit retail charge is waived at 600 kWh or less. The monthly fuel adjustment is added above the household exemption, read from the Single Buyer page. The bill adds the renewable energy fund surcharge (1.6% above 300 kWh a month) and the 8% service tax on use above the protection threshold (800 kWh while the government measure lasts, otherwise 600). The order of the surcharge and the service tax is not stated, and the other order moves a bill by under 0.13%. The domestic time-of-use tariff, Sabah and Sarawak, and non-domestic tariffs are not held.",
+  "reason": "The general and time-of-use domestic tariffs of Tenaga Nasional in Peninsular Malaysia, from the Energy Commission schedule. The energy price steps up for every unit once a month passes 1,500 kWh, and the 10 ringgit retail charge is waived at 600 kWh or less. The monthly fuel adjustment is added above the household exemption, read from the Single Buyer page. The bill adds the renewable energy fund surcharge (1.6% above 300 kWh a month) and the 8% service tax on use above the protection threshold (800 kWh while the government measure lasts, otherwise 600). The order of the surcharge and the service tax is not stated, and the other order moves a bill by under 0.13%. The time-of-use tariff counts 15 public holidays as off-peak. Sabah and Sarawak, and non-domestic tariffs are not held.",
   "reason_local": {
     "language": "ms",
-    "text": "Hanya tarif domestik am Tenaga Nasional di Semenanjung Malaysia, daripada jadual Suruhanjaya Tenaga. Caj tenaga naik bagi semua unit apabila penggunaan sebulan melebihi 1,500 kWj, dan caj peruncitan RM10 sebulan dikecualikan bagi penggunaan 600 kWj dan ke bawah. Pelarasan bahan api automatik bulanan ditambah bagi penggunaan melebihi pengecualian isi rumah, dibaca daripada laman Single Buyer. Bil termasuk Kumpulan Wang Tenaga Boleh Baharu (1.6% melebihi 300 kWj sebulan) dan cukai perkhidmatan 8% atas penggunaan melebihi ambang perlindungan (800 kWj sementara langkah kerajaan berlaku, jika tidak 600), Susunan surcaj dan cukai perkhidmatan tidak dinyatakan, dan susunan lain mengubah bil kurang daripada 0.13%. Tarif domestik ToU, Sabah dan Sarawak serta tarif bukan domestik tidak disimpan."
+    "text": "Hanya tarif domestik am dan ToU Tenaga Nasional di Semenanjung Malaysia, daripada jadual Suruhanjaya Tenaga. Caj tenaga naik bagi semua unit apabila penggunaan sebulan melebihi 1,500 kWj, dan caj peruncitan RM10 sebulan dikecualikan bagi penggunaan 600 kWj dan ke bawah. Pelarasan bahan api automatik bulanan ditambah bagi penggunaan melebihi pengecualian isi rumah, dibaca daripada laman Single Buyer. Bil termasuk Kumpulan Wang Tenaga Boleh Baharu (1.6% melebihi 300 kWj sebulan) dan cukai perkhidmatan 8% atas penggunaan melebihi ambang perlindungan (800 kWj sementara langkah kerajaan berlaku, jika tidak 600), Susunan surcaj dan cukai perkhidmatan tidak dinyatakan, dan susunan lain mengubah bil kurang daripada 0.13%. Tarif ToU mengira 15 cuti umum sebagai luar puncak. Sabah dan Sarawak serta tarif bukan domestik tidak disimpan."
   },
   "complete_bill": true,
   "inputs": {
@@ -37,6 +37,45 @@
       }
     }
   },
+  "holidays": {
+    "source": "https://www.fmm.org.my/uploads/files/fmm/20260828_144306_GI15%20-%202027%20Public%20Holiday%20National%20&%20State%20-%2027%20Aug.pdf",
+    "years": {
+      "2026": [
+        "2026-01-01",
+        "2026-02-17",
+        "2026-02-18",
+        "2026-03-21",
+        "2026-03-22",
+        "2026-05-01",
+        "2026-05-27",
+        "2026-05-31",
+        "2026-06-01",
+        "2026-06-17",
+        "2026-08-25",
+        "2026-08-31",
+        "2026-09-16",
+        "2026-11-08",
+        "2026-12-25"
+      ],
+      "2027": [
+        "2027-01-01",
+        "2027-02-06",
+        "2027-02-07",
+        "2027-03-10",
+        "2027-03-11",
+        "2027-05-01",
+        "2027-05-17",
+        "2027-05-20",
+        "2027-06-06",
+        "2027-06-07",
+        "2027-08-15",
+        "2027-08-31",
+        "2027-09-16",
+        "2027-10-28",
+        "2027-12-25"
+      ]
+    }
+  },
   "providers": {
     "tnb": {
       "name": "Tenaga Nasional Berhad",
@@ -52,6 +91,16 @@
             "2": {
               "checksum": "sha256:45a27838dad0aad9960d22c9da772d494f6e11cbdb241bf09269321b44711995",
               "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "domestic-tou": {
+          "name": "Domestic, time of use",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ff38ce5eda2dc36334825a6f83c1d68437af0d7600bc539a911ecf55e802fcb1",
+              "effective_from": "2025-07-01",
               "effective_to": null
             }
           }

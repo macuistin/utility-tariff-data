@@ -1,0 +1,323 @@
+{
+  "schema": 1,
+  "name": "Domestic, time of use",
+  "provider": "Tenaga Nasional Berhad",
+  "effective_from": "2025-07-01",
+  "source": {
+    "id": "l5adf8c0756",
+    "url": "https://powercompare.org/country/my/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "afa": {
+          "cases": {
+            "exempt": {
+              "of": {
+                "amount": "0",
+                "kind": "per_kwh"
+              },
+              "upto_kwh": "800"
+            },
+            "surcharged": {
+              "of": {
+                "amount": "0.0379",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "kind": "by_total",
+          "limits": "month"
+        },
+        "energy": {
+          "cases": {
+            "large": {
+              "of": {
+                "first_kwh": "800",
+                "first_percent": "0",
+                "kind": "tax",
+                "limits": "month",
+                "mode": "added",
+                "name": "Service tax",
+                "of": {
+                  "kind": "tax",
+                  "mode": "added",
+                  "name": "Renewable energy fund",
+                  "of": {
+                    "cases": {
+                      "over_1500": {
+                        "of": {
+                          "kind": "sum",
+                          "of": {
+                            "off_peak": {
+                              "bands": [
+                                "Off-peak"
+                              ],
+                              "blocks": {
+                                "all": {
+                                  "from_kwh": "0",
+                                  "price": "0.5183"
+                                }
+                              },
+                              "kind": "tiered_energy",
+                              "limits": "month"
+                            },
+                            "peak": {
+                              "bands": [
+                                "Peak"
+                              ],
+                              "blocks": {
+                                "all": {
+                                  "from_kwh": "0",
+                                  "price": "0.5592"
+                                }
+                              },
+                              "kind": "tiered_energy",
+                              "limits": "month"
+                            },
+                            "retail": {
+                              "amount": "10.00",
+                              "kind": "per_period",
+                              "per": "month"
+                            }
+                          }
+                        }
+                      },
+                      "to_1500": {
+                        "of": {
+                          "kind": "sum",
+                          "of": {
+                            "off_peak": {
+                              "bands": [
+                                "Off-peak"
+                              ],
+                              "blocks": {
+                                "all": {
+                                  "from_kwh": "0",
+                                  "price": "0.4183"
+                                }
+                              },
+                              "kind": "tiered_energy",
+                              "limits": "month"
+                            },
+                            "peak": {
+                              "bands": [
+                                "Peak"
+                              ],
+                              "blocks": {
+                                "all": {
+                                  "from_kwh": "0",
+                                  "price": "0.4592"
+                                }
+                              },
+                              "kind": "tiered_energy",
+                              "limits": "month"
+                            },
+                            "retail": {
+                              "amount": "10.00",
+                              "kind": "per_period",
+                              "per": "month"
+                            }
+                          }
+                        },
+                        "upto_kwh": "1500"
+                      },
+                      "to_800": {
+                        "of": {
+                          "kind": "sum",
+                          "of": {
+                            "off_peak": {
+                              "bands": [
+                                "Off-peak"
+                              ],
+                              "blocks": {
+                                "all": {
+                                  "from_kwh": "0",
+                                  "price": "0.4183"
+                                }
+                              },
+                              "kind": "tiered_energy",
+                              "limits": "month"
+                            },
+                            "peak": {
+                              "bands": [
+                                "Peak"
+                              ],
+                              "blocks": {
+                                "all": {
+                                  "from_kwh": "0",
+                                  "price": "0.4592"
+                                }
+                              },
+                              "kind": "tiered_energy",
+                              "limits": "month"
+                            }
+                          }
+                        },
+                        "upto_kwh": "800"
+                      }
+                    },
+                    "kind": "by_total",
+                    "limits": "month"
+                  },
+                  "percent": "1.6"
+                },
+                "percent": "8"
+              }
+            },
+            "small": {
+              "of": {
+                "cases": {
+                  "over_1500": {
+                    "of": {
+                      "kind": "sum",
+                      "of": {
+                        "off_peak": {
+                          "bands": [
+                            "Off-peak"
+                          ],
+                          "blocks": {
+                            "all": {
+                              "from_kwh": "0",
+                              "price": "0.5183"
+                            }
+                          },
+                          "kind": "tiered_energy",
+                          "limits": "month"
+                        },
+                        "peak": {
+                          "bands": [
+                            "Peak"
+                          ],
+                          "blocks": {
+                            "all": {
+                              "from_kwh": "0",
+                              "price": "0.5592"
+                            }
+                          },
+                          "kind": "tiered_energy",
+                          "limits": "month"
+                        },
+                        "retail": {
+                          "amount": "10.00",
+                          "kind": "per_period",
+                          "per": "month"
+                        }
+                      }
+                    }
+                  },
+                  "to_1500": {
+                    "of": {
+                      "kind": "sum",
+                      "of": {
+                        "off_peak": {
+                          "bands": [
+                            "Off-peak"
+                          ],
+                          "blocks": {
+                            "all": {
+                              "from_kwh": "0",
+                              "price": "0.4183"
+                            }
+                          },
+                          "kind": "tiered_energy",
+                          "limits": "month"
+                        },
+                        "peak": {
+                          "bands": [
+                            "Peak"
+                          ],
+                          "blocks": {
+                            "all": {
+                              "from_kwh": "0",
+                              "price": "0.4592"
+                            }
+                          },
+                          "kind": "tiered_energy",
+                          "limits": "month"
+                        },
+                        "retail": {
+                          "amount": "10.00",
+                          "kind": "per_period",
+                          "per": "month"
+                        }
+                      }
+                    },
+                    "upto_kwh": "1500"
+                  },
+                  "to_800": {
+                    "of": {
+                      "kind": "sum",
+                      "of": {
+                        "off_peak": {
+                          "bands": [
+                            "Off-peak"
+                          ],
+                          "blocks": {
+                            "all": {
+                              "from_kwh": "0",
+                              "price": "0.4183"
+                            }
+                          },
+                          "kind": "tiered_energy",
+                          "limits": "month"
+                        },
+                        "peak": {
+                          "bands": [
+                            "Peak"
+                          ],
+                          "blocks": {
+                            "all": {
+                              "from_kwh": "0",
+                              "price": "0.4592"
+                            }
+                          },
+                          "kind": "tiered_energy",
+                          "limits": "month"
+                        }
+                      }
+                    },
+                    "upto_kwh": "800"
+                  }
+                },
+                "kind": "by_total",
+                "limits": "month"
+              },
+              "upto_kwh": "300"
+            }
+          },
+          "kind": "by_total",
+          "limits": "month"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Off-peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "14:00-22:00",
+      "name": "Peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-peak": "0.4183",
+        "Peak": "0.4592"
+      },
+      "standing": "0"
+    }
+  }
+}
