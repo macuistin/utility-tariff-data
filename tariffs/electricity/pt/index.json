@@ -74,12 +74,14 @@
     }
   },
   "supplier_pages": {
+    "audax-renovables": "https://www.audaxenergy.pt/pt/tarifas/particulares/",
     "edp-comercial": "https://www.edp.pt/particulares/energia/tarifarios/",
     "endesa": "https://www.endesa.pt/particulares/planos",
     "goldenergy": "https://goldenergy.pt/precos-de-referencia/",
     "ibelectra": "https://ibelectra.com/casa/eletricidade/tarifarios/",
     "jaf-plus": "https://jafplus.pt/particulares/tarifarios/",
     "luzigas": "https://www.luzigas.pt/inicio/adesao-online/",
+    "meo-energia": "https://www.meoenergia.pt/eletricidade",
     "oeneo": "https://www.oeneo-energy.com/aderir",
     "repsol": "https://www.repsol.pt/contratacao-online/inicio/",
     "yes-energy": "https://www.yesenergy.pt/pt/tarifas-luz"
@@ -87,6 +89,7 @@
   "providers": {
     "audax-renovables": {
       "name": "Audax Renovables",
+      "supplier_page": "https://www.audaxenergy.pt/pt/tarifas/particulares/",
       "tariffs": {
         "audax-01-simple": {
           "name": "TOP T0 - Fixo de 12 meses, simple",
@@ -1350,6 +1353,7 @@
     },
     "meo-energia": {
       "name": "MEO Energia",
+      "supplier_page": "https://www.meoenergia.pt/eletricidade",
       "tariffs": {
         "meoenergia-02-simple": {
           "name": "MEO + MEO Energia FIXA DD FE M4 11.26 (aplicável exclusivamente a clientes com adesão à fatura eletrónica e débito direto e, ainda, com serviço de comunicações eletrónicas da MEO ativo), simple",

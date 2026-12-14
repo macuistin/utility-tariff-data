@@ -36,9 +36,13 @@
       }
     }
   },
+  "supplier_pages": {
+    "epbih": "https://mojaenergija.epbih.ba/javno-snabdijevanje/cijene-elektricne-energije/tarifni-modeli/"
+  },
   "providers": {
     "epbih": {
       "name": "Elektroprivreda BiH (EPBiH)",
+      "supplier_page": "https://mojaenergija.epbih.ba/javno-snabdijevanje/cijene-elektricne-energije/tarifni-modeli/",
       "tariffs": {
         "household-single": {
           "name": "Household, one rate (public supply)",

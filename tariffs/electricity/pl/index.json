@@ -43,7 +43,8 @@
     }
   },
   "supplier_pages": {
-    "enea": "https://www.enea.pl/dla-domu/oferta"
+    "enea": "https://www.enea.pl/dla-domu/oferta",
+    "energa-obrot": "https://www.energa.pl/dom/umowy/taryfa"
   },
   "providers": {
     "enea": {
@@ -64,6 +65,7 @@
     },
     "energa-obrot": {
       "name": "Energa-Obrót",
+      "supplier_page": "https://www.energa.pl/dom/umowy/taryfa",
       "tariffs": {
         "g11": {
           "name": "G11, Energa-Operator network",

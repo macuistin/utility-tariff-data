@@ -36,6 +36,12 @@
       }
     }
   },
+  "supplier_pages": {
+    "brpl": "https://www.bsesdelhi.com/web/brpl/know-your-tariff",
+    "bypl": "https://www.bsesdelhi.com/web/bypl/know-your-tariff",
+    "mvvnl": "https://mvvnl.in/post/en-tariff-details",
+    "pvvnl": "https://www.pvvnl.org/en/20/53/Tarrif-Order"
+  },
   "providers": {
     "bescom": {
       "name": "BESCOM",
@@ -54,6 +60,7 @@
     },
     "brpl": {
       "name": "BRPL",
+      "supplier_page": "https://www.bsesdelhi.com/web/brpl/know-your-tariff",
       "tariffs": {
         "domestic": {
           "name": "Domestic",
@@ -69,6 +76,7 @@
     },
     "bypl": {
       "name": "BYPL",
+      "supplier_page": "https://www.bsesdelhi.com/web/bypl/know-your-tariff",
       "tariffs": {
         "domestic": {
           "name": "Domestic",
@@ -194,6 +202,7 @@
     },
     "mvvnl": {
       "name": "MVVNL",
+      "supplier_page": "https://mvvnl.in/post/en-tariff-details",
       "tariffs": {
         "domestic-rural": {
           "name": "Domestic rural",
@@ -244,6 +253,7 @@
     },
     "pvvnl": {
       "name": "PVVNL",
+      "supplier_page": "https://www.pvvnl.org/en/20/53/Tarrif-Order",
       "tariffs": {
         "domestic-rural": {
           "name": "Domestic rural",

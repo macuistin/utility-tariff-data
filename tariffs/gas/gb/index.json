@@ -37,6 +37,9 @@
     }
   },
   "supplier_pages": {
+    "edf": "https://www.edfenergy.com/gas-and-electricity/price-cap-predictions",
+    "eon-next": "https://www.eonnext.com/tariffs",
+    "good-energy": "https://www.goodenergy.co.uk/good-energy-tariffs/",
     "octopus-energy": "https://octopus.energy/smart/",
     "ofgem-price-cap": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-and-standing-charges-explained",
     "utility-warehouse": "https://uw.co.uk/energy"
@@ -200,6 +203,7 @@
     },
     "edf": {
       "name": "EDF",
+      "supplier_page": "https://www.edfenergy.com/gas-and-electricity/price-cap-predictions",
       "tariffs": {
         "edf-simply-fixed-2yr-jan2029": {
           "name": "Simply Fixed 2Yr Jan29",
@@ -333,6 +337,7 @@
     },
     "eon-next": {
       "name": "E.ON Next",
+      "supplier_page": "https://www.eonnext.com/tariffs",
       "tariffs": {
         "eon-next-next-direct-fixed-18m-v2": {
           "name": "Next Direct Fixed 18m v2",
@@ -528,6 +533,7 @@
     },
     "good-energy": {
       "name": "Good Energy",
+      "supplier_page": "https://www.goodenergy.co.uk/good-energy-tariffs/",
       "tariffs": {
         "18m-exclusive-renewal-fix-nov26": {
           "name": "Good Energy 18m Exclusive Renewal Fix Nov26",

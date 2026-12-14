@@ -32,9 +32,13 @@
       }
     }
   },
+  "supplier_pages": {
+    "ena": "https://www.ena.am/Info.aspx?id=11&lang=1"
+  },
   "providers": {
     "ena": {
       "name": "Electric Networks of Armenia (ENA)",
+      "supplier_page": "https://www.ena.am/Info.aspx?id=11&lang=1",
       "tariffs": {
         "household": {
           "name": "Household, by the size of the month",

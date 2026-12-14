@@ -111,13 +111,16 @@
     }
   },
   "supplier_pages": {
+    "bc-hydro": "https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates.html",
     "hydro-quebec": "https://www.hydroquebec.com/residential/customer-space/rates/",
+    "manitoba-hydro": "https://www.hydro.mb.ca/account/rates/residential/",
     "nb-power": "https://www.nbpower.com/en/products-services/residential/rates",
     "toronto-hydro": "https://www.torontohydro.com/for-home/customer-choice"
   },
   "providers": {
     "bc-hydro": {
       "name": "BC Hydro",
+      "supplier_page": "https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates.html",
       "tariffs": {
         "residential-flat": {
           "name": "Residential flat (schedule 1151)",
@@ -173,6 +176,7 @@
     },
     "manitoba-hydro": {
       "name": "Manitoba Hydro",
+      "supplier_page": "https://www.hydro.mb.ca/account/rates/residential/",
       "tariffs": {
         "residential-standard": {
           "name": "Residential standard, up to 200 amp",

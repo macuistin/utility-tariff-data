@@ -126,7 +126,10 @@
     "edp-es": "https://www.edp.com.br/tarifas-vigentes/",
     "edp-sp": "https://www.edp.com.br/tarifas-vigentes/",
     "eflul": "https://www.eflul.com.br/tarifas",
-    "eletrocar": "https://www.eletrocar.com.br/consumidor/ver/25/tarifas-precos"
+    "eletrocar": "https://www.eletrocar.com.br/consumidor/ver/25/tarifas-precos",
+    "enel-rj": "https://www.enel.com.br/pt/Para_Voce/enel-ligacao-nova.html",
+    "enel-sp": "https://www.enel.com.br/pt/Para_Voce/enel-ligacao-nova.html",
+    "hidropan": "https://www.hidropan.com.br/tarifas/"
   },
   "providers": {
     "amazonas-energia": {
@@ -441,6 +444,7 @@
     },
     "enel-rj": {
       "name": "Enel RJ",
+      "supplier_page": "https://www.enel.com.br/pt/Para_Voce/enel-ligacao-nova.html",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -459,6 +463,7 @@
     },
     "enel-sp": {
       "name": "Enel SP",
+      "supplier_page": "https://www.enel.com.br/pt/Para_Voce/enel-ligacao-nova.html",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -678,6 +683,7 @@
     },
     "hidropan": {
       "name": "Hidropan",
+      "supplier_page": "https://www.hidropan.com.br/tarifas/",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",

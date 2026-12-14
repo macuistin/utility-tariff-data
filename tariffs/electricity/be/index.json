@@ -43,6 +43,8 @@
     }
   },
   "supplier_pages": {
+    "elegant": "https://www.elegant.be/tariefkaarten",
+    "eneco": "https://eneco.be/nl/elektriciteit-gas/variabel-tarief/",
     "fluvius-antwerpen": "https://www.fluvius.be/nl/factuur-en-tarieven",
     "fluvius-halle-vilvoorde": "https://www.fluvius.be/nl/factuur-en-tarieven",
     "fluvius-imewo": "https://www.fluvius.be/nl/factuur-en-tarieven",
@@ -50,11 +52,14 @@
     "fluvius-limburg": "https://www.fluvius.be/nl/factuur-en-tarieven",
     "fluvius-midden-vlaanderen": "https://www.fluvius.be/nl/factuur-en-tarieven",
     "fluvius-west": "https://www.fluvius.be/nl/factuur-en-tarieven",
-    "fluvius-zenne-dijle": "https://www.fluvius.be/nl/factuur-en-tarieven"
+    "fluvius-zenne-dijle": "https://www.fluvius.be/nl/factuur-en-tarieven",
+    "mega": "https://www.mega.be/fr/energie/tarif-fixe",
+    "totalenergies": "https://totalenergies.be/nl/particulieren/elektriciteit-en-aardgas/mycomfort"
   },
   "providers": {
     "elegant": {
       "name": "Elegant",
+      "supplier_page": "https://www.elegant.be/tariefkaarten",
       "tariffs": {
         "zeker-vast": {
           "component": "supply",
@@ -76,6 +81,7 @@
     },
     "eneco": {
       "name": "Eneco",
+      "supplier_page": "https://eneco.be/nl/elektriciteit-gas/variabel-tarief/",
       "tariffs": {
         "zon-wind-fix-one": {
           "name": "Zon & Wind Fix One",
@@ -320,6 +326,7 @@
     },
     "mega": {
       "name": "Mega",
+      "supplier_page": "https://www.mega.be/fr/energie/tarif-fixe",
       "tariffs": {
         "cosy-fixed": {
           "component": "supply",
@@ -389,6 +396,7 @@
     },
     "totalenergies": {
       "name": "TotalEnergies",
+      "supplier_page": "https://totalenergies.be/nl/particulieren/elektriciteit-en-aardgas/mycomfort",
       "tariffs": {
         "elektriciteit-vast": {
           "component": "supply",

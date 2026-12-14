@@ -55,6 +55,7 @@
     "boemlo-kraftnett-as": "https://bomlo-kraftnett.no/nettleige",
     "breheim-nett-as": "https://www.breheimnett.no/vare-tariffar2026",
     "cheap-energy-norge-as": "https://cheapenergy.no/prisliste/",
+    "dalane-energisalg-as": "https://dalane-energi.no/privat/strom/",
     "de-nett-as": "https://denett.no/kunde-og-nettleie",
     "drangedal-kraft-as": "https://drangedalkraft.no/str%C3%B8mavtaler",
     "eidefoss-strom-as": "https://www.eidefoss.no/bestillingsside-privat/category1129.html",
@@ -72,6 +73,7 @@
     "fjordkraft-as": "https://www.fjordkraft.no/strom/stromavtale/",
     "foeie-as": "https://www.foie.no/nettleie/priser",
     "folkekraft": "https://www.folkekraft.no/prisliste",
+    "fortum": "https://www.fortum.com/no/strom/stromavtale/prisliste",
     "fosenkraft-energi": "https://fosenenergi.no/stromavtaler",
     "glitre-nett-as": "https://www.glitrenett.no/kunde/nettleie-og-priser",
     "griug-as": "https://www.griug.no/nettleie/priser-nettleie/",
@@ -86,12 +88,14 @@
     "indre-hordaland-kraftnett-as": "https://ihk.no/prisar/nettleige",
     "ishavskraft-as": "https://www.ishavskraft.no/alle-avtaler",
     "istad-kraft-as": "https://www.istadkraft.no/bestill-strom",
+    "jaerkraft-as": "https://jaerkraft.no/strom/",
     "ke-nett-as": "https://ke-nett.no/kunde-og-nettleie/",
     "kilden-kraft-as": "https://kildenkraft.no/prisliste/",
     "klarkraft-as": "https://klarkraft.no/nyheter/alle-str%C3%B8mavtaler",
     "klive-as": "https://klive.no/har-strom/nettleiepriser/",
     "kraftriket-as": "https://www.kraftriket.no/stromavtaler/prisliste/",
     "kvam-kraftverk-as": "https://www.kvam-kraftverk.no/prisliste-aktive-avtalar",
+    "kystnett-as": "https://kystnett.no/kunde",
     "lede-as": "https://lede.no/kunde-og-nettleie/nettleie-og-priser/",
     "linea-as": "https://www.linea.no/no/kunde/nettleie",
     "linja-as": "https://www.linja.no/nettleige",
@@ -125,6 +129,7 @@
     "saga-energi-as": "https://www.sagaenergi.no/prisliste/",
     "skandiaenergi": "https://www.skandiaenergi.no/vare-stromavtaler",
     "smart-energi": "https://www.smartenergi.com/stromavtaler/prisliste/",
+    "sodvin-as": "https://www.sodvin.no/privat/strom/stromavtaler",
     "soer-aurdal-energi-as": "https://sae.no/tariffer",
     "stannum-as": "https://stannum.no/kunde-og-nettleie",
     "stram-as": "https://www.stram.no/nettleiepris",
@@ -142,7 +147,9 @@
     "tnett-as": "https://www.tnett.no/prisar/",
     "trondelagkraft-as": "https://www.trondelagkraft.no/strom/stromavtaler/prisliste/",
     "ustekveikja-energi-as": "https://www.ustekveikja.no/om-oss/bytte-til-ustekveikja/",
+    "vang-energiverk-as": "https://vangenergi.no/ny-kunde",
     "varanger-kraftmarked-as": "https://www.varanger-kraftmarked.no/bli-kunde/",
+    "vest-telemark-kraftlag-as": "https://www.vtk.no/kundeservice/avtaler-for-kraftlevering/",
     "vestall-as": "https://vestall.no/nettleie/",
     "vestmar-nett-as": "https://vestmar-nett.no/nett-og-nettleie/",
     "vev-romerike-as": "https://www.vevromerike.no/s/stromavtaleprivatkunder2025?language=no",
@@ -152,7 +159,8 @@
     "viermie-as": "https://viermie.no/nettleie/",
     "vissi-as": "https://www.vissi.no/priser-og-vilkar/nettleie-privat/",
     "vokks-kraft-as": "https://www.vokkskraft.no/stromavtaler",
-    "voss-energi-kraft-as": "https://www.vossenergi.no/dokumentasjon/prisliste"
+    "voss-energi-kraft-as": "https://www.vossenergi.no/dokumentasjon/prisliste",
+    "wattn-as": "https://wattn.no/privat/strom/prisliste"
   },
   "providers": {
     "agva-kraft": {
@@ -760,6 +768,7 @@
     },
     "dalane-energisalg-as": {
       "name": "Dalane Energisalg AS",
+      "supplier_page": "https://dalane-energi.no/privat/strom/",
       "tariffs": {
         "kraft-til-heimen-11779": {
           "component": "supply",
@@ -1517,6 +1526,7 @@
     },
     "fortum": {
       "name": "Fortum",
+      "supplier_page": "https://www.fortum.com/no/strom/stromavtale/prisliste",
       "tariffs": {
         "fortum-enkel-12279": {
           "component": "supply",
@@ -2748,6 +2758,7 @@
     },
     "jaerkraft-as": {
       "name": "Jærkraft AS",
+      "supplier_page": "https://jaerkraft.no/strom/",
       "tariffs": {
         "kun-strom-11987": {
           "component": "supply",
@@ -3145,6 +3156,7 @@
     },
     "kystnett-as": {
       "name": "KYSTNETT AS",
+      "supplier_page": "https://kystnett.no/kunde",
       "tariffs": {
         "nettleie-husholdning-18": {
           "component": "network",
@@ -4396,6 +4408,7 @@
     },
     "sodvin-as": {
       "name": "Sodvin AS",
+      "supplier_page": "https://www.sodvin.no/privat/strom/stromavtaler",
       "tariffs": {
         "fastpris-1-ar-12684": {
           "component": "supply",
@@ -5099,6 +5112,7 @@
     },
     "vang-energiverk-as": {
       "name": "VANG ENERGIVERK AS",
+      "supplier_page": "https://vangenergi.no/ny-kunde",
       "tariffs": {
         "nettleie-husholdning-34": {
           "component": "network",
@@ -5198,6 +5212,7 @@
     },
     "vest-telemark-kraftlag-as": {
       "name": "Vest-Telemark Kraftlag AS",
+      "supplier_page": "https://www.vtk.no/kundeservice/avtaler-for-kraftlevering/",
       "tariffs": {
         "vtk-spot-12613": {
           "component": "supply",
@@ -5571,6 +5586,7 @@
     },
     "wattn-as": {
       "name": "Wattn AS",
+      "supplier_page": "https://wattn.no/privat/strom/prisliste",
       "tariffs": {
         "spot-fritid-hemsedal-12344": {
           "component": "supply",

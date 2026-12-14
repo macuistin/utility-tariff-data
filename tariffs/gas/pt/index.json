@@ -37,9 +37,11 @@
     }
   },
   "supplier_pages": {
+    "audax-renovables": "https://www.audaxenergy.pt/pt/tarifas/particulares/",
     "dourogas": "https://dourogas.pt/as-nossas-ofertas/",
     "edp-comercial": "https://www.edp.pt/particulares/energia/tarifarios/",
     "endesa": "https://www.endesa.pt/particulares/planos",
+    "galp": "https://www.galp.com/pt/casa/planos-eletricidade-e-gas/eletricidade-mais-barata",
     "goldenergy": "https://goldenergy.pt/precos-de-referencia/",
     "jaf-plus": "https://jafplus.pt/particulares/tarifarios/",
     "plenitude": "https://eniplenitude.pt/gas/melhores-tarifas-gas/",
@@ -53,6 +55,7 @@
   "providers": {
     "audax-renovables": {
       "name": "Audax Renovables",
+      "supplier_page": "https://www.audaxenergy.pt/pt/tarifas/particulares/",
       "tariffs": {
         "audax-06": {
           "name": "TOP T1 - Fixo de 12 meses",
@@ -386,6 +389,7 @@
     },
     "galp": {
       "name": "Galp",
+      "supplier_page": "https://www.galp.com/pt/casa/planos-eletricidade-e-gas/eletricidade-mais-barata",
       "tariffs": {
         "galp-146": {
           "name": "Plano COMBINA GásNatural (DD) + NOS (Inclui descontos associados ao pagamento por débito direto)",
