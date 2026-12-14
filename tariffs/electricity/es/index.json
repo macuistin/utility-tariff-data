@@ -119,9 +119,30 @@
     }
   },
   "electricity_tax_percent": "5.11269632",
+  "supplier_pages": {
+    "agrienergia": "https://agrienergia.com/tarifa-domestic-10/",
+    "axeoenergia": "https://axeoenergia.es/oferta",
+    "bonarea-energia": "https://bonarea-energia.com/es/Electricitat/TarifaGransComptesElectricitat",
+    "catgas": "https://catgas.cat/donar-dalta-la-llum/",
+    "electricadealginet": "https://www.electricadealginet.com/tarifas-20td/",
+    "energiaelcorteingles": "https://www.energiaelcorteingles.es/cambiar-de-compania-de-luz/",
+    "energianufri": "https://www.energianufri.com/es/contratar-energia",
+    "energyavm": "https://www.energyavm.es/selecciona-una-tarifa/",
+    "estabanell": "https://estabanell.com/energia/",
+    "fenieenergia": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz",
+    "imaginaenergia": "https://imaginaenergia.com/contrata-online/",
+    "lumisa": "https://lumisa.es/es/contrata-ahora",
+    "maisenerxia": "https://maisenerxia.com/luz/",
+    "masnorte": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
+    "niba": "https://niba.es/luz-y-gas",
+    "nordy": "https://nordy.es/tarifas",
+    "octopusenergy": "https://octopusenergy.es/precios",
+    "visalia": "https://visalia.es/luz/"
+  },
   "providers": {
     "agrienergia": {
       "name": "agrienergia.com",
+      "supplier_page": "https://agrienergia.com/tarifa-domestic-10/",
       "tariffs": {
         "tarifa-10-eficient": {
           "name": "TARIFA 10 EFICIENT",
@@ -157,6 +178,7 @@
     },
     "axeoenergia": {
       "name": "axeoenergia.es",
+      "supplier_page": "https://axeoenergia.es/oferta",
       "tariffs": {
         "calma": {
           "name": "Calma",
@@ -182,6 +204,7 @@
     },
     "bonarea-energia": {
       "name": "bonarea-energia.com",
+      "supplier_page": "https://bonarea-energia.com/es/Electricitat/TarifaGransComptesElectricitat",
       "tariffs": {
         "tarifa-triple-solar": {
           "name": "TARIFA TRIPLE SOLAR",
@@ -202,6 +225,7 @@
     },
     "catgas": {
       "name": "catgas.cat",
+      "supplier_page": "https://catgas.cat/donar-dalta-la-llum/",
       "tariffs": {
         "2-0tdl": {
           "name": "2.0TDL",
@@ -242,6 +266,7 @@
     },
     "electricadealginet": {
       "name": "electricadealginet.com",
+      "supplier_page": "https://www.electricadealginet.com/tarifas-20td/",
       "tariffs": {
         "tarifa-estable-24h": {
           "name": "Tarifa ESTABLE 24H",
@@ -312,6 +337,7 @@
     },
     "energiaelcorteingles": {
       "name": "energiaelcorteingles.es",
+      "supplier_page": "https://www.energiaelcorteingles.es/cambiar-de-compania-de-luz/",
       "tariffs": {
         "beneficiate": {
           "name": "Benefíciate",
@@ -332,6 +358,7 @@
     },
     "energianufri": {
       "name": "energianufri.com",
+      "supplier_page": "https://www.energianufri.com/es/contratar-energia",
       "tariffs": {
         "energia-nufri-calma": {
           "name": "ENERGIA NUFRI - CALMA",
@@ -467,6 +494,7 @@
     },
     "energyavm": {
       "name": "energyavm.es",
+      "supplier_page": "https://www.energyavm.es/selecciona-una-tarifa/",
       "tariffs": {
         "formula-fija-3-periodos": {
           "name": "Fórmula fija 3 PERIODOS",
@@ -547,6 +575,7 @@
     },
     "estabanell": {
       "name": "estabanell.com",
+      "supplier_page": "https://estabanell.com/energia/",
       "tariffs": {
         "tarifa-con-discriminacion-horaria": {
           "name": "Tarifa con discriminación horaria",
@@ -582,6 +611,7 @@
     },
     "fenieenergia": {
       "name": "fenieenergia.es",
+      "supplier_page": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz",
       "tariffs": {
         "fijo-3-periodos-2-0td": {
           "name": "Fijo 3 Periodos 2.0TD",
@@ -657,6 +687,7 @@
     },
     "imaginaenergia": {
       "name": "imaginaenergia.com",
+      "supplier_page": "https://imaginaenergia.com/contrata-online/",
       "tariffs": {
         "plan-base-noche-y-findes": {
           "name": "PLAN BASE NOCHE Y FINDES",
@@ -767,6 +798,7 @@
     },
     "lumisa": {
       "name": "lumisa.es",
+      "supplier_page": "https://lumisa.es/es/contrata-ahora",
       "tariffs": {
         "2-0td-precio-fijo-24h": {
           "name": "2.0TD Precio Fijo 24h",
@@ -782,6 +814,7 @@
     },
     "maisenerxia": {
       "name": "maisenerxia.com",
+      "supplier_page": "https://maisenerxia.com/luz/",
       "tariffs": {
         "mais-estable": {
           "name": "Máis Estable",
@@ -817,6 +850,7 @@
     },
     "masnorte": {
       "name": "masnorte.es",
+      "supplier_page": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
       "tariffs": {
         "masnorte-loto-2-0td": {
           "name": "Masnorte LOTO 2.0TD",
@@ -872,6 +906,7 @@
     },
     "niba": {
       "name": "niba.es",
+      "supplier_page": "https://niba.es/luz-y-gas",
       "tariffs": {
         "niba-tres": {
           "name": "niba Tres",
@@ -927,6 +962,7 @@
     },
     "nordy": {
       "name": "nordy.es",
+      "supplier_page": "https://nordy.es/tarifas",
       "tariffs": {
         "tarifa-24-h": {
           "name": "Tarifa 24 H",
@@ -1007,6 +1043,7 @@
     },
     "octopusenergy": {
       "name": "octopusenergy.es",
+      "supplier_page": "https://octopusenergy.es/precios",
       "tariffs": {
         "octopus-3": {
           "name": "OCTOPUS 3",
@@ -1165,6 +1202,7 @@
     },
     "visalia": {
       "name": "visalia.es",
+      "supplier_page": "https://visalia.es/luz/",
       "tariffs": {
         "fijo-24-h": {
           "name": "Fijo 24 h",

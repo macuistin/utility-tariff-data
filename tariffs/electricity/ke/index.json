@@ -36,9 +36,13 @@
       }
     }
   },
+  "supplier_pages": {
+    "kenya-power": "https://kplc.co.ke/faq/tariff"
+  },
   "providers": {
     "kenya-power": {
       "name": "Kenya Power",
+      "supplier_page": "https://kplc.co.ke/faq/tariff",
       "tariffs": {
         "domestic": {
           "name": "Domestic, with the month's surcharges",

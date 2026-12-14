@@ -38,9 +38,13 @@
       "percent": "$country.vat_percent"
     }
   },
+  "supplier_pages": {
+    "gen-i": "https://www.gen-i.si/dom/elektricna-energija/zamenjaj-dobavitelja/"
+  },
   "providers": {
     "gen-i": {
       "name": "GEN-I",
+      "supplier_page": "https://www.gen-i.si/dom/elektricna-energija/zamenjaj-dobavitelja/",
       "tariffs": {
         "redni-cenik-enotna-tarifa": {
           "name": "Regular price list, single tariff",

@@ -42,6 +42,30 @@
       "percent": "$country.vat_percent"
     }
   },
+  "supplier_pages": {
+    "einwohnergemeinde-aegerten-elektroversorgung": "https://www.aegerten.ch/de/verwaltung/dienstleistungen/85_stromkennzeichnung,-strompreise&navid=977078977078",
+    "einwohnergemeinde-biglen-stromversorgung": "https://www.biglen.ch/de/werke/anmeldung/",
+    "elektra-gams-genossenschaft": "https://elektra-gams.ch/angebote/preise/",
+    "elektra-zihlschlacht": "https://www.elektra-zihlschlacht.ch/elektra-zihlschlacht/energie-und-netzpreise/",
+    "elektra-zihlschlacht-riet": "https://www.elektra-zihlschlacht.ch/elektra-zihlschlacht/energie-und-netzpreise/",
+    "elektrizitaetsgenossenschaft-jonen": "https://elektra-jonen.ch/tarife",
+    "energie-thun-ag": "https://energiethun.ch/privatkunden/strom/strompreise/",
+    "energie-wasser-bern": "https://www.ewb.ch/angebot/strom/beziehen/strompreise-grundversorgung.php",
+    "ev-gebenstorf-ag": "https://evgebenstorf.ch/tarifaenderungen-2027/",
+    "ewd": "https://www.ewd.ch/strom/strompreise",
+    "ews-energie-ag": "https://www.ews-energie.ch/de/energie/strompreise2025/",
+    "gemeinde-erlen-elektrizitaetsversorgung": "https://www.erlen.ch/reglemente/447059",
+    "genedis": "https://www.genedis.ch/particuliers/electricite/tarifs-de-l-electricite",
+    "genossenschaft-elektra-busslingen": "https://www.elektra-busslingen.ch/tarife/index.html",
+    "genossenschaft-elektra-roggwil-freidorf": "https://www.elektra-roggwil-freidorf.ch/pages/tarife",
+    "industrielle-betriebe-interlaken-ibi-ag": "https://www.ibi.ch/angebote-produkte/netzstrom/produkte-tarife/",
+    "localnet-ag": "https://my.localnet.ch/de/services/zuzug.php",
+    "politische-gemeinde-huettwilen-elektrizitaetswerk": "https://www.huettwilen.ch/stromtarife",
+    "sinergy-infrastructure-sa": "https://www.sinergy.ch/fr/electricite/du-courant-naturel-et-local/tarifs-d-electricite-38/",
+    "stwz-energie-ag": "https://www.stwz.ch/de/energie_bestellen.html",
+    "tba-energie-ag": "https://www.tba-energie.ch/de/strom/tarife/",
+    "technische-betriebe-glarus-nord-tbgn": "https://www.tbgn.ch/energie/strom/stromtarife-und-produkte"
+  },
   "providers": {
     "aew-energie-ag": {
       "name": "AEW Energie AG",
@@ -270,6 +294,7 @@
     },
     "einwohnergemeinde-aegerten-elektroversorgung": {
       "name": "Einwohnergemeinde Aegerten, Elektroversorgung",
+      "supplier_page": "https://www.aegerten.ch/de/verwaltung/dienstleistungen/85_stromkennzeichnung,-strompreise&navid=977078977078",
       "tariffs": {
         "standard": {
           "name": "Energie Standard + NS Standard",
@@ -315,6 +340,7 @@
     },
     "einwohnergemeinde-biglen-stromversorgung": {
       "name": "Einwohnergemeinde Biglen, Stromversorgung",
+      "supplier_page": "https://www.biglen.ch/de/werke/anmeldung/",
       "tariffs": {
         "standard": {
           "name": "Standard Energie (GV) + Standard (Haushalt)",
@@ -765,6 +791,7 @@
     },
     "elektra-gams-genossenschaft": {
       "name": "Elektra Gams Genossenschaft",
+      "supplier_page": "https://elektra-gams.ch/angebote/preise/",
       "tariffs": {
         "standard": {
           "name": "E-DT 02 + N-DT 02",
@@ -1095,6 +1122,7 @@
     },
     "elektra-zihlschlacht": {
       "name": "Elektra Zihlschlacht",
+      "supplier_page": "https://www.elektra-zihlschlacht.ch/elektra-zihlschlacht/energie-und-netzpreise/",
       "tariffs": {
         "standard": {
           "name": "Tarif H - Haushalt + Tarif H - Haushalt",
@@ -1110,6 +1138,7 @@
     },
     "elektra-zihlschlacht-riet": {
       "name": "Elektra Zihlschlacht-Riet",
+      "supplier_page": "https://www.elektra-zihlschlacht.ch/elektra-zihlschlacht/energie-und-netzpreise/",
       "tariffs": {
         "standard": {
           "name": "eigenes Netz Haushalt GV + Haushalt",
@@ -1290,6 +1319,7 @@
     },
     "elektrizitaetsgenossenschaft-jonen": {
       "name": "Elektrizitätsgenossenschaft Jonen",
+      "supplier_page": "https://elektra-jonen.ch/tarife",
       "tariffs": {
         "standard": {
           "name": "Haushalt (E) + Haushalt (N)",
@@ -1620,6 +1650,7 @@
     },
     "energie-thun-ag": {
       "name": "Energie Thun AG",
+      "supplier_page": "https://energiethun.ch/privatkunden/strom/strompreise/",
       "tariffs": {
         "standard": {
           "name": "Grundpfuus + Haushalt",
@@ -1650,6 +1681,7 @@
     },
     "energie-wasser-bern": {
       "name": "Energie Wasser Bern",
+      "supplier_page": "https://www.ewb.ch/angebot/strom/beziehen/strompreise-grundversorgung.php",
       "tariffs": {
         "standard": {
           "name": "ewb.Natur.STROM Einfachtarif + Home",
@@ -1725,6 +1757,7 @@
     },
     "ev-gebenstorf-ag": {
       "name": "EV Gebenstorf AG",
+      "supplier_page": "https://evgebenstorf.ch/tarifaenderungen-2027/",
       "tariffs": {
         "standard": {
           "name": "KN 26",
@@ -1800,6 +1833,7 @@
     },
     "ewd": {
       "name": "EWD",
+      "supplier_page": "https://www.ewd.ch/strom/strompreise",
       "tariffs": {
         "standard": {
           "name": "EWD Basis + NST 4 nicht steuerbar",
@@ -1815,6 +1849,7 @@
     },
     "ews-energie-ag": {
       "name": "EWS Energie AG",
+      "supplier_page": "https://www.ews-energie.ch/de/energie/strompreise2025/",
       "tariffs": {
         "standard": {
           "name": "EWS Basic Energie + EWS Basic Netz",
@@ -1980,6 +2015,7 @@
     },
     "gemeinde-erlen-elektrizitaetsversorgung": {
       "name": "Gemeinde Erlen, Elektrizitätsversorgung",
+      "supplier_page": "https://www.erlen.ch/reglemente/447059",
       "tariffs": {
         "standard": {
           "name": "Haushalt",
@@ -2325,6 +2361,7 @@
     },
     "genedis": {
       "name": "Genedis",
+      "supplier_page": "https://www.genedis.ch/particuliers/electricite/tarifs-de-l-electricite",
       "tariffs": {
         "standard": {
           "name": "S1 Energie + S1 Acheminement",
@@ -2340,6 +2377,7 @@
     },
     "genossenschaft-elektra-busslingen": {
       "name": "genossenschaft elektra busslingen",
+      "supplier_page": "https://www.elektra-busslingen.ch/tarife/index.html",
       "tariffs": {
         "standard": {
           "name": "KN-E + KN-N",
@@ -2445,6 +2483,7 @@
     },
     "genossenschaft-elektra-roggwil-freidorf": {
       "name": "Genossenschaft Elektra Roggwil-Freidorf",
+      "supplier_page": "https://www.elektra-roggwil-freidorf.ch/pages/tarife",
       "tariffs": {
         "standard": {
           "name": "ST - Haushalt < 50'000",
@@ -2610,6 +2649,7 @@
     },
     "industrielle-betriebe-interlaken-ibi-ag": {
       "name": "Industrielle Betriebe Interlaken (IBI) AG",
+      "supplier_page": "https://www.ibi.ch/angebote-produkte/netzstrom/produkte-tarife/",
       "tariffs": {
         "standard": {
           "name": "E IBI + N IBI Mini",
@@ -2640,6 +2680,7 @@
     },
     "localnet-ag": {
       "name": "Localnet AG",
+      "supplier_page": "https://my.localnet.ch/de/services/zuzug.php",
       "tariffs": {
         "standard": {
           "name": "Standard + NS",
@@ -2925,6 +2966,7 @@
     },
     "politische-gemeinde-huettwilen-elektrizitaetswerk": {
       "name": "Politische Gemeinde Hüttwilen, Elektrizitätswerk",
+      "supplier_page": "https://www.huettwilen.ch/stromtarife",
       "tariffs": {
         "standard": {
           "name": "Haushalt (E) + Haushalt (N)",
@@ -3270,6 +3312,7 @@
     },
     "sinergy-infrastructure-sa": {
       "name": "Sinergy Infrastructure SA",
+      "supplier_page": "https://www.sinergy.ch/fr/electricite/du-courant-naturel-et-local/tarifs-d-electricite-38/",
       "tariffs": {
         "standard": {
           "name": "Catégorie 1",
@@ -3315,6 +3358,7 @@
     },
     "stwz-energie-ag": {
       "name": "StWZ Energie AG",
+      "supplier_page": "https://www.stwz.ch/de/energie_bestellen.html",
       "tariffs": {
         "standard": {
           "name": "ECO + Haushalt & Gewerbe",
@@ -3330,6 +3374,7 @@
     },
     "tba-energie-ag": {
       "name": "tba energie ag",
+      "supplier_page": "https://www.tba-energie.ch/de/strom/tarife/",
       "tariffs": {
         "standard": {
           "name": "energie small + tba private",
@@ -3375,6 +3420,7 @@
     },
     "technische-betriebe-glarus-nord-tbgn": {
       "name": "Technische Betriebe Glarus Nord (TBGN)",
+      "supplier_page": "https://www.tbgn.ch/energie/strom/stromtarife-und-produkte",
       "tariffs": {
         "standard": {
           "name": "Der Blaue + NE 7 Basis",

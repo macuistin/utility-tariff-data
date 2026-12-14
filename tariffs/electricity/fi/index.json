@@ -39,9 +39,14 @@
       "percent": "$country.vat_percent"
     }
   },
+  "supplier_pages": {
+    "elenia": "https://www.elenia.fi/asiointi-ja-palvelut/hinnastot/verkkopalvelutuotteet-ja-maksut",
+    "helen": "https://www.helen.fi/sahko/sahkosopimus"
+  },
   "providers": {
     "elenia": {
       "name": "Elenia",
+      "supplier_page": "https://www.elenia.fi/asiointi-ja-palvelut/hinnastot/verkkopalvelutuotteet-ja-maksut",
       "tariffs": {
         "general-transmission": {
           "component": "network",
@@ -80,6 +85,7 @@
     },
     "helen": {
       "name": "Helen",
+      "supplier_page": "https://www.helen.fi/sahko/sahkosopimus",
       "tariffs": {
         "basic-electricity": {
           "component": "supply",

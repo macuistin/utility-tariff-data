@@ -119,6 +119,15 @@
       "name": "Tocantins"
     }
   },
+  "supplier_pages": {
+    "cemig-d": "https://www.cemig.com.br/valores-e-tarifas/",
+    "cooperalianca": "https://www.cooperalianca.com.br/informacoes-tecnicas/tarifas",
+    "copel-dis": "https://www.copel.com/site/copel-distribuicao/tarifas-de-energia-eletrica/",
+    "edp-es": "https://www.edp.com.br/tarifas-vigentes/",
+    "edp-sp": "https://www.edp.com.br/tarifas-vigentes/",
+    "eflul": "https://www.eflul.com.br/tarifas",
+    "eletrocar": "https://www.eletrocar.com.br/consumidor/ver/25/tarifas-precos"
+  },
   "providers": {
     "amazonas-energia": {
       "name": "Amazonas Energia",
@@ -158,6 +167,7 @@
     },
     "cemig-d": {
       "name": "Cemig-D",
+      "supplier_page": "https://www.cemig.com.br/valores-e-tarifas/",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -194,6 +204,7 @@
     },
     "cooperalianca": {
       "name": "Cooperaliança",
+      "supplier_page": "https://www.cooperalianca.com.br/informacoes-tecnicas/tarifas",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -212,6 +223,7 @@
     },
     "copel-dis": {
       "name": "Copel-DIS",
+      "supplier_page": "https://www.copel.com/site/copel-distribuicao/tarifas-de-energia-eletrica/",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -317,6 +329,7 @@
     },
     "edp-es": {
       "name": "EDP ES",
+      "supplier_page": "https://www.edp.com.br/tarifas-vigentes/",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -335,6 +348,7 @@
     },
     "edp-sp": {
       "name": "EDP SP",
+      "supplier_page": "https://www.edp.com.br/tarifas-vigentes/",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -371,6 +385,7 @@
     },
     "eflul": {
       "name": "Eflul",
+      "supplier_page": "https://www.eflul.com.br/tarifas",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -389,6 +404,7 @@
     },
     "eletrocar": {
       "name": "Eletrocar",
+      "supplier_page": "https://www.eletrocar.com.br/consumidor/ver/25/tarifas-precos",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",

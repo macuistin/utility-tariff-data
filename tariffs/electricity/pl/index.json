@@ -42,9 +42,13 @@
       "percent": "$country.vat_percent"
     }
   },
+  "supplier_pages": {
+    "enea": "https://www.enea.pl/dla-domu/oferta"
+  },
   "providers": {
     "enea": {
       "name": "Enea",
+      "supplier_page": "https://www.enea.pl/dla-domu/oferta",
       "tariffs": {
         "g11": {
           "name": "G11, Enea Operator network",

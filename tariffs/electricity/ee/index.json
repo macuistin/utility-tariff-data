@@ -99,9 +99,13 @@
       ]
     }
   },
+  "supplier_pages": {
+    "elektrilevi": "https://elektrilevi.ee/et/hinnakirjad"
+  },
   "providers": {
     "elektrilevi": {
       "name": "Elektrilevi",
+      "supplier_page": "https://elektrilevi.ee/et/hinnakirjad",
       "tariffs": {
         "network-1": {
           "component": "network",

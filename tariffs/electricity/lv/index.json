@@ -38,9 +38,13 @@
       "percent": "$country.vat_percent"
     }
   },
+  "supplier_pages": {
+    "sadales-tikls": "https://sadalestikls.lv/lv/tarifi"
+  },
   "providers": {
     "sadales-tikls": {
       "name": "Sadales tikls",
+      "supplier_page": "https://sadalestikls.lv/lv/tarifi",
       "tariffs": {
         "basic": {
           "component": "network",

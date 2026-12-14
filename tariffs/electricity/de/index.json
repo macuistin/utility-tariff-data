@@ -93,6 +93,29 @@
       "name": "Thüringen"
     }
   },
+  "supplier_pages": {
+    "bs-energy-braunschweiger-versorgungs-ag-co-kg": "https://www.bs-energy.de/strom/produkte",
+    "enercity-ag": "https://www.enercity.de/privatkunden/produkte/strom",
+    "energie-saarlorlux-ag": "https://www.energie-saarlorlux.com/privatkunden/strom/stromtarife/",
+    "energie-und-wasser-potsdam-gmbh": "https://www.swp-potsdam.de/de/energie/strom/",
+    "energie-und-wasserversorgung-bonn-rhein-sieg-gmbh": "https://www.stadtwerke-bonn.de/energie/privatkunden/produkte/strom",
+    "entega-plus-gmbh": "https://www.entega.de/oekostrom/oekostrom-tarife/",
+    "mainova-ag": "https://www.mainova.de/de/tarife/strom",
+    "n-ergie-aktiengesellschaft": "https://www.n-ergie.de/privatkunden/produkte/strom/strom-agil",
+    "new-niederrhein-energie-und-wasser-gmbh": "https://www.new-energie.de/strom",
+    "rheinenergie-ag": "https://www.rheinenergie.com/privatkunden/strom/alle-tarife/",
+    "stadtwerke-augsburg-energie-gmbh": "https://www.sw-augsburg.de/energietarife",
+    "stadtwerke-duesseldorf-ag": "https://www.swd-ag.de/pk/strom-gas-wasser/strom/",
+    "stadtwerke-kiel-ag": "https://www.stadtwerke-kiel.de/strom/guenstige-stromtarife",
+    "stadtwerke-luebeck-energie-gmbh": "https://www.swhl.de/energie/strom/",
+    "stadtwerke-schwerin-gmbh": "https://www.stadtwerke-schwerin.de/produkte/strom/stromtarife-fuer-privatkunden",
+    "staedtische-werke-aktiengesellschaft-kassel": "https://www.sw-kassel.de/strom-fuer-zuhause",
+    "staedtische-werke-magdeburg-gmbh-co-kg": "https://www.sw-magdeburg.de/privatkunden/produkte/strom/stromtarife",
+    "swb-vertrieb-bremen-gmbh": "https://www.swb.de/strom",
+    "swm-stadtwerke-muenchen-gmbh": "https://www.swm.de/strom/stromtarife",
+    "vattenfall-europe-sales-gmbh": "https://www.vattenfall.de/strom/tarife",
+    "wsw-energie-wasser-ag": "https://www.wsw-online.de/energie/strom/stromtarife/"
+  },
   "providers": {
     "badenova-energie-gmbh": {
       "name": "badenova Energie GmbH",
@@ -114,6 +137,7 @@
     },
     "bs-energy-braunschweiger-versorgungs-ag-co-kg": {
       "name": "BS|ENERGY Braunschweiger Versorgungs-AG & Co. KG",
+      "supplier_page": "https://www.bs-energy.de/strom/produkte",
       "tariffs": {
         "grundversorgung-haushalt": {
           "name": "Grundversorgung Haushalt",
@@ -440,6 +464,7 @@
     },
     "enercity-ag": {
       "name": "enercity AG",
+      "supplier_page": "https://www.enercity.de/privatkunden/produkte/strom",
       "tariffs": {
         "enercity-strom-natuerlich-versorgt": {
           "name": "enercity Strom natürlich versorgt",
@@ -458,6 +483,7 @@
     },
     "energie-saarlorlux-ag": {
       "name": "Energie SaarLorLux AG",
+      "supplier_page": "https://www.energie-saarlorlux.com/privatkunden/strom/stromtarife/",
       "tariffs": {
         "grundversorgungstarif-hh": {
           "name": "Grundversorgungstarif HH",
@@ -489,6 +515,7 @@
     },
     "energie-und-wasser-potsdam-gmbh": {
       "name": "Energie und Wasser Potsdam GmbH",
+      "supplier_page": "https://www.swp-potsdam.de/de/energie/strom/",
       "tariffs": {
         "ewp-strom-grundversorgung-hh": {
           "name": "EWP Strom Grundversorgung HH",
@@ -507,6 +534,7 @@
     },
     "energie-und-wasserversorgung-bonn-rhein-sieg-gmbh": {
       "name": "Energie- und Wasserversorgung Bonn/Rhein-Sieg GmbH",
+      "supplier_page": "https://www.stadtwerke-bonn.de/energie/privatkunden/produkte/strom",
       "tariffs": {
         "bonnbasis": {
           "name": "BonnBasis",
@@ -525,6 +553,7 @@
     },
     "entega-plus-gmbh": {
       "name": "ENTEGA Plus GmbH",
+      "supplier_page": "https://www.entega.de/oekostrom/oekostrom-tarife/",
       "tariffs": {
         "entega-basis-strom-mainz-hh": {
           "name": "ENTEGA Basis Strom Mainz HH",
@@ -579,6 +608,7 @@
     },
     "mainova-ag": {
       "name": "Mainova AG",
+      "supplier_page": "https://www.mainova.de/de/tarife/strom",
       "tariffs": {
         "mainova-strom-classic-hh": {
           "name": "Mainova Strom Classic HH",
@@ -654,6 +684,7 @@
     },
     "n-ergie-aktiengesellschaft": {
       "name": "N-ERGIE Aktiengesellschaft",
+      "supplier_page": "https://www.n-ergie.de/privatkunden/produkte/strom/strom-agil",
       "tariffs": {
         "strom-extra-hh": {
           "name": "Strom Extra HH",
@@ -685,6 +716,7 @@
     },
     "new-niederrhein-energie-und-wasser-gmbh": {
       "name": "NEW Niederrhein Energie und Wasser GmbH",
+      "supplier_page": "https://www.new-energie.de/strom",
       "tariffs": {
         "new-grundversorgung-strom-hh": {
           "name": "NEW Grundversorgung Strom HH",
@@ -708,6 +740,7 @@
     },
     "rheinenergie-ag": {
       "name": "RheinEnergie AG",
+      "supplier_page": "https://www.rheinenergie.com/privatkunden/strom/alle-tarife/",
       "tariffs": {
         "fairregio-strom-basis": {
           "name": "FairRegio Strom basis",
@@ -744,6 +777,7 @@
     },
     "stadtwerke-augsburg-energie-gmbh": {
       "name": "Stadtwerke Augsburg Energie GmbH",
+      "supplier_page": "https://www.sw-augsburg.de/energietarife",
       "tariffs": {
         "swa-strom-basis-hh": {
           "name": "swa Strom Basis HH",
@@ -798,6 +832,7 @@
     },
     "stadtwerke-duesseldorf-ag": {
       "name": "Stadtwerke Düsseldorf AG",
+      "supplier_page": "https://www.swd-ag.de/pk/strom-gas-wasser/strom/",
       "tariffs": {
         "duesselstrom-klassik": {
           "name": "Düsselstrom Klassik",
@@ -852,6 +887,7 @@
     },
     "stadtwerke-kiel-ag": {
       "name": "Stadtwerke Kiel AG",
+      "supplier_page": "https://www.stadtwerke-kiel.de/strom/guenstige-stromtarife",
       "tariffs": {
         "strom-basis": {
           "name": "Strom Basis",
@@ -888,6 +924,7 @@
     },
     "stadtwerke-luebeck-energie-gmbh": {
       "name": "Stadtwerke Lübeck Energie GmbH",
+      "supplier_page": "https://www.swhl.de/energie/strom/",
       "tariffs": {
         "travestrom-komfort-hh": {
           "name": "TraveStrom Komfort HH",
@@ -942,6 +979,7 @@
     },
     "stadtwerke-schwerin-gmbh": {
       "name": "Stadtwerke Schwerin GmbH",
+      "supplier_page": "https://www.stadtwerke-schwerin.de/produkte/strom/stromtarife-fuer-privatkunden",
       "tariffs": {
         "grundversorgung-hh": {
           "name": "Grundversorgung HH",
@@ -960,6 +998,7 @@
     },
     "staedtische-werke-aktiengesellschaft-kassel": {
       "name": "Städtische Werke Aktiengesellschaft, Kassel",
+      "supplier_page": "https://www.sw-kassel.de/strom-fuer-zuhause",
       "tariffs": {
         "kassel-strom-basis-haushalt": {
           "name": "Kassel Strom basis Haushalt",
@@ -978,6 +1017,7 @@
     },
     "staedtische-werke-magdeburg-gmbh-co-kg": {
       "name": "Städtische Werke Magdeburg GmbH & Co. KG",
+      "supplier_page": "https://www.sw-magdeburg.de/privatkunden/produkte/strom/stromtarife",
       "tariffs": {
         "swm-basis-strom-grundversorgung-hh": {
           "name": "SWM Basis Strom Grundversorgung HH",
@@ -1014,6 +1054,7 @@
     },
     "swb-vertrieb-bremen-gmbh": {
       "name": "swb Vertrieb Bremen GmbH",
+      "supplier_page": "https://www.swb.de/strom",
       "tariffs": {
         "swb-strom-basis-extra-hh": {
           "name": "swb Strom basis extra HH",
@@ -1063,6 +1104,7 @@
     },
     "swm-stadtwerke-muenchen-gmbh": {
       "name": "SWM Stadtwerke München GmbH",
+      "supplier_page": "https://www.swm.de/strom/stromtarife",
       "tariffs": {
         "grund-und-ersatzversorgung-hh": {
           "name": "Grund- und Ersatzversorgung HH",
@@ -1081,6 +1123,7 @@
     },
     "vattenfall-europe-sales-gmbh": {
       "name": "Vattenfall Europe Sales GmbH",
+      "supplier_page": "https://www.vattenfall.de/strom/tarife",
       "tariffs": {
         "berlin-basis-privatstrom": {
           "name": "Berlin Basis Privatstrom",
@@ -1112,6 +1155,7 @@
     },
     "wsw-energie-wasser-ag": {
       "name": "WSW Energie & Wasser AG",
+      "supplier_page": "https://www.wsw-online.de/energie/strom/stromtarife/",
       "tariffs": {
         "wsw-strom-classic": {
           "name": "WSW STROM CLASSIC",

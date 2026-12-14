@@ -110,6 +110,11 @@
       ]
     }
   },
+  "supplier_pages": {
+    "hydro-quebec": "https://www.hydroquebec.com/residential/customer-space/rates/",
+    "nb-power": "https://www.nbpower.com/en/products-services/residential/rates",
+    "toronto-hydro": "https://www.torontohydro.com/for-home/customer-choice"
+  },
   "providers": {
     "bc-hydro": {
       "name": "BC Hydro",
@@ -144,6 +149,7 @@
     },
     "hydro-quebec": {
       "name": "Hydro-Québec",
+      "supplier_page": "https://www.hydroquebec.com/residential/customer-space/rates/",
       "tariffs": {
         "rate-d": {
           "name": "Domestic Rate D",
@@ -208,6 +214,7 @@
     },
     "nb-power": {
       "name": "NB Power",
+      "supplier_page": "https://www.nbpower.com/en/products-services/residential/rates",
       "tariffs": {
         "residential-rural-seasonal": {
           "name": "Residential, rural or seasonal",
@@ -249,6 +256,7 @@
     },
     "toronto-hydro": {
       "name": "Toronto Hydro",
+      "supplier_page": "https://www.torontohydro.com/for-home/customer-choice",
       "tariffs": {
         "residential-tiered": {
           "name": "Residential tiered (Regulated Price Plan)",

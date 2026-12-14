@@ -42,9 +42,17 @@
       "percent": "$country.vat_percent"
     }
   },
+  "supplier_pages": {
+    "goteborg-energi-nat-ab": "https://www.goteborgenergi.se/privat/elnat/elnatspriser",
+    "halmstads-energi-och-miljo-nat-ab": "https://www.hem.se/elnat/avtal-och-priser",
+    "norrtalje-energi-ab": "https://www.norrtaljeenergi.se/elnat/elnatspriser-elpriser/",
+    "tekniska-verken-katrineholm-nat-ab": "https://tekniskaverken.se/privat/elnat",
+    "tekniska-verken-linkoping-nat-ab": "https://tekniskaverken.se/privat/elnat"
+  },
   "providers": {
     "goteborg-energi-nat-ab": {
       "name": "Göteborg Energi Nät AB (grid company)",
+      "supplier_page": "https://www.goteborgenergi.se/privat/elnat/elnatspriser",
       "tariffs": {
         "elnat-gnm63": {
           "component": "network",
@@ -72,6 +80,7 @@
     },
     "halmstads-energi-och-miljo-nat-ab": {
       "name": "Halmstads Energi och Miljö Nät AB (grid company)",
+      "supplier_page": "https://www.hem.se/elnat/avtal-och-priser",
       "tariffs": {
         "elnat-net-consume-apartment": {
           "component": "network",
@@ -307,6 +316,7 @@
     },
     "norrtalje-energi-ab": {
       "name": "Norrtälje Energi AB (grid company)",
+      "supplier_page": "https://www.norrtaljeenergi.se/elnat/elnatspriser-elpriser/",
       "tariffs": {
         "elnat-ne-16a": {
           "component": "network",
@@ -389,6 +399,7 @@
     },
     "tekniska-verken-katrineholm-nat-ab": {
       "name": "Tekniska verken Katrineholm Nät AB (grid company)",
+      "supplier_page": "https://tekniskaverken.se/privat/elnat",
       "tariffs": {
         "elnat-net-khb-cons-fuse-lgh": {
           "component": "network",
@@ -405,6 +416,7 @@
     },
     "tekniska-verken-linkoping-nat-ab": {
       "name": "Tekniska verken Linköping Nät AB (grid company)",
+      "supplier_page": "https://tekniskaverken.se/privat/elnat",
       "tariffs": {
         "elnat-net-lnk-cons-fuse-16a": {
           "component": "network",

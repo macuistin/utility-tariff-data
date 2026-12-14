@@ -36,6 +36,15 @@
       }
     }
   },
+  "supplier_pages": {
+    "dourogas": "https://dourogas.pt/as-nossas-ofertas/",
+    "edp-comercial": "https://www.edp.pt/particulares/energia/tarifarios/",
+    "endesa": "https://www.endesa.pt/particulares/planos",
+    "goldenergy": "https://goldenergy.pt/precos-de-referencia/",
+    "jaf-plus": "https://jafplus.pt/particulares/tarifarios/",
+    "plenitude": "https://eniplenitude.pt/gas/melhores-tarifas-gas/",
+    "repsol": "https://www.repsol.pt/contratacao-online/inicio/"
+  },
   "units": {
     "gas": {
       "display": "kWh"
@@ -94,6 +103,7 @@
     },
     "dourogas": {
       "name": "Dourogás",
+      "supplier_page": "https://dourogas.pt/as-nossas-ofertas/",
       "tariffs": {
         "dourogas-01": {
           "name": "Gás Natural - MAIS POUPANÇA",
@@ -159,6 +169,7 @@
     },
     "edp-comercial": {
       "name": "EDP Comercial",
+      "supplier_page": "https://www.edp.pt/particulares/energia/tarifarios/",
       "tariffs": {
         "edpc-83": {
           "name": "Gás",
@@ -194,6 +205,7 @@
     },
     "endesa": {
       "name": "Endesa",
+      "supplier_page": "https://www.endesa.pt/particulares/planos",
       "tariffs": {
         "end-01": {
           "name": "Quero+ Gás",
@@ -439,6 +451,7 @@
     },
     "goldenergy": {
       "name": "Goldenergy",
+      "supplier_page": "https://goldenergy.pt/precos-de-referencia/",
       "tariffs": {
         "gold-10": {
           "name": "Monogás ACP+ (Apenas para clientes ACP)",
@@ -549,6 +562,7 @@
     },
     "jaf-plus": {
       "name": "JAF Plus",
+      "supplier_page": "https://jafplus.pt/particulares/tarifarios/",
       "tariffs": {
         "jafplus-02": {
           "name": "Mais Energia (Mais Energia)",
@@ -579,6 +593,7 @@
     },
     "plenitude": {
       "name": "Plenitude",
+      "supplier_page": "https://eniplenitude.pt/gas/melhores-tarifas-gas/",
       "tariffs": {
         "eniplenitude-07": {
           "name": "TARIFA ENERGY (GAS)",
@@ -684,6 +699,7 @@
     },
     "repsol": {
       "name": "Repsol",
+      "supplier_page": "https://www.repsol.pt/contratacao-online/inicio/",
       "tariffs": {
         "repsol-117": {
           "name": "VIVA+ Gás Natural DD (VIVA+ Gás Natural - 13% Desc (DD))",

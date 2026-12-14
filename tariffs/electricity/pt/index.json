@@ -73,6 +73,17 @@
       }
     }
   },
+  "supplier_pages": {
+    "edp-comercial": "https://www.edp.pt/particulares/energia/tarifarios/",
+    "endesa": "https://www.endesa.pt/particulares/planos",
+    "goldenergy": "https://goldenergy.pt/precos-de-referencia/",
+    "ibelectra": "https://ibelectra.com/casa/eletricidade/tarifarios/",
+    "jaf-plus": "https://jafplus.pt/particulares/tarifarios/",
+    "luzigas": "https://www.luzigas.pt/inicio/adesao-online/",
+    "oeneo": "https://www.oeneo-energy.com/aderir",
+    "repsol": "https://www.repsol.pt/contratacao-online/inicio/",
+    "yes-energy": "https://www.yesenergy.pt/pt/tarifas-luz"
+  },
   "providers": {
     "audax-renovables": {
       "name": "Audax Renovables",
@@ -231,6 +242,7 @@
     },
     "edp-comercial": {
       "name": "EDP Comercial",
+      "supplier_page": "https://www.edp.pt/particulares/energia/tarifarios/",
       "tariffs": {
         "edpc-08-simple": {
           "name": "Eletricidade - Oferta de Preço Fixo durante 12 meses, simple",
@@ -466,6 +478,7 @@
     },
     "endesa": {
       "name": "Endesa",
+      "supplier_page": "https://www.endesa.pt/particulares/planos",
       "tariffs": {
         "end-03-simple": {
           "name": "Quero+ Luz, simple",
@@ -911,6 +924,7 @@
     },
     "goldenergy": {
       "name": "Goldenergy",
+      "supplier_page": "https://goldenergy.pt/precos-de-referencia/",
       "tariffs": {
         "excedentes-fixo-cliente-export": {
           "direction": "export",
@@ -958,6 +972,7 @@
     },
     "ibelectra": {
       "name": "Ibelectra",
+      "supplier_page": "https://ibelectra.com/casa/eletricidade/tarifarios/",
       "tariffs": {
         "ibelectra-05-simple": {
           "name": "Solução Conforto (Não requer adesão às modalidades pagamento DD ou envio FE.), simple",
@@ -1268,6 +1283,7 @@
     },
     "jaf-plus": {
       "name": "JAF Plus",
+      "supplier_page": "https://jafplus.pt/particulares/tarifarios/",
       "tariffs": {
         "jafplus-03-simple": {
           "name": "Mais Energia, simple",
@@ -1318,6 +1334,7 @@
     },
     "luzigas": {
       "name": "Luzigás",
+      "supplier_page": "https://www.luzigas.pt/inicio/adesao-online/",
       "tariffs": {
         "luzigas-02-simple": {
           "name": "SUPER LIG FIXO, simple",
@@ -1378,6 +1395,7 @@
     },
     "oeneo": {
       "name": "Oeneo",
+      "supplier_page": "https://www.oeneo-energy.com/aderir",
       "tariffs": {
         "oeneo-02-simple": {
           "name": "PRIME, simple",
@@ -1403,6 +1421,7 @@
     },
     "repsol": {
       "name": "Repsol",
+      "supplier_page": "https://www.repsol.pt/contratacao-online/inicio/",
       "tariffs": {
         "repsol-09-simple": {
           "name": "Tarifa Santander Eletricidade FE (Tarifa Santander Eletricidade - 10% Desc (FE)), simple",
@@ -1618,6 +1637,7 @@
     },
     "yes-energy": {
       "name": "YES Energy",
+      "supplier_page": "https://www.yesenergy.pt/pt/tarifas-luz",
       "tariffs": {
         "yesenergy-01-simple": {
           "name": "#SMARTLIVING (Contratação Electronica, Pagamento por Debito Direto), simple",

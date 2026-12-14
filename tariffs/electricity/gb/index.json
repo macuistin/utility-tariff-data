@@ -255,9 +255,16 @@
       ]
     }
   },
+  "supplier_pages": {
+    "british-gas": "https://www.britishgas.co.uk/energy.html",
+    "octopus-energy": "https://octopus.energy/smart/",
+    "ofgem-price-cap": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-and-standing-charges-explained",
+    "utility-warehouse": "https://uw.co.uk/energy"
+  },
   "providers": {
     "british-gas": {
       "name": "British Gas",
+      "supplier_page": "https://www.britishgas.co.uk/energy.html",
       "tariffs": {
         "export-extra-export": {
           "direction": "export",
@@ -943,6 +950,7 @@
     },
     "octopus-energy": {
       "name": "Octopus Energy",
+      "supplier_page": "https://octopus.energy/smart/",
       "tariffs": {
         "octopus-agile-24-10-01": {
           "name": "Agile Octopus October 2024 v1",
@@ -1726,6 +1734,7 @@
     },
     "ofgem-price-cap": {
       "name": "Ofgem price cap",
+      "supplier_page": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-and-standing-charges-explained",
       "tariffs": {
         "ofgem-cap-direct-debit-and-other": {
           "name": "Price cap, direct debit and other, single rate",
@@ -1924,6 +1933,7 @@
     },
     "utility-warehouse": {
       "name": "Utility Warehouse",
+      "supplier_page": "https://uw.co.uk/energy",
       "tariffs": {
         "ev-double-gold": {
           "name": "EV Double Gold",

@@ -36,6 +36,9 @@
       }
     }
   },
+  "supplier_pages": {
+    "fortisbc": "https://www.fortisbc.com/accounts/billing-rates/natural-gas-rates/residential-rates"
+  },
   "units": {
     "gas": {
       "display": "GJ"
@@ -44,6 +47,7 @@
   "providers": {
     "fortisbc": {
       "name": "FortisBC",
+      "supplier_page": "https://www.fortisbc.com/accounts/billing-rates/natural-gas-rates/residential-rates",
       "tariffs": {
         "residential-fort-nelson": {
           "name": "Residential, Fort Nelson",
