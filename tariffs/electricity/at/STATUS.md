@@ -1,23 +1,24 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-15
 
 # Austria: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. The electricity products of E-Control's tariff calculator. The area all holds the supplier's energy price and base charge alone. For 16 grid operators (Vienna, Lower and Upper Austria, Linz, Styria, Graz, Carinthia, Burgenland, Salzburg, Tyrol, Innsbruck, Vorarlberg, Klagenfurt, Ried and Reutte) an area of the operator's name adds the grid charges, the levies and the municipal tax on the grid, so a bill is complete apart from VAT and any discounts. The 94 smaller grid operators and discounts are not held.
-- Held: 106 providers and 148 tariffs. 148 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 107 providers and 151 tariffs. 151 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Auri | Auri One | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
+| Auri | Auri One | import | Current | 2026-11-17 | open | 4 | 2026-12-15 | l6c103cbf12 |
 | AVIA Eigl | AVIA Strom Klassik | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
 | AVIA Eigl | AVIA Naturstrom Plus Monatsfloater | import | Current | 2026-11-17 | open | 4 | 2026-12-07 | l6c103cbf12 |
 | AVIA Eigl | AVIA Strom Plus Monatsfloater | import | Current | 2026-11-17 | open | 4 | 2026-12-07 | l6c103cbf12 |
-| AVIA Hoffelner | AVIA HOFFELNER SONNENSTROM | import | Current | 2026-11-28 | open | 2 | 2026-11-30 | l6c103cbf12 |
+| AVIA Hoffelner | AVIA HOFFELNER SONNENSTROM | import | Current | 2026-11-28 | open | 3 | 2026-12-15 | l6c103cbf12 |
 | AVIA Hoffelner | AVIA HOFFELNER NATURSTROM FUTURES FLOATER | import | Current | 2026-11-28 | open | 3 | 2026-12-07 | l6c103cbf12 |
 | AVIA Hoffelner | AVIA HOFFELNER CLASSIC STROM FUTURES FLOATER | import | Current | 2026-11-28 | open | 3 | 2026-12-07 | l6c103cbf12 |
 | AVIA Seifriedsberger | AVIA Naturstrom+ Monatsfloater | import | Current | 2026-11-28 | open | 3 | 2026-12-07 | l6c103cbf12 |
 | AVIA Seifriedsberger | AVIA Strom+ Monatsfloater | import | Current | 2026-11-28 | open | 3 | 2026-12-07 | l6c103cbf12 |
+| DonauEnergie | DonauStandard für Haushalte | import | Current | 2026-12-15 | open | 1 | 2026-12-15 | l6c103cbf12 |
 | E-Werk Altenfelden GmbH | WasserkraftPLUS Haushalt | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
 | E-Werk Bad Hofgastein | Privat OK | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
 | E-Werk Clam | Clam Privat | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
@@ -59,6 +60,7 @@ Last updated: 2026-12-08
 | Energie Klagenfurt GmbH | Strom "Future" | import | Current | 2026-11-17 | open | 4 | 2026-12-07 | l6c103cbf12 |
 | Energie Klagenfurt GmbH | Strom "Loyal" | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6c103cbf12 |
 | ENERGIE RIED GMBH | POWER+26 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6c103cbf12 |
+| ENERGIE RIED GMBH | INN4TLER POWER+ | import | Current | 2026-12-15 | open | 1 | 2026-12-15 | l6c103cbf12 |
 | Energie Steiermark Kunden GmbH | SteirerStrom Fix | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
 | Energie Steiermark Kunden GmbH | SteirerStrom Flex | import | Current | 2026-11-17 | open | 4 | 2026-12-07 | l6c103cbf12 |
 | EnergieDirect Austria GmbH | ED Fix Fair Play 26 | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
@@ -80,7 +82,7 @@ Last updated: 2026-12-08
 | Grünwelt Energie | grünstrom 24 | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
 | Grünwelt Energie | grünstrom 12 | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
 | HALLAG Kommunal GmbH | StromPrivat_23_07 | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
-| Innsbrucker Kommunalbetriebe AG | IKB-comfort | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6c103cbf12 |
+| Innsbrucker Kommunalbetriebe AG | IKB-comfort | import | Current | 2026-11-28 | open | 2 | 2026-12-15 | l6c103cbf12 |
 | KELAG | Kelag Strom Klassik | import | Current | 2026-11-28 | open | 2 | 2026-11-30 | l6c103cbf12 |
 | KFD - Almtaler Wasserkraft | Almtal-Strom Privat | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
 | Kleinwasserkraftwerk Polsterer | Universal | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
@@ -93,10 +95,10 @@ Last updated: 2026-12-08
 | Lichtgenossenschaft Neukirchen eGen | Privat OK | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
 | LINZ ÖKO-Energievertriebs GmbH | Mein Naturstrom Regional | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6c103cbf12 |
 | LINZ STROM Vertrieb | Mein Strom Regional | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6c103cbf12 |
-| LINZ STROM Vertrieb | Mein Strom Stabil | import | Current | 2026-12-07 | open | 1 | 2026-12-07 | l6c103cbf12 |
+| LINZ STROM Vertrieb | Mein Strom Stabil | import | Current | 2026-12-07 | open | 2 | 2026-12-15 | l6c103cbf12 |
 | LKV Opponitz | Optima | import | Current | 2026-11-30 | open | 2 | 2026-12-07 | l6c103cbf12 |
-| MAXENERGY | MAX Heroes Strom | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
-| MAXENERGY | MAX Basic Strom | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
+| MAXENERGY | MAX Heroes Strom | import | Current | 2026-11-17 | open | 4 | 2026-12-15 | l6c103cbf12 |
+| MAXENERGY | MAX Basic Strom | import | Current | 2026-11-17 | open | 4 | 2026-12-15 | l6c103cbf12 |
 | Murauer Stadtwerke GmbH | Haushalt 2026 | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
 | MVM ONEnergy Austria GmbH | Stabilo Strom Oktober 26 | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
 | nobile | nobile Local | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
@@ -129,10 +131,11 @@ Last updated: 2026-12-08
 | Stadtwerke Köflach GmbH | FAIR STROM 26 | import | Current | 2026-11-28 | open | 2 | 2026-11-30 | l6c103cbf12 |
 | Stadtwerke Kapfenberg | Haushalt für Vertragsabschlüsse ab 15.10.2026 | import | Current | 2026-11-28 | open | 2 | 2026-11-30 | l6c103cbf12 |
 | Stadtwerke Kapfenberg | Haushalt Heizung Neu | import | Current | 2026-11-28 | open | 2 | 2026-11-30 | l6c103cbf12 |
+| Stadtwerke Kapfenberg | Speicherheizung Neu | import | Current | 2026-12-15 | open | 1 | 2026-12-15 | l6c103cbf12 |
 | Stadtwerke Kitzbühel | KitzAktuell 07.23 | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
 | Stadtwerke Kufstein | kufstein.strom privat | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
 | Stadtwerke Schwaz | schwaz.strom PRIVAT | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
-| Stadtwerke Voitsberg GmbH | Privat FIX | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
+| Stadtwerke Voitsberg GmbH | Privat FIX | import | Current | 2026-11-30 | open | 2 | 2026-12-15 | l6c103cbf12 |
 | Stadtwerke Wörgl Strom | strom.REGIONAL | import | Current | 2026-11-28 | open | 2 | 2026-11-30 | l6c103cbf12 |
 | Stadtwerke Wörgl Strom | strom.REGIONAL | import | Current | 2026-11-28 | open | 2 | 2026-11-30 | l6c103cbf12 |
 | STURM ENERGIE | Einfach.Klassisch. Haushalt Q4-2026 | import | Current | 2026-11-17 | open | 1 | 2026-11-17 | l6c103cbf12 |

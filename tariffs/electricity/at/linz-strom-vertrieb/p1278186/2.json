@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Mein Strom Stabil",
+  "provider": "LINZ STROM Vertrieb",
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "linz-netz-gmbh": {
+      "label": "Grid area of LINZ NETZ GmbH, grid costs included",
+      "rates": {
+        "All day": "0.32347"
+      },
+      "standing": "0.559934"
+    }
+  }
+}
