@@ -3183,6 +3183,44 @@
         }
       }
     },
+    "delmarva-power-maryland-default-supply": {
+      "name": "Delmarva Power Maryland",
+      "tariffs": {
+        "residential-standard-offer": {
+          "component": "supply",
+          "name": "Delmarva Power Maryland standard offer supply, residential",
+          "regions": [
+            "US-MD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:64918728a11e8ab7982c0111f06099b4c05a727a07f00ee110ca11224501510e",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "delmarva-power-maryland-delivery": {
+      "name": "Delmarva Power Maryland",
+      "tariffs": {
+        "residential-delivery": {
+          "component": "network",
+          "name": "Delmarva Power Maryland delivery, residential",
+          "regions": [
+            "US-MD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d680d5c352d8bd73c9a14bf1814d4412c7457a8d55e121c324b4a34a1c1ea046",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "direct-energy": {
       "name": "Direct Energy",
       "tariffs": {
@@ -6253,6 +6291,44 @@
         }
       }
     },
+    "pepco-maryland-default-supply": {
+      "name": "Pepco Maryland",
+      "tariffs": {
+        "residential-standard-offer": {
+          "component": "supply",
+          "name": "Pepco Maryland standard offer supply, residential",
+          "regions": [
+            "US-MD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8245c46621a9c68db6c7b7208ce348f2bd1130e011502d03e63f108539b62b33",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "pepco-maryland-delivery": {
+      "name": "Pepco Maryland",
+      "tariffs": {
+        "residential-delivery": {
+          "component": "network",
+          "name": "Pepco Maryland delivery, residential",
+          "regions": [
+            "US-MD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:014114e8222d6b7eee44e65bfd4a979e6c5c93de56705ba0899e3b72e68f08ef",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "piedmont-emc": {
       "name": "Piedmont Electric Membership Corporation",
       "tariffs": {
@@ -7625,6 +7701,44 @@
               "requires": [
                 "electric_vehicle"
               ]
+            }
+          }
+        }
+      }
+    },
+    "smeco-default-supply": {
+      "name": "SMECO",
+      "tariffs": {
+        "residential-standard-offer": {
+          "component": "supply",
+          "name": "SMECO standard offer supply, residential",
+          "regions": [
+            "US-MD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4a0cc85fcfc07507710def2d57423bd61c4b2968dbfadec102036ff153292f79",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "smeco-delivery": {
+      "name": "SMECO",
+      "tariffs": {
+        "residential-delivery": {
+          "component": "network",
+          "name": "SMECO delivery, residential",
+          "regions": [
+            "US-MD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4f7efa4e6084a459c3c54dcaf23703fa3e2777373c489bed559a2ce187ee7a0e",
+              "effective_from": "2026-12-01",
+              "effective_to": null
             }
           }
         }

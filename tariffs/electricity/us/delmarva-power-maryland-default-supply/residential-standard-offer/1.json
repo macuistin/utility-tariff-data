@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "Delmarva Power Maryland standard offer supply, residential",
+  "provider": "Delmarva Power Maryland",
+  "component": "supply",
+  "regions": [
+    "US-MD"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s6c85a9e741",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "transmission": {
+          "amount": "0.021361",
+          "kind": "per_kwh"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.110919"
+      },
+      "standing": "0"
+    }
+  }
+}

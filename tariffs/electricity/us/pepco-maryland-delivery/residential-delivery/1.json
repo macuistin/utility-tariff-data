@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "Pepco Maryland delivery, residential",
+  "provider": "Pepco Maryland",
+  "component": "network",
+  "regions": [
+    "US-MD"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s6c85a9e741",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "empower": {
+          "amount": "0.020618",
+          "kind": "per_kwh"
+        },
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "8.67",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.04667"
+      },
+      "standing": "0"
+    }
+  }
+}

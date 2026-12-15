@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "name": "SMECO standard offer supply, residential",
+  "provider": "SMECO",
+  "component": "supply",
+  "regions": [
+    "US-MD"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s6c85a9e741",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.111384"
+      },
+      "standing": "0"
+    }
+  }
+}

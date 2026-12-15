@@ -5,7 +5,7 @@ Last updated: 2026-12-15
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.
-- Held: 161 providers and 529 tariffs. 528 current, 0 upcoming, 1 ended, as of the date above.
+- Held: 167 providers and 535 tariffs. 534 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -185,6 +185,8 @@ Last updated: 2026-12-15
 | Cuivre River Electric Coop Inc | Residential | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | l4c5297c2e6 |
 | Cullman Electric Cooperative | Residential Rate Class | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | l9ec372fd15 |
 | Dakota Electric Association | Residential member rates, final rates | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | l83fbff537c |
+| Delmarva Power Maryland | Delmarva Power Maryland standard offer supply, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s6c85a9e741 |
+| Delmarva Power Maryland | Delmarva Power Maryland delivery, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s6c85a9e741 |
 | Direct Energy | Autopay Texas 12, AEP Texas Central | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | l35da627ffa |
 | Direct Energy | Autopay Texas 12, AEP Texas North | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | lfa50bc9676 |
 | Direct Energy | Autopay Texas 12, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | l66b3ed88a5 |
@@ -383,6 +385,8 @@ Last updated: 2026-12-15
 | PECO Energy Company | PECO default service price to compare, Residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | lb6ca9f4b9c |
 | PECO Energy Company | PECO delivery, Rate R Residence Service | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l86618ebfdd |
 | Peninsula Light Company | Residential | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | l14c08b7536 |
+| Pepco Maryland | Pepco Maryland standard offer supply, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s6c85a9e741 |
+| Pepco Maryland | Pepco Maryland delivery, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s6c85a9e741 |
 | Piedmont Electric Membership Corporation | Residential Service Schedule RS | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | l44ca1d9672 |
 | Portland General Electric | Residential Time of Day (Schedule 7) | import | Current | 2026-07-08 | open | 1 | 2026-07-08 | s1439ef0447 |
 | Potomac Edison Maryland | Potomac Edison Maryland Residential SOS, Schedule R electric supply charge | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | ld890fae965 |
@@ -474,6 +478,8 @@ Last updated: 2026-12-15
 | Shrewsbury Electric and Cable Operations (SELCO) | Residential bill code 1R | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | la309d4ade8 |
 | Sierra Pacific Power Company d/b/a NV Energy | Domestic Service (D-1) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | la0b72f20f3 |
 | Sierra Pacific Power Co (Nevada) | OD-REVRR- Residential Electric Vehicle Recharge Rider - Bundled | import | Current | 2025-09-30 | open | 1 | 2025-09-30 | l15a5a6fdd5 |
+| SMECO | SMECO standard offer supply, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s6c85a9e741 |
+| SMECO | SMECO delivery, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s6c85a9e741 |
 | South Carolina Pub Serv Auth | RESIDENTIAL TIME-OF-USE RATE SCHEDULE RT-25 | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | l2bdc308763 |
 | South Kentucky RECC | Schedule A Residential, Farm and Non-Farm Service | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | l751ff8a12b |
 | Southern Federal Power Llc | SoFed Better Rate - 18, AEP Texas Central | import | Current | 2026-12-06 | open | 1 | 2026-12-06 | l25eafd43a9 |
