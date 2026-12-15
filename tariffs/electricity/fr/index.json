@@ -98,6 +98,241 @@
           }
         }
       }
+    },
+    "edf-offers": {
+      "name": "EDF (market offers)",
+      "tariffs": {
+        "edf-vert-electrique-base-12kva": {
+          "name": "Vert Electrique, option Base, 12 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fcf46c6ac40a32a34c3bb4fd7d396f968a89f654697aff2033917747546b6d4e",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-vert-electrique-base-15kva": {
+          "name": "Vert Electrique, option Base, 15 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fec9ba33c3305130ce0131a14ee67f0fb67ca9fe7b624524a74ec63a5b927437",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-vert-electrique-base-18kva": {
+          "name": "Vert Electrique, option Base, 18 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:247cffc53158788e5a8560c075d1dc5b4f7a47c25342b234bfcbf8ff8053afb7",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-vert-electrique-base-24kva": {
+          "name": "Vert Electrique, option Base, 24 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a50ad189e4cea2091dedc29d8d08b4f3347b85ef5a36f92a0a8e7f75f53c7a27",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-vert-electrique-base-30kva": {
+          "name": "Vert Electrique, option Base, 30 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e1b8b8dcbafb8c351e79c30ee754585b316a2be13099c818611d3f2f0256ac84",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-vert-electrique-base-36kva": {
+          "name": "Vert Electrique, option Base, 36 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:98ca79c2c3bdd7c94f66b4291c104c75002e9d9e5dc74e1305eb9dbb96202462",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-vert-electrique-base-3kva": {
+          "name": "Vert Electrique, option Base, 3 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:023c280683480cb226d5f18247ade82ac4d4e68d4496d8d6dd054dec1bdf81a8",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-vert-electrique-base-6kva": {
+          "name": "Vert Electrique, option Base, 6 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b6cd82e22457b79c97c1f84baab5b15801be2ece5e199acf69281a0ebe0d5e78",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-vert-electrique-base-9kva": {
+          "name": "Vert Electrique, option Base, 9 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9a3942f2da5200cc0aaea949e0e0f33f7a65935de41b7a9f8f63eb90644cc039",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-fixe-base-12kva": {
+          "name": "Zen Fixe, option Base, 12 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4937622ee9f61d82c549fd1906a2ab89ef34172f0d67c22df817c9eabbdb1a21",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-fixe-base-15kva": {
+          "name": "Zen Fixe, option Base, 15 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:60ec97949ec29d4a1f0d6b2546f8ec28af9ff51757f57da3b3a4c1daedd3390b",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-fixe-base-18kva": {
+          "name": "Zen Fixe, option Base, 18 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a3618cf361e7cdb976615fef70bc9747033f94bc1d32263cc2cdf318e538a124",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-fixe-base-24kva": {
+          "name": "Zen Fixe, option Base, 24 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f68a08c5e8703bab4117e7de549db4f9b57f5151b5e3dc93a447f9a77003d7a0",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-fixe-base-30kva": {
+          "name": "Zen Fixe, option Base, 30 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c01af356295ae0e7f9f7679bc2e34787425ac249561a350c24db755f3094f5fc",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-fixe-base-36kva": {
+          "name": "Zen Fixe, option Base, 36 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1dbe6d4e3a00a076dfe76a944a8cc1fada7e9cb058e276c8831622e68c0aa413",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-fixe-base-3kva": {
+          "name": "Zen Fixe, option Base, 3 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9a714cc797f217b0905a576a3a14bc0381047095c8111ee18253b1d7a7279bfb",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-fixe-base-6kva": {
+          "name": "Zen Fixe, option Base, 6 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:10afafc6f2a75de5144519779e4fbe8f252a868b108da271c0101e8777cbf30f",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-fixe-base-9kva": {
+          "name": "Zen Fixe, option Base, 9 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:df60665714ac9ea6a7d0be779a08584b4d47f7e3f7e76070ba9f3b103d8beae0",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-online-base-12kva": {
+          "name": "Zen Online, option Base, 12 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c2379087da7670b40ef7165bc37720838074dbafb8b572ed1e7d6dbade509342",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-online-base-15kva": {
+          "name": "Zen Online, option Base, 15 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4156cacaad05b642c05f031626c47162410e8574e15604363c6dc02af6b21622",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-online-base-3kva": {
+          "name": "Zen Online, option Base, 3 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8ee2655ceb270407fa5630f1e7bd0061631142a0fd72e7992ad045fb8d1c0da5",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-online-base-6kva": {
+          "name": "Zen Online, option Base, 6 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a817fb013cc14bf9c994edd919effa18679f7bf75a8a50b52bb31e747f31c704",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edf-zen-online-base-9kva": {
+          "name": "Zen Online, option Base, 9 kVA",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eca800011786ab9d76c8adb80c66685487dc1a4b8b0229f693e75f98d9364dd8",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
     }
   }
 }

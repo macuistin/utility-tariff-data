@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Zen Fixe, option Base, 6 kVA",
+  "provider": "EDF (market offers)",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "s2e87e0828f",
+    "url": "https://powercompare.org/country/fr/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2082"
+      },
+      "standing": "0.521425"
+    }
+  }
+}

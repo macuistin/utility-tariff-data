@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Reference market price for solar power (a reference, not what an operator pays)",
+  "provider": "Swiss Federal Office of Energy (reference price)",
+  "direction": "export",
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "sdc58035624",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Export"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Export": "0.0854"
+      }
+    }
+  }
+}

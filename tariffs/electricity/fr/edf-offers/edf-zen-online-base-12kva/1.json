@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Zen Online, option Base, 12 kVA",
+  "provider": "EDF (market offers)",
+  "effective_from": "2026-08-01",
+  "source": {
+    "id": "s2e87e0828f",
+    "url": "https://powercompare.org/country/fr/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.1909"
+      },
+      "standing": "0.781151"
+    }
+  }
+}

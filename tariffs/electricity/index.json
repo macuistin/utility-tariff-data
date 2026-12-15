@@ -148,15 +148,15 @@
     },
     "CH": {
       "availability": "partial",
-      "checksum": "sha256:7615d946ce0fbf7cd242bb768089e03ca805cf44b513f0878a1a3d8ebb0e27a5",
+      "checksum": "sha256:86e68551e218b9e32428db4253655a30b5efcd914900be654d4d57b89d09a574",
       "path": "ch/index.json",
-      "providers": 232,
+      "providers": 233,
       "reason": "Grid operators' standard household tariffs are held where the regulator's figures show one rate for all hours, with energy, grid, metering, the federal levy and the municipal charge included. Where an operator prices day and night apart or by season, the tariff is held only when the operator's own tariff file gives the hours and the regulator's figures confirm it. The others are not held. Two utilities are held from their own tariff files without metering and municipal charges, so a bill priced from them is below a real bill.",
       "reason_local": {
         "language": "de",
         "text": "Hinterlegt sind die Standardtarife für Haushalte jener Netzbetreiber, deren Zahlen bei der ElCom einen einzigen Preis für alle Stunden zeigen, mit Energie, Netz, Messung, Netzzuschlag und Gemeindeabgaben. Hat ein Betreiber Hoch- und Niedertarif oder Saisontarife, ist der Tarif nur hinterlegt, wenn die Tarifdatei des Betreibers die Zeiten nennt und die Zahlen der ElCom sie bestätigen. Die übrigen sind nicht hinterlegt. Zwei Werke sind aus ihren eigenen Tarifdateien ohne Messung und Gemeindeabgaben hinterlegt. Eine daraus berechnete Rechnung liegt daher unter einer echten Rechnung."
       },
-      "tariffs": 232
+      "tariffs": 233
     },
     "CL": {
       "availability": "partial",
@@ -305,16 +305,16 @@
     },
     "FR": {
       "availability": "partial",
-      "checksum": "sha256:4a4f4b3d3c5b850bb5734e7ab0eb0fbaf94317d0900eb7ef1982dbd0b36a461c",
+      "checksum": "sha256:7cef030896c82b9d1b2dc4c6c5d600d860f9ef29fb48618b540b2c764c47fe71",
       "complete_bill": true,
       "path": "fr/index.json",
-      "providers": 1,
+      "providers": 2,
       "reason": "Regulated Tarif Bleu, Base option only. Off-peak (Heures Creuses) and Tempo options are skipped. Prices are all-taxes figures, and the real VAT is 5.5% on the subscription and 20% on energy.",
       "reason_local": {
         "language": "fr",
         "text": "Seul le Tarif Bleu réglementé, option Base, est inclus. Les options Heures Creuses et Tempo sont ignorées. Les prix sont des montants toutes taxes comprises, alors que la TVA réelle est de 5,5 % sur l'abonnement et de 20 % sur l'énergie."
       },
-      "tariffs": 5
+      "tariffs": 28
     },
     "GB": {
       "availability": "available",

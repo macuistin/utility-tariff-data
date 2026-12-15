@@ -118,6 +118,22 @@
         }
       }
     },
+    "bfe": {
+      "name": "Swiss Federal Office of Energy (reference price)",
+      "tariffs": {
+        "reference-market-price-solar": {
+          "direction": "export",
+          "name": "Reference market price for solar power (a reference, not what an operator pays)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2f3924c657673318874e2947ec4ab89d6a11dc6013291fa14f3f216e2e3c26a3",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "bkw": {
       "name": "BKW Energie AG",
       "tariffs": {

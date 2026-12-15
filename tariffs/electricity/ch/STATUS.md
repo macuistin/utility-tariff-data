@@ -1,11 +1,11 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-15
 
 # Switzerland: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Grid operators' standard household tariffs are held where the regulator's figures show one rate for all hours, with energy, grid, metering, the federal levy and the municipal charge included. Where an operator prices day and night apart or by season, the tariff is held only when the operator's own tariff file gives the hours and the regulator's figures confirm it. The others are not held. Two utilities are held from their own tariff files without metering and municipal charges, so a bill priced from them is below a real bill.
-- Held: 232 providers and 232 tariffs. 232 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 233 providers and 233 tariffs. 233 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Last updated: 2026-12-08
 | Arni Energie AG | Standard Energie (GV) + Standard (Haushalt) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf9aac7ed66 |
 | Azienda Elettrica Grevasalvas | Tarif 1, NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l8e5f58ea68 |
 | Azienda energia comunale | Tariffa per consumo permanente | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc5df5ad9ee |
+| Swiss Federal Office of Energy (reference price) | Reference market price for solar power (a reference, not what an operator pays) | export | Current | 2026-07-01 | open | 1 | 2026-07-01 | sdc58035624 |
 | BKW Energie AG | Energy Blue + Einheitstarif // Tarif unique | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l59d28d06e4 |
 | Burgergemeinde Eischoll, Elektrizitätswerk | Niederspannung (NS) kleiner 40 A (Haushaltungen) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l71bc1b8dbb |
 | Comune di Bregaglia, Azienda Elettrica | Tariffa 1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la8ae7f2e70 |
