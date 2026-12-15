@@ -1,4 +1,4 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-15
 
 # Philippines: electricity tariff status
 
@@ -10,4 +10,4 @@ Last updated: 2026-12-08
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Meralco | Residential | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | lff15991708 |
+| Meralco | Residential | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lff15991708 |
