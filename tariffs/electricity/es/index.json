@@ -314,7 +314,7 @@
       "name": "energiaelcorteingles.es",
       "tariffs": {
         "beneficiate": {
-          "name": "Benefíciate",
+          "name": "Benefíciate +",
           "revisions": {
             "1": {
               "checksum": "sha256:e076cf31ed20f8899513df8a0abafe865cfa41e17f38c32302825bd545a3bf59",
@@ -324,6 +324,21 @@
             "2": {
               "checksum": "sha256:10984a2be7a5ff983fce38c10877102665ce6f7484fcc378cfeff3bdca0ffb6b",
               "effective_from": "2026-11-29",
+              "effective_to": "2026-12-15"
+            },
+            "3": {
+              "checksum": "sha256:09a03a2b730fb23e60184f17c7eee64f70933f233cd7cc41c02aca041d4e1095",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        },
+        "despreocupate": {
+          "name": "Despreocúpate +",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9442ed3a190a1d4241b4ae1b5004a1ccf04e880d57cb9f4227a2ad5df5d726ad",
+              "effective_from": "2026-11-18",
               "effective_to": null
             }
           }
@@ -359,6 +374,11 @@
             "2": {
               "checksum": "sha256:cb0226040c4bcffe8a8f60cfc71bfebc580892614ad0775b683844627fdf296d",
               "effective_from": "2026-11-29",
+              "effective_to": "2026-12-15"
+            },
+            "3": {
+              "checksum": "sha256:80b1b7d20f84a519da14e530c3f49d92f62f62833abf95e90aeb9de21aa6bf99",
+              "effective_from": "2026-12-15",
               "effective_to": null
             }
           }
@@ -389,6 +409,11 @@
             "2": {
               "checksum": "sha256:5dc07b136ebbcc8a87763fdc9dece553ef3001eeeea8b78494377b3f38d3094f",
               "effective_from": "2026-11-29",
+              "effective_to": "2026-12-15"
+            },
+            "3": {
+              "checksum": "sha256:cf40f396063045f05e2640a40ab226a85360f0daf7373701c487aa655cbf82ff",
+              "effective_from": "2026-12-15",
               "effective_to": null
             }
           }
@@ -404,6 +429,11 @@
             "2": {
               "checksum": "sha256:04e17271197ef3560b2b5847f0f820147001af0b1f45d931438c173646842b45",
               "effective_from": "2026-11-29",
+              "effective_to": "2026-12-15"
+            },
+            "3": {
+              "checksum": "sha256:35ef4b90baff2ccd2541f5958371f1c1509a75ad701be9564d412a3493755241",
+              "effective_from": "2026-12-15",
               "effective_to": null
             }
           }
@@ -419,6 +449,11 @@
             "2": {
               "checksum": "sha256:3a46c313e966c8e5647f7b32cd8806917e9968d53586e048d4fbcaaf73c7aee4",
               "effective_from": "2026-11-29",
+              "effective_to": "2026-12-15"
+            },
+            "3": {
+              "checksum": "sha256:62ac7504d6f8672b264e3ee808bf97f38f53b4250dfef4944a1f769bddb87564",
+              "effective_from": "2026-12-15",
               "effective_to": null
             }
           }
@@ -434,6 +469,11 @@
             "2": {
               "checksum": "sha256:d30232a9ecba2690c281eda5d5585b317df903693c65fd4bc191f556848903fc",
               "effective_from": "2026-11-29",
+              "effective_to": "2026-12-15"
+            },
+            "3": {
+              "checksum": "sha256:a9eefc77d183ea04f1e79ee1e0d3b8fb9c0b1822abd97c3e6cab185c084e9bff",
+              "effective_from": "2026-12-15",
               "effective_to": null
             }
           }
@@ -447,9 +487,9 @@
           "name": "Tarifa Plana Lanzamiento",
           "revisions": {
             "1": {
-              "checksum": "sha256:7c3f64dbc213b239d017ea44c13c354ebe773e135ce6b125c9df6ab2f0c81cc9",
+              "checksum": "sha256:b9a5f5b1d5bd87a3711150e21d8d0dc3712900cdb38c49087c010d7d22d65d27",
               "effective_from": "2026-10-11",
-              "effective_to": null
+              "effective_to": "2026-12-15"
             }
           }
         },
@@ -457,9 +497,9 @@
           "name": "Tarifa Precio por Periodo",
           "revisions": {
             "1": {
-              "checksum": "sha256:013c8015e0587a48bdba0657d1ffa8096b4bf5ae106214e0d20466b954341397",
+              "checksum": "sha256:8ba2035bf1bf0050a51750063d42caf7f7db545da82d8ac61dc78637ae9d9773",
               "effective_from": "2026-11-10",
-              "effective_to": null
+              "effective_to": "2026-12-15"
             }
           }
         }
@@ -479,6 +519,11 @@
             "2": {
               "checksum": "sha256:e8da24044de754eceb6c2ca82dd2579acc90d9e1264af6b9e7dbf15d9144ed2a",
               "effective_from": "2026-11-29",
+              "effective_to": "2026-12-15"
+            },
+            "3": {
+              "checksum": "sha256:3915c86ad0cc76eaab9862e193fa42de297e3459ab5b8a157974100746827967",
+              "effective_from": "2026-12-15",
               "effective_to": null
             }
           }
@@ -494,6 +539,11 @@
             "2": {
               "checksum": "sha256:762365d5c79e6b4e913691119d17a965fa996c7a45dcc3a433bae55c1846968c",
               "effective_from": "2026-11-29",
+              "effective_to": "2026-12-15"
+            },
+            "3": {
+              "checksum": "sha256:e33e0f9cdf65963a0c800006db0bc0443bddaace7745939b7d71e34e58fc3645",
+              "effective_from": "2026-12-15",
               "effective_to": null
             }
           }
@@ -669,6 +719,11 @@
             "2": {
               "checksum": "sha256:e4e6cb79e7562f17657e4166c919b5ef08a370bad0b3f59e5d752a518826679c",
               "effective_from": "2026-11-29",
+              "effective_to": "2026-12-10"
+            },
+            "3": {
+              "checksum": "sha256:5c3551e86c03beb2c61082e727e292e9d98fcee1cb844a2349ac2324473f1004",
+              "effective_from": "2026-12-10",
               "effective_to": null
             }
           }
@@ -699,6 +754,11 @@
             "2": {
               "checksum": "sha256:9499159222c860d49896dff0f4a7a74e6b39c0177ef686e88521a7c387bae9ab",
               "effective_from": "2026-11-29",
+              "effective_to": "2026-12-10"
+            },
+            "3": {
+              "checksum": "sha256:326c72e74f595191781731d478c12e16ef5ff2baabcef96538beec6311394702",
+              "effective_from": "2026-12-10",
               "effective_to": null
             }
           }
@@ -850,6 +910,11 @@
               "checksum": "sha256:13f5f785e5e436fd9eb9a8ff755ca9207c11fcd47d24812ce74ea355c72a92fc",
               "effective_from": "2026-11-29",
               "effective_to": "2026-12-04"
+            },
+            "3": {
+              "checksum": "sha256:7e388edb9d482b35ffa5b919cc8cec62ccce8194585d640a9e5527c712d3ed8c",
+              "effective_from": "2026-12-15",
+              "effective_to": null
             }
           }
         },
@@ -865,6 +930,11 @@
               "checksum": "sha256:e1f9408b2acb85930d5665d55cc47e35cf62e21323ae8cfca52381092c0d96e7",
               "effective_from": "2026-11-29",
               "effective_to": "2026-12-04"
+            },
+            "3": {
+              "checksum": "sha256:c601b8bf4b5a24a869ade9c678f7b32fdd81bea870f2906ae2f699d4edb1853e",
+              "effective_from": "2026-12-15",
+              "effective_to": null
             }
           }
         }
@@ -1070,6 +1140,11 @@
             "3": {
               "checksum": "sha256:8b44f276bb2c2df467448cf54b456857c648070861f941cac80bbec2664ce24b",
               "effective_from": "2026-12-02",
+              "effective_to": "2026-12-15"
+            },
+            "4": {
+              "checksum": "sha256:5f1232e236ab78ffa75203be2d38bc878a5ae61712d812347b46db8e5983b3b1",
+              "effective_from": "2026-12-15",
               "effective_to": null
             }
           }
@@ -1102,6 +1177,11 @@
             "3": {
               "checksum": "sha256:482086c8c9544e93c0a17870b4aaf83ce0a39622cc267aa943d73e1d2587d285",
               "effective_from": "2026-12-02",
+              "effective_to": "2026-12-15"
+            },
+            "4": {
+              "checksum": "sha256:24d5856a23bb4abe4880bb619865925e8717559d6b9abb2779024e98194cf717",
+              "effective_from": "2026-12-15",
               "effective_to": null
             }
           }

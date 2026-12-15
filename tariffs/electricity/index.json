@@ -271,7 +271,7 @@
     },
     "ES": {
       "availability": "partial",
-      "checksum": "sha256:bde5ad120d31aeddfd48e904c82b18ad1f72df72d5a465dff2e0127c4cdbbdd3",
+      "checksum": "sha256:c81a12e8858fff41e1cca5e040d2c75393537ccead1323668c4852574c87ea5d",
       "path": "es/index.json",
       "providers": 30,
       "reason": "Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Only the energy prices by period are held, with VAT and the electricity tax on them. The power term, priced per kW of contracted power per year and billed by the day, is not held, nor are the meter rental, the social bonus financing and promotions, so a bill is short of those. Indexed offers (PVPC), offers with the supplier's own hours, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.",
@@ -279,7 +279,7 @@
         "language": "es",
         "text": "Se incluyen las ofertas de precio fijo para hogares (2.0TD) del comparador de la CNMC, para la Península y las Illes Balears. Solo se guardan los precios de la energía por periodo, con el IVA y el impuesto sobre la electricidad. No se guarda el término de potencia, que se fija por kW contratado y año y se factura por días, ni el alquiler del contador, la financiación del bono social y las promociones, así que la factura no los incluye. No se incluyen las ofertas indexadas (PVPC), las de horarios propios del comercializador, ni Canarias, Ceuta y Melilla. Los precios son los que figuran en el comparador, que pueden ir por detrás de la web del comercializador."
       },
-      "tariffs": 69
+      "tariffs": 70
     },
     "ET": {
       "availability": "partial",
@@ -416,7 +416,7 @@
     },
     "IT": {
       "availability": "partial",
-      "checksum": "sha256:044fe3b33355566c13aaba0bb6ca34ea6ef7df77569f8ed33ebd6e18f6e293a6",
+      "checksum": "sha256:63510543f7743fc1de776d507ae13089171f4aea61d4c60cf77679d6504557c8",
       "complete_bill": true,
       "path": "it/index.json",
       "providers": 3,
