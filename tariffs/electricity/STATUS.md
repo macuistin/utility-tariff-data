@@ -19,6 +19,7 @@ Last updated: 2026-12-02
 | Bulgaria | BG | partial | 2026-11-26 | [BG](bg/STATUS.md) |
 | Cameroon | CM | partial | 2026-11-18 | [CM](cm/STATUS.md) |
 | Canada | CA | partial | 2026-11-17 | [CA](ca/STATUS.md) |
+| China | CN | partial | 2026-12-13 | [CN](cn/STATUS.md) |
 | Chile | CL | partial | 2026-12-01 | [CL](cl/STATUS.md) |
 | Colombia | CO | partial | 2026-11-27 | [CO](co/STATUS.md) |
 | Croatia | HR | partial | 2026-12-01 | [HR](hr/STATUS.md) |

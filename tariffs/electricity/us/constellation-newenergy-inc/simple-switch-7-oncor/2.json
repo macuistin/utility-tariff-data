@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Simple Switch 7, Oncor",
+  "provider": "Constellation Newenergy Inc",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-09",
+  "source": {
+    "id": "s27e907fdee",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0562"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -40,15 +40,9 @@
       "percent": "$country.vat_percent"
     }
   },
-  "supplier_pages": {
-    "electrohold": "https://electrohold.bg/bg/sales/fiksirani-planove-ot-elektrohold-prodazhbi/",
-    "energo-pro": "https://www.energo-pro.bg/bitovi-klienti/ceni-tarifi",
-    "evn": "https://www.evn.bg/Home/Electricity/FreeMarket.aspx"
-  },
   "providers": {
     "electrohold": {
       "name": "Electrohold Prodazhbi",
-      "supplier_page": "https://electrohold.bg/bg/sales/fiksirani-planove-ot-elektrohold-prodazhbi/",
       "tariffs": {
         "household-day-night": {
           "name": "Regulated household, day and night",
@@ -74,7 +68,6 @@
     },
     "energo-pro": {
       "name": "ENERGO-PRO Prodazhbi",
-      "supplier_page": "https://www.energo-pro.bg/bitovi-klienti/ceni-tarifi",
       "tariffs": {
         "household-day-night": {
           "name": "Regulated household, day and night",
@@ -100,7 +93,6 @@
     },
     "evn": {
       "name": "EVN Bulgaria Elektrosnabdyavane",
-      "supplier_page": "https://www.evn.bg/Home/Electricity/FreeMarket.aspx",
       "tariffs": {
         "household-day-night": {
           "name": "Regulated household, day and night",

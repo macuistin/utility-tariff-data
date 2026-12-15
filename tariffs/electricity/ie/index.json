@@ -36,22 +36,9 @@
       "percent": "$country.vat_percent"
     }
   },
-  "supplier_pages": {
-    "bord-gais-energy": "https://www.bordgaisenergy.ie/home/our-tariffs",
-    "ecopower": "https://ecopower.ie/ecopower-supply/",
-    "electric-ireland": "https://www.electricireland.ie/switch/new-customer/price-plans",
-    "energia": "https://www.energia.ie/about-energia/our-tariffs",
-    "flogas": "https://www.flogas.ie/price-plans/",
-    "pinergy": "https://pinergy.ie/home-electricity/",
-    "prepaypower": "https://www.prepaypower.ie/why-switch/switch-now",
-    "sse-airtricity": "https://www.sseairtricity.com/ie/home/help-centre/our-tariffs",
-    "waterpower": "https://www.waterpower.ie/service/electricity-supply/",
-    "yuno-energy": "https://yunoenergy.ie/price-plans"
-  },
   "providers": {
     "bord-gais-energy": {
       "name": "Bord Gais Energy",
-      "supplier_page": "https://www.bordgaisenergy.ie/home/our-tariffs",
       "tariffs": {
         "bord-gais-energy-microgen-export": {
           "direction": "export",
@@ -332,7 +319,6 @@
     },
     "ecopower": {
       "name": "Ecopower",
-      "supplier_page": "https://ecopower.ie/ecopower-supply/",
       "tariffs": {
         "ecopower-24-hour": {
           "name": "24 Hour",
@@ -422,7 +408,6 @@
     },
     "electric-ireland": {
       "name": "Electric Ireland",
-      "supplier_page": "https://www.electricireland.ie/switch/new-customer/price-plans",
       "tariffs": {
         "electric-ireland-dynamic": {
           "name": "Dynamic",
@@ -634,7 +619,6 @@
     },
     "energia": {
       "name": "Energia",
-      "supplier_page": "https://www.energia.ie/about-energia/our-tariffs",
       "tariffs": {
         "energia-24-hour": {
           "name": "24 Hour",
@@ -892,7 +876,6 @@
     },
     "flogas": {
       "name": "Flogas",
-      "supplier_page": "https://www.flogas.ie/price-plans/",
       "tariffs": {
         "flogas-microgen-export": {
           "direction": "export",
@@ -949,7 +932,6 @@
     },
     "pinergy": {
       "name": "Pinergy",
-      "supplier_page": "https://pinergy.ie/home-electricity/",
       "tariffs": {
         "pinergy-microgen-export": {
           "direction": "export",
@@ -986,7 +968,6 @@
     },
     "prepaypower": {
       "name": "PrePay Power",
-      "supplier_page": "https://www.prepaypower.ie/why-switch/switch-now",
       "tariffs": {
         "prepaypower-dynamic": {
           "name": "Dynamic",
@@ -1040,7 +1021,6 @@
     },
     "sse-airtricity": {
       "name": "Sse Airtricity",
-      "supplier_page": "https://www.sseairtricity.com/ie/home/help-centre/our-tariffs",
       "tariffs": {
         "sse-airtricity-1-year-smart-day-night-peak": {
           "name": "1 Year Smart Day/Night/Peak",
@@ -1127,7 +1107,6 @@
     },
     "waterpower": {
       "name": "Waterpower",
-      "supplier_page": "https://www.waterpower.ie/service/electricity-supply/",
       "tariffs": {
         "waterpower-domestic-24-hour-e-bill": {
           "name": "Domestic 24 Hour (E-Bill)",
@@ -1185,7 +1164,6 @@
     },
     "yuno-energy": {
       "name": "Yuno Energy",
-      "supplier_page": "https://yunoenergy.ie/price-plans",
       "tariffs": {
         "yuno-energy-dynamic": {
           "name": "Dynamic",

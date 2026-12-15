@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Daisy 12, AEP Texas Central",
+  "provider": "BKV Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-11",
+  "source": {
+    "id": "l91c05ee911",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.06078"
+      },
+      "standing": "0"
+    }
+  }
+}

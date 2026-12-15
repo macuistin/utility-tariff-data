@@ -42,44 +42,9 @@
       "percent": "$country.vat_percent"
     }
   },
-  "supplier_pages": {
-    "andel-energi": "https://andelenergi.dk/el/",
-    "aura": "https://www.aura.dk/el/",
-    "bornholms-energi": "https://beof.dk/vores-el/bliv-kunde/",
-    "cerius-a-s": "https://cerius.dk/priser/",
-    "dansk-stroem": "https://danskstrom.dk/",
-    "dinel-a-s": "https://www.dinel.dk/priser-og-bestemmelser/hvad-skal-private-elkunder-betale-i-nettarif/",
-    "elektrus-a-s": "https://elektrus.dk/priser",
-    "elnet-midt-a-s": "https://www.elnetmidt.dk/priser/",
-    "energi-viborg": "https://www.energiviborg.dk/tilmeld/",
-    "energidrift": "https://energidrift.dk/prisblad/",
-    "energix": "https://www.energix.dk/bliv-kunde/",
-    "enly": "https://www.enly.dk/strom-til-fast-pris",
-    "ewii-energi": "https://www.ewii.dk/privat/el/",
-    "fair-stroem": "https://tilmeld.fairstrom.dk/",
-    "hammel-elforsyning-net-a-s": "https://hammelelforsyning.dk/hl/informationer/priser/privat.aspx",
-    "jysk-energi": "https://jyskenergi.dk/el/skift-elselskab/",
-    "l-net-a-s": "https://www.l-net.dk/priser-og-gebyrer/",
-    "noe-net-a-s": "https://noe.dk/prisblad/",
-    "nord-energi-net-a-s": "https://nordenerginet.dk/priser-og-vilkaar/",
-    "norlys-energi": "https://norlys.dk/el/skift-elaftale/",
-    "ok": "https://www.ok.dk/privat/produkter/el/bestil-ok-el",
-    "radius-elnet-a-s": "https://radiuselnet.dk/priser/",
-    "rah-net-a-s": "https://rahnet.dk/priser/nettariffer/",
-    "ravdex-a-s": "https://ravdex.dk/priser",
-    "sefenergi": "https://sefenergi.dk/privat/el/el-aftaler/",
-    "sunds-net-a-m-b-a": "https://www.sundsnet.dk/priser-vilkaar/priser/",
-    "trefor-el-net-a-s": "https://www.trefor.dk/priser/",
-    "trefor-el-net-oest-a-s": "https://www.trefor.dk/priser/",
-    "ungstrom": "https://tilmeld.ungstrom.dk/",
-    "veksel-a-s": "https://www.veksel.dk/priser/",
-    "verdo-go-green": "https://el.verdo.com/privat/elaftale/fleksibel-elaftale",
-    "vores-elnet-a-s": "https://www.voreselnet.dk/priser"
-  },
   "providers": {
     "andel-energi": {
       "name": "Andel Energi",
-      "supplier_page": "https://andelenergi.dk/el/",
       "tariffs": {
         "fastenergi-12-479-0": {
           "component": "supply",
@@ -143,7 +108,6 @@
     },
     "aura": {
       "name": "AURA",
-      "supplier_page": "https://www.aura.dk/el/",
       "tariffs": {
         "aura-fastel-5108-0": {
           "component": "supply",
@@ -193,7 +157,6 @@
     },
     "bornholms-energi": {
       "name": "Bornholms Energi",
-      "supplier_page": "https://beof.dk/vores-el/bliv-kunde/",
       "tariffs": {
         "maanedsenergi-577-0": {
           "component": "supply",
@@ -215,7 +178,6 @@
     },
     "cerius-a-s": {
       "name": "Cerius A/S",
-      "supplier_page": "https://cerius.dk/priser/",
       "tariffs": {
         "cerius-a-s-30tr-c-et": {
           "component": "network",
@@ -237,7 +199,6 @@
     },
     "dansk-stroem": {
       "name": "Dansk Strøm",
-      "supplier_page": "https://danskstrom.dk/",
       "tariffs": {
         "fast-rabat-331-0": {
           "component": "supply",
@@ -254,7 +215,6 @@
     },
     "dinel-a-s": {
       "name": "Dinel A/S",
-      "supplier_page": "https://www.dinel.dk/priser-og-bestemmelser/hvad-skal-private-elkunder-betale-i-nettarif/",
       "tariffs": {
         "dinel-a-s-tcl-100-02": {
           "component": "network",
@@ -276,7 +236,6 @@
     },
     "elektrus-a-s": {
       "name": "Elektrus A/S",
-      "supplier_page": "https://elektrus.dk/priser",
       "tariffs": {
         "elektrus-a-s-6000091": {
           "component": "network",
@@ -298,7 +257,6 @@
     },
     "elnet-midt-a-s": {
       "name": "Elnet Midt A/S",
-      "supplier_page": "https://www.elnetmidt.dk/priser/",
       "tariffs": {
         "elnet-midt-a-s-t3001": {
           "component": "network",
@@ -363,7 +321,6 @@
     },
     "energi-viborg": {
       "name": "Energi Viborg",
-      "supplier_page": "https://www.energiviborg.dk/tilmeld/",
       "tariffs": {
         "dit-el-5095-0": {
           "component": "supply",
@@ -413,7 +370,6 @@
     },
     "energidrift": {
       "name": "Energidrift",
-      "supplier_page": "https://energidrift.dk/prisblad/",
       "tariffs": {
         "fastpris-180-0": {
           "component": "supply",
@@ -435,7 +391,6 @@
     },
     "energix": {
       "name": "EnergiX",
-      "supplier_page": "https://www.energix.dk/bliv-kunde/",
       "tariffs": {
         "fast-x-615-0": {
           "component": "supply",
@@ -458,7 +413,6 @@
     },
     "enly": {
       "name": "ENLY",
-      "supplier_page": "https://www.enly.dk/strom-til-fast-pris",
       "tariffs": {
         "groen-fast-245-0": {
           "component": "supply",
@@ -481,7 +435,6 @@
     },
     "ewii-energi": {
       "name": "EWII Energi",
-      "supplier_page": "https://www.ewii.dk/privat/el/",
       "tariffs": {
         "fastpris-583-0": {
           "component": "supply",
@@ -504,7 +457,6 @@
     },
     "fair-stroem": {
       "name": "Fair Strøm",
-      "supplier_page": "https://tilmeld.fairstrom.dk/",
       "tariffs": {
         "fair-fast-698-0": {
           "component": "supply",
@@ -547,7 +499,6 @@
     },
     "hammel-elforsyning-net-a-s": {
       "name": "Hammel Elforsyning Net A/S",
-      "supplier_page": "https://hammelelforsyning.dk/hl/informationer/priser/privat.aspx",
       "tariffs": {
         "hammel-elforsyning-net-a-s-c-tarif": {
           "component": "network",
@@ -569,7 +520,6 @@
     },
     "jysk-energi": {
       "name": "Jysk Energi",
-      "supplier_page": "https://jyskenergi.dk/el/skift-elselskab/",
       "tariffs": {
         "fast-groen-stroem-317-0": {
           "component": "supply",
@@ -655,7 +605,6 @@
     },
     "l-net-a-s": {
       "name": "L-Net A/S",
-      "supplier_page": "https://www.l-net.dk/priser-og-gebyrer/",
       "tariffs": {
         "l-net-a-s-3000": {
           "component": "network",
@@ -814,7 +763,6 @@
     },
     "noe-net-a-s": {
       "name": "NOE Net A/S",
-      "supplier_page": "https://noe.dk/prisblad/",
       "tariffs": {
         "noe-net-a-s-30030": {
           "component": "network",
@@ -836,7 +784,6 @@
     },
     "nord-energi-net-a-s": {
       "name": "Nord Energi Net A/S",
-      "supplier_page": "https://nordenerginet.dk/priser-og-vilkaar/",
       "tariffs": {
         "nord-energi-net-a-s-tac": {
           "component": "network",
@@ -858,7 +805,6 @@
     },
     "norlys-energi": {
       "name": "Norlys Energi",
-      "supplier_page": "https://norlys.dk/el/skift-elaftale/",
       "tariffs": {
         "fastel-1-aar-476-0": {
           "component": "supply",
@@ -972,7 +918,6 @@
     },
     "ok": {
       "name": "OK",
-      "supplier_page": "https://www.ok.dk/privat/produkter/el/bestil-ok-el",
       "tariffs": {
         "ok-el-fastpris-481-0": {
           "component": "supply",
@@ -994,7 +939,6 @@
     },
     "radius-elnet-a-s": {
       "name": "Radius Elnet A/S",
-      "supplier_page": "https://radiuselnet.dk/priser/",
       "tariffs": {
         "radius-elnet-a-s-dt-c-01": {
           "component": "network",
@@ -1016,7 +960,6 @@
     },
     "rah-net-a-s": {
       "name": "RAH Net A/S",
-      "supplier_page": "https://rahnet.dk/priser/nettariffer/",
       "tariffs": {
         "rah-net-a-s-rah-c": {
           "component": "network",
@@ -1038,7 +981,6 @@
     },
     "ravdex-a-s": {
       "name": "Ravdex A/S",
-      "supplier_page": "https://ravdex.dk/priser",
       "tariffs": {
         "ravdex-a-s-nt-c": {
           "component": "network",
@@ -1060,7 +1002,6 @@
     },
     "sefenergi": {
       "name": "SEFEnergi",
-      "supplier_page": "https://sefenergi.dk/privat/el/el-aftaler/",
       "tariffs": {
         "aarstidsel-fastpris-3-mdr-595-0": {
           "component": "supply",
@@ -1093,7 +1034,6 @@
     },
     "sunds-net-a-m-b-a": {
       "name": "Sunds Net A.m.b.a",
-      "supplier_page": "https://www.sundsnet.dk/priser-vilkaar/priser/",
       "tariffs": {
         "sunds-net-a-m-b-a-sef-nt-05": {
           "component": "network",
@@ -1136,7 +1076,6 @@
     },
     "trefor-el-net-a-s": {
       "name": "TREFOR El-net A/S",
-      "supplier_page": "https://www.trefor.dk/priser/",
       "tariffs": {
         "trefor-el-net-a-s-c": {
           "component": "network",
@@ -1158,7 +1097,6 @@
     },
     "trefor-el-net-oest-a-s": {
       "name": "TREFOR El-net Øst A/S",
-      "supplier_page": "https://www.trefor.dk/priser/",
       "tariffs": {
         "trefor-el-net-oest-a-s-46": {
           "component": "network",
@@ -1180,7 +1118,6 @@
     },
     "ungstrom": {
       "name": "Ungstrom",
-      "supplier_page": "https://tilmeld.ungstrom.dk/",
       "tariffs": {
         "fastpris-privat-320-0": {
           "component": "supply",
@@ -1208,7 +1145,6 @@
     },
     "veksel-a-s": {
       "name": "Veksel A/S",
-      "supplier_page": "https://www.veksel.dk/priser/",
       "tariffs": {
         "veksel-a-s-nt-01": {
           "component": "network",
@@ -1246,7 +1182,6 @@
     },
     "verdo-go-green": {
       "name": "Verdo Go Green",
-      "supplier_page": "https://el.verdo.com/privat/elaftale/fleksibel-elaftale",
       "tariffs": {
         "fast-kvartalspris-541-0": {
           "component": "supply",
@@ -1274,7 +1209,6 @@
     },
     "vores-elnet-a-s": {
       "name": "Vores Elnet A/S",
-      "supplier_page": "https://www.voreselnet.dk/priser",
       "tariffs": {
         "vores-elnet-a-s-tnt1009": {
           "component": "network",

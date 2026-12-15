@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Daisy 6, Lubbock Power and Light",
+  "provider": "BKV Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-11",
+  "source": {
+    "id": "l55257036d7",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.05743"
+      },
+      "standing": "0"
+    }
+  }
+}

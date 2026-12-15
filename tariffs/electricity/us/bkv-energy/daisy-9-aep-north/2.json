@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Daisy 9, AEP Texas North",
+  "provider": "BKV Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-11",
+  "source": {
+    "id": "l990b46d25d",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.06765"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "country": "CN",
+  "currency": "CNY",
+  "timezone": "Asia/Shanghai",
+  "vat_percent": "13",
+  "availability": "partial",
+  "reason": "Only the residential tiered price of the Shantou power supply bureau of China Southern Power Grid, in yuan a kWh with taxes included, with its summer and other-month tier limits, from the bureau's price list effective 1 December 2021. China sets household prices by province and supply area, so this is one area of one province.",
+  "reason_local": {
+    "language": "zh",
+    "text": "目前只收录南方电网广东汕头供电局的居民阶梯电价（元/千瓦时，含税），按夏季和非夏季分档电量，依据2021年12月1日起执行的电价价目表。中国居民电价按省和供电区域分别制定，此处仅为一个省的一个供电区域。"
+  },
+  "complete_bill": true,
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": true
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}
