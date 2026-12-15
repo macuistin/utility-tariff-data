@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "name": "Residential, tiered price (one household, one meter)",
+  "provider": "China Southern Power Grid, Shantou power supply bureau",
+  "effective_from": "2021-12-01",
+  "source": {
+    "id": "s3e2e5a653d",
+    "url": "https://powercompare.org/country/cn/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "other_months": {
+          "bands": [
+            "Other months"
+          ],
+          "blocks": {
+            "tier_1": {
+              "from_kwh": "0",
+              "price": "0.67886875",
+              "upto_kwh": "200"
+            },
+            "tier_2": {
+              "from_kwh": "200",
+              "price": "0.72886875",
+              "upto_kwh": "400"
+            },
+            "tier_3": {
+              "from_kwh": "400",
+              "price": "0.97886875"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "summer": {
+          "bands": [
+            "Summer"
+          ],
+          "blocks": {
+            "tier_1": {
+              "from_kwh": "0",
+              "price": "0.67886875",
+              "upto_kwh": "260"
+            },
+            "tier_2": {
+              "from_kwh": "260",
+              "price": "0.72886875",
+              "upto_kwh": "600"
+            },
+            "tier_3": {
+              "from_kwh": "600",
+              "price": "0.97886875"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Other months"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Summer"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Other months": "0.678869",
+        "Summer": "0.678869"
+      },
+      "standing": "0"
+    }
+  }
+}

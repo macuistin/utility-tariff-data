@@ -37,5 +37,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "csg-shantou": {
+      "name": "China Southern Power Grid, Shantou power supply bureau",
+      "tariffs": {
+        "residential-tiered": {
+          "name": "Residential, tiered price (one household, one meter)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c217be5f74371b99cf6fbe4cc060038b062e75fa3a66856c84fef4f851e056cc",
+              "effective_from": "2021-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

@@ -5,7 +5,7 @@ Last updated: 2026-12-15
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.
-- Held: 159 providers and 521 tariffs. 520 current, 0 upcoming, 1 ended, as of the date above.
+- Held: 161 providers and 529 tariffs. 528 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -102,6 +102,7 @@ Last updated: 2026-12-15
 | Cedar Falls Utilities | Residential Service EL-100 | import | Current | 2026-01-01 | open | 2 | 2026-12-02 | l568a439312 |
 | CenterPoint Energy Houston Electric | Residential delivery charges | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | l5fa7302f41 |
 | Central Electric Membership Corporation | Residential All Electric Service Single Phase | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | lde1f53251c |
+| Central Hudson Gas & Electric | Residential Service S.C. No. 1 | import | Current | 2026-11-11 | open | 1 | 2026-11-11 | s9f4e35fe90 |
 | Chariot Energy | Chariot Choice 24, Oncor | import | Current | 2026-11-18 | open | 2 | 2026-12-11 | s27e907fdee |
 | Chariot Energy | Chariot Choice 36, Oncor | import | Current | 2026-11-02 | open | 2 | 2026-12-11 | s27e907fdee |
 | Chariot Energy | Chariot Freedom, AEP Texas Central | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | lab0e090fd7 |
@@ -338,6 +339,12 @@ Last updated: 2026-12-15
 | Mountain Parks Electric, Inc | General Service Whole House Time of Use (Residential) | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | l4665e930ac |
 | Nevada Power Company dba NV Energy | RS Residential Service | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8997c66da9 |
 | New Hampshire Electric Cooperative | Residential Basic Single Phase, Rate B (up to 400 amps) | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | lc3618a7665 |
+| Niagara Mohawk Power Corp. | Residential and Farm Service S.C. No. 1, zone A - West (Frontier) | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | s9f4e35fe90 |
+| Niagara Mohawk Power Corp. | Residential and Farm Service S.C. No. 1, zone B - Genesee (Genesee) | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | s9f4e35fe90 |
+| Niagara Mohawk Power Corp. | Residential and Farm Service S.C. No. 1, zone C - Central (Central) | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | s9f4e35fe90 |
+| Niagara Mohawk Power Corp. | Residential and Farm Service S.C. No. 1, zone D - North (Adirondack) | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | s9f4e35fe90 |
+| Niagara Mohawk Power Corp. | Residential and Farm Service S.C. No. 1, zone E - Mohawk Valley (Utica) | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | s9f4e35fe90 |
+| Niagara Mohawk Power Corp. | Residential and Farm Service S.C. No. 1, zone F - Capital (Capital) | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | s9f4e35fe90 |
 | Niagara Mohawk Power Corp. | SC1- Zone B | import | Current | 2025-01-30 | open | 1 | 2025-01-30 | la037526753 |
 | Niagara Mohawk Power Corp. | SC1- Zone C | import | Current | 2025-01-30 | open | 1 | 2025-01-30 | l2de988d5d2 |
 | Northern Indiana Public Service Company | Rate 611 Rate for Electric Service Residential | import | Current | 2026-03-01 | open | 1 | 2026-03-01 | l0d34c3f21c |
@@ -377,6 +384,7 @@ Last updated: 2026-12-15
 | PECO Energy Company | PECO delivery, Rate R Residence Service | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l86618ebfdd |
 | Peninsula Light Company | Residential | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | l14c08b7536 |
 | Piedmont Electric Membership Corporation | Residential Service Schedule RS | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | l44ca1d9672 |
+| Portland General Electric | Residential Time of Day (Schedule 7) | import | Current | 2026-07-08 | open | 1 | 2026-07-08 | s1439ef0447 |
 | Potomac Edison Maryland | Potomac Edison Maryland Residential SOS, Schedule R electric supply charge | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | ld890fae965 |
 | Potomac Edison Maryland | Potomac Edison Maryland delivery, Residential Service Schedule R | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | ld890fae965 |
 | The Potomac Edison Company | Residential Service Rate Schedule R | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | l71025a58ff |

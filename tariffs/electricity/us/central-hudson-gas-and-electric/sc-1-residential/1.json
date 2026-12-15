@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "name": "Residential Service S.C. No. 1",
+  "provider": "Central Hudson Gas & Electric",
+  "regions": [
+    "US-NY"
+  ],
+  "effective_from": "2026-11-11",
+  "source": {
+    "id": "s9f4e35fe90",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "bill_credit": {
+          "amount": "-0.00438",
+          "kind": "per_kwh"
+        },
+        "decoupling": {
+          "amount": "0.00242",
+          "kind": "per_kwh"
+        },
+        "earnings_adjustment": {
+          "amount": "-0.00004",
+          "kind": "per_kwh"
+        },
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.14554"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "24",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        },
+        "load_management": {
+          "amount": "0.00006",
+          "kind": "per_kwh"
+        },
+        "merchant_function": {
+          "amount": "0.00333",
+          "kind": "per_kwh"
+        },
+        "rate_adjustment": {
+          "amount": "0.00509",
+          "kind": "per_kwh"
+        },
+        "supply": {
+          "amount": "0.07761",
+          "kind": "per_kwh"
+        },
+        "system_benefits": {
+          "amount": "0.00446",
+          "kind": "per_kwh"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.14554"
+      },
+      "standing": "0"
+    }
+  }
+}

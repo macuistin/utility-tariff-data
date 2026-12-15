@@ -177,16 +177,16 @@
     },
     "CN": {
       "availability": "partial",
-      "checksum": "sha256:3aab3a7e46ec923da0630c82b6ec2d4a8fd833219d588a24cb675b64c538d176",
+      "checksum": "sha256:9f231423dfcb8f384f5821365d98de45f129a0246ad59e95f60c3350608f632c",
       "complete_bill": true,
       "path": "cn/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the residential tiered price of the Shantou power supply bureau of China Southern Power Grid, in yuan a kWh with taxes included, with its summer and other-month tier limits, from the bureau's price list effective 1 December 2021. China sets household prices by province and supply area, so this is one area of one province.",
       "reason_local": {
         "language": "zh",
         "text": "目前只收录南方电网广东汕头供电局的居民阶梯电价（元/千瓦时，含税），按夏季和非夏季分档电量，依据2021年12月1日起执行的电价价目表。中国居民电价按省和供电区域分别制定，此处仅为一个省的一个供电区域。"
       },
-      "tariffs": 0
+      "tariffs": 1
     },
     "CO": {
       "availability": "partial",
@@ -822,11 +822,11 @@
     },
     "US": {
       "availability": "partial",
-      "checksum": "sha256:2b5f07808c2b0550908b513f8b596bdafb54716d23c0924138b5d8dbaa2c1cf2",
+      "checksum": "sha256:4e7886e69215fa10e91bdabe631b5e4d5d2dba209d7c3c1fffbe8d261be834a0",
       "path": "us/index.json",
-      "providers": 159,
+      "providers": 161,
       "reason": "Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.",
-      "tariffs": 521
+      "tariffs": 529
     },
     "UY": {
       "availability": "partial",

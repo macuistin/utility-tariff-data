@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "Residential Time of Day (Schedule 7)",
+  "provider": "Portland General Electric",
+  "timezone": "America/Los_Angeles",
+  "regions": [
+    "US-OR"
+  ],
+  "effective_from": "2026-07-08",
+  "source": {
+    "id": "s1439ef0447",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Off-peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "07:00-17:00",
+      "name": "Mid-peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "17:00-21:00",
+      "name": "On-peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Mid-peak": "0.167",
+        "Off-peak": "0.0893",
+        "On-peak": "0.4313"
+      },
+      "standing": "0.427397"
+    }
+  }
+}
