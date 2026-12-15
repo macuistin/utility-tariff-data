@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Monthly market price of electricity (RCEm), net billing",
+  "provider": "PSE",
+  "direction": "export",
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "l5637e80691",
+    "url": "https://powercompare.org/country/pl/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Export"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Export": "0.75906"
+      }
+    }
+  }
+}
