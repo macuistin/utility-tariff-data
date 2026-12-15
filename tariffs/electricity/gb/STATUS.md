@@ -1,4 +1,4 @@
-Last updated: 2026-12-12
+Last updated: 2026-12-15
 
 # United Kingdom: electricity tariff status
 
@@ -65,7 +65,7 @@ Last updated: 2026-12-12
 | Good Energy | Good Energy Heat Pump Fix 18m Dec26 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | lc138656d82 |
 | Good Energy | Solar Savings Exclusive | export | Current | 2025-05-06 | open | 1 | 2025-05-06 | l53f65f1a20 |
 | Good Energy | Solar Savings | export | Current | 2026-11-24 | open | 1 | 2026-11-24 | l70749d3b53 |
-| Good Energy | Good Energy Standard | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | lf4d07a8c6a |
+| Good Energy | Good Energy Standard | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | sca21a158da |
 | Good Energy | Zapmap Exclusive EV Bundle Dec26 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | l09f7d43bac |
 | Good Energy | Zapmap Exclusive EV Bundle Nov26 | import | Ended | 2026-10-30 | 2026-11-25 | 1 | 2026-10-30 | l32bb1598f4 |
 | Octopus Energy | Agile Octopus October 2024 v1 | import | Current | 2026-11-17 | open | 2 | 2026-11-21 | le42b7422b6 |
