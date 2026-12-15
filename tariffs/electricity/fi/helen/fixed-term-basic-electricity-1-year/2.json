@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Fixed-term Basic Electricity, 1 year, energy and basic fee (supply)",
+  "provider": "Helen",
+  "component": "supply",
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "lf46192489d",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.08756972"
+      },
+      "standing": "0.156918"
+    }
+  }
+}

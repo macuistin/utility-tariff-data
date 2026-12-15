@@ -1,4 +1,4 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-15
 
 # Finland: electricity tariff status
 
@@ -14,6 +14,6 @@ Last updated: 2026-12-08
 | Elenia | Night transmission, network and electricity tax | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | lea6a1c8c58 |
 | Elenia | Seasonal transmission, network and electricity tax | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | lea6a1c8c58 |
 | Helen | Basic Electricity, continuous, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | lf46192489d |
-| Helen | Fixed-term Basic Electricity, 1 year, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | lf46192489d |
-| Helen | Fixed-term Basic Electricity, 2 years, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | lf46192489d |
-| Helen | Fixed-term Basic Electricity, 6 months, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | lf46192489d |
+| Helen | Fixed-term Basic Electricity, 1 year, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 2 | 2026-12-15 | lf46192489d |
+| Helen | Fixed-term Basic Electricity, 2 years, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 2 | 2026-12-15 | lf46192489d |
+| Helen | Fixed-term Basic Electricity, 6 months, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 2 | 2026-12-15 | lf46192489d |
