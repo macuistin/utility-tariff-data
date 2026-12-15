@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-15
 
 # United Kingdom: water tariff status
 
@@ -7,18 +7,18 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Affinity Water | Metered water supply (Affinity Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
-| Bournemouth Water | Metered water supply (Bournemouth Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
-| Bristol Water | Metered water supply (Bristol Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
-| Hafren Dyfrdwy | Metered water supply (Hafren Dyfrdwy) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
-| Hafren Dyfrdwy | Metered water supply and sewerage (Hafren Dyfrdwy) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
-| Northumbrian Water | Metered water supply (Northumbrian Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
-| Northumbrian Water | Metered water supply and sewerage (Northumbrian Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
-| Severn Trent Water | Metered water supply (Severn Trent Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
-| Severn Trent Water | Metered water supply and sewerage (Severn Trent Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
-| South West Water | Metered water supply (South West Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
-| South West Water | Metered water supply and sewerage (South West Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
-| United Utilities | Metered water supply (United Utilities) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-united-utilities-water |
-| United Utilities | Metered water supply and sewerage (United Utilities) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-united-utilities-water |
-| Yorkshire Water | Metered water supply (Yorkshire Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
-| Yorkshire Water | Metered water supply and sewerage (Yorkshire Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | gb-water-charges |
+| Affinity Water | Metered water supply (Affinity Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | lf47c75958d |
+| Bournemouth Water | Metered water supply (Bournemouth Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l7819998acd |
+| Bristol Water | Metered water supply (Bristol Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | ldef2d8db64 |
+| Hafren Dyfrdwy | Metered water supply (Hafren Dyfrdwy) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | lb25c3d91b6 |
+| Hafren Dyfrdwy | Metered water supply and sewerage (Hafren Dyfrdwy) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | lb25c3d91b6 |
+| Northumbrian Water | Metered water supply (Northumbrian Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l18873e6928 |
+| Northumbrian Water | Metered water supply and sewerage (Northumbrian Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l18873e6928 |
+| Severn Trent Water | Metered water supply (Severn Trent Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l88d3482779 |
+| Severn Trent Water | Metered water supply and sewerage (Severn Trent Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l88d3482779 |
+| South West Water | Metered water supply (South West Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l9d7f018078 |
+| South West Water | Metered water supply and sewerage (South West Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l9d7f018078 |
+| United Utilities | Metered water supply (United Utilities) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l3f55013e04 |
+| United Utilities | Metered water supply and sewerage (United Utilities) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l3f55013e04 |
+| Yorkshire Water | Metered water supply (Yorkshire Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l9e0cacbd32 |
+| Yorkshire Water | Metered water supply and sewerage (Yorkshire Water) | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | l9e0cacbd32 |

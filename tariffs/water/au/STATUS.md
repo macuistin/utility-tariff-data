@@ -1,4 +1,4 @@
-Last updated: 2026-11-29
+Last updated: 2026-12-15
 
 # Australia: water tariff status
 
@@ -7,15 +7,15 @@ Last updated: 2026-11-29
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Hunter Water | Residential house, water and sewerage | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-hunter-water |
-| Hunter Water | Residential house, water only | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-hunter-water |
-| SA Water | Residential water supply (SA Water, state-wide) | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-sa-water |
-| South East Water | Residential water and sewerage, owner | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-vic-water |
-| South East Water | Residential water only, owner | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-vic-water |
-| South East Water | Residential water and sewerage, renter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-vic-water |
-| South East Water | Residential water only, renter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-vic-water |
-| Sydney Water | Residential water and wastewater | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-sydney-water |
-| Yarra Valley Water | Residential water and sewerage, owner | import | Current | 2026-07-01 | open | 2 | 2026-11-29 | au-vic-water |
-| Yarra Valley Water | Residential water only, owner | import | Current | 2026-07-01 | open | 2 | 2026-11-29 | au-vic-water |
-| Yarra Valley Water | Residential water and sewerage, renter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-vic-water |
-| Yarra Valley Water | Residential water only, renter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | au-vic-water |
+| Hunter Water | Residential house, water and sewerage | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | la95bba29ab |
+| Hunter Water | Residential house, water only | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | la95bba29ab |
+| SA Water | Residential water supply (SA Water, state-wide) | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l8c754ba266 |
+| South East Water | Residential water and sewerage, owner | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l3bc9b149a7 |
+| South East Water | Residential water only, owner | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l3bc9b149a7 |
+| South East Water | Residential water and sewerage, renter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l3bc9b149a7 |
+| South East Water | Residential water only, renter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l3bc9b149a7 |
+| Sydney Water | Residential water and wastewater | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lfe95b020ff |
+| Yarra Valley Water | Residential water and sewerage, owner | import | Current | 2026-07-01 | open | 2 | 2026-11-29 | l6a6040208c |
+| Yarra Valley Water | Residential water only, owner | import | Current | 2026-07-01 | open | 2 | 2026-11-29 | l6a6040208c |
+| Yarra Valley Water | Residential water and sewerage, renter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l6a6040208c |
+| Yarra Valley Water | Residential water only, renter | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l6a6040208c |

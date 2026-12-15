@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-15
 
 # Singapore: water tariff status
 
@@ -7,4 +7,4 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PUB | Domestic potable water (PUB, Singapore) | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | sg-pub-water |
+| PUB | Domestic potable water (PUB, Singapore) | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | lbe88a0e295 |

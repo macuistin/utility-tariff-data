@@ -1,4 +1,4 @@
-Last updated: 2026-11-28
+Last updated: 2026-12-15
 
 # Ireland: water tariff status
 
@@ -7,5 +7,5 @@ Last updated: 2026-11-28
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Uisce Éireann | Metered water, non-domestic | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | ie-uisce-eireann |
-| Uisce Éireann | Metered water and wastewater, non-domestic | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | ie-uisce-eireann |
+| Uisce Éireann | Metered water, non-domestic | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8060c3a2b7 |
+| Uisce Éireann | Metered water and wastewater, non-domestic | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8060c3a2b7 |

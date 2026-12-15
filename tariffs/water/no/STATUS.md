@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-15
 
 # Norway: water tariff status
 
@@ -7,196 +7,196 @@ Last updated: 2026-12-02
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Oslo - Oslove kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Eigersund kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Stavanger kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Sandnes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Bjerkreim kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hå kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Klepp kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Time kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Gjesdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Sola kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Randaberg kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Strand kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hjelmeland kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Suldal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Sauda kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Bokn kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Tysvær kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Karmøy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Vindafjord kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Kristiansund kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Molde kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Herøy (Møre og Romsdal) kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Ulstein kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hareid kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Ørsta kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Stranda kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Rauma kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Aukra kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Averøy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Gjemnes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Surnadal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Smøla kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Aure kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Volda kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Fjord kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hustadvika kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Haram kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Bodø kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Narvik kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Bindal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Vega kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Vevelstad kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Alstahaug kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Leirfjord kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Dønna kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Træna kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Meløy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Gildeskål kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Beiarn kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Saltdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Fauske - Fuossko kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Sørfold kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Steigen kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Lødingen kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Evenes - Evenássi kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hadsel kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Øksnes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Andøy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Moskenes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hamarøy - Hábmer kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Sarpsborg kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Skiptvet kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Indre Østfold kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Bærum kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Ullensaker kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Lørenskog kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Aurskog-Høland kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Nes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Gjerdrum kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Nittedal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Lunner kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Jevnaker kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Nannestad kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Eidsvoll kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hurdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Kongsberg kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hole kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Nesbyen kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Gol kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hemsedal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Ål kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hol kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Sigdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Flesberg kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Rollag kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Nore og Uvdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Kongsvinger kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Lillehammer kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Gjøvik kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Sør-Odal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Åsnes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Våler (Innlandet) kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Elverum kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Trysil kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Stor-Elvdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Engerdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Tolga kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Tynset kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Alvdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Folldal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Os kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Dovre kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Lesja kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Skjåk kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Lom kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Vågå kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Nord-Fron kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Sør-Fron kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Ringebu kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Øyer kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Østre Toten kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Gran kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Søndre Land kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Vang kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Færder kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Notodden kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Nome kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Midt-Telemark kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Seljord kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hjartdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Tinn kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Kviteseid kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Tokke kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Vinje kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Risør kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Grimstad kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Arendal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Kristiansand kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Lindesnes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Farsund kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Froland kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Lillesand kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Åmli kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Bygland kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Bykle kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Vennesla kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Åseral kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Sirdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Bergen kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Kinn kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Etne kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Bømlo kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Fitjar kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Kvinnherad kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Ullensvang kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Voss kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Bjørnafjorden kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Austevoll kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Askøy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Vaksdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Osterøy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Alver kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Austrheim kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hyllestad kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Høyanger kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Sogndal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Stad kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Gloppen kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Stryn kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Trondheim - Tråante kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Frøya kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Oppdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Rennebu kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Midtre Gauldal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Melhus kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Malvik kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Selbu kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Tydal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Meråker kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Snåase - Snåsa kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Grong kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Høylandet kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Indre Fosen kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Hitra kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Ørland kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Orkland kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Tromsø kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Harstad - Hárstták kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Kvæfjord kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Dielddanuorri - Tjeldsund kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Bardu kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Lyngen - Ivgu - Yykeä kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Alta kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Sør-Varanger kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Vadsø kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Kárášjohka - Karasjok kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Måsøy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Lebesby kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Gamvik kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Deatnu - Tana kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Berlevåg kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Båtsfjord kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
-| Vardø kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | no-ssb-water |
+| Oslo - Oslove kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Eigersund kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Stavanger kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Sandnes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Bjerkreim kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hå kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Klepp kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Time kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Gjesdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Sola kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Randaberg kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Strand kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hjelmeland kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Suldal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Sauda kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Bokn kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Tysvær kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Karmøy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Vindafjord kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Kristiansund kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Molde kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Herøy (Møre og Romsdal) kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Ulstein kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hareid kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Ørsta kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Stranda kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Rauma kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Aukra kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Averøy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Gjemnes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Surnadal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Smøla kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Aure kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Volda kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Fjord kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hustadvika kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Haram kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Bodø kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Narvik kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Bindal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Vega kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Vevelstad kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Alstahaug kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Leirfjord kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Dønna kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Træna kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Meløy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Gildeskål kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Beiarn kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Saltdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Fauske - Fuossko kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Sørfold kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Steigen kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Lødingen kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Evenes - Evenássi kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hadsel kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Øksnes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Andøy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Moskenes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hamarøy - Hábmer kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Sarpsborg kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Skiptvet kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Indre Østfold kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Bærum kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Ullensaker kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Lørenskog kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Aurskog-Høland kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Nes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Gjerdrum kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Nittedal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Lunner kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Jevnaker kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Nannestad kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Eidsvoll kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hurdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Kongsberg kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hole kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Nesbyen kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Gol kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hemsedal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Ål kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hol kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Sigdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Flesberg kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Rollag kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Nore og Uvdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Kongsvinger kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Lillehammer kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Gjøvik kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Sør-Odal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Åsnes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Våler (Innlandet) kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Elverum kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Trysil kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Stor-Elvdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Engerdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Tolga kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Tynset kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Alvdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Folldal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Os kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Dovre kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Lesja kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Skjåk kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Lom kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Vågå kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Nord-Fron kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Sør-Fron kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Ringebu kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Øyer kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Østre Toten kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Gran kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Søndre Land kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Vang kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Færder kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Notodden kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Nome kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Midt-Telemark kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Seljord kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hjartdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Tinn kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Kviteseid kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Tokke kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Vinje kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Risør kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Grimstad kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Arendal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Kristiansand kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Lindesnes kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Farsund kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Froland kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Lillesand kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Åmli kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Bygland kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Bykle kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Vennesla kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Åseral kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Sirdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Bergen kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Kinn kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Etne kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Bømlo kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Fitjar kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Kvinnherad kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Ullensvang kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Voss kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Bjørnafjorden kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Austevoll kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Askøy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Vaksdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Osterøy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Alver kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Austrheim kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hyllestad kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Høyanger kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Sogndal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Stad kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Gloppen kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Stryn kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Trondheim - Tråante kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Frøya kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Oppdal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Rennebu kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Midtre Gauldal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Melhus kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Malvik kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Selbu kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Tydal kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Meråker kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Snåase - Snåsa kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Grong kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Høylandet kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Indre Fosen kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Hitra kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Ørland kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Orkland kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Tromsø kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Harstad - Hárstták kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Kvæfjord kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Dielddanuorri - Tjeldsund kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Bardu kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Lyngen - Ivgu - Yykeä kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Alta kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Sør-Varanger kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Vadsø kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Kárášjohka - Karasjok kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Måsøy kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Lebesby kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Gamvik kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Deatnu - Tana kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Berlevåg kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Båtsfjord kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |
+| Vardø kommune | Metered household, water and wastewater | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l639468ed06 |

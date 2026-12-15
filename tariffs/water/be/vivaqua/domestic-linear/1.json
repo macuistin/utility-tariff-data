@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "Domestic linear rate, Brussels-Capital Region",
+  "provider": "VIVAQUA",
+  "service": "water",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "se24e04ff58",
+    "url": "https://powercompare.org/country/be/water/"
+  },
+  "bands": [
+    {
+      "name": "Water and sanitation"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Water and sanitation": "5.35"
+      },
+      "standing": "0.110219"
+    }
+  }
+}
