@@ -119,6 +119,25 @@
       "name": "Tocantins"
     }
   },
+  "supplier_pages": {
+    "cemig-d": "https://www.cemig.com.br/valores-e-tarifas/",
+    "cooperalianca": "https://www.cooperalianca.com.br/informacoes-tecnicas/tarifas",
+    "copel-dis": "https://www.copel.com/site/copel-distribuicao/tarifas-de-energia-eletrica/",
+    "edp-es": "https://www.edp.com.br/tarifas-vigentes/",
+    "edp-sp": "https://www.edp.com.br/tarifas-vigentes/",
+    "eflul": "https://www.eflul.com.br/tarifas",
+    "eletrocar": "https://www.eletrocar.com.br/consumidor/ver/25/tarifas-precos",
+    "elfsm": "https://portal.elfsm.com.br/",
+    "enel-rj": "https://www.enel.com.br/pt/Para_Voce/enel-ligacao-nova.html",
+    "enel-sp": "https://www.enel.com.br/pt/Para_Voce/enel-ligacao-nova.html",
+    "hidropan": "https://www.hidropan.com.br/tarifas/",
+    "muxenergia": "https://www.muxenergia.com.br/",
+    "neoenergia-brasilia": "https://www.neoenergia.com/web/brasilia",
+    "neoenergia-coelba": "https://www.neoenergia.com/web/bahia",
+    "neoenergia-cosern": "https://www.neoenergia.com/web/rn",
+    "neoenergia-elektro": "https://www.neoenergia.com/web/sp",
+    "neoenergia-pernambuco": "https://www.neoenergia.com/web/pernambuco"
+  },
   "providers": {
     "amazonas-energia": {
       "name": "Amazonas Energia",
@@ -158,6 +177,7 @@
     },
     "cemig-d": {
       "name": "Cemig-D",
+      "supplier_page": "https://www.cemig.com.br/valores-e-tarifas/",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -209,6 +229,7 @@
     },
     "cooperalianca": {
       "name": "Cooperaliança",
+      "supplier_page": "https://www.cooperalianca.com.br/informacoes-tecnicas/tarifas",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -227,6 +248,7 @@
     },
     "copel-dis": {
       "name": "Copel-DIS",
+      "supplier_page": "https://www.copel.com/site/copel-distribuicao/tarifas-de-energia-eletrica/",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -347,6 +369,7 @@
     },
     "edp-es": {
       "name": "EDP ES",
+      "supplier_page": "https://www.edp.com.br/tarifas-vigentes/",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -365,6 +388,7 @@
     },
     "edp-sp": {
       "name": "EDP SP",
+      "supplier_page": "https://www.edp.com.br/tarifas-vigentes/",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -401,6 +425,7 @@
     },
     "eflul": {
       "name": "Eflul",
+      "supplier_page": "https://www.eflul.com.br/tarifas",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -419,6 +444,7 @@
     },
     "eletrocar": {
       "name": "Eletrocar",
+      "supplier_page": "https://www.eletrocar.com.br/consumidor/ver/25/tarifas-precos",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -437,6 +463,7 @@
     },
     "elfsm": {
       "name": "ELFSM",
+      "supplier_page": "https://portal.elfsm.com.br/",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -455,6 +482,7 @@
     },
     "enel-rj": {
       "name": "Enel RJ",
+      "supplier_page": "https://www.enel.com.br/pt/Para_Voce/enel-ligacao-nova.html",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -473,6 +501,7 @@
     },
     "enel-sp": {
       "name": "Enel SP",
+      "supplier_page": "https://www.enel.com.br/pt/Para_Voce/enel-ligacao-nova.html",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -722,6 +751,7 @@
     },
     "hidropan": {
       "name": "Hidropan",
+      "supplier_page": "https://www.hidropan.com.br/tarifas/",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -758,6 +788,7 @@
     },
     "muxenergia": {
       "name": "MuxEnergia",
+      "supplier_page": "https://www.muxenergia.com.br/",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -776,6 +807,7 @@
     },
     "neoenergia-brasilia": {
       "name": "Neoenergia Brasília",
+      "supplier_page": "https://www.neoenergia.com/web/brasilia",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -794,6 +826,7 @@
     },
     "neoenergia-coelba": {
       "name": "Neoenergia Coelba",
+      "supplier_page": "https://www.neoenergia.com/web/bahia",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -812,6 +845,7 @@
     },
     "neoenergia-cosern": {
       "name": "Neoenergia Cosern",
+      "supplier_page": "https://www.neoenergia.com/web/rn",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -830,6 +864,7 @@
     },
     "neoenergia-elektro": {
       "name": "Neoenergia Elektro",
+      "supplier_page": "https://www.neoenergia.com/web/sp",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",
@@ -849,6 +884,7 @@
     },
     "neoenergia-pernambuco": {
       "name": "Neoenergia Pernambuco",
+      "supplier_page": "https://www.neoenergia.com/web/pernambuco",
       "tariffs": {
         "residential-b1": {
           "name": "Residential conventional (B1)",

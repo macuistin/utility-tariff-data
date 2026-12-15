@@ -255,9 +255,21 @@
       ]
     }
   },
+  "supplier_pages": {
+    "british-gas": "https://www.britishgas.co.uk/energy.html",
+    "ecotricity": "https://www.ecotricity.co.uk/your-green-energy/our-tariffs",
+    "edf": "https://www.edfenergy.com/gas-and-electricity/price-cap-predictions",
+    "eon-next": "https://www.eonnext.com/tariffs",
+    "good-energy": "https://www.goodenergy.co.uk/good-energy-tariffs/",
+    "octopus-energy": "https://octopus.energy/smart/",
+    "ofgem-price-cap": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-and-standing-charges-explained",
+    "ovo-energy": "https://www.ovoenergy.com/home-energy-plans/switch-energy-supplier",
+    "utility-warehouse": "https://uw.co.uk/energy"
+  },
   "providers": {
     "british-gas": {
       "name": "British Gas",
+      "supplier_page": "https://www.britishgas.co.uk/energy.html",
       "tariffs": {
         "export-extra-export": {
           "direction": "export",
@@ -339,6 +351,7 @@
     },
     "ecotricity": {
       "name": "Ecotricity",
+      "supplier_page": "https://www.ecotricity.co.uk/your-green-energy/our-tariffs",
       "tariffs": {
         "smart-export": {
           "direction": "export",
@@ -355,6 +368,7 @@
     },
     "edf": {
       "name": "EDF",
+      "supplier_page": "https://www.edfenergy.com/gas-and-electricity/price-cap-predictions",
       "tariffs": {
         "edf-simply-fixed-2yr-jan2029": {
           "name": "Simply Fixed 2Yr Jan29",
@@ -585,6 +599,7 @@
     },
     "eon-next": {
       "name": "E.ON Next",
+      "supplier_page": "https://www.eonnext.com/tariffs",
       "tariffs": {
         "eon-next-next-direct-fixed-18m-v2": {
           "name": "Next Direct Fixed 18m v2",
@@ -837,6 +852,7 @@
     },
     "good-energy": {
       "name": "Good Energy",
+      "supplier_page": "https://www.goodenergy.co.uk/good-energy-tariffs/",
       "tariffs": {
         "18m-exclusive-renewal-fix-nov26": {
           "name": "Good Energy 18m Exclusive Renewal Fix Nov26",
@@ -984,6 +1000,7 @@
     },
     "octopus-energy": {
       "name": "Octopus Energy",
+      "supplier_page": "https://octopus.energy/smart/",
       "tariffs": {
         "octopus-agile-24-10-01": {
           "name": "Agile Octopus October 2024 v1",
@@ -1767,6 +1784,7 @@
     },
     "ofgem-price-cap": {
       "name": "Ofgem price cap",
+      "supplier_page": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-and-standing-charges-explained",
       "tariffs": {
         "ofgem-cap-direct-debit-and-other": {
           "name": "Price cap, direct debit and other, single rate",
@@ -1817,6 +1835,7 @@
     },
     "ovo-energy": {
       "name": "OVO",
+      "supplier_page": "https://www.ovoenergy.com/home-energy-plans/switch-energy-supplier",
       "tariffs": {
         "seg-beyond-exclusive-export": {
           "direction": "export",
@@ -1965,6 +1984,7 @@
     },
     "utility-warehouse": {
       "name": "Utility Warehouse",
+      "supplier_page": "https://uw.co.uk/energy",
       "tariffs": {
         "ev-double-gold": {
           "name": "EV Double Gold",

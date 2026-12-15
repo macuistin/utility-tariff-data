@@ -37,9 +37,13 @@
       }
     }
   },
+  "supplier_pages": {
+    "eeu": "https://www.eeu.gov.et/en/tariffs"
+  },
   "providers": {
     "eeu": {
       "name": "Ethiopian Electric Utility",
+      "supplier_page": "https://www.eeu.gov.et/en/tariffs",
       "tariffs": {
         "residential-postpaid": {
           "name": "Residential, postpaid meter",

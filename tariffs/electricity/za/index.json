@@ -39,9 +39,13 @@
       "percent": "$country.vat_percent"
     }
   },
+  "supplier_pages": {
+    "eskom": "https://www.eskom.co.za/distribution/tariffs-and-charges/"
+  },
   "providers": {
     "eskom": {
       "name": "Eskom",
+      "supplier_page": "https://www.eskom.co.za/distribution/tariffs-and-charges/",
       "tariffs": {
         "eskom-homelight-20a": {
           "name": "Homelight 20A",

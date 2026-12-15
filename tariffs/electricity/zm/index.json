@@ -39,9 +39,13 @@
       "percent": "$country.vat_percent"
     }
   },
+  "supplier_pages": {
+    "zesco": "https://www.zesco.co.zm/tariff"
+  },
   "providers": {
     "zesco": {
       "name": "ZESCO",
+      "supplier_page": "https://www.zesco.co.zm/tariff",
       "tariffs": {
         "residential": {
           "name": "Residential R1 to R4",

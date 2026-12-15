@@ -32,9 +32,13 @@
       }
     }
   },
+  "supplier_pages": {
+    "iec": "https://www.iec.co.il/"
+  },
   "providers": {
     "iec": {
       "name": "Israel Electric Corporation",
+      "supplier_page": "https://www.iec.co.il/",
       "tariffs": {
         "household-single-phase": {
           "name": "Household uniform tariff, single-phase meter",

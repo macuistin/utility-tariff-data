@@ -185,9 +185,16 @@
       "name": "Okinawa"
     }
   },
+  "supplier_pages": {
+    "chubu-miraiz": "https://miraiz.chuden.co.jp/home/electric/menu/",
+    "hokuriku-electric": "https://www.rikuden.co.jp/electricity_service/kojin_ryokin.html",
+    "kyushu-electric": "https://customer.kyuden.co.jp/ja/electricity/home-plan.html",
+    "tohoku-electric": "https://www.tohoku-epco.co.jp/dprivate/plan/"
+  },
   "providers": {
     "chubu-miraiz": {
       "name": "Chubu Electric Power Miraiz (中部電力ミライズ)",
+      "supplier_page": "https://miraiz.chuden.co.jp/home/electric/menu/",
       "tariffs": {
         "jyuryo-b-10a": {
           "name": "Jūryō dentō B, 10 A (従量電灯B)",
@@ -312,6 +319,7 @@
     },
     "hokuriku-electric": {
       "name": "Hokuriku Electric Power (北陸電力)",
+      "supplier_page": "https://www.rikuden.co.jp/electricity_service/kojin_ryokin.html",
       "tariffs": {
         "jyuryo-b-10a": {
           "name": "Jūryō dentō B, 10 A (従量電灯)",
@@ -653,6 +661,7 @@
     },
     "kyushu-electric": {
       "name": "Kyushu Electric Power (九州電力)",
+      "supplier_page": "https://customer.kyuden.co.jp/ja/electricity/home-plan.html",
       "tariffs": {
         "jyuryo-b-10a": {
           "name": "Jūryō dentō B, 10 A (従量電灯B)",
@@ -943,6 +952,7 @@
     },
     "tohoku-electric": {
       "name": "Tohoku Electric Power (東北電力)",
+      "supplier_page": "https://www.tohoku-epco.co.jp/dprivate/plan/",
       "tariffs": {
         "jyuryo-b-10a": {
           "name": "Jūryō dentō B, 10 A (従量電灯B)",

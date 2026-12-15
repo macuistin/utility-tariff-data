@@ -37,9 +37,13 @@
       "percent": "$country.vat_percent"
     }
   },
+  "supplier_pages": {
+    "sp-group": "https://www.spgroup.com.sg/our-services/utilities/tariff-information"
+  },
   "providers": {
     "sp-group": {
       "name": "SP Group",
+      "supplier_page": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
       "tariffs": {
         "regulated-tariff": {
           "name": "Regulated electricity tariff",
