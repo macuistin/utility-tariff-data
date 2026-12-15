@@ -1,4 +1,4 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-15
 
 # United Kingdom: gas tariff status
 
@@ -52,7 +52,7 @@ Last updated: 2026-12-08
 | Good Energy | Good Energy 18m Exclusive Renewal Fix Nov26 | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | l1db07ad324 |
 | Good Energy | Good Energy 18m Fix Dec26 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | lfb6e97db85 |
 | Good Energy | Good Energy 18m Fix Nov26 | import | Ended | 2026-10-29 | 2026-11-25 | 1 | 2026-10-29 | l20f76e6c25 |
-| Good Energy | Good Energy Standard | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l38a6b34321 |
+| Good Energy | Good Energy Standard | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s48588b03b6 |
 | my london | my london flexible plan | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l1ebedd6641 |
 | Octopus Energy | Octopus 12M Fixed November 2026 v2 | import | Current | 2026-11-21 | open | 1 | 2026-11-21 | l82dd3d6374 |
 | Octopus Energy | Octopus 12M Fixed November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | l20b35254cc |

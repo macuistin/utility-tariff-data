@@ -42,15 +42,6 @@
       "percent": "$country.vat_percent"
     }
   },
-  "supplier_pages": {
-    "andel-energi": "https://andelenergi.dk/el/",
-    "enly": "https://www.enly.dk/strom-til-fast-pris",
-    "norlys": "https://norlys.dk/naturgas/",
-    "ok": "https://www.ok.dk/privat/produkter/el/bestil-ok-el",
-    "sef-energi": "https://sefenergi.dk/privat/naturgas/",
-    "sk-energi": "https://skenergi.dk/bliv-kunde/",
-    "tryg-energi": "https://trygenergi.dk/gas/"
-  },
   "units": {
     "gas": {
       "as_of": "2022-05-02",
@@ -62,7 +53,6 @@
   "providers": {
     "andel-energi": {
       "name": "Andel Energi",
-      "supplier_page": "https://andelenergi.dk/el/",
       "tariffs": {
         "fastprisgas": {
           "name": "FastPrisGas",
@@ -228,7 +218,6 @@
     },
     "enly": {
       "name": "Enly",
-      "supplier_page": "https://www.enly.dk/strom-til-fast-pris",
       "tariffs": {
         "flexgas": {
           "name": "FlexGas",
@@ -249,7 +238,6 @@
     },
     "norlys": {
       "name": "Norlys",
-      "supplier_page": "https://norlys.dk/naturgas/",
       "tariffs": {
         "flexgas": {
           "name": "FlexGas",
@@ -270,7 +258,6 @@
     },
     "ok": {
       "name": "OK",
-      "supplier_page": "https://www.ok.dk/privat/produkter/el/bestil-ok-el",
       "tariffs": {
         "ok-gas-erhverv-variabelpris": {
           "name": "OK Gas Erhverv Variabelpris",
@@ -316,7 +303,6 @@
     },
     "sef-energi": {
       "name": "SEF Energi",
-      "supplier_page": "https://sefenergi.dk/privat/naturgas/",
       "tariffs": {
         "support-energi": {
           "name": "Support Energi",
@@ -332,7 +318,6 @@
     },
     "sk-energi": {
       "name": "SK Energi",
-      "supplier_page": "https://skenergi.dk/bliv-kunde/",
       "tariffs": {
         "flex-naturgas": {
           "name": "Flex Naturgas",
@@ -368,7 +353,6 @@
     },
     "tryg-energi": {
       "name": "Tryg Energi",
-      "supplier_page": "https://trygenergi.dk/gas/",
       "tariffs": {
         "gas-variabel-pris": {
           "name": "Gas variabel pris",
