@@ -4,11 +4,13 @@
   "provider": "Octopus Energy",
   "service": "gas",
   "effective_from": "2026-12-06",
+  "effective_to": "2026-12-14",
   "source": {
     "id": "ld781b9cee7",
     "url": "https://powercompare.org/country/gb/gas/"
   },
   "replaces": "octopus-energy/octopus-oe-fix-18m-26-12-02",
+  "replaced_by": "octopus-energy/octopus-oe-fix-18m-26-12-10",
   "bands": [
     {
       "name": "Single rate"

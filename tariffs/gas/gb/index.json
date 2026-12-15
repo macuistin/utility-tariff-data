@@ -70,11 +70,23 @@
         },
         "co-op-energy-coop-fix-12m-26-12-05": {
           "name": "Co-op 12M Fixed December 2026 v4",
+          "replaced_by": "co-op-energy/co-op-energy-coop-fix-12m-26-12-10",
           "replaces": "co-op-energy/co-op-energy-coop-fix-12m-26-12-02",
           "revisions": {
             "1": {
-              "checksum": "sha256:f56d3dfdea4f5b8a5a6851bb842c2e540b51fe4c39dd91732c063e6c390b660c",
+              "checksum": "sha256:ce2e184035f59abf66fd952ad0d5fd56bd8ce00d337b71a9e15a98259a7fa3a7",
               "effective_from": "2026-12-06",
+              "effective_to": "2026-12-14"
+            }
+          }
+        },
+        "co-op-energy-coop-fix-12m-26-12-10": {
+          "name": "Co-op 12M Fixed December 2026 v5",
+          "replaces": "co-op-energy/co-op-energy-coop-fix-12m-26-12-05",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f0981092661aa6e8c97eb7e6ca92e699e8a5460b3bfe2cc702d01e544a8efb0d",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
@@ -104,11 +116,23 @@
         },
         "co-op-energy-coop-fix-18m-26-12-05": {
           "name": "Co-op 18M Fixed December 2026 v4",
+          "replaced_by": "co-op-energy/co-op-energy-coop-fix-18m-26-12-10",
           "replaces": "co-op-energy/co-op-energy-coop-fix-18m-26-12-02",
           "revisions": {
             "1": {
-              "checksum": "sha256:5a3f67bb0cd8a5fbea211503935952f65d23bebfd6f424da681348e14db20f50",
+              "checksum": "sha256:cf8cd4ada50a4884dd040dfc747fe5f38c9e108fce58f0ece8fa243628b5bc58",
               "effective_from": "2026-12-06",
+              "effective_to": "2026-12-14"
+            }
+          }
+        },
+        "co-op-energy-coop-fix-18m-26-12-10": {
+          "name": "Co-op 18M Fixed December 2026 v5",
+          "replaces": "co-op-energy/co-op-energy-coop-fix-18m-26-12-05",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:837f24830fac7ceb214ed98f3e95fdaff0865659e21ec9297867ef7315e0ab43",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
@@ -119,6 +143,11 @@
             "1": {
               "checksum": "sha256:b16e786792392cb365d368a6325a46b4409bdf3279473f2594047b2e3c3a1fd6",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-14"
+            },
+            "2": {
+              "checksum": "sha256:977b44aaeae9525955e88a86ee79083dd836960204e4de1fba0dc067a3ab7ecd",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
@@ -148,11 +177,23 @@
         },
         "co-op-energy-cp-12m-26-12-05": {
           "name": "Co-op Community Power December 2026 v4",
+          "replaced_by": "co-op-energy/co-op-energy-cp-12m-26-12-10",
           "replaces": "co-op-energy/co-op-energy-cp-12m-26-12-02",
           "revisions": {
             "1": {
-              "checksum": "sha256:3d7680c2af13fee9e4d653ce46322a97873de8fd23837a2efee266621c4c7226",
+              "checksum": "sha256:c4a7e948ecf8e597ad037954342dac8795ea37122594279b02ea8248b9864d2d",
               "effective_from": "2026-12-06",
+              "effective_to": "2026-12-14"
+            }
+          }
+        },
+        "co-op-energy-cp-12m-26-12-10": {
+          "name": "Co-op Community Power December 2026 v5",
+          "replaces": "co-op-energy/co-op-energy-cp-12m-26-12-05",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8dfefd99009ad6600fad6936a2890c139560fa19ffcfb01c9474329313353d9c",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
@@ -182,11 +223,23 @@
         },
         "co-op-energy-cp-18m-26-12-05": {
           "name": "Co-op Community Power 18M Fixed December 2026 v4",
+          "replaced_by": "co-op-energy/co-op-energy-cp-18m-26-12-10",
           "replaces": "co-op-energy/co-op-energy-cp-18m-26-12-02",
           "revisions": {
             "1": {
-              "checksum": "sha256:bf6ba1312d44d5dd556ad5b76e2ccd7ca15308f9a5d12d2d368fbed8d9e1989b",
+              "checksum": "sha256:574709573d8c6299b5b1748593a8e666276192d724792d64619e615c574d8794",
               "effective_from": "2026-12-06",
+              "effective_to": "2026-12-14"
+            }
+          }
+        },
+        "co-op-energy-cp-18m-26-12-10": {
+          "name": "Co-op Community Power 18M Fixed December 2026 v5",
+          "replaces": "co-op-energy/co-op-energy-cp-18m-26-12-05",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5af9b65d3dd996cd136cddb3b2f3ff70c306b74e7915954481c74ef881de5bc0",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
@@ -198,10 +251,22 @@
       "tariffs": {
         "edf-simply-fixed-2yr-jan2029": {
           "name": "Simply Fixed 2Yr Jan29",
+          "replaced_by": "edf/edf-simply-fixed-2yr-jan2029-v2",
           "revisions": {
             "1": {
-              "checksum": "sha256:b028c23cb1d174301b11907857dc819156bcc4410e85df5c22829fcca1fcbd7a",
+              "checksum": "sha256:bed8a31770e38257c9a06518257c2ba8a070a52e121363613788d7ec0e3384c0",
               "effective_from": "2026-12-05",
+              "effective_to": "2026-12-14"
+            }
+          }
+        },
+        "edf-simply-fixed-2yr-jan2029-v2": {
+          "name": "Simply Fixed 2Yr Jan29v2",
+          "replaces": "edf/edf-simply-fixed-2yr-jan2029",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4f1f27a5be04e39c02188b8fccbac43242eb3d82a8a20a3e101dc3596a682254",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
@@ -252,20 +317,44 @@
         },
         "edf-simply-fixed-jan2028": {
           "name": "Simply Fixed Jan28",
+          "replaced_by": "edf/edf-simply-fixed-jan2028-v2",
           "revisions": {
             "1": {
-              "checksum": "sha256:5b584360b77f49429870493e2da5c8332690267a0d8334eaf6bcba6e8643762b",
+              "checksum": "sha256:a4e43042be9386e9d5ad444c6b2277380893d8759008b19a48a33f5fe178cc46",
               "effective_from": "2026-12-05",
+              "effective_to": "2026-12-14"
+            }
+          }
+        },
+        "edf-simply-fixed-jan2028-v2": {
+          "name": "Simply Fixed Jan28v2",
+          "replaces": "edf/edf-simply-fixed-jan2028",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b09cd7b2087e6662ad6c824e135e466654e4edbdcdfafd8822a1aec5bf90fabe",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
         },
         "edf-simply-fixed-jun2028": {
           "name": "Simply Fixed Jun28",
+          "replaced_by": "edf/edf-simply-fixed-jun2028-v2",
           "revisions": {
             "1": {
-              "checksum": "sha256:b87ca4a2ade354aff95700c0026c3ccd9a7af0eab9ed3829ce1c01fb587141b5",
+              "checksum": "sha256:96a853ddc1b20c84d66073cbd8bbc191c01d84373c439accfddda2a65eca394d",
               "effective_from": "2026-12-05",
+              "effective_to": "2026-12-14"
+            }
+          }
+        },
+        "edf-simply-fixed-jun2028-v2": {
+          "name": "Simply Fixed Jun28v2",
+          "replaces": "edf/edf-simply-fixed-jun2028",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fce9f7e3da8685a387abadbf341da6d81bf2fd68b0fbe1095185b2487fd2a04a",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
@@ -626,11 +715,23 @@
         },
         "octopus-oe-fix-12m-26-12-05": {
           "name": "Octopus 12M Fixed December 2026 v4",
+          "replaced_by": "octopus-energy/octopus-oe-fix-12m-26-12-10",
           "replaces": "octopus-energy/octopus-oe-fix-12m-26-12-02",
           "revisions": {
             "1": {
-              "checksum": "sha256:a94566bbbf7fce3c1cc4de0221df3af19392c87aedf7331ea635066b579e217e",
+              "checksum": "sha256:3a5079c5af86fb66d98ee39b982b67b356c3b0167b4f2a30f08ab868827fbd67",
               "effective_from": "2026-12-06",
+              "effective_to": "2026-12-14"
+            }
+          }
+        },
+        "octopus-oe-fix-12m-26-12-10": {
+          "name": "Octopus 12M Fixed December 2026 v5",
+          "replaces": "octopus-energy/octopus-oe-fix-12m-26-12-05",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f1e75f1cac664c2e845e17843bf9326388691a9cee86b5071f6c54fbb45ee71a",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
@@ -670,11 +771,23 @@
         },
         "octopus-oe-fix-18m-26-12-05": {
           "name": "Octopus 18M Fixed December 2026 v4",
+          "replaced_by": "octopus-energy/octopus-oe-fix-18m-26-12-10",
           "replaces": "octopus-energy/octopus-oe-fix-18m-26-12-02",
           "revisions": {
             "1": {
-              "checksum": "sha256:f37ebbf6922341750f45c69a97ad70e66a51b1e9d97747b7a03021cd4d9982da",
+              "checksum": "sha256:ff87aa48018ead9faf030c3ddd60126f308c55734b9e1c62f0748b3659981c80",
               "effective_from": "2026-12-06",
+              "effective_to": "2026-12-14"
+            }
+          }
+        },
+        "octopus-oe-fix-18m-26-12-10": {
+          "name": "Octopus 18M Fixed December 2026 v5",
+          "replaces": "octopus-energy/octopus-oe-fix-18m-26-12-05",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:41b1fd9580e03b8442f4de24f22919cfd2ba9662c82917711d7d4e26bdcf1510",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
