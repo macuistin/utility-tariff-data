@@ -358,10 +358,22 @@
       "tariffs": {
         "edf-simply-fixed-2yr-jan2029": {
           "name": "Simply Fixed 2Yr Jan29",
+          "replaced_by": "edf/edf-simply-fixed-2yr-jan2029-v2",
           "revisions": {
             "1": {
-              "checksum": "sha256:1e82e026f382b39f35d9abc665c952b2264b5037c983dea9ec0f5f4e2be3e991",
+              "checksum": "sha256:e818e43d6ac069e22b4f2bc32417ff7264329acc9c6066aafbc100c6c4078485",
               "effective_from": "2026-12-02",
+              "effective_to": "2026-12-14"
+            }
+          }
+        },
+        "edf-simply-fixed-2yr-jan2029-v2": {
+          "name": "Simply Fixed 2Yr Jan29v2",
+          "replaces": "edf/edf-simply-fixed-2yr-jan2029",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5723104c9b0d59e3db74e89c5d55c05a0d318fc4bb133281b178926c9e384fe0",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
@@ -424,20 +436,44 @@
         },
         "edf-simply-fixed-jan2028": {
           "name": "Simply Fixed Jan28",
+          "replaced_by": "edf/edf-simply-fixed-jan2028-v2",
           "revisions": {
             "1": {
-              "checksum": "sha256:a0049b036e56936dba67dd2b5d16d077e1981643a8adc761a5d1cf8a47cc3b0a",
+              "checksum": "sha256:a30980635c9e7da55f839a22cae50d4bec5fd5c9f4f8680ccfe98c553fa71f59",
               "effective_from": "2026-12-02",
+              "effective_to": "2026-12-14"
+            }
+          }
+        },
+        "edf-simply-fixed-jan2028-v2": {
+          "name": "Simply Fixed Jan28v2",
+          "replaces": "edf/edf-simply-fixed-jan2028",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4b46caf5e6a361b634719f00e43e2762bde450ed7abf27e68b3dc8096679f833",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
         },
         "edf-simply-fixed-jun2028": {
           "name": "Simply Fixed Jun28",
+          "replaced_by": "edf/edf-simply-fixed-jun2028-v2",
           "revisions": {
             "1": {
-              "checksum": "sha256:ecf194db45bf632636712b1384c078c2d59b0bcb8df82e51d3f074b14296eeeb",
+              "checksum": "sha256:65ff419b095424b5f26daf7bff8764b6b4f9e296c1744cd2a5239c2b772081ca",
               "effective_from": "2026-12-03",
+              "effective_to": "2026-12-14"
+            }
+          }
+        },
+        "edf-simply-fixed-jun2028-v2": {
+          "name": "Simply Fixed Jun28v2",
+          "replaces": "edf/edf-simply-fixed-jun2028",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:181e41a9a5d4bd242adf71c7ec9709a4ee68497fcd9f91b214ad4c4571c7ac61",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }

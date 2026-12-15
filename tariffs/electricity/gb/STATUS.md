@@ -5,7 +5,7 @@ Last updated: 2026-12-15
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 12 providers and 163 tariffs. 132 current, 0 upcoming, 31 ended, as of the date above.
+- Held: 12 providers and 166 tariffs. 132 current, 0 upcoming, 34 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,14 +16,17 @@ Last updated: 2026-12-15
 | Co-op Energy | Co-op Smart Export Guarantee Export Only April 2024 v1 | export | Current | 2024-04-05 | open | 1 | 2024-04-05 | le83282ae78 |
 | Co-op Energy | Co-op Smart Export Guarantee November 2020 v1 | export | Current | 2020-11-11 | open | 2 | 2022-02-01 | lcd9d5ca71d |
 | Ecotricity | Smart Export Tariff | export | Current | 2026-11-24 | open | 1 | 2026-11-24 | l9231d79752 |
-| EDF | Simply Fixed 2Yr Jan29 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | l7e0b9baf92 |
+| EDF | Simply Fixed 2Yr Jan29 | import | Ended | 2026-12-02 | 2026-12-14 | 1 | 2026-12-02 | l7e0b9baf92 |
+| EDF | Simply Fixed 2Yr Jan29v2 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | sfba2a4994c |
 | EDF | Simply Fixed 2Yr Nov28v5 | import | Ended | 2026-11-24 | 2026-11-28 | 1 | 2026-11-24 | l0b4ac2d7a1 |
 | EDF | Simply Fixed 2Yr Nov28v6 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | le4ad8adb7d |
 | EDF | Simply Fixed Apr28v4 | import | Ended | 2026-11-24 | 2026-11-25 | 1 | 2026-11-24 | la202127736 |
 | EDF | Simply Fixed Apr28v5 | import | Ended | 2026-11-25 | 2026-11-26 | 1 | 2026-11-25 | lbb52f6ae52 |
 | EDF | Simply Fixed Apr28v6 | import | Current | 2026-11-26 | open | 1 | 2026-11-26 | lf23c7d8b4f |
-| EDF | Simply Fixed Jan28 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | l9d40e76296 |
-| EDF | Simply Fixed Jun28 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l4e96c3ed1d |
+| EDF | Simply Fixed Jan28 | import | Ended | 2026-12-02 | 2026-12-14 | 1 | 2026-12-02 | l9d40e76296 |
+| EDF | Simply Fixed Jan28v2 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | sfba2a4994c |
+| EDF | Simply Fixed Jun28 | import | Ended | 2026-12-03 | 2026-12-14 | 1 | 2026-12-03 | l4e96c3ed1d |
+| EDF | Simply Fixed Jun28v2 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | sfba2a4994c |
 | EDF | Simply Fixed May28 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l9b2e50fd16 |
 | EDF | Simply Fixed Nov27v5 | import | Ended | 2026-11-24 | 2026-11-25 | 1 | 2026-11-24 | l0020176612 |
 | EDF | Simply Fixed Nov27v6 | import | Ended | 2026-11-25 | 2026-11-28 | 1 | 2026-11-25 | lfc26f2b881 |
