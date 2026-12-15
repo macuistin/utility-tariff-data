@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Saml El",
+  "provider": "Energi Viborg",
+  "component": "supply",
+  "effective_from": "2026-12-09",
+  "effective_to": "2026-12-31",
+  "source": {
+    "id": "l7fe47150fc",
+    "url": "https://powercompare.org/country/dk/electricity/"
+  },
+  "prices_include_tax": false,
+  "reprices": 1,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.28"
+      },
+      "standing": "0.394521"
+    }
+  }
+}

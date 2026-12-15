@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "NRGi Kvartal med klima",
+  "provider": "NRGi Elhandel",
+  "component": "supply",
+  "effective_from": "2026-12-11",
+  "effective_to": "2027-04-09",
+  "source": {
+    "id": "l7fe47150fc",
+    "url": "https://powercompare.org/country/dk/electricity/"
+  },
+  "prices_include_tax": false,
+  "reprices": 2,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.322"
+      },
+      "standing": "0.76274"
+    }
+  }
+}

@@ -1,16 +1,16 @@
-Last updated: 2026-12-10
+Last updated: 2026-12-15
 
 # Denmark: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.
-- Held: 45 providers and 68 tariffs. 65 current, 0 upcoming, 3 ended, as of the date above.
+- Held: 45 providers and 68 tariffs. 68 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Andel Energi | FastEnergi 12 | import | Ended | 2026-11-20 | 2026-12-10 | 3 | 2026-12-04 | l7fe47150fc |
-| Andel Energi | FastEnergi 6 | import | Ended | 2026-11-20 | 2026-12-10 | 3 | 2026-12-04 | l7fe47150fc |
+| Andel Energi | FastEnergi 12 | import | Current | 2026-11-20 | 2026-12-17 | 4 | 2026-12-11 | l7fe47150fc |
+| Andel Energi | FastEnergi 6 | import | Current | 2026-11-20 | 2026-12-17 | 4 | 2026-12-11 | l7fe47150fc |
 | Andel Energi | MånedsEnergi | import | Current | 2026-11-01 | 2026-12-31 | 2 | 2026-12-01 | l7fe47150fc |
 | AURA | AURA FastEl | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | l7fe47150fc |
 | AURA | AURA FastEl | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | l7fe47150fc |
@@ -27,8 +27,8 @@ Last updated: 2026-12-10
 | Energi Fyn Handel | KvartalsEl | import | Current | 2025-08-01 | open | 1 | 2025-08-01 | l7fe47150fc |
 | Energi Viborg | Dit El | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | l7fe47150fc |
 | Energi Viborg | Dit El med Klima El | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | l7fe47150fc |
-| Energi Viborg | Saml El | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | l7fe47150fc |
-| Energi Viborg | Saml El Klima | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | l7fe47150fc |
+| Energi Viborg | Saml El | import | Current | 2026-10-01 | 2026-12-31 | 2 | 2026-12-09 | l7fe47150fc |
+| Energi Viborg | Saml El Klima | import | Current | 2026-10-01 | 2026-12-31 | 2 | 2026-12-09 | l7fe47150fc |
 | Energidrift | Fastpris | import | Current | 2026-09-01 | 2027-02-28 | 2 | 2026-12-03 | l7fe47150fc |
 | EnergiX | Fast X+ | import | Current | 2025-09-29 | 2027-09-30 | 2 | 2026-12-03 | l7fe47150fc |
 | ENLY | Grøn Fast | import | Current | 2025-09-19 | 2039-08-01 | 2 | 2026-12-02 | l7fe47150fc |
@@ -51,14 +51,14 @@ Last updated: 2026-12-10
 | Netselskabet Elværk A/S | Nettarif C (5NCFF), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | l06c3f40920 |
 | NOE Net A/S | Nettarif C (30030), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | l06c3f40920 |
 | Nord Energi Net A/S | Nettarif C (TAC), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | l06c3f40920 |
-| Norlys Energi | FastEl 1 år | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l7fe47150fc |
+| Norlys Energi | FastEl 1 år | import | Current | 2026-01-01 | 2027-12-31 | 2 | 2026-01-01 | l7fe47150fc |
 | Norlys Energi | MånedsEl | import | Current | 2026-11-01 | 2026-12-31 | 2 | 2026-12-01 | l7fe47150fc |
 | NRGi Elhandel | NRGi Fast | import | Current | 2025-02-01 | 2027-07-31 | 1 | 2025-02-01 | l7fe47150fc |
-| NRGi Elhandel | NRGi Kvartal | import | Current | 2025-11-08 | 2027-11-12 | 1 | 2025-11-08 | l7fe47150fc |
-| NRGi Elhandel | NRGi Kvartal med klima | import | Current | 2025-11-07 | 2027-04-09 | 2 | 2026-12-02 | l7fe47150fc |
+| NRGi Elhandel | NRGi Kvartal | import | Current | 2025-11-08 | 2027-11-12 | 2 | 2026-12-11 | l7fe47150fc |
+| NRGi Elhandel | NRGi Kvartal med klima | import | Current | 2025-11-07 | 2027-04-09 | 3 | 2026-12-11 | l7fe47150fc |
 | Ørsted Erhverv | Fast MånedsEl +Vind | import | Current | 2026-11-01 | 2026-12-31 | 2 | 2026-12-01 | l7fe47150fc |
 | Ørsted Erhverv | Flexpris | import | Current | 2026-11-01 | 2026-12-31 | 2 | 2026-12-01 | l7fe47150fc |
-| OK | OK El Fastpris | import | Ended | 2026-11-23 | 2026-12-07 | 2 | 2026-11-30 | l7fe47150fc |
+| OK | OK El Fastpris | import | Current | 2026-11-23 | 2026-12-21 | 3 | 2026-12-14 | l7fe47150fc |
 | Radius Elnet A/S | Nettarif C (DT_C_01), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | l06c3f40920 |
 | RAH Net A/S | Nettarif C (RAH-C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | l06c3f40920 |
 | Ravdex A/S | Nettarif C (NT-C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | l06c3f40920 |
