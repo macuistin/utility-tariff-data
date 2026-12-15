@@ -953,6 +953,26 @@
               "effective_to": null
             }
           }
+        },
+        "gold-97-simple": {
+          "name": "Preço Fixo a Prazo, simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bd769be38a7f19f6e857f5dc8e9671708409f63ea7953b30f4d4033121878abd",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "gold-97-two-rate-daily": {
+          "name": "Preço Fixo a Prazo, two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ec9d36c8c3cd41b82150f3db2d27d155e7298a31f8fc6136c5f85a5ecd86e340",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -1424,6 +1444,56 @@
             }
           }
         },
+        "repsol-105-simple": {
+          "name": "VIVA+ Eletricidade DD (VIVA+ Eletricidade - 13% Desc (DD)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:95fcd0421416e6cea5f7d48f751911260b1fa4e46ef0e097d3a7051b95a9f3fe",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-106-simple": {
+          "name": "VIVA+ Eletricidade DD + FE (VIVA+ Eletricidade - 15% Desc (DD + FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3f8b8069dff6ba3db9c56e57a4f9829223055a3e1703c1b5cae7ae6e0f0b1567",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-109-simple": {
+          "name": "VIVA+ Eletricidade (VIVA+ Eletricidade - 5% Desc (Bem-vindo à Repsol)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:09deedde95ebac2d6c5708b0cbf358f220160fb07b9dca15c86e44e68263132d",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-11-simple": {
+          "name": "Tarifa Santander Eletricidade FE (Tarifa Santander Eletricidade - 10% Desc (FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3ad5aed2d6cc16db7923e62838717c7b7ad01b82f43bde1dcad5a828afcaf2ba",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-110-simple": {
+          "name": "VIVA+ Eletricidade FE (VIVA+ Eletricidade - 7% Desc (FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6c3648da123d60220e258e5c8a750eb60ea83791f0f58141da43c594c4b3259c",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
         "repsol-12-simple": {
           "name": "Tarifa Santander Eletricidade DD (Tarifa Santander Eletricidade - 16% Desc (DD)), simple",
           "revisions": {
@@ -1484,12 +1554,82 @@
             }
           }
         },
+        "repsol-139-simple": {
+          "name": "VIVA+ Parcerias Eletricidade FE (VIVA+ Parcerias Eletricidade - 10% Desc (FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b758f3a155e562628b7d20cf0df42e1a2310b20b3ab4042ffe5e98a6af30770d",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-14-simple": {
+          "name": "Tarifa Santander Eletricidade DD (Tarifa Santander Eletricidade - 16% Desc (DD)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9a800b1ca20f021e2d73b06fa13cf16713880f5e761722e568ee6680b696e04e",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-142-simple": {
+          "name": "VIVA+ Parcerias Eletricidade DD (VIVA+ Parcerias Eletricidade - 16% Desc (DD)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0661f417ff36dd567274564b94a1fcf2df7611af193a1c540a31937467c551ad",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-143-simple": {
+          "name": "VIVA+ Parcerias Eletricidade DD + FE (VIVA+ Parcerias Eletricidade - 18% Desc (DD + FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:57c6853da80cbe89db5aa7c849363b609d7c9783e9d24f60b97d430b46402026",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-146-simple": {
+          "name": "VIVA+ Parcerias Eletricidade (VIVA+ Parcerias Eletricidade - 8% Desc), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3fbcf332f81ae0819d84e8fa7103ca258681ba03c4a04e7a3c4875a8a87b4bff",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-15-simple": {
+          "name": "Tarifa Santander Eletricidade DD + FE (Tarifa Santander Eletricidade - 18% Desc (DD + FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1b90c6c84651386a931d9337121d703de4d32107c6bbaeefd416781e3f17d95b",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
         "repsol-16-simple": {
           "name": "Tarifa Santander Eletricidade (Tarifa Santander Eletricidade - 8% Desc), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:f11cf398bc7ca306b6a1f1e990bf9b147f002d560ca57e19744235da9dae8b49",
               "effective_from": "2026-10-19",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-18-simple": {
+          "name": "Tarifa Santander Eletricidade (Tarifa Santander Eletricidade - 8% Desc), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9964f8327b69314554fdde1be75603f01146ffe9365d43710a4f53c17ee45e99",
+              "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
@@ -1524,12 +1664,52 @@
             }
           }
         },
+        "repsol-43-simple": {
+          "name": "Tarifa Vodafone Eletricidade FE (Tarifa Vodafone Eletricidade - 10% Desc (FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:81ed618180e04f49f7653890d693a8431e328717505fcda8eed13a7a98a195ea",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
         "repsol-44-simple": {
           "name": "Tarifa Vodafone Eletricidade (Tarifa Vodafone Eletricidade - 8% Desc), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:c6eae4daf23f283f99cea2bf289d9e71a883827bf2c26a74e2a3aec299068326",
               "effective_from": "2026-10-19",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-46-simple": {
+          "name": "Tarifa Vodafone Eletricidade DD (Tarifa Vodafone Eletricidade - 16% Desc (DD)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:584bc9271b980921216b14538f24c78f085b668a56619ca68d1f26ccb52a219a",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-47-simple": {
+          "name": "Tarifa Vodafone Eletricidade DD + FE (Tarifa Vodafone Eletricidade - 18% Desc (DD + FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:be90d37112b38e36590b6113576d36b2e5e0a3c42f2364c3028f37959e17a8fe",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-50-simple": {
+          "name": "Tarifa Vodafone Eletricidade (Tarifa Vodafone Eletricidade - 8% Desc), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2388d13b3fce712351d3474075aa1b592c814a248da05de313e1310fdb851733",
+              "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
@@ -1555,11 +1735,36 @@
           }
         },
         "repsol-71-simple": {
-          "name": "VIVA Eletricidade DD (VIVA Eletricidade - 8% Desc (DD)), simple",
+          "name": "VIVA Eletricidade DD + FE (VIVA Eletricidade - 10% Desc (DD + FE)), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:be9f14204a02a3f7aad50f752f4238ba334a8979963aef049e15bc4ff880c42c",
               "effective_from": "2026-10-19",
+              "effective_to": "2026-12-03"
+            },
+            "2": {
+              "checksum": "sha256:54651724099896e3248b7274bf9b084e15d7e9bcda0493a4882ba47ef291cbf2",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-74-simple": {
+          "name": "VIVA Eletricidade FE (VIVA Eletricidade - 2% Desc (FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:daaf6ff25b908520c868ba83cde8b95045200863df25afb44d2b64d852d0f42c",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-77-simple": {
+          "name": "VIVA Eletricidade DD (VIVA Eletricidade - 8% Desc (DD)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:662862de09aa43c68af3be01829425f485be25cb789efc235a63a85bfe4ef12a",
+              "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
@@ -1580,6 +1785,26 @@
             "1": {
               "checksum": "sha256:4744c2dc03807c7ae2943f91e57045511f3ead8fe20ef8c61c7eb376420eef3b",
               "effective_from": "2026-10-19",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-94-simple": {
+          "name": "VIVA Eletricidade (VIVA Eletricidade), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:aa96f1d3a563b2c2a460c64266ab04710861c1121ba557aa99d0e6836a15972d",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-94-two-rate-daily": {
+          "name": "VIVA Eletricidade (VIVA Eletricidade), two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b7414ff0889ea8e31daac4afdf07a942244584b0db5db6aeb44dfb22dae659ba",
+              "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
