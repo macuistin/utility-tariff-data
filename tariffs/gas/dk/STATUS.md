@@ -1,4 +1,4 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-16
 
 # Denmark: gas tariff status
 
@@ -7,23 +7,23 @@ Last updated: 2026-12-08
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Andel Energi | FastPrisGas | import | Current | 2026-11-24 | open | 3 | 2026-12-08 | lbb217c7070 |
-| Andel Energi | FastPrisGas Erhverv | import | Current | 2026-11-24 | open | 3 | 2026-12-08 | lbb217c7070 |
-| Andel Energi | MånedsGas | import | Current | 2026-11-24 | open | 2 | 2026-12-08 | lbb217c7070 |
-| Andel Energi | MånedsGas Erhverv | import | Current | 2026-11-24 | open | 2 | 2026-12-08 | lbb217c7070 |
-| DCC Energi | Variabel 6 måneder | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | lbb217c7070 |
-| DCC Energi | Variabel 6 måneder med Basis Service | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | lbb217c7070 |
+| Andel Energi | FastPrisGas | import | Current | 2026-11-24 | open | 4 | 2026-12-16 | lbb217c7070 |
+| Andel Energi | FastPrisGas Erhverv | import | Current | 2026-11-24 | open | 4 | 2026-12-16 | lbb217c7070 |
+| Andel Energi | MånedsGas | import | Current | 2026-11-24 | open | 3 | 2026-12-16 | lbb217c7070 |
+| Andel Energi | MånedsGas Erhverv | import | Current | 2026-11-24 | open | 3 | 2026-12-16 | lbb217c7070 |
+| DCC Energi | Variabel 6 måneder | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | lbb217c7070 |
+| DCC Energi | Variabel 6 måneder med Basis Service | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | lbb217c7070 |
 | Energi Fyn | Flexgas Erhverv | import | Current | 2026-11-24 | open | 2 | 2026-12-08 | lbb217c7070 |
 | Energi Fyn | Flexgas privat | import | Current | 2026-11-24 | open | 2 | 2026-12-08 | lbb217c7070 |
 | Energi Fyn | FynskSupportGas Erhverv | import | Current | 2026-11-24 | open | 2 | 2026-12-08 | lbb217c7070 |
 | Energi Fyn | FysnkSupportGas | import | Current | 2026-11-24 | open | 2 | 2026-12-08 | lbb217c7070 |
 | Enly | FlexGas | import | Current | 2026-11-24 | open | 2 | 2026-12-08 | lbb217c7070 |
 | Norlys | FlexGas | import | Current | 2026-11-24 | open | 2 | 2026-12-08 | lbb217c7070 |
-| OK | OK Gas Erhverv Variabelpris | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | lbb217c7070 |
-| OK | OK Gas Variabelpris | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | lbb217c7070 |
+| OK | OK Gas Erhverv Variabelpris | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | lbb217c7070 |
+| OK | OK Gas Variabelpris | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | lbb217c7070 |
 | Ørsted | Flexpris | import | Current | 2026-11-24 | open | 2 | 2026-12-02 | lbb217c7070 |
 | SEF Energi | Support Energi | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | lbb217c7070 |
-| SK Energi | Flex Naturgas | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | lbb217c7070 |
-| SK Energi | Flex naturgas erhverv | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | lbb217c7070 |
-| SK Energi | Kombi Flex | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | lbb217c7070 |
+| SK Energi | Flex Naturgas | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | lbb217c7070 |
+| SK Energi | Flex naturgas erhverv | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | lbb217c7070 |
+| SK Energi | Kombi Flex | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | lbb217c7070 |
 | Tryg Energi | Gas variabel pris | import | Current | 2026-12-08 | open | 1 | 2026-12-08 | lbb217c7070 |

@@ -42,9 +42,6 @@
       "percent": "$country.vat_percent"
     }
   },
-  "supplier_pages": {
-    "energa-obrot": "https://www.energa.pl/dom/umowy/taryfa"
-  },
   "units": {
     "gas": {
       "display": "kWh"
@@ -53,7 +50,6 @@
   "providers": {
     "energa-obrot": {
       "name": "Energa Obrót",
-      "supplier_page": "https://www.energa.pl/dom/umowy/taryfa",
       "tariffs": {
         "gas-tariff": {
           "name": "Gas tariff, groups W-1 to W-4",

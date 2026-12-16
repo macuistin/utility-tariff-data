@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "OK Gas Erhverv Variabelpris",
+  "provider": "OK",
+  "service": "gas",
+  "customer_class": "commercial",
+  "effective_from": "2026-12-16",
+  "source": {
+    "id": "lbb217c7070",
+    "url": "https://powercompare.org/country/dk/gas/"
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.242905"
+      },
+      "standing": "6.031342"
+    }
+  }
+}
