@@ -42,63 +42,9 @@
       "percent": "$country.vat_percent"
     }
   },
-  "supplier_pages": {
-    "auri": "https://www.auri.at/de/privat/strom/stromanbieter-wechseln.html",
-    "avia-eigl": "https://www.eigl.at/avia-strom/unsere-tarife-50242.html",
-    "avia-seifriedsberger": "https://www.seifriedsberger.at/avia-strom/unsere-tarife-tankstellen-heizoele-pellets-tankkarte-schmierstoffe-50307.html",
-    "e-werk-dietrichschlag": "https://www.ewerk-dietrichschlag.at/",
-    "e-werk-gr-bming": "https://www.das-ewerk.at/de/oekostrom/kunde-werden.php",
-    "e-werk-perg": "https://www.ewerk-perg.at/kundenservice/anmeldeformular-fuer-strombezug/",
-    "e-werk-schwarz-wagendorffer-co": "https://www.das-ewerk.at/de/oekostrom/tarife.php",
-    "e1-erste-energie": "https://www.erste-energie.at/tarife",
-    "ebner-strom": "https://www.ebnerstrom.at/strom/online-wechsel/",
-    "efriends-energy": "https://www.efriends.at/private/signup/",
-    "elektrizit-tswerke-reutte-ag": "https://www.ewr-energie.com/strom/",
-    "energie-klagenfurt-gmbh": "https://www.stw.at/privat/energie/strom/stromkunde-werden/",
-    "energie-ried-gmbh": "https://www.energie-ried.at/index.php/start/strom-privat/strom-anmelden-privat",
-    "energie-steiermark-kunden-gmbh": "https://www.e-steiermark.com/privat/produkte/strom",
-    "energiedirect-austria-gmbh": "https://www.energiedirect.at/privat/strom/angebote/tarife/",
-    "enstroga-gmbh": "https://enstroga.at/wechsel/",
-    "envesta-gmbh": "https://envesta.at/stromnetz/",
-    "evn-energievertrieb": "https://www.evn.at/home/strom",
-    "evu-mureck": "https://evu-mureck.at/strombelieferung/",
-    "ewa-gmbh-arlberg-strom": "https://www.ewa-services.at/de/arlbergstrom/",
-    "ewe": "https://www.ewe.de/strom",
-    "gr-nwelt-energie": "https://www.gruenwelt.at/so-geht-der-wechsel.html",
-    "innsbrucker-kommunalbetriebe-ag": "https://www.ikb.at/energie/stromtarife-privat",
-    "kelag": "https://www.kelag.at/privatkunden/strom.htm",
-    "lichtgenossenschaft-neukirchen-egen": "https://www.lichtgenossenschaft.at/index.php/tarif/tarife",
-    "linz-ko-energievertriebs-gmbh": "https://www.linzag.at/portal/de/privatkunden",
-    "linz-strom-vertrieb": "https://www.linzag.at/portal/de/privatkunden/zuhause/strom/stromkunde_werden",
-    "maxenergy": "https://www.maxenergy.at/tarifuebersicht.html",
-    "murauer-stadtwerke-gmbh": "https://www.murauer-stadtwerke.at/leistungsbereiche/stromversorgung",
-    "mvm-onenergy-austria-gmbh": "https://www.mvmonenergy.at/privat/strom",
-    "rz-pellets-kostrom": "https://www.rz-pellets.at/oekostrom/unser-angebot/",
-    "salzburg-ag": "https://www.salzburg-ag.at/strom/privat/stromprodukte/umsteigen.html",
-    "stadtwerke-amstetten-gmbh": "https://stadtwerke.amstetten.at/versorgungssicherheit/unsere-tarife",
-    "stadtwerke-bruck-an-der-mur-gmbh": "https://www.stadtwerke-bruck.at/strom/stromwechsel/",
-    "stadtwerke-feldkirch": "https://www.stadtwerke-feldkirch.at/strom/preise",
-    "stadtwerke-hartberg": "https://www.stadtwerke-hartberg.at/energie/unsere-tarife/privatkunden-3/",
-    "stadtwerke-judenburg-ag": "https://stadtwerke.co.at/versorgung/strom/",
-    "stadtwerke-kitzb-hel": "https://www.stadtwerke-kitzbuehel.at/de/strom/anmeldung-strom.html",
-    "stadtwerke-kufstein": "https://www.stwk.at/strom/",
-    "stadtwerke-voitsberg-gmbh": "https://www.stadtwerke-voitsberg.at/service-fuer-mich/mein-strom/",
-    "stadtwerke-w-rgl-strom": "https://www.stww.at/services/an-und-abmeldungen/stromanmeldung_woergl_unique/",
-    "sturm-energie": "https://www.sturmenergie.at/tariffinder",
-    "tiwag-tiroler-wasserkraft-ag": "https://www.tiwag.at/service-center/kunde-werden/",
-    "vkw": "https://www.vkw.at/produkte/strom",
-    "voltino-eine-marke-der-wels-strom-gmbh": "https://www.voltino-gastino.at/preise",
-    "w-e-b-gr-nstrom": "https://www.web.energy/at-de/privatkunde/gruenstrom-privat",
-    "w-sterstrom-e-werk-gmbh": "https://www.wuesterstrom.at/tarifuebersicht/",
-    "wasserkraft-s-lden-egen": "https://www.wasserkraft-soelden.at/infos-downloads/tarife.html",
-    "wels-strom-gmbh": "https://www.eww.at/privat/strom/anmelden",
-    "wien-energie": "https://www.wienenergie.at/privat/hilfe-und-kontakt/kunde-werden/",
-    "x-powr": "https://www.x-powr.at/"
-  },
   "providers": {
     "auri": {
       "name": "Auri",
-      "supplier_page": "https://www.auri.at/de/privat/strom/stromanbieter-wechseln.html",
       "tariffs": {
         "p1273030": {
           "name": "Auri One",
@@ -129,7 +75,6 @@
     },
     "avia-eigl": {
       "name": "AVIA Eigl",
-      "supplier_page": "https://www.eigl.at/avia-strom/unsere-tarife-50242.html",
       "tariffs": {
         "p1239878": {
           "name": "AVIA Strom Klassik",
@@ -270,7 +215,6 @@
     },
     "avia-seifriedsberger": {
       "name": "AVIA Seifriedsberger",
-      "supplier_page": "https://www.seifriedsberger.at/avia-strom/unsere-tarife-tankstellen-heizoele-pellets-tankkarte-schmierstoffe-50307.html",
       "tariffs": {
         "p1265176": {
           "name": "AVIA Naturstrom+ Monatsfloater",
@@ -376,7 +320,6 @@
     },
     "e-werk-dietrichschlag": {
       "name": "E-Werk Dietrichschlag",
-      "supplier_page": "https://www.ewerk-dietrichschlag.at/",
       "tariffs": {
         "p1191775": {
           "name": "Energie Haushalt/Landwirtschaft bis 30.000 kWh",
@@ -442,7 +385,6 @@
     },
     "e-werk-gr-bming": {
       "name": "E-Werk Gröbming",
-      "supplier_page": "https://www.das-ewerk.at/de/oekostrom/kunde-werden.php",
       "tariffs": {
         "p1206799": {
           "name": "Ennstal Strom 100 % ÖKO",
@@ -473,7 +415,6 @@
     },
     "e-werk-perg": {
       "name": "E-Werk Perg",
-      "supplier_page": "https://www.ewerk-perg.at/kundenservice/anmeldeformular-fuer-strombezug/",
       "tariffs": {
         "p1163763": {
           "name": "HeimatStrom",
@@ -559,7 +500,6 @@
     },
     "e-werk-schwarz-wagendorffer-co": {
       "name": "E-Werk Schwarz, Wagendorffer & Co",
-      "supplier_page": "https://www.das-ewerk.at/de/oekostrom/tarife.php",
       "tariffs": {
         "p1200788": {
           "name": "Ausseer Strom",
@@ -640,7 +580,6 @@
     },
     "e1-erste-energie": {
       "name": "E1 Erste Energie",
-      "supplier_page": "https://www.erste-energie.at/tarife",
       "tariffs": {
         "p1200781": {
           "name": "E1 Power Pro",
@@ -666,7 +605,6 @@
     },
     "ebner-strom": {
       "name": "EBNER STROM",
-      "supplier_page": "https://www.ebnerstrom.at/strom/online-wechsel/",
       "tariffs": {
         "p1234829": {
           "name": "Ebner HAUSHALT Strom",
@@ -682,7 +620,6 @@
     },
     "efriends-energy": {
       "name": "eFRIENDS energy",
-      "supplier_page": "https://www.efriends.at/private/signup/",
       "tariffs": {
         "p1267083": {
           "name": "eFriends - der bessere Tarif FLUX",
@@ -778,7 +715,6 @@
     },
     "elektrizit-tswerke-reutte-ag": {
       "name": "Elektrizitätswerke Reutte AG",
-      "supplier_page": "https://www.ewr-energie.com/strom/",
       "tariffs": {
         "p1265116": {
           "name": "lechtal.PLUS (ET)",
@@ -944,7 +880,6 @@
     },
     "energie-klagenfurt-gmbh": {
       "name": "Energie Klagenfurt GmbH",
-      "supplier_page": "https://www.stw.at/privat/energie/strom/stromkunde-werden/",
       "tariffs": {
         "p1267059": {
           "name": "Strom \"Future\"",
@@ -985,7 +920,6 @@
     },
     "energie-ried-gmbh": {
       "name": "ENERGIE RIED GMBH",
-      "supplier_page": "https://www.energie-ried.at/index.php/start/strom-privat/strom-anmelden-privat",
       "tariffs": {
         "p1263022": {
           "name": "POWER+26",
@@ -1011,7 +945,6 @@
     },
     "energie-steiermark-kunden-gmbh": {
       "name": "Energie Steiermark Kunden GmbH",
-      "supplier_page": "https://www.e-steiermark.com/privat/produkte/strom",
       "tariffs": {
         "p1271119": {
           "name": "SteirerStrom Fix",
@@ -1062,7 +995,6 @@
     },
     "energiedirect-austria-gmbh": {
       "name": "EnergieDirect Austria GmbH",
-      "supplier_page": "https://www.energiedirect.at/privat/strom/angebote/tarife/",
       "tariffs": {
         "p1248860": {
           "name": "ED Fix Fair Play 26",
@@ -1113,7 +1045,6 @@
     },
     "enstroga-gmbh": {
       "name": "ENSTROGA GmbH",
-      "supplier_page": "https://enstroga.at/wechsel/",
       "tariffs": {
         "p1271114": {
           "name": "Variopower Smaragd KW34",
@@ -1144,7 +1075,6 @@
     },
     "envesta-gmbh": {
       "name": "Envesta GmbH",
-      "supplier_page": "https://envesta.at/stromnetz/",
       "tariffs": {
         "p1184799": {
           "name": "Admonter Ökostrom KLASSIK",
@@ -1160,7 +1090,6 @@
     },
     "evn-energievertrieb": {
       "name": "EVN Energievertrieb",
-      "supplier_page": "https://www.evn.at/home/strom",
       "tariffs": {
         "p1265079": {
           "name": "Optima Aktiv",
@@ -1216,7 +1145,6 @@
     },
     "evu-mureck": {
       "name": "EVU-Mureck",
-      "supplier_page": "https://evu-mureck.at/strombelieferung/",
       "tariffs": {
         "p1243994": {
           "name": "Privat HT 2026",
@@ -1257,7 +1185,6 @@
     },
     "ewa-gmbh-arlberg-strom": {
       "name": "EWA GmbH - Arlberg Strom",
-      "supplier_page": "https://www.ewa-services.at/de/arlbergstrom/",
       "tariffs": {
         "p1187772": {
           "name": "Arlbergstrom Privat",
@@ -1273,7 +1200,6 @@
     },
     "ewe": {
       "name": "EWE",
-      "supplier_page": "https://www.ewe.de/strom",
       "tariffs": {
         "p1143747": {
           "name": "Wechselpower Best",
@@ -1359,7 +1285,6 @@
     },
     "gr-nwelt-energie": {
       "name": "Grünwelt Energie",
-      "supplier_page": "https://www.gruenwelt.at/so-geht-der-wechsel.html",
       "tariffs": {
         "p1267121": {
           "name": "grünstrom 24",
@@ -1420,7 +1345,6 @@
     },
     "innsbrucker-kommunalbetriebe-ag": {
       "name": "Innsbrucker Kommunalbetriebe AG",
-      "supplier_page": "https://www.ikb.at/energie/stromtarife-privat",
       "tariffs": {
         "p1228913": {
           "name": "IKB-comfort",
@@ -1441,7 +1365,6 @@
     },
     "kelag": {
       "name": "KELAG",
-      "supplier_page": "https://www.kelag.at/privatkunden/strom.htm",
       "tariffs": {
         "p1272044": {
           "name": "Kelag Strom Klassik",
@@ -1592,7 +1515,6 @@
     },
     "lichtgenossenschaft-neukirchen-egen": {
       "name": "Lichtgenossenschaft Neukirchen eGen",
-      "supplier_page": "https://www.lichtgenossenschaft.at/index.php/tarif/tarife",
       "tariffs": {
         "p1203768": {
           "name": "Privat OK",
@@ -1608,7 +1530,6 @@
     },
     "linz-ko-energievertriebs-gmbh": {
       "name": "LINZ ÖKO-Energievertriebs GmbH",
-      "supplier_page": "https://www.linzag.at/portal/de/privatkunden",
       "tariffs": {
         "p1214758": {
           "name": "Mein Naturstrom Regional",
@@ -1624,7 +1545,6 @@
     },
     "linz-strom-vertrieb": {
       "name": "LINZ STROM Vertrieb",
-      "supplier_page": "https://www.linzag.at/portal/de/privatkunden/zuhause/strom/stromkunde_werden",
       "tariffs": {
         "p1213771": {
           "name": "Mein Strom Regional",
@@ -1675,7 +1595,6 @@
     },
     "maxenergy": {
       "name": "MAXENERGY",
-      "supplier_page": "https://www.maxenergy.at/tarifuebersicht.html",
       "tariffs": {
         "p1272019": {
           "name": "MAX Heroes Strom",
@@ -1731,7 +1650,6 @@
     },
     "murauer-stadtwerke-gmbh": {
       "name": "Murauer Stadtwerke GmbH",
-      "supplier_page": "https://www.murauer-stadtwerke.at/leistungsbereiche/stromversorgung",
       "tariffs": {
         "p1162733": {
           "name": "Haushalt 2026",
@@ -1747,7 +1665,6 @@
     },
     "mvm-onenergy-austria-gmbh": {
       "name": "MVM ONEnergy Austria GmbH",
-      "supplier_page": "https://www.mvmonenergy.at/privat/strom",
       "tariffs": {
         "p1273006": {
           "name": "Stabilo Strom Oktober 26",
@@ -2019,7 +1936,6 @@
     },
     "rz-pellets-kostrom": {
       "name": "RZ Pellets & Ökostrom",
-      "supplier_page": "https://www.rz-pellets.at/oekostrom/unser-angebot/",
       "tariffs": {
         "p1257218": {
           "name": "RZ Ökostrom",
@@ -2045,7 +1961,6 @@
     },
     "salzburg-ag": {
       "name": "Salzburg AG",
-      "supplier_page": "https://www.salzburg-ag.at/strom/privat/stromprodukte/umsteigen.html",
       "tariffs": {
         "p1230807": {
           "name": "Strom Privat 24",
@@ -2141,7 +2056,6 @@
     },
     "stadtwerke-amstetten-gmbh": {
       "name": "Stadtwerke Amstetten GmbH",
-      "supplier_page": "https://stadtwerke.amstetten.at/versorgungssicherheit/unsere-tarife",
       "tariffs": {
         "p1201797": {
           "name": "Wohnen",
@@ -2162,7 +2076,6 @@
     },
     "stadtwerke-bruck-an-der-mur-gmbh": {
       "name": "Stadtwerke Bruck an der Mur GmbH",
-      "supplier_page": "https://www.stadtwerke-bruck.at/strom/stromwechsel/",
       "tariffs": {
         "p1179796": {
           "name": "PRIVAT",
@@ -2203,7 +2116,6 @@
     },
     "stadtwerke-feldkirch": {
       "name": "Stadtwerke Feldkirch",
-      "supplier_page": "https://www.stadtwerke-feldkirch.at/strom/preise",
       "tariffs": {
         "p1042592": {
           "name": "Stadtwerke EINFACH",
@@ -2229,7 +2141,6 @@
     },
     "stadtwerke-hartberg": {
       "name": "Stadtwerke Hartberg",
-      "supplier_page": "https://www.stadtwerke-hartberg.at/energie/unsere-tarife/privatkunden-3/",
       "tariffs": {
         "p1271159": {
           "name": "Home 2026_11",
@@ -2260,7 +2171,6 @@
     },
     "stadtwerke-judenburg-ag": {
       "name": "Stadtwerke Judenburg AG",
-      "supplier_page": "https://stadtwerke.co.at/versorgung/strom/",
       "tariffs": {
         "p1196866": {
           "name": "Privat Fix",
@@ -2371,7 +2281,6 @@
     },
     "stadtwerke-kitzb-hel": {
       "name": "Stadtwerke Kitzbühel",
-      "supplier_page": "https://www.stadtwerke-kitzbuehel.at/de/strom/anmeldung-strom.html",
       "tariffs": {
         "p1200794": {
           "name": "KitzAktuell 07.23",
@@ -2387,7 +2296,6 @@
     },
     "stadtwerke-kufstein": {
       "name": "Stadtwerke Kufstein",
-      "supplier_page": "https://www.stwk.at/strom/",
       "tariffs": {
         "p1020462": {
           "name": "kufstein.strom privat",
@@ -2418,7 +2326,6 @@
     },
     "stadtwerke-voitsberg-gmbh": {
       "name": "Stadtwerke Voitsberg GmbH",
-      "supplier_page": "https://www.stadtwerke-voitsberg.at/service-fuer-mich/mein-strom/",
       "tariffs": {
         "p1195792": {
           "name": "Privat FIX",
@@ -2439,7 +2346,6 @@
     },
     "stadtwerke-w-rgl-strom": {
       "name": "Stadtwerke Wörgl Strom",
-      "supplier_page": "https://www.stww.at/services/an-und-abmeldungen/stromanmeldung_woergl_unique/",
       "tariffs": {
         "p1201796": {
           "name": "strom.REGIONAL",
@@ -2475,7 +2381,6 @@
     },
     "sturm-energie": {
       "name": "STURM ENERGIE",
-      "supplier_page": "https://www.sturmenergie.at/tariffinder",
       "tariffs": {
         "p1274021": {
           "name": "Einfach.Klassisch. Haushalt Q4-2026",
@@ -2511,7 +2416,6 @@
     },
     "tiwag-tiroler-wasserkraft-ag": {
       "name": "TIWAG-Tiroler Wasserkraft AG",
-      "supplier_page": "https://www.tiwag.at/service-center/kunde-werden/",
       "tariffs": {
         "p1228848": {
           "name": "comfort privat",
@@ -2537,7 +2441,6 @@
     },
     "vkw": {
       "name": "vkw",
-      "supplier_page": "https://www.vkw.at/produkte/strom",
       "tariffs": {
         "p1191796": {
           "name": "Strom Duo",
@@ -2613,7 +2516,6 @@
     },
     "voltino-eine-marke-der-wels-strom-gmbh": {
       "name": "Voltino - Eine Marke der Wels Strom GmbH",
-      "supplier_page": "https://www.voltino-gastino.at/preise",
       "tariffs": {
         "p1257184": {
           "name": "VOLTINO Fix 26/02",
@@ -2659,7 +2561,6 @@
     },
     "w-e-b-gr-nstrom": {
       "name": "W.E.B. grünstrom",
-      "supplier_page": "https://www.web.energy/at-de/privatkunde/gruenstrom-privat",
       "tariffs": {
         "p1257222": {
           "name": "W.E.B-Grünstrom basic",
@@ -2720,7 +2621,6 @@
     },
     "w-sterstrom-e-werk-gmbh": {
       "name": "wüsterstrom E-Werk GmbH",
-      "supplier_page": "https://www.wuesterstrom.at/tarifuebersicht/",
       "tariffs": {
         "p1157721": {
           "name": "wüsterstrom TOP",
@@ -2766,7 +2666,6 @@
     },
     "wasserkraft-s-lden-egen": {
       "name": "Wasserkraft Sölden eGen",
-      "supplier_page": "https://www.wasserkraft-soelden.at/infos-downloads/tarife.html",
       "tariffs": {
         "p1217789": {
           "name": "Wasserkraft Sölden ÖKO Privat",
@@ -2782,7 +2681,6 @@
     },
     "wels-strom-gmbh": {
       "name": "Wels Strom GmbH",
-      "supplier_page": "https://www.eww.at/privat/strom/anmelden",
       "tariffs": {
         "p1209757": {
           "name": "Ökostrom Fix 26",
@@ -2798,7 +2696,6 @@
     },
     "wien-energie": {
       "name": "Wien Energie",
-      "supplier_page": "https://www.wienenergie.at/privat/hilfe-und-kontakt/kunde-werden/",
       "tariffs": {
         "p1265091": {
           "name": "OPTIMA Entspannt plus 100% Öko gebunden",
@@ -2894,7 +2791,6 @@
     },
     "x-powr": {
       "name": "X-POWR",
-      "supplier_page": "https://www.x-powr.at/",
       "tariffs": {
         "p1243990": {
           "name": "X-POWR fair",

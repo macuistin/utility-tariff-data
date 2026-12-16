@@ -42,19 +42,9 @@
       "percent": "$country.vat_percent"
     }
   },
-  "supplier_pages": {
-    "anwb-energie": "https://www.anwb.nl/energie/overstappen",
-    "easyenergy": "https://www.easyenergy.com/klantenservice/overstappen-naar-easyenergy",
-    "enexis": "https://www.enexis.nl/tarieven/intro",
-    "greenchoice": "https://www.greenchoice.nl/stroom-en-gas/",
-    "liander": "https://www.liander.nl/tarieven",
-    "stedin": "https://www.stedin.net/tarieven",
-    "tibber": "https://tibber.com/nl/overstappen-energie"
-  },
   "providers": {
     "anwb-energie": {
       "name": "ANWB Energie",
-      "supplier_page": "https://www.anwb.nl/energie/overstappen",
       "tariffs": {
         "dynamic-electricity": {
           "component": "supply",
@@ -77,7 +67,6 @@
     },
     "easyenergy": {
       "name": "easyEnergy",
-      "supplier_page": "https://www.easyenergy.com/klantenservice/overstappen-naar-easyenergy",
       "tariffs": {
         "dynamic-electricity": {
           "component": "supply",
@@ -117,7 +106,6 @@
     },
     "enexis": {
       "name": "Enexis (grid operator)",
-      "supplier_page": "https://www.enexis.nl/tarieven/intro",
       "tariffs": {
         "network-charges-metered": {
           "component": "network",
@@ -134,7 +122,6 @@
     },
     "greenchoice": {
       "name": "Greenchoice",
-      "supplier_page": "https://www.greenchoice.nl/stroom-en-gas/",
       "tariffs": {
         "model-contract-variable": {
           "component": "supply",
@@ -158,7 +145,6 @@
     },
     "liander": {
       "name": "Liander (grid operator)",
-      "supplier_page": "https://www.liander.nl/tarieven",
       "tariffs": {
         "network-charges-metered": {
           "component": "network",
@@ -197,7 +183,6 @@
     },
     "stedin": {
       "name": "Stedin (grid operator)",
-      "supplier_page": "https://www.stedin.net/tarieven",
       "tariffs": {
         "network-charges-metered": {
           "component": "network",
@@ -214,7 +199,6 @@
     },
     "tibber": {
       "name": "Tibber",
-      "supplier_page": "https://tibber.com/nl/overstappen-energie",
       "tariffs": {
         "dynamic-electricity": {
           "component": "supply",

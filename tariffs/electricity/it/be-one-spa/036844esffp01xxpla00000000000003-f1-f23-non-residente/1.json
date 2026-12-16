@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "name": "Be One PLACET fissa Luce domestico, F1 F23, Other homes",
+  "provider": "Be One Spa",
+  "effective_from": "2026-12-16",
+  "source": {
+    "id": "s9eccef641d",
+    "url": "https://powercompare.org/country/it/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "excise": {
+            "amount": "0.0227",
+            "kind": "per_kwh"
+          },
+          "fixed": {
+            "amount": "119.238600",
+            "kind": "per_period",
+            "per": "year",
+            "share": "days_in_period"
+          },
+          "network_and_system_energy": {
+            "amount": "0.064659",
+            "kind": "per_kwh"
+          },
+          "power": {
+            "bands": {
+              "all": {
+                "price": "23.718800"
+              }
+            },
+            "kind": "connected_load",
+            "load": "contracted_power",
+            "per": "year"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "10"
+    }
+  },
+  "bands": [
+    {
+      "name": "F23"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "sunday",
+      "hours": "08:00-19:00",
+      "name": "F1"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "F1": "0.265",
+        "F23": "0.255"
+      },
+      "standing": "0.493151"
+    }
+  }
+}
