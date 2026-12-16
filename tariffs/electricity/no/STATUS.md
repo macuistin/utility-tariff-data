@@ -1,11 +1,11 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-16
 
 # Norway: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Two kinds of plan are held, and a bill needs one of each. The suppliers' plans hold the energy price and monthly fee of fixed, variable and hourly spot price contracts, from Forbrukerrådet's price comparison. The grid companies' plans (NVE) hold the grid charge for households: energy by hour on a weekday and at the weekend, a monthly fixed part by the household's own peak in kW (the bill needs the peaks of the month), the electricity tax and VAT, but not another season's price or public holidays. An hourly spot contract is priced on the hourly spot price of its price area plus the supplier's markup. A supplier's plan alone leaves out the grid tariff and the electricity tax, so a bill priced from it is below a real bill. Monthly spot price contracts, Norgespris and surplus buy-back are not held. Prices include 25% VAT; the VAT-free prices of Nordland, Troms and Finnmark are not held.
-- Held: 129 providers and 419 tariffs. 415 current, 0 upcoming, 4 ended, as of the date above.
+- Held: 129 providers and 422 tariffs. 416 current, 0 upcoming, 6 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ Last updated: 2026-12-08
 | Agva Kraft | Agva Kraft Variabel | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l6038efe539 |
 | Agva Kraft | Agva Lavpris - Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Agva Kraft | Agva Light | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
+| Agva Kraft | Agva Light Innkjøpspris | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | l6038efe539 |
 | Agva Kraft | Agva Pris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Agva Kraft | Agva Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Agva Kraft | Agva Spotstrøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
@@ -51,6 +52,7 @@ Last updated: 2026-12-08
 | BREHEIM NETT AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | Cheap Energy Norge AS | Alltid Cheap | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Cheap Energy Norge AS | Cheap fast 12 | import | Current | 2026-11-19 | open | 2 | 2026-12-04 | l6038efe539 |
+| Cheap Energy Norge AS | Cheap fastpris 3 år | import | Current | 2026-12-10 | open | 1 | 2026-12-10 | l6038efe539 |
 | Cheap Energy Norge AS | Cheap spot 12 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Cheap Energy Norge AS | Cheap spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Cheap Energy Norge AS | Cheap spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
@@ -60,7 +62,7 @@ Last updated: 2026-12-08
 | Dalane Energisalg AS | Kraft365 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Dalane Energisalg AS | Kraftspot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Dalane Energisalg AS | PLUSSKUNDE (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6038efe539 |
-| Dalane Energisalg AS | Standard Variabel | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l6038efe539 |
+| Dalane Energisalg AS | Standard Variabel | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | l6038efe539 |
 | DE NETT AS | Nettleie husholdning, Telemark | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | Dragefossen AS | Boligstrøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l413a3c3428 |
 | Dragefossen AS | Fastpris 2 år | import | Current | 2026-03-26 | open | 1 | 2026-03-26 | l413a3c3428 |
@@ -96,15 +98,15 @@ Last updated: 2026-12-08
 | Fitjar Kraftlag SA | Solstraum (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6038efe539 |
 | Fitjar Kraftlag SA | Spot time for time | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | FJELLNETT AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
-| Fjordkraft AS | Forutsigbar Strømpris | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l6038efe539 |
-| Fjordkraft AS | Garantistrøm | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l6038efe539 |
-| Fjordkraft AS | Garantistrøm Nord | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l413a3c3428 |
+| Fjordkraft AS | Forutsigbar Strømpris | import | Ended | 2026-11-24 | 2026-12-16 | 1 | 2026-11-24 | l6038efe539 |
+| Fjordkraft AS | Garantistrøm | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | l6038efe539 |
+| Fjordkraft AS | Garantistrøm Nord | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | l413a3c3428 |
 | Fjordkraft AS | Spotpris Nord | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
-| Fjordkraft AS | Stabil Strømpris | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l6038efe539 |
+| Fjordkraft AS | Stabil Strømpris | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | l6038efe539 |
 | Fjordkraft AS | Strøm til Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Fjordkraft AS | Timespot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Fjordkraft AS | Timespot med Solkonto (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6038efe539 |
-| Fjordkraft AS | Variabel Strømpris | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l6038efe539 |
+| Fjordkraft AS | Variabel Strømpris | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | l6038efe539 |
 | FØIE AS | Nettleie husholdning, Akershus | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | FØIE AS | Nettleie husholdning, Buskerud | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | FØRE AS | Nettleie husholdning, Telemark | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
@@ -127,6 +129,7 @@ Last updated: 2026-12-08
 | Fortum | Spotpris Elbil Mest | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Fortum | Spotpris for Plusskunder (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6038efe539 |
 | Fortum | Spotpris - inngått før 02.06.26 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
+| Fortum | Spotpris Intro | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | l6038efe539 |
 | Fortum | Spotpris Kampanje | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Fortum | Spotpris Kampanje 6 mnd | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Fortum | Spotpris Kampanje 6 mnd - inngått før 02.06.26 | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
@@ -222,7 +225,7 @@ Last updated: 2026-12-08
 | Kilden Kraft AS | Fastpris 2 år | import | Current | 2026-11-19 | open | 2 | 2026-11-27 | l6038efe539 |
 | Kilden Kraft AS | Fastpris 3 år | import | Current | 2026-11-19 | open | 2 | 2026-11-27 | l6038efe539 |
 | Kilden Kraft AS | Fastpris 5 år | import | Current | 2026-09-23 | open | 1 | 2026-09-23 | l6038efe539 |
-| Kilden Kraft AS | Fastpris 6 mnd | import | Current | 2026-07-16 | open | 1 | 2026-07-16 | l6038efe539 |
+| Kilden Kraft AS | Fastpris 6 mnd | import | Ended | 2026-07-16 | 2026-12-16 | 1 | 2026-07-16 | l6038efe539 |
 | Kilden Kraft AS | Marked | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Kilden Kraft AS | Marked Online | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Kilden Kraft AS | Spot Garanti | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
@@ -337,9 +340,9 @@ Last updated: 2026-12-08
 | Smart Energi | Spot Time | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Smart Energi | Varmepumpestrøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Sodvin AS | Fastpris 1 år | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l1cf94b0707 |
-| Sodvin AS | Fastprisavtale Private NO3 12 mnd | import | Current | 2026-11-23 | open | 3 | 2026-12-07 | l1cf94b0707 |
+| Sodvin AS | Fastprisavtale Private NO3 12 mnd | import | Current | 2026-11-23 | open | 4 | 2026-12-14 | l1cf94b0707 |
 | Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Ended | 2026-11-23 | 2026-12-07 | 2 | 2026-12-01 | l1cf94b0707 |
-| Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Current | 2026-12-07 | open | 1 | 2026-12-07 | l1cf94b0707 |
+| Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Current | 2026-12-07 | open | 2 | 2026-12-14 | l1cf94b0707 |
 | Sodvin AS | Sodvin Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Sodvin AS | VIP timespot  | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | SØR AURDAL ENERGI AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
@@ -353,7 +356,7 @@ Last updated: 2026-12-08
 | Strøyma AS | Strøyma TimeSpot med Solkonto (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6038efe539 |
 | Sunndal Energi AS | Sunndal fastpris 1 år | import | Current | 2026-08-31 | 2027-06-12 | 1 | 2026-08-31 | l1cf94b0707 |
 | Sunndal Energi AS | Sunndal Timespot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
-| Sunndal Energi AS | Sunndal variabel pris | import | Current | 2026-11-24 | open | 2 | 2026-11-28 | l6038efe539 |
+| Sunndal Energi AS | Sunndal variabel pris | import | Current | 2026-11-24 | open | 3 | 2026-12-16 | l6038efe539 |
 | Svorka AS | Buvik IL Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Svorka AS | Ranheim strøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1cf94b0707 |
 | Svorka AS | Solkonto Privat (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l1cf94b0707 |
@@ -375,8 +378,8 @@ Last updated: 2026-12-08
 | TINFOS AS | Nettleie husholdning, Agder | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | TINFOS AS | Nettleie husholdning, Finnmark | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | TNETT AS | Nettleie husholdning, Telemark | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
-| TrøndelagKraft AS | Forutsigbar Strømpris | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l6038efe539 |
-| TrøndelagKraft AS | Garantistrøm | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l1cf94b0707 |
+| TrøndelagKraft AS | Forutsigbar Strømpris | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | l6038efe539 |
+| TrøndelagKraft AS | Garantistrøm | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | l1cf94b0707 |
 | TrøndelagKraft AS | Solstrøm (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l1cf94b0707 |
 | TrøndelagKraft AS | Timespot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | TrøndelagKraft AS | Trønderspot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |

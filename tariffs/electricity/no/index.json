@@ -123,6 +123,17 @@
             }
           }
         },
+        "agva-light-innkjopspris-12772": {
+          "component": "supply",
+          "name": "Agva Light Innkjøpspris",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8cedf89b577e60b8f057f19bfa6f78b6fe7dbe18c3e248c73cefdba7012d2420",
+              "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        },
         "agva-pris-11602": {
           "component": "supply",
           "name": "Agva Pris",
@@ -588,6 +599,17 @@
             }
           }
         },
+        "cheap-fastpris-3-ar-12769": {
+          "component": "supply",
+          "name": "Cheap fastpris 3 år",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:23df319059b68e57d7afb293454f948c5db210b656d98621edfb96ce1b8dae5b",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        },
         "cheap-spot-12-12668": {
           "component": "supply",
           "name": "Cheap spot 12",
@@ -699,6 +721,11 @@
             "1": {
               "checksum": "sha256:925d8032c9b28847a6684acd7256a412c6ee486c5276a8f2aab9029f5bed37fb",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-16"
+            },
+            "2": {
+              "checksum": "sha256:778d418b152d0cc0e4cdccebbeada425e5cb63e2e573990536b3aaca8be723a1",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -1208,9 +1235,9 @@
           "name": "Forutsigbar Strømpris",
           "revisions": {
             "1": {
-              "checksum": "sha256:cabccf7eea569143e1f525a03823f40cf0502d33e39fcd93fb50f04ed0327725",
+              "checksum": "sha256:eec1fee0d177b901d11d0c88ee2cc12a34ec29ca0522f555e180640106950389",
               "effective_from": "2026-11-24",
-              "effective_to": null
+              "effective_to": "2026-12-16"
             }
           }
         },
@@ -1221,6 +1248,11 @@
             "1": {
               "checksum": "sha256:a7c64487d0b6e98020ff7813353126ca9689244e89aff814d06758b5ddbc13c7",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-16"
+            },
+            "2": {
+              "checksum": "sha256:7a94cfc8814378a004c32159e71088dc5faca58c2f1fbe81163e97fd7fd602ee",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -1232,6 +1264,11 @@
             "1": {
               "checksum": "sha256:b47d97584378825146b6df66a5e71c3766eb98d360ce3f978c517496819b0357",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-16"
+            },
+            "2": {
+              "checksum": "sha256:a1a19422a14e927b82cfa9c4f1e3c8ca49932ede485296a0f6e2a05bdb9ef5b9",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -1254,6 +1291,11 @@
             "1": {
               "checksum": "sha256:98cf9468f022f6ded13ff878a4a590a59b3b131ee50db9365bfcfac22c87a753",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-16"
+            },
+            "2": {
+              "checksum": "sha256:9cb6971dc8ab707f12a57d402645e89b6e8df6933835c9aae5ec354ae31a92af",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -1298,6 +1340,11 @@
             "1": {
               "checksum": "sha256:0b3b8e7dce1be902e45efb359b6017aa81cd724a822de60311d5e5f63a2c1365",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-16"
+            },
+            "2": {
+              "checksum": "sha256:eacbf0bbf06d32eb1a1e44c039bc02a6e919603df999ccb39ccc84535d4b861b",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -1560,6 +1607,17 @@
             "1": {
               "checksum": "sha256:f1939e58bf43a09cb8ba86d1b5d9a890d3887ba08bae6f0edf4e1bef19969660",
               "effective_from": "2026-11-28",
+              "effective_to": null
+            }
+          }
+        },
+        "spotpris-intro-12773": {
+          "component": "supply",
+          "name": "Spotpris Intro",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2fc7453b69df063edc85d4846fc2a6a3b69841f223096242b242471c5ef64a19",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -2734,9 +2792,9 @@
           "name": "Fastpris 6 mnd",
           "revisions": {
             "1": {
-              "checksum": "sha256:0e16767231269aebef8fdff40782e49283aa8a984601f5bf3212ba4dadee219d",
+              "checksum": "sha256:4d8b5349b727ef5bb5778d80b3398d34a832e94e512cce3f9cdf78da12059ea5",
               "effective_from": "2026-07-16",
-              "effective_to": null
+              "effective_to": "2026-12-16"
             }
           }
         },
@@ -4231,6 +4289,11 @@
             "3": {
               "checksum": "sha256:75f9ee5b105ce0749a3b0b940d9f43c0926f3a81fee1123a1be822d83032f0e0",
               "effective_from": "2026-12-07",
+              "effective_to": "2026-12-14"
+            },
+            "4": {
+              "checksum": "sha256:b46c309c71044de1ffb67a0a4998c6b885ddfc072f55212cf2a04e4373d34e10",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
@@ -4258,6 +4321,11 @@
             "1": {
               "checksum": "sha256:27db4e11cf67a773e6fc65a92c5fd65b37d251afef9a4db9b046e81a5f90dacb",
               "effective_from": "2026-12-07",
+              "effective_to": "2026-12-14"
+            },
+            "2": {
+              "checksum": "sha256:5dd36dbeeda2628bad7ac281091b46109bca56f305dec242b51bcece104a213c",
+              "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
@@ -4452,6 +4520,11 @@
             "2": {
               "checksum": "sha256:55421caabef18e1923236420c54da840e650c291d1611d4f5fc15e46b2748900",
               "effective_from": "2026-11-28",
+              "effective_to": "2026-12-16"
+            },
+            "3": {
+              "checksum": "sha256:a754de6b72e7cd8a4cddd33e69496a5eae85733bba8c4a1d570e2f7e89c11724",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -4749,6 +4822,11 @@
             "1": {
               "checksum": "sha256:2879d831d5d315e31b9accae9c2af55bae962f43c894484828d2dbd58196fa5a",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-16"
+            },
+            "2": {
+              "checksum": "sha256:90038cffcf64465aeb37871d8347af71bca75779f07d57081a04480cefdb3738",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -4760,6 +4838,11 @@
             "1": {
               "checksum": "sha256:99bd50d1fba327147d3d35c0e1eece128220687cc94538d945f2338f6f21ceba",
               "effective_from": "2026-11-24",
+              "effective_to": "2026-12-16"
+            },
+            "2": {
+              "checksum": "sha256:847a2b3000d67fdac8f753de09ba22da947b4f9f609f350c50e3d5a3895c555a",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }

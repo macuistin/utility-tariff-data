@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "name": "Stabil Strømpris",
+  "provider": "Fjordkraft AS",
+  "component": "supply",
+  "effective_from": "2026-12-16",
+  "source": {
+    "id": "l6038efe539",
+    "url": "https://powercompare.org/country/no/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "monthly_fee": {
+            "amount": "69",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "no1": {
+      "label": "NO1 Øst",
+      "rates": {
+        "All day": "2.8"
+      },
+      "region": "NO1",
+      "standing": "0"
+    },
+    "no2": {
+      "label": "NO2 Sør",
+      "rates": {
+        "All day": "2.8"
+      },
+      "region": "NO2",
+      "standing": "0"
+    },
+    "no5": {
+      "label": "NO5 Vest",
+      "rates": {
+        "All day": "2.8"
+      },
+      "region": "NO5",
+      "standing": "0"
+    }
+  }
+}

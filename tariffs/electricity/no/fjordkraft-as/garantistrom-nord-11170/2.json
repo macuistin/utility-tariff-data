@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "name": "Garantistrøm Nord",
+  "provider": "Fjordkraft AS",
+  "component": "supply",
+  "effective_from": "2026-12-16",
+  "source": {
+    "id": "l413a3c3428",
+    "url": "https://powercompare.org/country/no/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "monthly_fee": {
+            "amount": "69",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "no4": {
+      "label": "NO4 Nord",
+      "rates": {
+        "All day": "1.2375"
+      },
+      "region": "NO4",
+      "standing": "0"
+    }
+  }
+}
