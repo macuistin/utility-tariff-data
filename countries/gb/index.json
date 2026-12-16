@@ -6,7 +6,7 @@
       "fuel": "diesel (ULSD), pump price with VAT",
       "currency": "GBP",
       "source_url": "https://powercompare.org/country/gb/fuel/",
-      "latest": "2026-12-07",
+      "latest": "2026-12-14",
       "weeks": {
         "2003-06-09": {
           "path": "sources/desnz-road-fuel-diesel/2003-06-09.json",
@@ -4915,6 +4915,10 @@
         "2026-12-07": {
           "path": "sources/desnz-road-fuel-diesel/2026-12-07.json",
           "checksum": "sha256:da3bfe774ce54cde3bd2dab2de4859ea31c0918fd9fea7ba663939d6b9021383"
+        },
+        "2026-12-14": {
+          "path": "sources/desnz-road-fuel-diesel/2026-12-14.json",
+          "checksum": "sha256:32fb380fd5b134ad4b53958d782a2053a6750362f131b544f631f6e8a7d8914d"
         }
       }
     },
