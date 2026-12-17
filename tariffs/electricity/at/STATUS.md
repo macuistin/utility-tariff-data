@@ -1,15 +1,15 @@
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 # Austria: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. The electricity products of E-Control's tariff calculator. The area all holds the supplier's energy price and base charge alone. For 16 grid operators (Vienna, Lower and Upper Austria, Linz, Styria, Graz, Carinthia, Burgenland, Salzburg, Tyrol, Innsbruck, Vorarlberg, Klagenfurt, Ried and Reutte) an area of the operator's name adds the grid charges, the levies and the municipal tax on the grid, so a bill is complete apart from VAT and any discounts. The 94 smaller grid operators and discounts are not held.
-- Held: 107 providers and 151 tariffs. 151 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 107 providers and 152 tariffs. 152 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Auri | Auri One | import | Current | 2026-11-17 | open | 4 | 2026-12-15 | l6c103cbf12 |
+| Auri | Auri One | import | Current | 2026-11-17 | open | 5 | 2026-12-17 | l6c103cbf12 |
 | AVIA Eigl | AVIA Strom Klassik | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
 | AVIA Eigl | AVIA Naturstrom Plus Monatsfloater | import | Current | 2026-11-17 | open | 4 | 2026-12-07 | l6c103cbf12 |
 | AVIA Eigl | AVIA Strom Plus Monatsfloater | import | Current | 2026-11-17 | open | 4 | 2026-12-07 | l6c103cbf12 |
@@ -101,6 +101,7 @@ Last updated: 2026-12-15
 | MAXENERGY | MAX Basic Strom | import | Current | 2026-11-17 | open | 4 | 2026-12-15 | l6c103cbf12 |
 | Murauer Stadtwerke GmbH | Haushalt 2026 | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6c103cbf12 |
 | MVM ONEnergy Austria GmbH | Stabilo Strom Oktober 26 | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
+| MVM ONEnergy Austria GmbH | Strom Stabilo | import | Current | 2026-12-17 | open | 1 | 2026-12-17 | l6c103cbf12 |
 | nobile | nobile Local | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
 | nobile | nobile Mix | import | Current | 2026-11-17 | open | 3 | 2026-11-30 | l6c103cbf12 |
 | OeMAG | OeMAG market price, solar and other sources except wind | export | Current | 2026-01-01 | open | 10 | 2026-10-01 | l0a9ef43a67 |
