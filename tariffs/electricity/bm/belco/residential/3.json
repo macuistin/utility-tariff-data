@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "name": "Residential",
+  "provider": "BELCO",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "labc0f735e9",
+    "url": "https://powercompare.org/country/bm/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "blocks": {
+            "first": {
+              "from_kwh": "0",
+              "price": "0.14513",
+              "upto_kwh": "250"
+            },
+            "second": {
+              "from_kwh": "250",
+              "price": "0.25599",
+              "upto_kwh": "700"
+            },
+            "tail": {
+              "from_kwh": "700",
+              "price": "0.39484"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "facilities": {
+          "cases": {
+            "tier_1": {
+              "of": {
+                "amount": "31.31",
+                "kind": "per_period",
+                "per": "month",
+                "share": "whole"
+              },
+              "upto_kwh": "10"
+            },
+            "tier_2": {
+              "of": {
+                "amount": "46.98",
+                "kind": "per_period",
+                "per": "month",
+                "share": "whole"
+              },
+              "upto_kwh": "15"
+            },
+            "tier_3": {
+              "of": {
+                "amount": "62.56",
+                "kind": "per_period",
+                "per": "month",
+                "share": "whole"
+              },
+              "upto_kwh": "25"
+            },
+            "tier_4": {
+              "of": {
+                "amount": "97.86",
+                "kind": "per_period",
+                "per": "month",
+                "share": "whole"
+              },
+              "upto_kwh": "50"
+            },
+            "tier_5": {
+              "of": {
+                "amount": "148.75",
+                "kind": "per_period",
+                "per": "month",
+                "share": "whole"
+              }
+            }
+          },
+          "kind": "by_total",
+          "limits": "day"
+        },
+        "fuel_adjustment": {
+          "amount": "0.14112",
+          "kind": "per_kwh"
+        },
+        "ra_fee": {
+          "amount": "0.00556",
+          "kind": "per_kwh"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.14513"
+      },
+      "standing": "0"
+    }
+  }
+}
