@@ -82,11 +82,23 @@
         },
         "co-op-energy-coop-fix-12m-26-12-10": {
           "name": "Co-op 12M Fixed December 2026 v5",
+          "replaced_by": "co-op-energy/co-op-energy-coop-fix-12m-26-12-16",
           "replaces": "co-op-energy/co-op-energy-coop-fix-12m-26-12-05",
           "revisions": {
             "1": {
-              "checksum": "sha256:f0981092661aa6e8c97eb7e6ca92e699e8a5460b3bfe2cc702d01e544a8efb0d",
+              "checksum": "sha256:687016febe0af09942b5e0251c5148fb23aca121abe213707fb1f404774c7405",
               "effective_from": "2026-12-14",
+              "effective_to": "2026-12-16"
+            }
+          }
+        },
+        "co-op-energy-coop-fix-12m-26-12-16": {
+          "name": "Co-op 12M Fixed December 2026 v6",
+          "replaces": "co-op-energy/co-op-energy-coop-fix-12m-26-12-10",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:51b750ca8c58d9644b7b5b01cc1e9a311a3859488c953135ac7da744b63ea435",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -128,11 +140,23 @@
         },
         "co-op-energy-coop-fix-18m-26-12-10": {
           "name": "Co-op 18M Fixed December 2026 v5",
+          "replaced_by": "co-op-energy/co-op-energy-coop-fix-18m-26-12-16",
           "replaces": "co-op-energy/co-op-energy-coop-fix-18m-26-12-05",
           "revisions": {
             "1": {
-              "checksum": "sha256:837f24830fac7ceb214ed98f3e95fdaff0865659e21ec9297867ef7315e0ab43",
+              "checksum": "sha256:0faee10cf55810024192a6523c7228a4f5f1c8fbad90ffcc3b46bcb6606656c0",
               "effective_from": "2026-12-14",
+              "effective_to": "2026-12-16"
+            }
+          }
+        },
+        "co-op-energy-coop-fix-18m-26-12-16": {
+          "name": "Co-op 18M Fixed December 2026 v6",
+          "replaces": "co-op-energy/co-op-energy-coop-fix-18m-26-12-10",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ac5548676bc4190d414309f00ac7284f832878a6c82bec29b88f778c7b81a87e",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -189,11 +213,23 @@
         },
         "co-op-energy-cp-12m-26-12-10": {
           "name": "Co-op Community Power December 2026 v5",
+          "replaced_by": "co-op-energy/co-op-energy-cp-12m-26-12-16",
           "replaces": "co-op-energy/co-op-energy-cp-12m-26-12-05",
           "revisions": {
             "1": {
-              "checksum": "sha256:8dfefd99009ad6600fad6936a2890c139560fa19ffcfb01c9474329313353d9c",
+              "checksum": "sha256:91dc8c687f62e70be76417be845fa41d852d369e12823d25d0c94bbf4d2153e0",
               "effective_from": "2026-12-14",
+              "effective_to": "2026-12-16"
+            }
+          }
+        },
+        "co-op-energy-cp-12m-26-12-16": {
+          "name": "Co-op Community Power December 2026 v6",
+          "replaces": "co-op-energy/co-op-energy-cp-12m-26-12-10",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f68d92e6321962edc8bafb53cbf0e7df0171ff0563ddefeb22ed69866b794ae3",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -235,11 +271,23 @@
         },
         "co-op-energy-cp-18m-26-12-10": {
           "name": "Co-op Community Power 18M Fixed December 2026 v5",
+          "replaced_by": "co-op-energy/co-op-energy-cp-18m-26-12-16",
           "replaces": "co-op-energy/co-op-energy-cp-18m-26-12-05",
           "revisions": {
             "1": {
-              "checksum": "sha256:5af9b65d3dd996cd136cddb3b2f3ff70c306b74e7915954481c74ef881de5bc0",
+              "checksum": "sha256:7e555d42c1af292a3edbf294a793572e3de49c5b8fedd793890cca68a9e77f7e",
               "effective_from": "2026-12-14",
+              "effective_to": "2026-12-16"
+            }
+          }
+        },
+        "co-op-energy-cp-18m-26-12-16": {
+          "name": "Co-op Community Power 18M Fixed December 2026 v6",
+          "replaces": "co-op-energy/co-op-energy-cp-18m-26-12-10",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:095cea3e497b8faabf34e85f7a36bf818fa2e4349934593f77477ee5342c3585",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -727,11 +775,23 @@
         },
         "octopus-oe-fix-12m-26-12-10": {
           "name": "Octopus 12M Fixed December 2026 v5",
+          "replaced_by": "octopus-energy/octopus-oe-fix-12m-26-12-16",
           "replaces": "octopus-energy/octopus-oe-fix-12m-26-12-05",
           "revisions": {
             "1": {
-              "checksum": "sha256:f1e75f1cac664c2e845e17843bf9326388691a9cee86b5071f6c54fbb45ee71a",
+              "checksum": "sha256:bc4c61d09cd380781bc4b17718f40b5268e9d41bbe60541bbc299288e2342d85",
               "effective_from": "2026-12-14",
+              "effective_to": "2026-12-16"
+            }
+          }
+        },
+        "octopus-oe-fix-12m-26-12-16": {
+          "name": "Octopus 12M Fixed December 2026 v6",
+          "replaces": "octopus-energy/octopus-oe-fix-12m-26-12-10",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b80483844291ce1bee7b398558161dba239d507332ad971d091507c149a7f378",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -783,11 +843,23 @@
         },
         "octopus-oe-fix-18m-26-12-10": {
           "name": "Octopus 18M Fixed December 2026 v5",
+          "replaced_by": "octopus-energy/octopus-oe-fix-18m-26-12-16",
           "replaces": "octopus-energy/octopus-oe-fix-18m-26-12-05",
           "revisions": {
             "1": {
-              "checksum": "sha256:41b1fd9580e03b8442f4de24f22919cfd2ba9662c82917711d7d4e26bdcf1510",
+              "checksum": "sha256:ff4a2e334138f630fd0d6d516f1940def16eba987e214ec63f2295ea61a652ba",
               "effective_from": "2026-12-14",
+              "effective_to": "2026-12-16"
+            }
+          }
+        },
+        "octopus-oe-fix-18m-26-12-16": {
+          "name": "Octopus 18M Fixed December 2026 v6",
+          "replaces": "octopus-energy/octopus-oe-fix-18m-26-12-10",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:df1066a0105b32a25817d254005fe82f6b4d2adf765d324b482f353ff9d24ac7",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }

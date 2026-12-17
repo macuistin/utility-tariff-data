@@ -3,27 +3,31 @@ Last updated: 2026-12-17
 # United Kingdom: gas tariff status
 
 - Coverage: available.
-- Held: 9 providers and 94 tariffs. 42 current, 0 upcoming, 52 ended, as of the date above.
+- Held: 9 providers and 100 tariffs. 42 current, 0 upcoming, 58 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Co-op Energy | Co-op 12M Fixed November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | lc596748655 |
 | Co-op Energy | Co-op 12M Fixed December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | l7f26b2fc79 |
 | Co-op Energy | Co-op 12M Fixed December 2026 v4 | import | Ended | 2026-12-06 | 2026-12-14 | 1 | 2026-12-06 | l553cb18fad |
-| Co-op Energy | Co-op 12M Fixed December 2026 v5 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | se0b08bf7d0 |
+| Co-op Energy | Co-op 12M Fixed December 2026 v5 | import | Ended | 2026-12-14 | 2026-12-16 | 1 | 2026-12-14 | se0b08bf7d0 |
+| Co-op Energy | Co-op 12M Fixed December 2026 v6 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | se0b08bf7d0 |
 | Co-op Energy | Co-op 18M Fixed November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | lf1480328dd |
 | Co-op Energy | Co-op 18M Fixed December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | l4c10cb1adf |
 | Co-op Energy | Co-op 18M Fixed December 2026 v4 | import | Ended | 2026-12-06 | 2026-12-14 | 1 | 2026-12-06 | l3725e997dc |
-| Co-op Energy | Co-op 18M Fixed December 2026 v5 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | se0b08bf7d0 |
+| Co-op Energy | Co-op 18M Fixed December 2026 v5 | import | Ended | 2026-12-14 | 2026-12-16 | 1 | 2026-12-14 | se0b08bf7d0 |
+| Co-op Energy | Co-op 18M Fixed December 2026 v6 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | se0b08bf7d0 |
 | Co-op Energy | Co-op Flexible | import | Current | 2026-11-24 | open | 2 | 2026-12-14 | se0b08bf7d0 |
 | Co-op Energy | Co-op Community Power November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | ld3e10a81c4 |
 | Co-op Energy | Co-op Community Power December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | la25cc9d4f7 |
 | Co-op Energy | Co-op Community Power December 2026 v4 | import | Ended | 2026-12-06 | 2026-12-14 | 1 | 2026-12-06 | l428afc6836 |
-| Co-op Energy | Co-op Community Power December 2026 v5 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | se0b08bf7d0 |
+| Co-op Energy | Co-op Community Power December 2026 v5 | import | Ended | 2026-12-14 | 2026-12-16 | 1 | 2026-12-14 | se0b08bf7d0 |
+| Co-op Energy | Co-op Community Power December 2026 v6 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | se0b08bf7d0 |
 | Co-op Energy | Co-op Community Power 18M Fixed November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | l6e44e2e959 |
 | Co-op Energy | Co-op Community Power 18M Fixed December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | le8833fa676 |
 | Co-op Energy | Co-op Community Power 18M Fixed December 2026 v4 | import | Ended | 2026-12-06 | 2026-12-14 | 1 | 2026-12-06 | la1fae11e49 |
-| Co-op Energy | Co-op Community Power 18M Fixed December 2026 v5 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | se0b08bf7d0 |
+| Co-op Energy | Co-op Community Power 18M Fixed December 2026 v5 | import | Ended | 2026-12-14 | 2026-12-16 | 1 | 2026-12-14 | se0b08bf7d0 |
+| Co-op Energy | Co-op Community Power 18M Fixed December 2026 v6 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | se0b08bf7d0 |
 | EDF | Simply Fixed 2Yr Jan29 | import | Ended | 2026-12-05 | 2026-12-14 | 1 | 2026-12-05 | l2650f9cfcc |
 | EDF | Simply Fixed 2Yr Jan29v2 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | s1ba0e3a8e8 |
 | EDF | Simply Fixed 2Yr Nov28v5 | import | Ended | 2026-11-24 | 2026-11-27 | 1 | 2026-11-24 | l43e70f9903 |
@@ -65,12 +69,14 @@ Last updated: 2026-12-17
 | Octopus Energy | Octopus 12M Fixed November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | l20b35254cc |
 | Octopus Energy | Octopus 12M Fixed December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | l1ea717da70 |
 | Octopus Energy | Octopus 12M Fixed December 2026 v4 | import | Ended | 2026-12-06 | 2026-12-14 | 1 | 2026-12-06 | lb9325ef2cb |
-| Octopus Energy | Octopus 12M Fixed December 2026 v5 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | se0b08bf7d0 |
+| Octopus Energy | Octopus 12M Fixed December 2026 v5 | import | Ended | 2026-12-14 | 2026-12-16 | 1 | 2026-12-14 | se0b08bf7d0 |
+| Octopus Energy | Octopus 12M Fixed December 2026 v6 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | se0b08bf7d0 |
 | Octopus Energy | Octopus 18M Fixed November 2026 v2 | import | Current | 2026-11-21 | open | 1 | 2026-11-21 | l0e490c7901 |
 | Octopus Energy | Octopus 18M Fixed November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | ld85e14abd4 |
 | Octopus Energy | Octopus 18M Fixed December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | l1dc0f8d7ea |
 | Octopus Energy | Octopus 18M Fixed December 2026 v4 | import | Ended | 2026-12-06 | 2026-12-14 | 1 | 2026-12-06 | ld781b9cee7 |
-| Octopus Energy | Octopus 18M Fixed December 2026 v5 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | se0b08bf7d0 |
+| Octopus Energy | Octopus 18M Fixed December 2026 v5 | import | Ended | 2026-12-14 | 2026-12-16 | 1 | 2026-12-14 | se0b08bf7d0 |
+| Octopus Energy | Octopus 18M Fixed December 2026 v6 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | se0b08bf7d0 |
 | Octopus Energy | Flexible Octopus | import | Current | 2026-11-22 | open | 1 | 2026-11-22 | l6e941ba358 |
 | Ofgem price cap | Gas price cap, direct debit and other | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | lc328498969 |
 | Ofgem price cap | Gas price cap, prepayment | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | lc328498969 |
