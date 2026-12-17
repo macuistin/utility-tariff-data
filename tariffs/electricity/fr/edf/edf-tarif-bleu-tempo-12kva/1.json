@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "name": "Tarif Bleu, option Tempo, 12 kVA",
+  "provider": "EDF (tarif réglementé Bleu)",
+  "effective_from": "2026-08-01",
+  "source": {
+    "id": "s8ec3062103",
+    "url": "https://powercompare.org/country/fr/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Blue peak"
+    },
+    {
+      "hours": "22:00-06:00",
+      "name": "Blue off-peak"
+    },
+    {
+      "events": "tempo-white",
+      "hours": "06:00-22:00",
+      "name": "White peak"
+    },
+    {
+      "events": "tempo-white",
+      "hours": "22:00-06:00",
+      "name": "White off-peak"
+    },
+    {
+      "events": "tempo-red",
+      "hours": "06:00-22:00",
+      "name": "Red peak"
+    },
+    {
+      "events": "tempo-red",
+      "hours": "22:00-06:00",
+      "name": "Red off-peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Blue off-peak": "0.1356",
+        "Blue peak": "0.1654",
+        "Red off-peak": "0.1615",
+        "Red peak": "0.7295",
+        "White off-peak": "0.1536",
+        "White peak": "0.1921"
+      },
+      "standing": "0.775923"
+    }
+  }
+}
