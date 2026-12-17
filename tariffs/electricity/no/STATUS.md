@@ -1,4 +1,4 @@
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 # Norway: electricity tariff status
 
@@ -170,8 +170,8 @@ Last updated: 2026-12-16
 | Haugaland Kraft Energi AS | Stordastraum | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l77e021683a |
 | HAVNETT AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | Helgeland Kraft Strøm AS | 100% Fornybar Strøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
-| Helgeland Kraft Strøm AS | Fastpris 1 år | import | Current | 2026-09-23 | open | 1 | 2026-09-23 | l413a3c3428 |
-| Helgeland Kraft Strøm AS | Fastpris 3 år | import | Current | 2026-09-23 | open | 1 | 2026-09-23 | l413a3c3428 |
+| Helgeland Kraft Strøm AS | Fastpris 1 år | import | Current | 2026-09-23 | open | 2 | 2026-12-17 | l413a3c3428 |
+| Helgeland Kraft Strøm AS | Fastpris 3 år | import | Current | 2026-09-23 | open | 2 | 2026-12-17 | l413a3c3428 |
 | Helgeland Kraft Strøm AS | Helgelendingen spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Helgeland Kraft Strøm AS | Spot privat med fastbeløp | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l413a3c3428 |
 | Helgeland Kraft Strøm AS | Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
@@ -392,7 +392,7 @@ Last updated: 2026-12-16
 | UVDAL KRAFTFORSYNING SA | Nettleie husholdning, Buskerud | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | VANG ENERGIVERK AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | VANG ENERGIVERK AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
-| Varanger KraftMarked AS | Fastpris 1 år | import | Current | 2026-08-28 | open | 1 | 2026-08-28 | l413a3c3428 |
+| Varanger KraftMarked AS | Fastpris 1 år | import | Current | 2026-08-28 | open | 2 | 2026-12-16 | l413a3c3428 |
 | Varanger KraftMarked AS | Fastpris 2 år | import | Current | 2026-08-28 | open | 1 | 2026-08-28 | l413a3c3428 |
 | Varanger KraftMarked AS | Solstrøm (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l413a3c3428 |
 | Varanger KraftMarked AS | Spotavtale | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
@@ -423,9 +423,9 @@ Last updated: 2026-12-16
 | VOKKS Kraft AS | Småforbruk Spot privat | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | VOKKS Kraft AS | Storforbruk Spot privat | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | VOKKS Kraft AS | Vanlig forbruk spot privat | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
-| Voss Energi Kraft AS | Flytande Kraft | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | lccbfce90f1 |
+| Voss Energi Kraft AS | Flytande Kraft | import | Current | 2026-11-24 | open | 2 | 2026-12-17 | lccbfce90f1 |
 | Voss Energi Kraft AS | Vossaspot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
-| Voss Energi Kraft AS | Vossaspot fornybar | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
+| Voss Energi Kraft AS | Vossaspot fornybar | import | Current | 2026-11-28 | open | 2 | 2026-12-17 | l6038efe539 |
 | Wattn AS | Spot fritid Hemsedal | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Wattn AS | Spot Hemsedal | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Wattn AS | Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |

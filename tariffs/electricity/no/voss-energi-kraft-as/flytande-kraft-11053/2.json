@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Flytande Kraft",
+  "provider": "Voss Energi Kraft AS",
+  "component": "supply",
+  "effective_from": "2026-12-17",
+  "source": {
+    "id": "lccbfce90f1",
+    "url": "https://powercompare.org/country/no/electricity/"
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "no5": {
+      "label": "NO5 Vest",
+      "rates": {
+        "All day": "3.5"
+      },
+      "region": "NO5",
+      "standing": "0"
+    }
+  }
+}
