@@ -1,11 +1,11 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-17
 
 # Ireland: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 87 tariffs. 72 current, 3 upcoming, 12 ended, as of the date above.
+- Held: 11 providers and 89 tariffs. 74 current, 3 upcoming, 12 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -42,6 +42,8 @@ Last updated: 2026-12-08
 | Electric Ireland | Dynamic | import | Current | 2026-05-19 | open | 1 | 2026-05-19 | l2a984983d4 |
 | Electric Ireland | Electricity | import | Current | 2026-10-14 | open | 2 | 2026-11-13 | l2159fa2273 |
 | Electric Ireland | Electricity Nightsaver | import | Current | 2026-10-14 | open | 2 | 2026-11-13 | l70dd7ad31d |
+| Electric Ireland | Energysaver 12% | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | s1cc1d6be0a |
+| Electric Ireland | Energysaver Nightsaver 12% | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | s1cc1d6be0a |
 | Electric Ireland | Green Electricity | import | Current | 2026-10-01 | open | 2 | 2026-11-13 | l6ee535daef |
 | Electric Ireland | Green Electricity NightSaver | import | Current | 2026-10-01 | open | 2 | 2026-11-13 | l5f53746e59 |
 | Electric Ireland | Home Electric+ Night Boost | import | Current | 2026-10-01 | open | 2 | 2026-11-13 | ld7efc647f3 |
