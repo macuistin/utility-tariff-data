@@ -1,4 +1,4 @@
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 # United States: electricity tariff status
 
@@ -249,7 +249,7 @@ Last updated: 2026-12-15
 | Discount Power | Saver 7, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | la9eb2c2bed |
 | Dominion Energy South Carolina | Rate 8 Residential Service | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | la6b5e2d8e9 |
 | Virginia Electric and Power Company (Dominion Energy Virginia) | Schedule 1 Residential Service | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | l65b8c23b84 |
-| Duke Energy Florida | Rate Schedule RS-1 Residential Service (Sheet 6.120) | import | Current | 2026-09-01 | open | 3 | 2026-12-08 | l0d1d5a8437 |
+| Duke Energy Florida | Rate Schedule RS-1 Residential Service (Sheet 6.120) | import | Current | 2026-09-01 | open | 4 | 2026-12-17 | l0d1d5a8437 |
 | Duke Energy Kentucky | Rate RS Residential Service (Sheet 30) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | l9c29c5ccf3 |
 | Entergy Mississippi Inc | Residential Service Single Phase (RS-40C) | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | lec224ca21d |
 | Entergy Mississippi Inc | Residential Service Three Phase (RS-40C) | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | l44807a7752 |
