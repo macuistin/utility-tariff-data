@@ -3,7 +3,7 @@ Last updated: 2026-12-17
 # United Kingdom: gas tariff status
 
 - Coverage: available.
-- Held: 9 providers and 100 tariffs. 42 current, 0 upcoming, 58 ended, as of the date above.
+- Held: 9 providers and 101 tariffs. 42 current, 0 upcoming, 59 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -57,7 +57,8 @@ Last updated: 2026-12-17
 | E.ON Next | Next Lower Daily Fixed 24m v89 | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | l766441403c |
 | E.ON Next | Next Secure Fixed 12m v107 | import | Ended | 2026-11-24 | 2026-11-27 | 1 | 2026-11-24 | l1dfdd7f6e8 |
 | E.ON Next | Next Secure Fixed 12m v108 | import | Ended | 2026-11-27 | 2026-12-04 | 1 | 2026-11-27 | l3ad86d923a |
-| E.ON Next | Next Secure Fixed 12m v109 | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | lbc31b4af44 |
+| E.ON Next | Next Secure Fixed 12m v109 | import | Ended | 2026-12-04 | 2026-12-16 | 1 | 2026-12-04 | lbc31b4af44 |
+| E.ON Next | Next Secure Fixed 12m v110 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s1ba0e3a8e8 |
 | E.ON Next | Next Secure Fixed 24m v62 | import | Ended | 2026-11-24 | 2026-12-04 | 1 | 2026-11-24 | ld7f1439945 |
 | E.ON Next | Next Secure Fixed 24m v63 | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | ld6fb9dae42 |
 | Good Energy | Good Energy 18m Exclusive Renewal Fix Nov26 | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | l1db07ad324 |
