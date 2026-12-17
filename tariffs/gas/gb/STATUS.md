@@ -1,9 +1,9 @@
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 # United Kingdom: gas tariff status
 
 - Coverage: available.
-- Held: 9 providers and 90 tariffs. 42 current, 0 upcoming, 48 ended, as of the date above.
+- Held: 9 providers and 94 tariffs. 42 current, 0 upcoming, 52 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -84,16 +84,20 @@ Last updated: 2026-12-15
 | Sainsbury's Energy | Sainsbury's Standard Variable | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | l56d41a92f4 |
 | Utility Warehouse | Fixed 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | l73372c798f |
 | Utility Warehouse | Fixed 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | l4aa69c78a7 |
-| Utility Warehouse | Fixed 106 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | le16a93a027 |
+| Utility Warehouse | Fixed 106 | import | Ended | 2026-12-02 | 2026-12-16 | 1 | 2026-12-02 | le16a93a027 |
+| Utility Warehouse | Fixed 108 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s16901886a5 |
 | Utility Warehouse | Fixed Essentials 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | ld31edec302 |
 | Utility Warehouse | Fixed Essentials 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | lfef03630c6 |
-| Utility Warehouse | Fixed Essentials 106 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | lf379135726 |
+| Utility Warehouse | Fixed Essentials 106 | import | Ended | 2026-12-02 | 2026-12-16 | 1 | 2026-12-02 | lf379135726 |
+| Utility Warehouse | Fixed Essentials 108 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s16901886a5 |
 | Utility Warehouse | Fixed Saver 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | le6385aa563 |
 | Utility Warehouse | Fixed Saver 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | l38b35721d6 |
-| Utility Warehouse | Fixed Saver 106 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | lca2e6d8462 |
+| Utility Warehouse | Fixed Saver 106 | import | Ended | 2026-12-02 | 2026-12-16 | 1 | 2026-12-02 | lca2e6d8462 |
+| Utility Warehouse | Fixed Saver 108 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s16901886a5 |
 | Utility Warehouse | Fixed Start 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | l4201414e9d |
 | Utility Warehouse | Fixed Start 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | l6420cd318f |
-| Utility Warehouse | Fixed Start 106 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | la920fabd3e |
+| Utility Warehouse | Fixed Start 106 | import | Ended | 2026-12-02 | 2026-12-16 | 1 | 2026-12-02 | la920fabd3e |
+| Utility Warehouse | Fixed Start 108 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s16901886a5 |
 | Utility Warehouse | Variable Double Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | lc136195eea |
 | Utility Warehouse | Variable Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | la0e4f40eac |
 | Utility Warehouse | Variable Value | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l087c6b91d3 |

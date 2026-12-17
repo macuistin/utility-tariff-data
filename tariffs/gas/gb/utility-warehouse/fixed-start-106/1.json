@@ -4,12 +4,14 @@
   "provider": "Utility Warehouse",
   "service": "gas",
   "effective_from": "2026-12-02",
+  "effective_to": "2026-12-16",
   "source": {
     "id": "la920fabd3e",
     "url": "https://powercompare.org/country/gb/gas/"
   },
   "prices_include_tax": false,
   "replaces": "utility-warehouse/fixed-start-105",
+  "replaced_by": "utility-warehouse/fixed-start-108",
   "bands": [
     {
       "name": "Single rate"
