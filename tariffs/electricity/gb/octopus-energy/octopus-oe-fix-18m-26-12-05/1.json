@@ -3,11 +3,13 @@
   "name": "Octopus 18M Fixed December 2026 v4",
   "provider": "Octopus Energy",
   "effective_from": "2026-12-05",
+  "effective_to": "2026-12-16",
   "source": {
     "id": "s3c54eaf39e",
     "url": "https://powercompare.org/country/gb/electricity/"
   },
   "export": "octopus-energy/octopus-outgoing-var-24-10-26",
+  "replaced_by": "octopus-energy/octopus-oe-fix-18m-26-12-16",
   "bands": [
     {
       "name": "Single rate"
