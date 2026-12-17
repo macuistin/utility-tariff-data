@@ -3,12 +3,14 @@
   "name": "Fixed 106",
   "provider": "Utility Warehouse",
   "effective_from": "2026-12-02",
+  "effective_to": "2026-12-16",
   "source": {
     "id": "la88de75cf3",
     "url": "https://powercompare.org/country/gb/electricity/"
   },
   "prices_include_tax": false,
   "replaces": "utility-warehouse/fixed-105",
+  "replaced_by": "utility-warehouse/fixed-108",
   "bands": [
     {
       "name": "Single rate"

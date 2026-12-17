@@ -2033,11 +2033,23 @@
         },
         "fixed-106": {
           "name": "Fixed 106",
+          "replaced_by": "utility-warehouse/fixed-108",
           "replaces": "utility-warehouse/fixed-105",
           "revisions": {
             "1": {
-              "checksum": "sha256:111fd97d579dc9fb351b2b473c2e15e3e9d97503b2d66f6c3882eee7606a2fba",
+              "checksum": "sha256:9d19a787f65ec3d149da9f7b0d9467ac5a8374a7d13c39083e50da6c775a4ea6",
               "effective_from": "2026-12-02",
+              "effective_to": "2026-12-16"
+            }
+          }
+        },
+        "fixed-108": {
+          "name": "Fixed 108",
+          "replaces": "utility-warehouse/fixed-106",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:933291b999ce6dca9d29316b2a4840e59d2782d9bcb5bfdaf313eccbba3259ea",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -2067,11 +2079,23 @@
         },
         "fixed-essentials-106": {
           "name": "Fixed Essentials 106",
+          "replaced_by": "utility-warehouse/fixed-essentials-108",
           "replaces": "utility-warehouse/fixed-essentials-105",
           "revisions": {
             "1": {
-              "checksum": "sha256:455d9b46dd54bc95e2aca3d87a3826c8849bfbab0d7087723aa383aabacbd729",
+              "checksum": "sha256:fa18bcb11de469993c7677417c440984047f2200f3d89239167c6c9618b0af7c",
               "effective_from": "2026-12-02",
+              "effective_to": "2026-12-16"
+            }
+          }
+        },
+        "fixed-essentials-108": {
+          "name": "Fixed Essentials 108",
+          "replaces": "utility-warehouse/fixed-essentials-106",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:39158d443979b2d1f5b00b23d0b6d092594024532eceb66525384f313c5e4ca4",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -2101,11 +2125,23 @@
         },
         "fixed-saver-106": {
           "name": "Fixed Saver 106",
+          "replaced_by": "utility-warehouse/fixed-saver-108",
           "replaces": "utility-warehouse/fixed-saver-105",
           "revisions": {
             "1": {
-              "checksum": "sha256:64f0c27844ba942159ac9596c8addcad13f2250ec65648414e04161ef0d7fe92",
+              "checksum": "sha256:af6bff74325024d810a5abb0a3362d6d4e2d071e2c4ece336cc4b6c895208592",
               "effective_from": "2026-12-02",
+              "effective_to": "2026-12-16"
+            }
+          }
+        },
+        "fixed-saver-108": {
+          "name": "Fixed Saver 108",
+          "replaces": "utility-warehouse/fixed-saver-106",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7cb5401a636417f64104a5dd4fc8bb35da98510deeaa5d74c897b6699651fc63",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
@@ -2135,11 +2171,23 @@
         },
         "fixed-start-106": {
           "name": "Fixed Start 106",
+          "replaced_by": "utility-warehouse/fixed-start-108",
           "replaces": "utility-warehouse/fixed-start-105",
           "revisions": {
             "1": {
-              "checksum": "sha256:a8dcd47f1134fa0d4502cdf4c743a2a2f0c8add63e82a28a2a50f05206226376",
+              "checksum": "sha256:cf2f086fabc420bd705acdad052dd2f97ee4e2335482c2bd4f04a7c3c4fdaaab",
               "effective_from": "2026-12-02",
+              "effective_to": "2026-12-16"
+            }
+          }
+        },
+        "fixed-start-108": {
+          "name": "Fixed Start 108",
+          "replaces": "utility-warehouse/fixed-start-106",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7b4a07d347d92b52e80fc6b3d7aabf84f16c9158d2bc6f4f969cd7c3405e3229",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
