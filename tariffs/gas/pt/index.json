@@ -440,6 +440,16 @@
     "goldenergy": {
       "name": "Goldenergy",
       "tariffs": {
+        "gold-09": {
+          "name": "Monogás ACP+ (Apenas para clientes ACP)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:763484f8a865441d08baf3349edc992e595a884dd803176939f2ea4498af35d1",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "gold-10": {
           "name": "Monogás ACP+ (Apenas para clientes ACP)",
           "revisions": {
@@ -460,11 +470,31 @@
             }
           }
         },
+        "gold-21": {
+          "name": "Monogás ACP Mobilidade Elétrica CASA (Apenas para clientes ACP)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:757e70c72620894f92fbcd9317cf6094b740912832b8df1055ee2d405791443f",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "gold-22": {
           "name": "Monogás ACP Mobilidade Elétrica CASA (Apenas para clientes ACP)",
           "revisions": {
             "1": {
               "checksum": "sha256:757e70c72620894f92fbcd9317cf6094b740912832b8df1055ee2d405791443f",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "gold-23": {
+          "name": "Monogás ACP Mobilidade Elétrica CASA com desconto Campanha Amigo (Apenas para clientes ACP)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cf24d3e9c9f5b3a3fb833619bd76ddf3c6b7880a262d9a9dbc6ca1d9f33ddc93",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -495,6 +525,16 @@
           "revisions": {
             "1": {
               "checksum": "sha256:25f495f088c49988c42e89747424f7044f11251fd4afac41eb346ea308f74af8",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "gold-89": {
+          "name": "Gold Monogas",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:34695ab4ad74787ed371a326595d9b1f8b6d180492c506abb255461771a4cc2b",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -685,202 +725,442 @@
     "repsol": {
       "name": "Repsol",
       "tariffs": {
-        "repsol-117": {
-          "name": "VIVA+ Gás Natural DD (VIVA+ Gás Natural - 13% Desc (DD))",
+        "repsol-100": {
+          "name": "VIVA Gás Natural FE (VIVA Gás Natural - 2% Desc (FE))",
+          "replaces": "repsol/repsol-90",
           "revisions": {
             "1": {
-              "checksum": "sha256:a4054c8a0d202c42c455e313e24d454dd01d0d74cd8fdf51f6dc649b2f520e67",
-              "effective_from": "2026-10-19",
+              "checksum": "sha256:ebab6573094617c17d43325438f57b23134635cf6869a3123bb02d5c363b21f4",
+              "effective_from": "2026-12-03",
               "effective_to": null
+            }
+          }
+        },
+        "repsol-101": {
+          "name": "VIVA Gás Natural DD (VIVA Gás Natural - 8% Desc (DD))",
+          "replaces": "repsol/repsol-91",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:08365c4702be420d57b6dc60049b0870bdc751fcdd6208ea8be1c8383da65525",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-102": {
+          "name": "VIVA Gás Natural (VIVA Gás Natural)",
+          "replaces": "repsol/repsol-92",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7c443a379fc0a46bda8fc5a3c0c818597d1df4bf7b1d607c5e37b7ba5736ce53",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-117": {
+          "name": "VIVA+ Gás Natural DD (VIVA+ Gás Natural - 13% Desc (DD))",
+          "replaced_by": "repsol/repsol-135",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3392af33c70fde60dcb8b9af58caac7df449be964792ebd879b9430debe6646e",
+              "effective_from": "2026-10-19",
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-118": {
           "name": "VIVA+ Gás Natural DD + FE (VIVA+ Gás Natural - 15% Desc (DD + FE))",
+          "replaced_by": "repsol/repsol-136",
           "revisions": {
             "1": {
-              "checksum": "sha256:a353257828bf2a472bb81d0e2d804e82123e0b6d993c45fd72c27d19dcfe49b1",
+              "checksum": "sha256:3afed61b8e4c6ff1253e75962ddc5ba16d23571ec828545321a3f561eb4c90b7",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-119": {
           "name": "VIVA+ Gás Natural (VIVA+ Gás Natural - 5% Desc (Bem-vindo à Repsol))",
+          "replaced_by": "repsol/repsol-137",
           "revisions": {
             "1": {
-              "checksum": "sha256:eb2486c88f3f7e11c125bd9b7adbbfe943bede560f0856947cadd90f1c7a49d5",
+              "checksum": "sha256:6469b438af691b2ec69910dcfa7d37c1b4dfb4a69b39c776d30fdad3d2d11ad5",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-120": {
           "name": "VIVA+ Gás Natural FE (VIVA+ Gás Natural - 7% Desc (FE))",
+          "replaced_by": "repsol/repsol-138",
           "revisions": {
             "1": {
-              "checksum": "sha256:4cbf3ad299d324d92b68327cfafec3993ca008a8af99c1b9eee93e7f4d8b07e2",
+              "checksum": "sha256:4436a5a727b2260a4f758912ed620eec8325c61322670b632079ad8d19a1f9dd",
               "effective_from": "2026-10-19",
+              "effective_to": "2026-12-03"
+            }
+          }
+        },
+        "repsol-135": {
+          "name": "VIVA+ Gás Natural DD (VIVA+ Gás Natural - 13% Desc (DD))",
+          "replaces": "repsol/repsol-117",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:298a0c42366d9b02e715f6e9ee89b12ecfa059435a9a19e8d3e703217c010502",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-136": {
+          "name": "VIVA+ Gás Natural DD + FE (VIVA+ Gás Natural - 15% Desc (DD + FE))",
+          "replaces": "repsol/repsol-118",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4ef46d069c76e2d94d9345edeb31c2818651496cc5b90bf2afcce6282dd5f1b1",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-137": {
+          "name": "VIVA+ Gás Natural (VIVA+ Gás Natural - 5% Desc (Bem-vindo à Repsol))",
+          "replaces": "repsol/repsol-119",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5540c56616d93b22790d463abd9bde84bc2d21d6e8ff09926227fbd21c4ca6ab",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-138": {
+          "name": "VIVA+ Gás Natural FE (VIVA+ Gás Natural - 7% Desc (FE))",
+          "replaces": "repsol/repsol-120",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3b78b5355332e69cf7f1af3073b7156a3e3b1642354e671b1e70cb2fe1ad2375",
+              "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
         },
         "repsol-145": {
           "name": "VIVA+ Parcerias Gás FE (VIVA+ Parcerias Gás - 10% Desc (FE))",
+          "replaced_by": "repsol/repsol-163",
           "revisions": {
             "1": {
-              "checksum": "sha256:260778c671c86e4956bdf1ffd129f309b0c3b01e8de712a24dcc5ab5755fb222",
+              "checksum": "sha256:87908e6d0cd9099cccdfc9f489639370abc2a42324deafc8488d25d7a67d3d0e",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-146": {
           "name": "VIVA+ Parcerias Gás DD (VIVA+ Parcerias Gás - 16% Desc (DD))",
+          "replaced_by": "repsol/repsol-164",
           "revisions": {
             "1": {
-              "checksum": "sha256:1b43dd12c2c79936a2e425f06bdef61ff7a780ea0411c32c3339ae61fb71bf17",
+              "checksum": "sha256:8d9588299a3fd9877c8d8454b7044ca710b397892f1c617358887dbf3e62bb6e",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-147": {
           "name": "VIVA+ Parcerias Gás DD + FE (VIVA+ Parcerias Gás - 18% Desc (DD + FE))",
+          "replaced_by": "repsol/repsol-165",
           "revisions": {
             "1": {
-              "checksum": "sha256:e6beba8f75e618b0f3f2f669f74bbf3ff9067b3d09458406c20209cdf71fcf7d",
+              "checksum": "sha256:af78a523997cdfe5a37d45e812708797f80950ae5fa10cc927e8285c5d0a948e",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-148": {
           "name": "VIVA+ Parcerias Gás (VIVA+ Parcerias Gás - 8% Desc)",
+          "replaced_by": "repsol/repsol-166",
           "revisions": {
             "1": {
-              "checksum": "sha256:6a4d8e3c79bc7f802686f641c23f2eadb0ae2c036ad6c2c43879e59223be315a",
+              "checksum": "sha256:1d2601f2a3ccf1aee388b83044c20126217f788f80d3a667abc2d08c33adf88e",
               "effective_from": "2026-10-19",
+              "effective_to": "2026-12-03"
+            }
+          }
+        },
+        "repsol-163": {
+          "name": "VIVA+ Parcerias Gás FE (VIVA+ Parcerias Gás - 10% Desc (FE))",
+          "replaces": "repsol/repsol-145",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5218c69a1c9d2d9e7907874bb55b4875f1d5076ec45fa4e6e5a8171c74f0975e",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-164": {
+          "name": "VIVA+ Parcerias Gás DD (VIVA+ Parcerias Gás - 16% Desc (DD))",
+          "replaces": "repsol/repsol-146",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:235c21225696e4d2f5339fff8b382ddd9a5647b20e0561d4323b571dcd1201f3",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-165": {
+          "name": "VIVA+ Parcerias Gás DD + FE (VIVA+ Parcerias Gás - 18% Desc (DD + FE))",
+          "replaces": "repsol/repsol-147",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:94bef41984af7bff70aab0573cb12c95b588d705febf3b2a784132024b02a399",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-166": {
+          "name": "VIVA+ Parcerias Gás (VIVA+ Parcerias Gás - 8% Desc)",
+          "replaces": "repsol/repsol-148",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e1bb9c1a7180eb1e378fcb1cba93f4e00bbb645c5abf7ef32c4a398caac64353",
+              "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
         },
         "repsol-33": {
           "name": "Tarifa Santander Gás FE (Tarifa Santander Gás - 10% Desc (FE))",
+          "replaced_by": "repsol/repsol-39",
           "revisions": {
             "1": {
-              "checksum": "sha256:f2c3a380c9ddaa6fef1ef50326ca3576bca499f44af7c1a62725063e044324d2",
+              "checksum": "sha256:100ffbc59b275a4082d68e0154b700b229c37fad848163d6874e277f8d7d311c",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-34": {
           "name": "Tarifa Santander Gás DD (Tarifa Santander Gás - 16% Desc (DD))",
+          "replaced_by": "repsol/repsol-40",
           "revisions": {
             "1": {
-              "checksum": "sha256:62339af03afd4b0285e817b3e2f28807b2cae3fb9951dc44c1a79c3fb9f5a37f",
+              "checksum": "sha256:9644c7e604d8fb15fe9a5bda51ddf1ebfe517cac92062b651ecf11793953c90b",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-35": {
           "name": "Tarifa Santander Gás DD + FE (Tarifa Santander Gás - 18% Desc (DD + FE))",
+          "replaced_by": "repsol/repsol-41",
           "revisions": {
             "1": {
-              "checksum": "sha256:69924d52a50d12e03a9a31b017413cb62cb2223e3a991785eb5704eca001984f",
+              "checksum": "sha256:a58e3d26fa2a0fd0df26229cadb1d9953cb0a916b4bdef6f0cbdca4fb53a69fe",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-36": {
           "name": "Tarifa Santander Gás (Tarifa Santander Gás - 8% Desc)",
+          "replaced_by": "repsol/repsol-42",
           "revisions": {
             "1": {
-              "checksum": "sha256:1440642260162d21ca70e7443c69c2bf7ee220985ab50ed1934ec0b39517828e",
+              "checksum": "sha256:3e3b088731e91cad78655112a024c61f83e51d6219451386073f1031f817418a",
               "effective_from": "2026-10-19",
+              "effective_to": "2026-12-03"
+            }
+          }
+        },
+        "repsol-39": {
+          "name": "Tarifa Santander Gás FE (Tarifa Santander Gás - 10% Desc (FE))",
+          "replaces": "repsol/repsol-33",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:10ed3cfd2d27597318b53937f82028aa1bf0443921c7a8b8acd0cd2917919f50",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-40": {
+          "name": "Tarifa Santander Gás DD (Tarifa Santander Gás - 16% Desc (DD))",
+          "replaces": "repsol/repsol-34",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:821ae84749d42c29b7b6673346f424a04ffc5e898bcaaf1a3ff88f9ed53042c7",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-41": {
+          "name": "Tarifa Santander Gás DD + FE (Tarifa Santander Gás - 18% Desc (DD + FE))",
+          "replaces": "repsol/repsol-35",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ca2e27c2524b4eba308dce25ce471fcac79e4f236c4e7f442b838951cef2a73b",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-42": {
+          "name": "Tarifa Santander Gás (Tarifa Santander Gás - 8% Desc)",
+          "replaces": "repsol/repsol-36",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bf8082b8fc1cb5c2130dba20d30d6b271c979ffa95216634e421d1a0243daf04",
+              "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
         },
         "repsol-61": {
           "name": "Tarifa Vodafone Gás FE (Tarifa Vodafone Gás - 10% Desc (FE))",
+          "replaced_by": "repsol/repsol-67",
           "revisions": {
             "1": {
-              "checksum": "sha256:3f32de9ef15bc2910fc221b116581fd28571197893f4433a3fa03cb4e3aaf088",
+              "checksum": "sha256:4050de1c35b22628092a3330dcf9ab57046f64af77d1fb9a9f3fbccf052823c0",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-62": {
           "name": "Tarifa Vodafone Gás DD (Tarifa Vodafone Gás - 16% Desc (DD))",
+          "replaced_by": "repsol/repsol-68",
           "revisions": {
             "1": {
-              "checksum": "sha256:f3d5ece5777a9fa330d72d557b06a27ceb111f0d20b3aa93911a8e8860157a1e",
+              "checksum": "sha256:18d16612cb70c4b33e1588487e30092647c333e8a0d743bfeba1a491da4a1d00",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-63": {
           "name": "Tarifa Vodafone Gás DD + FE (Tarifa Vodafone Gás - 18% Desc (DD + FE))",
+          "replaced_by": "repsol/repsol-69",
           "revisions": {
             "1": {
-              "checksum": "sha256:8db9ee49b3e687f4694a62bae1bdbda2006755ec37b612e6ed5ed2a8e2ca8521",
+              "checksum": "sha256:63dd0ab65534839c55f106669057c6a5dcd35f00b1bbdba259102e59da0dc183",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-64": {
           "name": "Tarifa Vodafone Gás (Tarifa Vodafone Gás - 8% Desc)",
+          "replaced_by": "repsol/repsol-70",
           "revisions": {
             "1": {
-              "checksum": "sha256:52a926b03d5d84295933cdd8f543f5e22db67e131288316f154cceb15e88a451",
+              "checksum": "sha256:b266f280138eadfcf3fa2edaa1e0da11e309f0296e7cdfffdc09e15dcc04da36",
               "effective_from": "2026-10-19",
+              "effective_to": "2026-12-03"
+            }
+          }
+        },
+        "repsol-67": {
+          "name": "Tarifa Vodafone Gás FE (Tarifa Vodafone Gás - 10% Desc (FE))",
+          "replaces": "repsol/repsol-61",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e9b37dd1b81a7b0f80ffef1fd4f3ea0bde693892ed204fcf772f3ea11a973da4",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-68": {
+          "name": "Tarifa Vodafone Gás DD (Tarifa Vodafone Gás - 16% Desc (DD))",
+          "replaces": "repsol/repsol-62",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c9facc8d6a1d191c02889432f58fe9fec81af26862fbe69cab653291da00ba7c",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-69": {
+          "name": "Tarifa Vodafone Gás DD + FE (Tarifa Vodafone Gás - 18% Desc (DD + FE))",
+          "replaces": "repsol/repsol-63",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a2ce55b594bc9f3b0539c6b0938f8a56ff694eee1ad1a48811e307bc60b3f205",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-70": {
+          "name": "Tarifa Vodafone Gás (Tarifa Vodafone Gás - 8% Desc)",
+          "replaces": "repsol/repsol-64",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:25ce1872ad689c98312afd78e590f60636485a7e18f1fb2bea14500155aee54e",
+              "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
         },
         "repsol-89": {
           "name": "VIVA Gás Natural DD + FE (VIVA Gás Natural - 10% Desc (DD + FE))",
+          "replaced_by": "repsol/repsol-99",
           "revisions": {
             "1": {
-              "checksum": "sha256:415b2df97653bf83d83c4a8b349d87811300c35dba054d2c6465a6651dd482a7",
+              "checksum": "sha256:140b79d26eeeaae9fc769964185cde77abfad50c685c195102aa4ee475fb8d54",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-90": {
           "name": "VIVA Gás Natural FE (VIVA Gás Natural - 2% Desc (FE))",
+          "replaced_by": "repsol/repsol-100",
           "revisions": {
             "1": {
-              "checksum": "sha256:34c96371bbcee03fe04e4566f7e64835c12241cb4c4eb22d596e647912c4c94a",
+              "checksum": "sha256:6e8504ab71221d5b0192a38a19b04de752ceffdbfc7bbcf36727a06cf6028279",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-91": {
           "name": "VIVA Gás Natural DD (VIVA Gás Natural - 8% Desc (DD))",
+          "replaced_by": "repsol/repsol-101",
           "revisions": {
             "1": {
-              "checksum": "sha256:3764457f0463cc0ef5450ad3d8a6af129ca52ba2e108b3e01b1e55351a939686",
+              "checksum": "sha256:42d1d10bc7298ef61f310754106f11b50bdadc9ea969bbf738a8dc022c998725",
               "effective_from": "2026-10-19",
-              "effective_to": null
+              "effective_to": "2026-12-03"
             }
           }
         },
         "repsol-92": {
           "name": "VIVA Gás Natural (VIVA Gás Natural)",
+          "replaced_by": "repsol/repsol-102",
           "revisions": {
             "1": {
-              "checksum": "sha256:76d3f70030a7cd9ad454764a22f0a114bcc5d6ba94aa9c7502d20561c8147881",
+              "checksum": "sha256:2676dffa8173b790395cd710a70934104d10ec81773872b3cf055ad56bab1d0f",
               "effective_from": "2026-10-19",
+              "effective_to": "2026-12-03"
+            }
+          }
+        },
+        "repsol-99": {
+          "name": "VIVA Gás Natural DD + FE (VIVA Gás Natural - 10% Desc (DD + FE))",
+          "replaces": "repsol/repsol-89",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f9926964c2be94479cac100f94867afa5eaaadda9e0b3d119e214bfa5a8594a1",
+              "effective_from": "2026-12-03",
               "effective_to": null
             }
           }

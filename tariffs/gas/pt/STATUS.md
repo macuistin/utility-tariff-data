@@ -1,9 +1,9 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-17
 
 # Portugal: gas tariff status
 
 - Coverage: partial. Household gas offers of every supplier and the regulated tariff, from the regulator's price simulator, for low-pressure supplies up to 10,000 m3 a year. Each consumption step is an area. VAT and levies are not in the prices and the VAT rate depends on the supply, so a bill carries no tax line. Offers indexed to the wholesale price, offers that include a paid service, dual fuel bundles and prices the simulator lists to more than six decimal places are not held.
-- Held: 12 providers and 75 tariffs. 75 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 12 providers and 99 tariffs. 79 current, 0 upcoming, 20 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -41,11 +41,15 @@ Last updated: 2026-12-08
 | Galp | Casa & Estrada Gás Natural & Combustível (DD) (Inclui descontos associados ao pagamento por débito direto) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | Galp | Casa & Estrada Gás Natural & Combustível | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | Goldenergy | Monogás ACP+ (Apenas para clientes ACP) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
+| Goldenergy | Monogás ACP+ (Apenas para clientes ACP) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | Goldenergy | Monogás ACP+ com desconto Campanha Amigo (Apenas para clientes ACP) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | Goldenergy | Monogás ACP Mobilidade Elétrica CASA (Apenas para clientes ACP) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
+| Goldenergy | Monogás ACP Mobilidade Elétrica CASA (Apenas para clientes ACP) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
+| Goldenergy | Monogás ACP Mobilidade Elétrica CASA com desconto Campanha Amigo (Apenas para clientes ACP) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | Goldenergy | Monogás ACP Mobilidade Elétrica CASA com desconto Campanha Amigo (Apenas para clientes ACP) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | Goldenergy | Monogás ACP (Apenas para clientes ACP) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | Goldenergy | Monogás ACP com desconto Campanha Amigo (Apenas para clientes ACP) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
+| Goldenergy | Gold Monogas | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | Goldenergy | Gold Monogas | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | Iberdrola | Mais Casa Gás (Sem adesões obrigatórias) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | Iberdrola | Mais Casa Gás - FE e DDC (Com adesão a Fatura eletrónica e domiciliação bancária) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
@@ -62,23 +66,43 @@ Last updated: 2026-12-08
 | Plenitude | TARIFA WEB FACIL PLUS GAS (GAS) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | l728aa6e576 |
 | Plenitude | TARIFA FÁCIL PLUS GAS (GAS) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | l728aa6e576 |
 | Plenitude | TARIFA FÁCIL PLUS GAS (GAS) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | l728aa6e576 |
-| Repsol | VIVA+ Gás Natural DD (VIVA+ Gás Natural - 13% Desc (DD)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | VIVA+ Gás Natural DD + FE (VIVA+ Gás Natural - 15% Desc (DD + FE)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | VIVA+ Gás Natural (VIVA+ Gás Natural - 5% Desc (Bem-vindo à Repsol)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | VIVA+ Gás Natural FE (VIVA+ Gás Natural - 7% Desc (FE)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | VIVA+ Parcerias Gás FE (VIVA+ Parcerias Gás - 10% Desc (FE)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | VIVA+ Parcerias Gás DD (VIVA+ Parcerias Gás - 16% Desc (DD)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | VIVA+ Parcerias Gás DD + FE (VIVA+ Parcerias Gás - 18% Desc (DD + FE)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | VIVA+ Parcerias Gás (VIVA+ Parcerias Gás - 8% Desc) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | Tarifa Santander Gás FE (Tarifa Santander Gás - 10% Desc (FE)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | Tarifa Santander Gás DD (Tarifa Santander Gás - 16% Desc (DD)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | Tarifa Santander Gás DD + FE (Tarifa Santander Gás - 18% Desc (DD + FE)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | Tarifa Santander Gás (Tarifa Santander Gás - 8% Desc) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | Tarifa Vodafone Gás FE (Tarifa Vodafone Gás - 10% Desc (FE)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | Tarifa Vodafone Gás DD (Tarifa Vodafone Gás - 16% Desc (DD)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | Tarifa Vodafone Gás DD + FE (Tarifa Vodafone Gás - 18% Desc (DD + FE)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | Tarifa Vodafone Gás (Tarifa Vodafone Gás - 8% Desc) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | VIVA Gás Natural DD + FE (VIVA Gás Natural - 10% Desc (DD + FE)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | VIVA Gás Natural FE (VIVA Gás Natural - 2% Desc (FE)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | VIVA Gás Natural DD (VIVA Gás Natural - 8% Desc (DD)) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
-| Repsol | VIVA Gás Natural (VIVA Gás Natural) | import | Current | 2026-10-19 | open | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA Gás Natural FE (VIVA Gás Natural - 2% Desc (FE)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | VIVA Gás Natural DD (VIVA Gás Natural - 8% Desc (DD)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | VIVA Gás Natural (VIVA Gás Natural) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | VIVA+ Gás Natural DD (VIVA+ Gás Natural - 13% Desc (DD)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA+ Gás Natural DD + FE (VIVA+ Gás Natural - 15% Desc (DD + FE)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA+ Gás Natural (VIVA+ Gás Natural - 5% Desc (Bem-vindo à Repsol)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA+ Gás Natural FE (VIVA+ Gás Natural - 7% Desc (FE)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA+ Gás Natural DD (VIVA+ Gás Natural - 13% Desc (DD)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | VIVA+ Gás Natural DD + FE (VIVA+ Gás Natural - 15% Desc (DD + FE)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | VIVA+ Gás Natural (VIVA+ Gás Natural - 5% Desc (Bem-vindo à Repsol)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | VIVA+ Gás Natural FE (VIVA+ Gás Natural - 7% Desc (FE)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | VIVA+ Parcerias Gás FE (VIVA+ Parcerias Gás - 10% Desc (FE)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA+ Parcerias Gás DD (VIVA+ Parcerias Gás - 16% Desc (DD)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA+ Parcerias Gás DD + FE (VIVA+ Parcerias Gás - 18% Desc (DD + FE)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA+ Parcerias Gás (VIVA+ Parcerias Gás - 8% Desc) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA+ Parcerias Gás FE (VIVA+ Parcerias Gás - 10% Desc (FE)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | VIVA+ Parcerias Gás DD (VIVA+ Parcerias Gás - 16% Desc (DD)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | VIVA+ Parcerias Gás DD + FE (VIVA+ Parcerias Gás - 18% Desc (DD + FE)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | VIVA+ Parcerias Gás (VIVA+ Parcerias Gás - 8% Desc) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | Tarifa Santander Gás FE (Tarifa Santander Gás - 10% Desc (FE)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | Tarifa Santander Gás DD (Tarifa Santander Gás - 16% Desc (DD)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | Tarifa Santander Gás DD + FE (Tarifa Santander Gás - 18% Desc (DD + FE)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | Tarifa Santander Gás (Tarifa Santander Gás - 8% Desc) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | Tarifa Santander Gás FE (Tarifa Santander Gás - 10% Desc (FE)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | Tarifa Santander Gás DD (Tarifa Santander Gás - 16% Desc (DD)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | Tarifa Santander Gás DD + FE (Tarifa Santander Gás - 18% Desc (DD + FE)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | Tarifa Santander Gás (Tarifa Santander Gás - 8% Desc) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | Tarifa Vodafone Gás FE (Tarifa Vodafone Gás - 10% Desc (FE)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | Tarifa Vodafone Gás DD (Tarifa Vodafone Gás - 16% Desc (DD)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | Tarifa Vodafone Gás DD + FE (Tarifa Vodafone Gás - 18% Desc (DD + FE)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | Tarifa Vodafone Gás (Tarifa Vodafone Gás - 8% Desc) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | Tarifa Vodafone Gás FE (Tarifa Vodafone Gás - 10% Desc (FE)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | Tarifa Vodafone Gás DD (Tarifa Vodafone Gás - 16% Desc (DD)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | Tarifa Vodafone Gás DD + FE (Tarifa Vodafone Gás - 18% Desc (DD + FE)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | Tarifa Vodafone Gás (Tarifa Vodafone Gás - 8% Desc) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
+| Repsol | VIVA Gás Natural DD + FE (VIVA Gás Natural - 10% Desc (DD + FE)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA Gás Natural FE (VIVA Gás Natural - 2% Desc (FE)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA Gás Natural DD (VIVA Gás Natural - 8% Desc (DD)) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA Gás Natural (VIVA Gás Natural) | import | Ended | 2026-10-19 | 2026-12-03 | 1 | 2026-10-19 | l728aa6e576 |
+| Repsol | VIVA Gás Natural DD + FE (VIVA Gás Natural - 10% Desc (DD + FE)) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
