@@ -5,7 +5,7 @@ Last updated: 2026-12-17
 [All countries](../STATUS.md)
 
 - Coverage: partial. Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.
-- Held: 45 providers and 68 tariffs. 66 current, 0 upcoming, 2 ended, as of the date above.
+- Held: 45 providers and 69 tariffs. 67 current, 0 upcoming, 2 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -70,6 +70,7 @@ Last updated: 2026-12-17
 | TREFOR El-net Øst A/S | Nettarif C (46), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-01 | l06c3f40920 |
 | Ungstrom | Fastpris Privat | import | Current | 2023-08-02 | 2028-02-11 | 1 | 2023-08-02 | l7fe47150fc |
 | Ungstrom | Studie fast | import | Current | 2025-02-01 | 2027-11-19 | 1 | 2025-02-01 | l7fe47150fc |
+| Ungstrom | Ungstrøm Fast | import | Current | 2026-12-14 | 2029-12-31 | 1 | 2026-12-14 | l7fe47150fc |
 | Veksel A/S | Nettarif C (NT-01), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | l06c3f40920 |
 | Veksel A/S | Nettarif C (NT-10), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | l06c3f40920 |
 | Verdo Go Green | Fast kvartalspris | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | l7fe47150fc |
