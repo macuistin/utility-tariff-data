@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "evb.haushalt.blau + evb.ns.et",
+  "provider": "Energieversorgung Büren AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "ldaa96398bd",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Büren an der Aare",
+      "rates": {
+        "All day": "0.3235"
+      },
+      "standing": "0.460274"
+    }
+  }
+}

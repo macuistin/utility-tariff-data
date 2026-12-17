@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Classique Seeland + Classique",
+  "provider": "Energie Service Biel/Bienne (ESB)",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lf0a8510ba3",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Biel/Bienne",
+      "rates": {
+        "All day": "0.268"
+      },
+      "standing": "0.512329"
+    }
+  }
+}

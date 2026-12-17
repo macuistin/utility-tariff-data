@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Kern / Sonne",
+  "provider": "ELEKTRA UFHUSEN Genossenschaft",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l32bd38144c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Ufhusen",
+      "rates": {
+        "All day": "0.2575"
+      },
+      "standing": "0.361644"
+    }
+  }
+}

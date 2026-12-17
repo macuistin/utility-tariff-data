@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt (E) + Haushalt (N)",
+  "provider": "Politische Gemeinde Uesslingen-Buch, Elektrizitätswerk",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l30e4212bf1",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Uesslingen-Buch",
+      "rates": {
+        "All day": "0.3095"
+      },
+      "standing": "0.624658"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Standard Energie (GV) + Standard (Haushalt)",
+  "provider": "Einwohnergemeinde Biglen, Stromversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l52062fb6c4",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Biglen",
+      "rates": {
+        "All day": "0.26"
+      },
+      "standing": "0.405479"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Energie Basis + Einfachtarif 01 Netz",
+  "provider": "Technische Betriebe Altstätten",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lbc438b15a2",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Altstätten",
+      "rates": {
+        "All day": "0.255"
+      },
+      "standing": "0.542466"
+    }
+  }
+}

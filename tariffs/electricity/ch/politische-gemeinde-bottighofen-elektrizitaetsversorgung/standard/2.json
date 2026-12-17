@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt (E) + Haushalt (N)",
+  "provider": "Politische Gemeinde Bottighofen, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lfce4e57622",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Bottighofen",
+      "rates": {
+        "All day": "0.2735"
+      },
+      "standing": "0.591781"
+    }
+  }
+}

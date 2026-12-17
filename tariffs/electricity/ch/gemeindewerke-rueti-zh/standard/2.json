@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "GWR Aqua Schweiz (HGL) + Haushalt, Gewerbe und Landwirtschaft (HGL)",
+  "provider": "Gemeindewerke Rüti (ZH)",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lc787b04f27",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-113": {
+      "label": "Dürnten",
+      "rates": {
+        "All day": "0.274"
+      },
+      "standing": "0.361644"
+    }
+  }
+}

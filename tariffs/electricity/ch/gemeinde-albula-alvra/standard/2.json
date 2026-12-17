@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Tarif A NS, Einheitstarif",
+  "provider": "Gemeinde Albula/Alvra",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lc10d6a2ba0",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Albula/Alvra",
+      "rates": {
+        "All day": "0.2557"
+      },
+      "standing": "0.394521"
+    }
+  }
+}

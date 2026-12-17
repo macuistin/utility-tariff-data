@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Privat Haushaltungen",
+  "provider": "Gemeinde Lantsch/Lenz, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lc5f089203d",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Lantsch/Lenz",
+      "rates": {
+        "All day": "0.247"
+      },
+      "standing": "0.604932"
+    }
+  }
+}

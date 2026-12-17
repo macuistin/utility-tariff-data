@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Basis",
+  "provider": "Elektra Genossenschaft Rietheim",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "ld03bb24952",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Zurzach",
+      "rates": {
+        "All day": "0.2115"
+      },
+      "standing": "0.410959"
+    }
+  }
+}

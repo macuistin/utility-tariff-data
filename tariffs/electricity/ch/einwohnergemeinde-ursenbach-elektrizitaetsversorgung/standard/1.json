@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "BasisStrom + NS T1",
+  "provider": "Einwohnergemeinde Ursenbach, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Ursenbach",
+      "rates": {
+        "All day": "0.2385"
+      },
+      "standing": "0.512877"
+    }
+  }
+}

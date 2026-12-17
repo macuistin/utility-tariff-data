@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Tarif 1 NS, Einheitstarif",
+  "provider": "Azienda Elettrica Grevasalvas",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l8e5f58ea68",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Sils im Engadin/Segl",
+      "rates": {
+        "All day": "0.3053"
+      },
+      "standing": "1.282192"
+    }
+  }
+}

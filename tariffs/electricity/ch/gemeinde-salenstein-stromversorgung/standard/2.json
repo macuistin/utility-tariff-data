@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt",
+  "provider": "Gemeinde Salenstein, Stromversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l7dea05da4b",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Salenstein",
+      "rates": {
+        "All day": "0.2675"
+      },
+      "standing": "0.494795"
+    }
+  }
+}

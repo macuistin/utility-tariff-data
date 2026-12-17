@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Basistarif",
+  "provider": "Energie Kestenholz",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l0ba2ee4cdc",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Kestenholz",
+      "rates": {
+        "All day": "0.4135"
+      },
+      "standing": "0.558904"
+    }
+  }
+}

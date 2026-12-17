@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Tariffa per consumo permanente",
+  "provider": "Azienda energia comunale",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lc5df5ad9ee",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Low"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "name": "High"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Airolo",
+      "rates": {
+        "High": "0.2397",
+        "Low": "0.2057"
+      },
+      "standing": "0.339726"
+    }
+  }
+}

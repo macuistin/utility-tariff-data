@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EWS Tarif 1, Einheitstarif",
+  "provider": "Gemeinde Schmitten, Stromversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l8b7cfadbeb",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Schmitten (GR)",
+      "rates": {
+        "All day": "0.231"
+      },
+      "standing": "0.821918"
+    }
+  }
+}

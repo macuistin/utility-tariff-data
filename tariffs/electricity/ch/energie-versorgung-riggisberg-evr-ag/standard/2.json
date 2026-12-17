@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt erneuerbar + NS ET",
+  "provider": "Energie Versorgung Riggisberg (EVR) AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l7e95e909a9",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Riggisberg",
+      "rates": {
+        "All day": "0.307"
+      },
+      "standing": "0.471233"
+    }
+  }
+}

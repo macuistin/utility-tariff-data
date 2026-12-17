@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt",
+  "provider": "Elektra Zihlschlacht-Riet",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "ld5c357cc0d",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Zihlschlacht-Sitterdorf",
+      "rates": {
+        "All day": "0.2785"
+      },
+      "standing": "0.789041"
+    }
+  }
+}

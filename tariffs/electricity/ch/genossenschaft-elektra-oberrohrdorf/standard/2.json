@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "PK (E) + PK (N)",
+  "provider": "Genossenschaft ELEKTRA Oberrohrdorf",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "ldad42f74fc",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Oberrohrdorf",
+      "rates": {
+        "All day": "0.2324"
+      },
+      "standing": "0.436904"
+    }
+  }
+}

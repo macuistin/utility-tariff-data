@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Kleinbezüger",
+  "provider": "Einwohnergemeinde Wilderswil, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lb779d8ea06",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Wilderswil",
+      "rates": {
+        "All day": "0.2785"
+      },
+      "standing": "0.427397"
+    }
+  }
+}

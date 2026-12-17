@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Basistarif",
+  "provider": "Elektra Wolfwil AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l2dce830b9c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Wolfwil",
+      "rates": {
+        "All day": "0.2588"
+      },
+      "standing": "0.460274"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Tarif 1 NS",
+  "provider": "Impianti elettrici Bivio società cooperativa",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "ldcbd9f51ec",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Surses",
+      "rates": {
+        "All day": "0.1985"
+      },
+      "standing": "0.643836"
+    }
+  }
+}

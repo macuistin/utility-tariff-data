@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "E Standard + NS Standard",
+  "provider": "Gemeinde Eriswil, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l3ae448b5f3",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Eriswil",
+      "rates": {
+        "All day": "0.3195"
+      },
+      "standing": "0.378082"
+    }
+  }
+}

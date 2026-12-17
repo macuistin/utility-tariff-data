@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Categoria A",
+  "provider": "Società Semplice Tra I Comuni, Concedenti Elin, Prestazioni di Servizio",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6eb5ed87e1",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "San Vittore",
+      "rates": {
+        "All day": "0.2085"
+      },
+      "standing": "0.553425"
+    }
+  }
+}

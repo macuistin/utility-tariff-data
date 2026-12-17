@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "EMN 050",
+  "provider": "Gemeinde Schübelbach, Elektroversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Low"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "name": "High"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Schübelbach",
+      "rates": {
+        "High": "0.3207",
+        "Low": "0.2237"
+      },
+      "standing": "0.476712"
+    }
+  }
+}

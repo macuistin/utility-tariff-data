@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt (E) + Haushalt (N)",
+  "provider": "Genossenschaft Werk Bichelsee-Balterswil",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l9874dc7a85",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Bichelsee-Balterswil",
+      "rates": {
+        "All day": "0.2365"
+      },
+      "standing": "0.394521"
+    }
+  }
+}

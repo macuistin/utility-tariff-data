@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Naturstrom H + Haushalt",
+  "provider": "Genossenschaft \"Elektra\" Buchen-Teuffenthal (EBT)",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Horrenbach-Buchen, Teuffenthal (BE)",
+      "rates": {
+        "All day": "0.3085"
+      },
+      "standing": "0.452055"
+    }
+  }
+}

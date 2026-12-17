@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Strom Tarif E (E) + Strom Tarif E inkl. GG (N)",
+  "provider": "Einwohnergemeinde Unterlunkhofen, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l1aef2f9044",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Unterlunkhofen",
+      "rates": {
+        "All day": "0.2215"
+      },
+      "standing": "0.427397"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EVB Standard",
+  "provider": "Gemeinde Berikon, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "le08c31966e",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Berikon",
+      "rates": {
+        "All day": "0.2274"
+      },
+      "standing": "0.328767"
+    }
+  }
+}

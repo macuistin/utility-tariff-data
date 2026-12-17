@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "EMN 050",
+  "provider": "EW Lachen AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Low"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "name": "High"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Lachen",
+      "rates": {
+        "High": "0.338",
+        "Low": "0.238"
+      },
+      "standing": "0.641096"
+    }
+  }
+}

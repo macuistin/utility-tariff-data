@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Grundpreis (E) + Grundpreis (N)",
+  "provider": "Politische Gemeinde Gottlieben, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l7585b3fd43",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Gottlieben",
+      "rates": {
+        "All day": "0.2865"
+      },
+      "standing": "0.690411"
+    }
+  }
+}

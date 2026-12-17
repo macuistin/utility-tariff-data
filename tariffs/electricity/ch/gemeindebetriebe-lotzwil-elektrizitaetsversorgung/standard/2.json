@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Standard",
+  "provider": "Gemeindebetriebe Lotzwil, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l3662868c86",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Lotzwil",
+      "rates": {
+        "All day": "0.2745"
+      },
+      "standing": "0.427397"
+    }
+  }
+}

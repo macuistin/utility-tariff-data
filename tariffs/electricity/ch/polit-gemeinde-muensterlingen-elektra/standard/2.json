@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt",
+  "provider": "Polit. Gemeinde Münsterlingen, Elektra",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l3bbc929502",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Münsterlingen",
+      "rates": {
+        "All day": "0.2441"
+      },
+      "standing": "0.263014"
+    }
+  }
+}

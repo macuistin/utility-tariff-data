@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Privat und Gewerbekunden bis 50'000 kWh Jahresverbrauch",
+  "provider": "Elektrizitäts-Genossenschaft Benzenschwil",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lc5e75c2951",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Merenschwand",
+      "rates": {
+        "All day": "0.2485"
+      },
+      "standing": "0.328767"
+    }
+  }
+}

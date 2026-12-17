@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Doppeltarif T02",
+  "provider": "Elektra Berneck, Stromversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l1b97e5cb1f",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Berneck",
+      "rates": {
+        "All day": "0.23952"
+      },
+      "standing": "0.410959"
+    }
+  }
+}

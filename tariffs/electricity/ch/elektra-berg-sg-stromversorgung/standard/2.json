@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt (Leistungstarif < 50‘000 kWh)",
+  "provider": "Elektra Berg SG, Stromversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lb6cf5a2aa5",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Berg (SG), Steinach",
+      "rates": {
+        "All day": "0.3131"
+      },
+      "standing": "0.526027"
+    }
+  }
+}

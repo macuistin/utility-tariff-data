@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt (E) + Haushalt (N)",
+  "provider": "Elektrizitätsgenossenschaft Jonen",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l90a1f5a30c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Jonen",
+      "rates": {
+        "All day": "0.2485"
+      },
+      "standing": "0.591781"
+    }
+  }
+}

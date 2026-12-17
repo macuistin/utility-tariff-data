@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "easy",
+  "provider": "Elektrizitäts- und Wasserwerk (EW Sevelen)",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l1f928385f5",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Sevelen",
+      "rates": {
+        "All day": "0.3222"
+      },
+      "standing": "0.526027"
+    }
+  }
+}

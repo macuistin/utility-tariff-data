@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt (E) + Haushalt (N)",
+  "provider": "Politische Gemeinde Bettwiesen, Elektra",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l9335f65fb5",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Bettwiesen",
+      "rates": {
+        "All day": "0.2755"
+      },
+      "standing": "0.493151"
+    }
+  }
+}

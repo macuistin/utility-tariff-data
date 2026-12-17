@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "elektra standard + elektra b",
+  "provider": "Genossenschaft Elektra, Jegenstorf",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l5335827f1f",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-310": {
+      "label": "Bätterkinden, Lohn-Ammannsegg, Rapperswil (BE), Rüdtligen-Alchenflüh, Unterramsern",
+      "rates": {
+        "All day": "0.2515"
+      },
+      "standing": "0.361644"
+    },
+    "bfs-401": {
+      "label": "Aefligen",
+      "rates": {
+        "All day": "0.2604"
+      },
+      "standing": "0.361644"
+    },
+    "bfs-403": {
+      "label": "Bäriswil, Deisswil b. Münchenbuch., Fraubrunnen, Hindelbank, Iffwil, Jegenstorf, Lyssach, Messen, Urtenen-Schönbühl, Wiggiswil, Zuzwil (BE)",
+      "rates": {
+        "All day": "0.2605"
+      },
+      "standing": "0.361644"
+    },
+    "bfs-411": {
+      "label": "Kernenried, Krauchthal, Mattstetten",
+      "rates": {
+        "All day": "0.26"
+      },
+      "standing": "0.361644"
+    },
+    "bfs-544": {
+      "label": "Buchegg, Moosseedorf",
+      "rates": {
+        "All day": "0.2615"
+      },
+      "standing": "0.361644"
+    }
+  }
+}

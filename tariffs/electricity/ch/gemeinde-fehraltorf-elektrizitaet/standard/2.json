@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Fehraltorfer Strom + Fehraltorfer Strom ET N",
+  "provider": "Gemeinde Fehraltorf, Elektrizität",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l961724f91c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Fehraltorf",
+      "rates": {
+        "All day": "0.212"
+      },
+      "standing": "0.29589"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "Standard Energie (GV) + Standard",
+  "provider": "GEBNET AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "la0d580dcbc",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-2445": {
+      "label": "Biezwil",
+      "rates": {
+        "All day": "0.2915"
+      },
+      "standing": "0.564384"
+    },
+    "bfs-2465": {
+      "label": "Buchegg",
+      "rates": {
+        "All day": "0.3015"
+      },
+      "standing": "0.564384"
+    },
+    "bfs-394": {
+      "label": "Wengi",
+      "rates": {
+        "All day": "0.2975"
+      },
+      "standing": "0.564384"
+    }
+  }
+}

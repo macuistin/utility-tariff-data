@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Aqua Solar (Standardprodukt) + Haushalt",
+  "provider": "Politische Gemeinde Hüttlingen, Elektrizitätswerk",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "leadc9bf818",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Hüttlingen",
+      "rates": {
+        "All day": "0.3282"
+      },
+      "standing": "0.378082"
+    }
+  }
+}

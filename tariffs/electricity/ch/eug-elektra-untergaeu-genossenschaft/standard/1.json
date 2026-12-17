@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "eug BasisMix + eug Basis",
+  "provider": "eug Elektra Untergäu Genossenschaft",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Boningen, Gunzgen, Hägendorf, Kappel (SO)",
+      "rates": {
+        "All day": "0.2335"
+      },
+      "standing": "0.312329"
+    }
+  }
+}

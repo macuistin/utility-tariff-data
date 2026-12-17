@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Basis erneuerbar + Basis SMART",
+  "provider": "Infrastruktur Zürichsee AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-156": {
+      "label": "Meilen",
+      "rates": {
+        "All day": "0.22447"
+      },
+      "standing": "0.310685"
+    },
+    "bfs-159": {
+      "label": "Uetikon am See",
+      "rates": {
+        "All day": "0.22397"
+      },
+      "standing": "0.310685"
+    }
+  }
+}

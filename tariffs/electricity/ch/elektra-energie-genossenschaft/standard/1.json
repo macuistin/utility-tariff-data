@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "easy + NS DT",
+  "provider": "ELEKTRA ENERGIE Genossenschaft",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-614": {
+      "label": "Linden",
+      "rates": {
+        "All day": "0.2995"
+      },
+      "standing": "0.608219"
+    },
+    "bfs-619": {
+      "label": "Oberdiessbach",
+      "rates": {
+        "All day": "0.3105"
+      },
+      "standing": "0.608219"
+    },
+    "bfs-923": {
+      "label": "Buchholterberg",
+      "rates": {
+        "All day": "0.307"
+      },
+      "standing": "0.608219"
+    }
+  }
+}

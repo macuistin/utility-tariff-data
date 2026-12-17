@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "name": "AEW Classic",
+  "provider": "AEW Energie AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l422155cc0e",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-2492": {
+      "label": "Kienberg",
+      "rates": {
+        "All day": "0.2687"
+      },
+      "standing": "0.356712"
+    },
+    "bfs-4023": {
+      "label": "Bergdietikon",
+      "rates": {
+        "All day": "0.2659"
+      },
+      "standing": "0.356712"
+    },
+    "bfs-4035": {
+      "label": "Bözberg, Döttingen, Fahrwangen, Full-Reuenthal, Herznach-Ueken, Leutwil, Mumpf, Möhlin, Mönthal, Niederrohrdorf, Oberkulm, Othmarsingen, Remigen, Schupfart, Zuzgen",
+      "rates": {
+        "All day": "0.2667"
+      },
+      "standing": "0.356712"
+    },
+    "bfs-4044": {
+      "label": "Untersiggenthal",
+      "rates": {
+        "All day": "0.2644"
+      },
+      "standing": "0.356712"
+    },
+    "bfs-4066": {
+      "label": "Eggenwil, Klingnau",
+      "rates": {
+        "All day": "0.2692"
+      },
+      "standing": "0.356712"
+    },
+    "bfs-4112": {
+      "label": "Boniswil, Frick, Obermumpf, Rüfenach",
+      "rates": {
+        "All day": "0.2662"
+      },
+      "standing": "0.356712"
+    },
+    "bfs-4134": {
+      "label": "Dürrenäsch",
+      "rates": {
+        "All day": "0.2642"
+      },
+      "standing": "0.356712"
+    },
+    "bfs-4258": {
+      "label": "Rheinfelden",
+      "rates": {
+        "All day": "0.266"
+      },
+      "standing": "0.356712"
+    }
+  }
+}

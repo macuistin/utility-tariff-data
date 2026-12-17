@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushaltstarif",
+  "provider": "Politische Gemeinde Eggersriet, Elektra",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "ld0ba979980",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Eggersriet",
+      "rates": {
+        "All day": "0.29023"
+      },
+      "standing": "0.410959"
+    }
+  }
+}

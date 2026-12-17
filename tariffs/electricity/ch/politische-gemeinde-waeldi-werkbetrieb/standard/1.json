@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Basic (E) + Basic (N)",
+  "provider": "Politische Gemeinde Wäldi, Werkbetrieb",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Wäldi",
+      "rates": {
+        "All day": "0.2885"
+      },
+      "standing": "0.66411"
+    }
+  }
+}

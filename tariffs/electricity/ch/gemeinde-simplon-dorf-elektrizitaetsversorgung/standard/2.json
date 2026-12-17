@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Basistarif",
+  "provider": "Gemeinde Simplon Dorf, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l08c618e6d9",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Simplon",
+      "rates": {
+        "All day": "0.1152"
+      },
+      "standing": "0.213699"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Energie Haushalte + Standard",
+  "provider": "Gemeinde Oberwil bei Büren, Energieversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "ld4ff050d16",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Oberwil bei Büren",
+      "rates": {
+        "All day": "0.2905"
+      },
+      "standing": "0.471233"
+    }
+  }
+}

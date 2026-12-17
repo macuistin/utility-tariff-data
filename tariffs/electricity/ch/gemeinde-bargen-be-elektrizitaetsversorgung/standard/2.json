@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Energie Bargen + NS Standard",
+  "provider": "Gemeinde Bargen BE, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "la6ebd8c636",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Bargen (BE)",
+      "rates": {
+        "All day": "0.2935"
+      },
+      "standing": "0.591781"
+    }
+  }
+}

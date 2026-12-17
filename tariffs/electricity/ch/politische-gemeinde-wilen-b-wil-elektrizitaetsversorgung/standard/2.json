@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt & Kleingewerbe",
+  "provider": "Politische Gemeinde Wilen b. Wil, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lbf40c8d8de",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Wilen (TG)",
+      "rates": {
+        "All day": "0.3096"
+      },
+      "standing": "0.427397"
+    }
+  }
+}

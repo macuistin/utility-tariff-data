@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Haushalt (E) + Haushalt (N)",
+  "provider": "LST Energie AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l0673251878",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-4606": {
+      "label": "Stettfurt, Thundorf",
+      "rates": {
+        "All day": "0.2435"
+      },
+      "standing": "0.364932"
+    },
+    "bfs-4741": {
+      "label": "Lommis",
+      "rates": {
+        "All day": "0.245"
+      },
+      "standing": "0.364932"
+    }
+  }
+}

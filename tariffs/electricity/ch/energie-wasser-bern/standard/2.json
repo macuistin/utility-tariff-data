@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "ewb.Natur.STROM + Home",
+  "provider": "Energie Wasser Bern",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lf58a70a8f3",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Bern",
+      "rates": {
+        "All day": "0.293"
+      },
+      "standing": "0.223562"
+    }
+  }
+}

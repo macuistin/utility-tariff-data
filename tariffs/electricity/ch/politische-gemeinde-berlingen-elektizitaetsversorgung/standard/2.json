@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt DT",
+  "provider": "Politische Gemeinde Berlingen, Elektizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lb3b52422b4",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Berlingen",
+      "rates": {
+        "All day": "0.2615"
+      },
+      "standing": "0.509589"
+    }
+  }
+}

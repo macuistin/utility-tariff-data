@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Tarif 1 NS",
+  "provider": "Gemeinde Surses, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l39c7a01238",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Surses",
+      "rates": {
+        "All day": "0.2505"
+      },
+      "standing": "0.460274"
+    }
+  }
+}

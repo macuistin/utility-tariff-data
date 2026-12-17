@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "classic Haushalt und Gewerbe",
+  "provider": "Elektra Genossenschaft Arni-Islisberg",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l8e8eeb3e26",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-4061": {
+      "label": "Arni (AG)",
+      "rates": {
+        "All day": "0.2185"
+      },
+      "standing": "0.410959"
+    }
+  }
+}

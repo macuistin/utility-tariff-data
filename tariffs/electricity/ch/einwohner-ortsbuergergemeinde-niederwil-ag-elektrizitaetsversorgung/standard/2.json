@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Kleinbezüger",
+  "provider": "Einwohner- & Ortsbürgergemeinde Niederwil AG, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lf651893a3d",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Niederwil (AG)",
+      "rates": {
+        "All day": "0.2085"
+      },
+      "standing": "0.29589"
+    }
+  }
+}

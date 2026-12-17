@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Normaltarif",
+  "provider": "Genossenschaft Elektra Vogelsang",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lefa4eca384",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Fischingen",
+      "rates": {
+        "All day": "0.2205"
+      },
+      "standing": "0.394521"
+    }
+  }
+}

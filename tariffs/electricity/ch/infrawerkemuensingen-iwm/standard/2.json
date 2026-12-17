@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "BASIS INFRABLAU + BASIS",
+  "provider": "InfraWerkeMünsingen (IWM)",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l767d146714",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Münsingen",
+      "rates": {
+        "All day": "0.2675"
+      },
+      "standing": "0.476712"
+    }
+  }
+}

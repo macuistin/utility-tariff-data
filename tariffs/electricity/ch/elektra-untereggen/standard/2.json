@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt",
+  "provider": "Elektra Untereggen",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "ld6a0860038",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Untereggen",
+      "rates": {
+        "All day": "0.2905"
+      },
+      "standing": "0.476712"
+    }
+  }
+}

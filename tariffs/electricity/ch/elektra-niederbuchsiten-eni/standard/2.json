@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Standard",
+  "provider": "Elektra Niederbuchsiten (ENI)",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "ld1b68a4dda",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Niederbuchsiten",
+      "rates": {
+        "All day": "0.2545"
+      },
+      "standing": "0.394521"
+    }
+  }
+}

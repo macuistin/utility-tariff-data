@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Basistarif",
+  "provider": "Elektra Fulenbach (EFU)",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l00c87ee161",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Fulenbach",
+      "rates": {
+        "All day": "0.3048"
+      },
+      "standing": "0.493151"
+    }
+  }
+}

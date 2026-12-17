@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Energie_Haushalt + Gewerbe + ÖB + Netz_Haushalt + Gewerbe + ÖB",
+  "provider": "Elektrizitätsversorgung Egerkingen",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l62e14688b8",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Egerkingen",
+      "rates": {
+        "All day": "0.1875"
+      },
+      "standing": "0.29589"
+    }
+  }
+}

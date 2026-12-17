@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Grundpreis (E) + Grundpreis (N)",
+  "provider": "Politische Gemeinde Wigoltingen, Elektrizitätswerk",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l3867bd2dd6",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Wigoltingen",
+      "rates": {
+        "All day": "0.2835"
+      },
+      "standing": "0.585205"
+    }
+  }
+}

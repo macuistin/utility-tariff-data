@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Classic (E) + Classic (N)",
+  "provider": "Elektra Genossenschaft Leibstadt",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l4a2e7d06ef",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Leibstadt",
+      "rates": {
+        "All day": "0.19"
+      },
+      "standing": "0.427397"
+    }
+  }
+}

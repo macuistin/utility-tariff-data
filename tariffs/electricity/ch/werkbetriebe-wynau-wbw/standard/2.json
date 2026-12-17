@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Standard",
+  "provider": "Werkbetriebe Wynau (WBW)",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l83249972b6",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Wynau",
+      "rates": {
+        "All day": "0.2815"
+      },
+      "standing": "0.378082"
+    }
+  }
+}

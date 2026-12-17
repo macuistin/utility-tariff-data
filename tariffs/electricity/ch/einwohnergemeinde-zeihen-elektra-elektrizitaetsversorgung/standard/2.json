@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "ST (E) + ST (N)",
+  "provider": "Einwohnergemeinde Zeihen, Elektra, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6e7026098e",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Zeihen",
+      "rates": {
+        "All day": "0.2398"
+      },
+      "standing": "0.263014"
+    }
+  }
+}

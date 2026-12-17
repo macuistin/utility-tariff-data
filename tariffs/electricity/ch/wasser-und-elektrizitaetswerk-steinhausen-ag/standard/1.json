@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalte Standard",
+  "provider": "Wasser- und Elektrizitätswerk Steinhausen AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Steinhausen",
+      "rates": {
+        "All day": "0.2025"
+      },
+      "standing": "0.131507"
+    }
+  }
+}

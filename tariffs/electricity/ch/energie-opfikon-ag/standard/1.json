@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "NSAT",
+  "provider": "Energie Opfikon AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Opfikon",
+      "rates": {
+        "All day": "0.2112"
+      },
+      "standing": "0.236712"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt (E) + Haushalt (N)",
+  "provider": "Elektra Kesswil",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l8c5e840664",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Kesswil",
+      "rates": {
+        "All day": "0.2495"
+      },
+      "standing": "0.641096"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EWR.Energie S Basis + EWR.Netz S",
+  "provider": "EW Rothrist AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l20f1784ac3",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Rothrist, Vordemwald",
+      "rates": {
+        "All day": "0.2295"
+      },
+      "standing": "0.443836"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Standard + NS Standard",
+  "provider": "Energie Grosshöchstetten AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "la6e1b07a6b",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Grosshöchstetten",
+      "rates": {
+        "All day": "0.2835"
+      },
+      "standing": "0.490411"
+    }
+  }
+}

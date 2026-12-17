@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "WT Opt + Wahltarif WT Opt",
+  "provider": "Elektrizitätsgenossenschaft Otelfingen",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lfdcba16ae1",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Otelfingen",
+      "rates": {
+        "All day": "0.2925"
+      },
+      "standing": "0.542466"
+    }
+  }
+}

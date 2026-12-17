@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Basis (E) + Basis (N)",
+  "provider": "Elektra-Genossenschaft, Fischbach-Göslikon",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lc3243e4d47",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Fischbach-Göslikon",
+      "rates": {
+        "All day": "0.21"
+      },
+      "standing": "0.410959"
+    }
+  }
+}

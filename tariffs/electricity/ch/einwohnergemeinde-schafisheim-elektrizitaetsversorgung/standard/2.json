@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": ".basic (E) + KN (N)",
+  "provider": "Einwohnergemeinde Schafisheim, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l859a801a33",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Schafisheim",
+      "rates": {
+        "All day": "0.2085"
+      },
+      "standing": "0.407671"
+    }
+  }
+}

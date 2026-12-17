@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EH/GH (E) + EH/GH (N)",
+  "provider": "ELEKTRAGENOSSENSCHAFT OLSBERG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "laf25b5db07",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Olsberg",
+      "rates": {
+        "All day": "0.2495"
+      },
+      "standing": "0.33863"
+    }
+  }
+}

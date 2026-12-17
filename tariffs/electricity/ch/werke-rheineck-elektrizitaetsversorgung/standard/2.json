@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt und Kleingewerbe",
+  "provider": "Werke Rheineck, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l7f5ba16a6e",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Rheineck",
+      "rates": {
+        "All day": "0.3065"
+      },
+      "standing": "0.427397"
+    }
+  }
+}

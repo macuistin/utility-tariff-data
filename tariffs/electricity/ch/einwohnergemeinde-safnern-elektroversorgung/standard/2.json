@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "gbsaf.haushalt + gbsaf.ns.et",
+  "provider": "Einwohnergemeinde Safnern, Elektroversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "ldce093f6a0",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Safnern",
+      "rates": {
+        "All day": "0.2745"
+      },
+      "standing": "0.438356"
+    }
+  }
+}

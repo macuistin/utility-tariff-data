@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Niederspannungstarif < 50 MWh pro Jahr",
+  "provider": "Politische Gemeinde Gachnang, Elektrizitätversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Gachnang",
+      "rates": {
+        "All day": "0.2335"
+      },
+      "standing": "0.558904"
+    }
+  }
+}

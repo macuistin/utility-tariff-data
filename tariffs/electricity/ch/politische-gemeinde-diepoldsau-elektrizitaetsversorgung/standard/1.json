@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Premium",
+  "provider": "Politische Gemeinde Diepoldsau, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Diepoldsau",
+      "rates": {
+        "All day": "0.2815"
+      },
+      "standing": "0.410959"
+    }
+  }
+}

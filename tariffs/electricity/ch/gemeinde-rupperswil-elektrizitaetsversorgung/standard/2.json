@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "KN",
+  "provider": "Gemeinde Rupperswil, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "laa9054b788",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Rupperswil",
+      "rates": {
+        "All day": "0.2325"
+      },
+      "standing": "0.443836"
+    }
+  }
+}

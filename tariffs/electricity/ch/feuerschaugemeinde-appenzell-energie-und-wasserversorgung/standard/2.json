@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Basis + SDN400",
+  "provider": "Feuerschaugemeinde Appenzell, Energie- und Wasserversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l7331b2a1de",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Appenzell, Gonten, Schlatt-Haslen, Schwende-Rüte",
+      "rates": {
+        "All day": "0.2215"
+      },
+      "standing": "0.42411"
+    }
+  }
+}

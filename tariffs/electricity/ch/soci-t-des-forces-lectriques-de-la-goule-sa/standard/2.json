@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "name": "La Goule Energy Blue, Tarif unique + BT TU",
+  "provider": "Société des Forces Électriques de La Goule SA",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l1d5e82fa11",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-432": {
+      "label": "Cormoret, Mont-Tramelan, Renan (BE), Villeret",
+      "rates": {
+        "All day": "0.232"
+      },
+      "standing": "0.605479"
+    },
+    "bfs-433": {
+      "label": "Cortébert",
+      "rates": {
+        "All day": "0.234"
+      },
+      "standing": "0.605479"
+    },
+    "bfs-434": {
+      "label": "Courtelary, Sonvilier",
+      "rates": {
+        "All day": "0.233"
+      },
+      "standing": "0.605479"
+    },
+    "bfs-435": {
+      "label": "La Ferrière, Le Bémont (JU), Saignelégier",
+      "rates": {
+        "All day": "0.23"
+      },
+      "standing": "0.605479"
+    },
+    "bfs-443": {
+      "label": "Le Locle, Saint-Imier",
+      "rates": {
+        "All day": "0.236"
+      },
+      "standing": "0.605479"
+    },
+    "bfs-6742": {
+      "label": "Les Bois",
+      "rates": {
+        "All day": "0.228"
+      },
+      "standing": "0.605479"
+    },
+    "bfs-6743": {
+      "label": "Les Breuleux",
+      "rates": {
+        "All day": "0.226"
+      },
+      "standing": "0.605479"
+    },
+    "bfs-6753": {
+      "label": "Muriaux",
+      "rates": {
+        "All day": "0.231"
+      },
+      "standing": "0.605479"
+    },
+    "bfs-6754": {
+      "label": "Le Noirmont",
+      "rates": {
+        "All day": "0.2255"
+      },
+      "standing": "0.605479"
+    }
+  }
+}

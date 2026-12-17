@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Easy",
+  "provider": "Alpen Energie Dorfgemeinde Meiringen",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l7897a8616b",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Meiringen, Schattenhalb",
+      "rates": {
+        "All day": "0.2635"
+      },
+      "standing": "0.487671"
+    }
+  }
+}

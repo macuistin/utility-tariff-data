@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Privatkunden",
+  "provider": "Elektrizitätswerk, Ortsgemeinde Quarten",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Quarten",
+      "rates": {
+        "All day": "0.27554"
+      },
+      "standing": "0.608219"
+    }
+  }
+}

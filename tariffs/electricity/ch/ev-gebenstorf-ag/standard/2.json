@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Tarif KN",
+  "provider": "EV Gebenstorf AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "la86128f3ec",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Gebenstorf",
+      "rates": {
+        "All day": "0.255"
+      },
+      "standing": "0.378082"
+    }
+  }
+}

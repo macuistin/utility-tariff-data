@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Dintikon GRÜN (E) + HG (N)",
+  "provider": "Einwohnergemeinde Dintikon, Elektrizitätswerk",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l5e380c9cd5",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Dintikon",
+      "rates": {
+        "All day": "0.2425"
+      },
+      "standing": "0.29589"
+    }
+  }
+}

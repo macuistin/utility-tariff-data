@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Premium",
+  "provider": "Technische Betriebe Grabs, Energie, Strom, Wasser",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Grabs",
+      "rates": {
+        "All day": "0.2896"
+      },
+      "standing": "0.591781"
+    }
+  }
+}

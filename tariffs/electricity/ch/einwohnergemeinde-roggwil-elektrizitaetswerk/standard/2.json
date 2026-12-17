@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "BasisStrom < 50MWh + NS T1",
+  "provider": "Einwohnergemeinde Roggwil, Elektrizitätswerk",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "laecfec6f23",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Roggwil (BE)",
+      "rates": {
+        "All day": "0.2275"
+      },
+      "standing": "0.460274"
+    }
+  }
+}

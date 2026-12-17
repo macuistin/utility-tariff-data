@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Energie Nidau + Standard",
+  "provider": "Einwohnergemeinde Nidau, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "le42bb5c8a7",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Nidau",
+      "rates": {
+        "All day": "0.2725"
+      },
+      "standing": "0.378082"
+    }
+  }
+}

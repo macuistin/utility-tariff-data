@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt",
+  "provider": "Elektrogenossenschaft Bisisthal",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lee71088f17",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Muotathal",
+      "rates": {
+        "All day": "0.2395"
+      },
+      "standing": "0.164384"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "ibk.classic Energie + 7 ibk.classic Netz",
+  "provider": "Industrielle Betriebe Kloten AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Kloten",
+      "rates": {
+        "All day": "0.1845"
+      },
+      "standing": "0.420822"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Netzebene 7",
+  "provider": "Ovra Electrica Medel, Elektrizitätswerk",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Medel (Lucmagn)",
+      "rates": {
+        "All day": "0.2135"
+      },
+      "standing": "0.789041"
+    }
+  }
+}

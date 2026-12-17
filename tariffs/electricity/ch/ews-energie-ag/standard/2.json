@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "EWS Basic Energie + EWS Basic Netz",
+  "provider": "EWS Energie AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "le8ed02c06a",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-4131": {
+      "label": "Beinwil am See",
+      "rates": {
+        "All day": "0.2605"
+      },
+      "standing": "0.164384"
+    },
+    "bfs-4132": {
+      "label": "Birrwil",
+      "rates": {
+        "All day": "0.2505"
+      },
+      "standing": "0.164384"
+    },
+    "bfs-4135": {
+      "label": "Gontenschwil, Menziken, Reinach (AG), Zetzwil",
+      "rates": {
+        "All day": "0.2555"
+      },
+      "standing": "0.164384"
+    }
+  }
+}

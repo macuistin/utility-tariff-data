@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Widen Grüen + Haushalt / Gewerbe",
+  "provider": "Elektra Widen Betriebs AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l0f58d61cd6",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Widen",
+      "rates": {
+        "All day": "0.2185"
+      },
+      "standing": "0.361644"
+    }
+  }
+}

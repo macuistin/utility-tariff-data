@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "GH (E) + GH (N)",
+  "provider": "ELEKTRA Genossenschaft Abtwil",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lc528fec61c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Abtwil",
+      "rates": {
+        "All day": "0.253"
+      },
+      "standing": "0.391233"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "easy + NS Standard",
+  "provider": "Industrielle Betriebe Huttwil AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l3283c0f5ed",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Huttwil",
+      "rates": {
+        "All day": "0.279"
+      },
+      "standing": "0.394521"
+    }
+  }
+}

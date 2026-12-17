@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Niederspannung (NS) kleiner 40 A (Haushaltungen)",
+  "provider": "Burgergemeinde Eischoll, Elektrizitätswerk",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l71bc1b8dbb",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Eischoll",
+      "rates": {
+        "All day": "0.1995"
+      },
+      "standing": "0.531644"
+    }
+  }
+}

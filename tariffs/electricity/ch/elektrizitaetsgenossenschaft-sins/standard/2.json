@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Sins Regenbogen (E) + Haushalt",
+  "provider": "Elektrizitätsgenossenschaft Sins",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "la694807370",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Sins",
+      "rates": {
+        "All day": "0.1868"
+      },
+      "standing": "0.427397"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Tarif 1",
+  "provider": "Thurplus",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l99f75ce51c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Frauenfeld",
+      "rates": {
+        "All day": "0.2148"
+      },
+      "standing": "0.460274"
+    }
+  }
+}

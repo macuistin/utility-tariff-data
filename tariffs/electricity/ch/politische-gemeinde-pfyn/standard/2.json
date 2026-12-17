@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt (E) + Haushalt (N)",
+  "provider": "Politische Gemeinde Pfyn",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "ldf7da36f53",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Pfyn",
+      "rates": {
+        "All day": "0.2405"
+      },
+      "standing": "0.460274"
+    }
+  }
+}

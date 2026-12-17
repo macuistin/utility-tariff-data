@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "energie small + tba private",
+  "provider": "tba energie ag",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lc693268de3",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Aarburg",
+      "rates": {
+        "All day": "0.2275"
+      },
+      "standing": "0.493151"
+    }
+  }
+}

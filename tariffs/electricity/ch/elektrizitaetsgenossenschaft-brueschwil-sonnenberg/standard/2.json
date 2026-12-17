@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Tarif B",
+  "provider": "Elektrizitätsgenossenschaft Brüschwil-Sonnenberg",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l025f492842",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Hefenhofen",
+      "rates": {
+        "All day": "0.255"
+      },
+      "standing": "0.526027"
+    }
+  }
+}

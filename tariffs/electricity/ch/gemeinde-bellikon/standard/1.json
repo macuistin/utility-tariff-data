@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "KN - Haushalt/Firmen (E) + KN - Haushalt/Firmen (N)",
+  "provider": "Gemeinde Bellikon",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Bellikon",
+      "rates": {
+        "All day": "0.2119"
+      },
+      "standing": "0.558904"
+    }
+  }
+}

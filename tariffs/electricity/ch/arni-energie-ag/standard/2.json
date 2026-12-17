@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Standard Energie (GV) + Standard (Haushalt)",
+  "provider": "Arni Energie AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lf9aac7ed66",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Arni (BE)",
+      "rates": {
+        "All day": "0.2865"
+      },
+      "standing": "0.569863"
+    }
+  }
+}

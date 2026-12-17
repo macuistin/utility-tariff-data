@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt (E) + Haushalt (N)",
+  "provider": "Politische Gemeinde Basadingen-Schlattingen , Elektrizität",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l83bc5fc992",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Basadingen-Schlattingen",
+      "rates": {
+        "All day": "0.2507"
+      },
+      "standing": "0.345205"
+    }
+  }
+}

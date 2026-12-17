@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "KN (E) + KN (N)",
+  "provider": "Elektrizitäts-Genossenschaft Boswil-Bünzen",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l4fbdadcf7d",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Boswil, Bünzen",
+      "rates": {
+        "All day": "0.245"
+      },
+      "standing": "0.29589"
+    }
+  }
+}

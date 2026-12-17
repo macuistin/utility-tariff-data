@@ -47,11 +47,16 @@
       "name": "AEW Energie AG",
       "tariffs": {
         "standard": {
-          "name": "AEW Energie classic + AEW Classic",
+          "name": "AEW Classic",
           "revisions": {
             "1": {
               "checksum": "sha256:e04b161d4013bf081fff2d95b33fa6f3693d37f4781de5c3a676aa4c90c14ce3",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:9b0723637eedfe60c532db1afefef216ed6399b7d59f25e77e89dcf08a6bde4d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -67,6 +72,11 @@
             "1": {
               "checksum": "sha256:c19d603340847618d93c36da6d7a1af5b758675c07f45a7666f06f92458e88f2",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:d5ddf6230d1999ebda73ebc164c70bace04515474b2d6e1aad2a5702c0470d09",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -82,6 +92,26 @@
             "1": {
               "checksum": "sha256:2ed3ed9df7364389863a457ab2359bcd1fb7814bfbe9d7fd9a1495d24407f9a6",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:971f27035bc99e3339bdd385d290502d11e8c51345fe5a605554a50caa4899b8",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "azienda-elettrica-comunale-bedretto-commercio-energia-elettrica": {
+      "name": "Azienda Elettrica Comunale Bedretto, Commercio Energia Elettrica",
+      "tariffs": {
+        "standard": {
+          "name": "Primaria + Trasporto Energia",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6a48a6ad760448d9ddbf0967f9f77a0ccde9508225da1a51273054f74e9cc546",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -92,11 +122,16 @@
       "name": "Azienda Elettrica Grevasalvas",
       "tariffs": {
         "standard": {
-          "name": "Tarif 1, NS",
+          "name": "Tarif 1 NS, Einheitstarif",
           "revisions": {
             "1": {
               "checksum": "sha256:f163578dfac2ff603a63268d2ac2e27e0ca151c96b1d00731f5dd5a99b3d2b0a",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:5a37f4d9a7bd278027aa603a443ea546bdc638921604c6813a650da8c9933ad5",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -112,6 +147,41 @@
             "1": {
               "checksum": "sha256:c34fd4c346a1797c5c0b7be41958d9f7e22dbb0619a5c45eadc1f83035214e60",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e2b881e63bf658687c33cda2d0f7a1cec730c84f62d9ff3980cc4abb6c6d9faa",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "azienda-multiservizi-bellinzona-amb": {
+      "name": "Azienda Multiservizi Bellinzona (AMB)",
+      "tariffs": {
+        "standard": {
+          "name": "Casa Tìacqua",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7eb11771bc5cc180dab49de92520a2fc46a2c500785c5542ea14bb91c36012ed",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "aziende-industriali-mendrisio-sezione-elettricit": {
+      "name": "Aziende Industriali Mendrisio, Sezione Elettricità",
+      "tariffs": {
+        "standard": {
+          "name": "PC Piccoli clienti",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d020f147dde88df25fede07ae71640e2471489517afd3b8e03c4ac64ad21b13b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -158,6 +228,11 @@
             "1": {
               "checksum": "sha256:67c19cfa89b3eb1656d9150b58da1b868d9dfc547455075efc2fffbebde42b6b",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:783eb518082bc8954f520208115569d1098a3ee73e41ff84b037825af807a67a",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -173,6 +248,11 @@
             "1": {
               "checksum": "sha256:25405296d75f1d90a4f9c946e7d8a0b0dc77f412e1f0f9b98035730649a48e32",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:bf983120a98df8442ad58c3a64ec8a847d627c436269994b86bacdcff724d6a0",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -188,6 +268,26 @@
             "1": {
               "checksum": "sha256:5137d8b647ff9873cc9e9dd151b123dc951031dcd6b2b3c20e26f2a6414354ec",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:8f7d1f23332dfc6e14704f7af38d1e16c1973c7792cce606ba183ea981502a45",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "consorzio-energia-elettrica-calanca": {
+      "name": "Consorzio Energia Elettrica Calanca",
+      "tariffs": {
+        "standard": {
+          "name": "Categoria A",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:be5bcd9c10f26954d29d787cb8c5515defcba9e27ca9401ae7e2415222cdb88e",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -218,6 +318,11 @@
             "1": {
               "checksum": "sha256:ccfb16d3d702bcd7c49d63f87700f30f8812b38f9ab87fd85cae22ebcedc1f00",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:3f385c87e7885f0ec2fd0cb1367953488913bf037b50ad99d8029db1ded94d0d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -263,6 +368,11 @@
             "1": {
               "checksum": "sha256:f75cd871777b8b50996e2eef5f3cfc8d066db7f80cf6cd20dbe51f67fc2daa4d",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:414986e0093d7bfb1e02aac1545dcf332353a5a883bec26f54afa9ddd0686818",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -278,6 +388,11 @@
             "1": {
               "checksum": "sha256:3ecdee26054bd5f92bf72252cabc9f1c52f12f8638925fd59e4530369d2a6abc",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:af54a46117cbf5d4f3a4a3939241d4d915843abab0d64f52d1beae584d540a76",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -303,11 +418,16 @@
       "name": "Einwohnergemeinde Bellmund, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "Energie Bellmund + Netz Standard",
+          "name": "Standard",
           "revisions": {
             "1": {
               "checksum": "sha256:f8b82fc181ddb2e62548cd587ca7e7ab8ef000e4af0196141801600f1d440f5c",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:710fa13c5ee409861f44ac17619e4aaf5edab5de85fcf3794cc6cd1623cd3d2c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -323,6 +443,11 @@
             "1": {
               "checksum": "sha256:6328679d82edc6a0a9ea4453546d8185c7b4da7597b338eb6866c97dddd378bc",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:7b13ce6a23fed455ba267335793f7f631aa39c7be7e49fc837e4e24026d3472b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -338,6 +463,11 @@
             "1": {
               "checksum": "sha256:2e6703d240858a2e125ec14a6c115625bb18c212a61bab58dde840ad5e438da1",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:7aaf285f9ed497c15447cf414d6052eea9cf9d4ab50ac247c984fedd12fa0ebc",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -353,6 +483,26 @@
             "1": {
               "checksum": "sha256:ea2e55614360eb27603698fcc273fd2d77367876a86da832200cca7070b5bb9a",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:3f7ba0d253c7b1b2a795df329e83b3acca65d00810c64b5c2e97d75a5ccf69bb",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "einwohnergemeinde-brienz-elektrizitaetsversorgung": {
+      "name": "Einwohnergemeinde Brienz, Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "Brienzstrom Standard",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1dfb6cdb19c7b4f264d5df89d5e988a4ca64f72456ef52812a6106be321c9c82",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -389,6 +539,21 @@
         }
       }
     },
+    "einwohnergemeinde-diessbach-bei-bueren-elektrizitaetsversorgung": {
+      "name": "Einwohnergemeinde Diessbach bei Büren, Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "easy erneuerbar + NS ET",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5cad17cd9256c4f168341a4c01c791d4400425e43441b44d7f975e6c8e98775e",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "einwohnergemeinde-dintikon-elektrizitaetswerk": {
       "name": "Einwohnergemeinde Dintikon, Elektrizitätswerk",
       "tariffs": {
@@ -398,6 +563,11 @@
             "1": {
               "checksum": "sha256:fc4e00a334b05625fb7b42cf9aacc83e937ecd6556af5eff6125bcb009da9fc3",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:08f50d474e8635c5536dce8c56e926219f5b65ee6302724f8cb0c45e0455134d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -419,15 +589,50 @@
         }
       }
     },
+    "einwohnergemeinde-laufenburg-staedt-elektrizitaetsversorung": {
+      "name": "Einwohnergemeinde Laufenburg, Städt. Elektrizitätsversorung",
+      "tariffs": {
+        "standard": {
+          "name": "HH und Gewerbe",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4b5b0c0af15e31e325e66bf8bb016e5dd7642c8604c99171561f033488b5630f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "einwohnergemeinde-lengnau-finanzverwaltung-elektrizitaet-wasser-abwasser-abfallentsorgung": {
+      "name": "Einwohnergemeinde Lengnau, Finanzverwaltung, Elektrizität-, Wasser-, Abwasser-, Abfallentsorgung",
+      "tariffs": {
+        "standard": {
+          "name": "Standard + NS Standard",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7696aa1670ed56d941a051a0c71fddcd7b5b9eb517581890c89f5a107924ee6e",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "einwohnergemeinde-madiswil-elektrizitaetsversorgung": {
       "name": "Einwohnergemeinde Madiswil, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "Energie + Standard",
+          "name": "Standard",
           "revisions": {
             "1": {
               "checksum": "sha256:fa7f56c618c38d58ecdafc8a9e53b54b78124228eee40d90cfc732231e186356",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:fa8f438326f2a2bb95ef8f2f6999e6fc14af9bd3a83073e2fefe6a2daa0552e7",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -438,11 +643,16 @@
       "name": "Einwohnergemeinde Melchnau, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "Blau + Haushalt Standard",
+          "name": "Haushalt Standard",
           "revisions": {
             "1": {
               "checksum": "sha256:e0b3fb89d3e2c9360cbc6aeaccb6823664f15e1e2ed11dbcc57f79f7a11d9aec",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:d66fbbfbae146ec5f142bda8d563168e316f0677d228de1cab1f27b6145c9810",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -458,6 +668,11 @@
             "1": {
               "checksum": "sha256:c9d91fd99412ce3cc9f1e551be62f974fffc84a284030261f7aded281bcf71fb",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:3f4a806d35fa52e3fd3564cdc27483b50157ad137c0e1a3e69f29c949a4e7976",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -473,6 +688,26 @@
             "1": {
               "checksum": "sha256:583eb6520b6e59ae26c549d575108ca4845102cd41dad7f0385e5fc57322c655",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e67b7992fc1ab99c27693bac2bc9e799856c8f1b5bf58d70c5a57e802cfc50be",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "einwohnergemeinde-oberdiessbach-elektrizitaetsversorgung": {
+      "name": "Einwohnergemeinde Oberdiessbach, Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "Standard",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4482c22dda0164d3a3e56a79e781178ad9b05249ad2cd31ed65d28ee4e430a62",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -488,6 +723,11 @@
             "1": {
               "checksum": "sha256:5d9dacfc931090512ece801b401b65149f40ef21b67f3f136c52d4370c455fec",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:90d606308a9792f394ccfbd4fd89bb44c0cc9c62559cfd82abb467e900848809",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -503,6 +743,11 @@
             "1": {
               "checksum": "sha256:171a631d839a8286c620d46be5137982e3b6df5f6b0bc65160190db4aecdea89",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:d0a3160596a974249eec6b39d970dc4817784a6e7476b6e75c82a72c6de8f500",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -518,6 +763,11 @@
             "1": {
               "checksum": "sha256:9c62d62843f27b62078fb428cf3820fd17b873ab8c2a86532de27c41b066204c",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:81ecd0677dcdffa2675c3531f867a3da9e2915ad5d95044c7f33e78c1a581030",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -533,6 +783,11 @@
             "1": {
               "checksum": "sha256:b2253d54f40f616430a64b911bf7470fadf280df6b06c3978117c933dcd75b31",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:74c3f0b138889fe654fdc132821ef60db036aa9a1bdbb370d11487888b0cd277",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -543,11 +798,16 @@
       "name": "Einwohnergemeinde Schafisheim, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "KN.basic (E) + KN (N)",
+          "name": ".basic (E) + KN (N)",
           "revisions": {
             "1": {
               "checksum": "sha256:78237b5dc1d9deb8afa062425664ca01172d49ee6bb1e6724d4a7bd5ba1836d1",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:34e68a7e2dbbc3ecdd9b479c0b3f6ec4a190ed19c1e1b1982ed8b58008d926ad",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -569,15 +829,50 @@
         }
       }
     },
+    "einwohnergemeinde-sisseln-strom": {
+      "name": "Einwohnergemeinde Sisseln, Strom",
+      "tariffs": {
+        "standard": {
+          "name": "NSO (E) + NSO (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7bbeedd6e9f99b036880680ba4ca53c5263c366a8ee812b22edda4c2efd2b386",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "einwohnergemeinde-unterlunkhofen-elektrizitaetsversorgung": {
       "name": "Einwohnergemeinde Unterlunkhofen, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "E (E) + E (N)",
+          "name": "Strom Tarif E (E) + Strom Tarif E inkl. GG (N)",
           "revisions": {
             "1": {
               "checksum": "sha256:0ab79b82b1107a8523dd65d8d5c907da5cafc8b8d7f5465279ba15c5b09444df",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:f9764a28140b55289faae805f50a41961c3048eaa525d7b3304dc65a7efb689e",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "einwohnergemeinde-ursenbach-elektrizitaetsversorgung": {
+      "name": "Einwohnergemeinde Ursenbach, Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "BasisStrom + NS T1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9de4d090bd2fa7e0c97c7e02c70b9896eed218cb59b99cf2df8e957a979cc69e",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -593,6 +888,11 @@
             "1": {
               "checksum": "sha256:ba51866158c67254c93ed8595adc45e0f39c02efbc07df5b9e2685ef9f9e4773",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:5afba33682d6937ee6acd2404b68b1ef1f8a689dfe55676201651b36f911616d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -603,11 +903,16 @@
       "name": "Einwohnergemeinde Wilderswil, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "Kleinbezüger + NS Kleinbezüger",
+          "name": "Kleinbezüger",
           "revisions": {
             "1": {
               "checksum": "sha256:84fa4ee4dcdb3ecc674d517a9f392ff698f0214a5d631008b1a261dfa57ffac6",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:0c80e778060e2ec762651fb29f73397ba4d69383c3500dbe27a873d847199339",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -653,6 +958,26 @@
             "1": {
               "checksum": "sha256:17f6a689d612996d436769d9698a0f96f7351f1e134109915445d44b7c481760",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:473a18aada9c90c8c4f7a31852b07e3459f4f6b0c764bd4d5e2eebb6c63eb989",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "einwohnergemeinde-zeiningen-elektrizitaetsversorgung": {
+      "name": "Einwohnergemeinde Zeiningen, Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "KN-2027-Basic",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e695141137c582438f33fb847bf89026eb90dc4551b5b1c8991405582d906921",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -698,6 +1023,11 @@
             "1": {
               "checksum": "sha256:7f043e84979b60b8fac2b54fdf223ef43c2c78b5a32ac6e457135832f9d68a85",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:1f681d15c49fdabd8f614ef679b0084b725a4acae634bbd584e86ce4c2c0b1b7",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -713,6 +1043,11 @@
             "1": {
               "checksum": "sha256:9f0096dcba10c86480e5d08abcb71f9e3e216c2de4f7c394f18811dce2e2872e",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:c3e23a355ba7f6e337f258a9a31f787cb045925979069f3c6558c6f919bfcacd",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -738,11 +1073,16 @@
       "name": "Elektra Berneck, Stromversorgung",
       "tariffs": {
         "standard": {
-          "name": "Einheitstarif (T01)",
+          "name": "Doppeltarif T02",
           "revisions": {
             "1": {
               "checksum": "sha256:212c671ce6c6adab652c9c840e41750dd2dc3f5d198817477e98ddefc468fbb7",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:9208d1e361786500895ce0fc58e2d08cb6d1b8a309aeae74d532589501ee4dd9",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -764,6 +1104,21 @@
         }
       }
     },
+    "elektra-energie-genossenschaft": {
+      "name": "ELEKTRA ENERGIE Genossenschaft",
+      "tariffs": {
+        "standard": {
+          "name": "easy + NS DT",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:05edfde254bc7b2f11b775f7b9bbacddbc612aa27f630dd8d110ed214c739462",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektra-fulenbach-efu": {
       "name": "Elektra Fulenbach (EFU)",
       "tariffs": {
@@ -773,6 +1128,11 @@
             "1": {
               "checksum": "sha256:9c08f79705c956c56af92363ab632c26d15e7a9e10d231b0abe91f3cc1966fac",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:02f39498b8d7c8d2b554b3fe39939d7e9a3c958cb8c8b124e2934e7e6b902838",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -798,11 +1158,16 @@
       "name": "ELEKTRA Genossenschaft Abtwil",
       "tariffs": {
         "standard": {
-          "name": "HN",
+          "name": "GH (E) + GH (N)",
           "revisions": {
             "1": {
               "checksum": "sha256:bda4b7d72ae71eac35ab6c026bfd7910e2c4eceb23363ee37f3d51282ec70f3a",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:11e239818461a337538e5ed89dfa8522bb4770571145ce7d8cb5ff1dfc6d3d91",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -813,11 +1178,16 @@
       "name": "Elektra Genossenschaft Arni-Islisberg",
       "tariffs": {
         "standard": {
-          "name": "classic Haushalt (E) + classic Haushalt und Gewerbe (N)",
+          "name": "classic Haushalt und Gewerbe",
           "revisions": {
             "1": {
               "checksum": "sha256:2bede7a81cdee14d1fbea2ba00bf0cd87498d0af75e5acd77cda6589fefd5e25",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:d118e3c38c3f0d06f80a06892d305377df8413eb6452d67f2c1117263189fc0a",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -833,6 +1203,11 @@
             "1": {
               "checksum": "sha256:4474075927691e86c0ff64d1e770e6ff4078c8cfd686f41bb0552395200b8716",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:46e196415d6497914bd35d372edc4fec7ce6b540b8b0475f7e8523b1c5020405",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -863,6 +1238,11 @@
             "1": {
               "checksum": "sha256:389cd1f9602328815b6faede30346f478616541ac87fc63ddeae2b669ab75a17",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:05bd6685c0d7be88297ae2788da907f660e5071f8d73776c1eb04feee50d7b9f",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -878,6 +1258,11 @@
             "1": {
               "checksum": "sha256:bdb55cd474b27a9230537e0d49ca9a4291e7417d144efb4ef521492caf7836a5",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:0f9d35aaf8ca4cb61c91ef2731bb6f5baee25988318764977c69e98ea0826d28",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -893,6 +1278,21 @@
             "1": {
               "checksum": "sha256:914a54bdeacf1df47a74c13f7e02cc2c29b0beb3de1b1d60cfeca8f86c4a5583",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektra-genossenschaft-schoenholzerswilen": {
+      "name": "Elektra-Genossenschaft Schönholzerswilen",
+      "tariffs": {
+        "standard": {
+          "name": "Standard A",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b89a5d82f45d75013906fdfd0c2807f01e7bd31576991d3da2509ccd7be9a2c7",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -918,11 +1318,16 @@
       "name": "Elektra Kesswil",
       "tariffs": {
         "standard": {
-          "name": "Haushalt/ Kleingewerbe (E) - ELK01 + Haushalt/ Kleingewerbe (N) - ELK01",
+          "name": "Haushalt (E) + Haushalt (N)",
           "revisions": {
             "1": {
               "checksum": "sha256:082ef2d40d6ae1e04c4a4e75836e992268df3294ca53454a993bc3ce78eb62c9",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:2f3b890cca903c851aebe3b9e6a4a07a3172a39ba1814c9981aea42e52abf95c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -938,6 +1343,11 @@
             "1": {
               "checksum": "sha256:c739bdc3280be435e5a198c1f0879b27f210cfccadd07a8732f5f01898d533f0",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e9f64015c74be1db75ece21ba412a023c1682d65f1c88bc7c854e9ace278bc8c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -953,6 +1363,21 @@
             "1": {
               "checksum": "sha256:abe9d1645ea11a27e587aa372e37fb2fd51fcc27fa8fa3974b44fd3d151a8454",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektra-luthern-genossenschaft": {
+      "name": "Elektra Luthern Genossenschaft",
+      "tariffs": {
+        "standard": {
+          "name": "Einheitstarif E",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f47dbf686f5624462bb28a1f39122d4e532645506de9c8933c434581e3910e8e",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -983,6 +1408,11 @@
             "1": {
               "checksum": "sha256:0bf36df764b4afa12046a14597789514474a94392671b30f8187e6c51303a443",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:446ad619e1597647f3bcde5f87a266fdf052c38f5ef69657c0de7f42735df64e",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -998,6 +1428,11 @@
             "1": {
               "checksum": "sha256:03287f16f4dbc9763a3055fa5f57124c6bfdbdf1566dd05a85693b9d5a4c771f",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:af696520d712b6267ec1246837953a315f272b2bfcfae0f0c7bb5e7d5e1bcdfb",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1043,6 +1478,11 @@
             "1": {
               "checksum": "sha256:13e21d2575d6fc1d0260e04a3f6796860fa3c307d93f82ba46ffd6a00843ce46",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:99dd38ce2407a3710586c38008d8d3eac3b182b929962c5c94f8b7ea06e5c061",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1058,6 +1498,11 @@
             "1": {
               "checksum": "sha256:cfc24c2e9572d8955d208edd7ff476b3912a4627f16d994231e7521a9bafd90c",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:1f0035a73252707b15e101026873d0b828b22510808ea42aaf986ba15190b5ee",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1073,6 +1518,11 @@
             "1": {
               "checksum": "sha256:ac2c29074dafec86b43226e29846134a100049bd7bace430fa9f967b77625679",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:019d89ff37821bbcf2ddc52eae077dc5a95949bd58925589f231ef5b59c49b8d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1083,11 +1533,16 @@
       "name": "Elektra Widen Betriebs AG",
       "tariffs": {
         "standard": {
-          "name": "Widen Grüen (E) + Haushalt / Gewerbe (N)",
+          "name": "Widen Grüen + Haushalt / Gewerbe",
           "revisions": {
             "1": {
               "checksum": "sha256:65cdef8d8d186511d3edf486b01c12918674f1a54babe568fe6a212cf71d04a6",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:33eccb464729b96e43c9460ec8c553e249fe8426edd6f68badca1e7b6bae9c17",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1103,6 +1558,11 @@
             "1": {
               "checksum": "sha256:ffa111b19c7c09b211ee4c961850bb66386c2f64c8ba2d6987e573e5090b61df",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:adbb4454fdc275749db7b7e0cda586af6bc4d52f706433245233f1e5c82c75b8",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1128,11 +1588,16 @@
       "name": "Elektra Zihlschlacht-Riet",
       "tariffs": {
         "standard": {
-          "name": "eigenes Netz Haushalt GV + Haushalt",
+          "name": "Haushalt",
           "revisions": {
             "1": {
               "checksum": "sha256:a48417215faad66be182c9c4a510a80ca2d5680b8c9eb65381dbab92ff9c2783",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:44fe181d185d8656b49d68b2412fdc76d76a58e160e71e4f78389368ce89a816",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1163,6 +1628,11 @@
             "1": {
               "checksum": "sha256:0ad580ff9604d3eeef603d6b91443385c904862039f340e87c08597332d44fb7",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:7eff7164784255be48697855804ba6f1191bb45be34609c6e079676f40f16509",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1188,11 +1658,16 @@
       "name": "Elektrizität Wasser Neuenhof ewn",
       "tariffs": {
         "standard": {
-          "name": "primastrom + Netz - OL7",
+          "name": "primastrom + OL7",
           "revisions": {
             "1": {
               "checksum": "sha256:f74886e0caf97a194fbf7984a36a032af6aa521c73d35c608b08316ed242467c",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:d80c4abf8d72540d94a37daabc6d19bcf4753465cc5e6eabf4c691cea478a401",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1208,6 +1683,11 @@
             "1": {
               "checksum": "sha256:110c7f40f9371c261a8cb016f05e9fd75c7316d720989b04e5557c9df85d542f",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:f2d8fc18dc19d710de0ed06ecf0c8beb73fe59415c647d4065ffb6256c294361",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1223,6 +1703,11 @@
             "1": {
               "checksum": "sha256:5b4f4f0436ee0c7b9457237ab23e5fc6d64cc9398744f57bf41604377eb345d1",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:b0dcd52df1ec4bf78640fca50776bb4d7deca83f1150e3ef0c4f9456e06cac82",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1244,6 +1729,21 @@
         }
       }
     },
+    "elektrizitaets-genossenschaft-riniken-egr": {
+      "name": "Elektrizitäts-Genossenschaft Riniken (EGR)",
+      "tariffs": {
+        "standard": {
+          "name": "Basistarif",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:65124605e7941d358d1dc2f253f448ad51a2f6fdc5785334ae65654a0352433b",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektrizitaets-und-wasserwerk-ew-sevelen": {
       "name": "Elektrizitäts- und Wasserwerk (EW Sevelen)",
       "tariffs": {
@@ -1253,6 +1753,11 @@
             "1": {
               "checksum": "sha256:7b9da5dc069ba0f39e85be05e7cc5b50af8bca57d9780b4f63077c3e003cfb8d",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:14c178f8c00986ae924705cd310f167d67904917c51d2587659012cc4781f3a4",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1268,6 +1773,11 @@
             "1": {
               "checksum": "sha256:fb4f504656ec52e292acbab1c66131dd100cd19fafd81d8bcadbf3249abc55c1",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:3a98f250398e1b1c1148d21af83c60cc6cb7f39a6ccbfb17e0dade7e37b1f3ec",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1283,6 +1793,26 @@
             "1": {
               "checksum": "sha256:d6f9a09668633414a130b284543ca623d944b9c2332202389406ab88941247fb",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:455a22cb0a669d3f64663d40cb31be68bcc4a95e08885a3c6007aa4fd762dc5f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetsgenossenschaft-gsteig": {
+      "name": "Elektrizitätsgenossenschaft Gsteig",
+      "tariffs": {
+        "standard": {
+          "name": "Gsteigstrom Haushalt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:71553a721c5fc57aa0757841558d740bf064ce3e36db592adab9aafbce801d33",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1293,11 +1823,16 @@
       "name": "Elektrizitätsgenossenschaft Hermetschwil-Staffeln",
       "tariffs": {
         "standard": {
-          "name": "EHS pow (E) + EHS pow (N)",
+          "name": "EHS - power (E) + EHS - power (N)",
           "revisions": {
             "1": {
               "checksum": "sha256:b019f2af0fcb27d8666a7a7e35ed4d068207c8490d5754729d788f6e6dd1f691",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:fc61629a6eb4e67b19d6d2e18d93f9bd4f0d47e81550541be397c0f2c0be8dc0",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1313,6 +1848,11 @@
             "1": {
               "checksum": "sha256:b845b2b013848ab39868de70c0e8d8c0a83fdc5888d20bef4c9a344a30145021",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:21f0ae7b56a8afba81084f4f4881231854d452bad5887cf54c0bd743ae59cc4c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1323,11 +1863,16 @@
       "name": "Elektrizitätsgenossenschaft Otelfingen",
       "tariffs": {
         "standard": {
-          "name": "WT Opt / Naturstrom basic Zert + Wahltarif WT Opt",
+          "name": "WT Opt + Wahltarif WT Opt",
           "revisions": {
             "1": {
               "checksum": "sha256:7a01e271f7769d6b2776411ade2db8f15c3e74d24562ecb2981c18ea385b4a36",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:4eb73474bedc50ec684684ae6e9206942a06364bafa0a61423edf957547ade09",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1358,6 +1903,11 @@
             "1": {
               "checksum": "sha256:e2531ffd9a7c3329a5f64e03b3b6d580c7d061ef88b97f86b1121c1836d4fc30",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:ae4b8cd19284036c5a4ef79611f29ce8be8ac3c8f844ccd32a2d5cdb5ff6257d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1368,11 +1918,16 @@
       "name": "Elektrizitätsgenossenschaft Sins",
       "tariffs": {
         "standard": {
-          "name": "Sins Regenbogen (E) + Kleinbezüger Niederspannung 0.4kV (Netz)",
+          "name": "Sins Regenbogen (E) + Haushalt",
           "revisions": {
             "1": {
               "checksum": "sha256:ec0275a762591690a01241accec2605e40b27fd21ffd2817d072556830057f93",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:b2a73b541e0745dc98245f5fa62bb119547c697f9bbc2c7c8b636f44aa080f5d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1388,6 +1943,26 @@
             "1": {
               "checksum": "sha256:7716355d187bc20aaa352b1a42130d6fbdd508b81f16557c258c82342e56d5a9",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:fd1e5ec440ee7dda7966385b3ffca3199d2a5708409a3bab8fb23e9b487a9ae1",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetsversorgung-oberbuchsiten": {
+      "name": "Elektrizitätsversorgung Oberbuchsiten",
+      "tariffs": {
+        "standard": {
+          "name": "E_Haushalt-/Gewerbekunden_ET + NS_Haushalt-/Gewerbekunden_ET",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ff5aff15e8368a0906872cc6d14f48258130c2b813517f341e6b4db9faedadeb",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1403,6 +1978,11 @@
             "1": {
               "checksum": "sha256:5dbcf47a0842f31ccd3a31d924db5f1505eb8f6e774e54425acbabf76e463e2f",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e9167a91c6f2e416694010873cdb3d95a859bcc75a5c2ffa786b79defa2ac011",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1418,6 +1998,11 @@
             "1": {
               "checksum": "sha256:f1d88cf4afd0d039f07e202eacd7f45e784c03acca366ab63d87391be13e5c92",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:11d4ffdb81f644c3727f71aac0acdf3ba5541530fdd2d8d6aba3e2d33b98a67b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1448,6 +2033,26 @@
             "1": {
               "checksum": "sha256:d229ed9b248efe31168085e85971efe76ce651a72f18d4a95623869fc61726ca",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:0dc6e627716a302115d29f4542b7bc02a7efdcf4a0895cdd59df6611a7b2ce76",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetswerk-ortsgemeinde-quarten": {
+      "name": "Elektrizitätswerk, Ortsgemeinde Quarten",
+      "tariffs": {
+        "standard": {
+          "name": "Privatkunden",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5e2cf9c405b27f030b442bce31b469b455d22df0409ee3ea126dd458303564c2",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1484,15 +2089,35 @@
         }
       }
     },
+    "elektro-und-wasserkorporation-wartau-ew-wartau": {
+      "name": "Elektro- und Wasserkorporation Wartau EW Wartau",
+      "tariffs": {
+        "standard": {
+          "name": "Strommix Basic + Standard",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2893456c1bfe0fea02c595c312f1a7bef19bb1ff04bd2a4cc7b0720b8e49bb6c",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektrogenossenschaft-bisisthal": {
       "name": "Elektrogenossenschaft Bisisthal",
       "tariffs": {
         "standard": {
-          "name": "Haushalt + Hauhalt",
+          "name": "Haushalt",
           "revisions": {
             "1": {
               "checksum": "sha256:6496db5f63155dd9591d2e036625c6dd47750186023115e72f431bdda8c775cb",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:5133165dabd00fef0611a305f07f278d1ab4cf0cb4eb454280053331b33cd5f2",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1548,11 +2173,16 @@
       "name": "Energie AG Sumiswald",
       "tariffs": {
         "standard": {
-          "name": "Energie ET + Standard NS",
+          "name": "Standard + Standard NS",
           "revisions": {
             "1": {
               "checksum": "sha256:8dcf6c786aa616ed0711bcebd85a6120fbbdaf8eff9d855343fd9c4ebfa26961",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:ce8be91be91eb1a85257a01dab2deb0a5d8e1b9fb45d5a68e92d63559fb284e8",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1568,6 +2198,11 @@
             "1": {
               "checksum": "sha256:f6e0af0c87cf711f0a8d61d1ef7602ad0f617aea6deba0d7d407104e4bb82466",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:6f51b8e29d231645e9f1cb3f729d1523075712b8ff8efc391b84f1a2866d472f",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1598,6 +2233,11 @@
             "1": {
               "checksum": "sha256:8ac478ca4d058708d27c62b554c21398a272fdf029a7715073f7bf12d3df943e",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:f7b287e0fbcb82a4cd69de8d852789e0bc84b1b78d298ad1a44b907b27a3fbb5",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1608,11 +2248,31 @@
       "name": "Energie Münchenbuchsee AG",
       "tariffs": {
         "standard": {
-          "name": "S EMAG Wasser + S EMAG NS",
+          "name": "Buchsi Erneuerbar + Privat und Gewerbe",
           "revisions": {
             "1": {
               "checksum": "sha256:8b75c2e901bc74cb1a1184abb88a9dbe042a345fc8ad0ede605c83c80377bbe6",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:4f2bd9c185da43ead5fed6e5b11390adac5b05e35cbb64d121ce336d826ecff6",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "energie-opfikon-ag": {
+      "name": "Energie Opfikon AG",
+      "tariffs": {
+        "standard": {
+          "name": "NSAT",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a4a3043e0abe009092ba579a0dbb37372b5d9074323f2a865a76b49041f2f89e",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1628,6 +2288,11 @@
             "1": {
               "checksum": "sha256:6f9773811b6c31bcc83afe40dcd9d7703d5436b230dbdd4f60ae156eda636131",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:daed2c1246925460614a1372a5768b6d6cc4ff93f1e268163644f0216c4e9fd1",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1658,6 +2323,11 @@
             "1": {
               "checksum": "sha256:97b4c9752d09b04501f849366051885ba701780ba3678d57d4d9968793f92cdf",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a97084df3016bf865eee566c3970f2250b50cfb1efd51537f2e1a62755a46067",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1668,11 +2338,16 @@
       "name": "Energie Wasser Bern",
       "tariffs": {
         "standard": {
-          "name": "ewb.Natur.STROM Einfachtarif + Home",
+          "name": "ewb.Natur.STROM + Home",
           "revisions": {
             "1": {
               "checksum": "sha256:f6195e8a2f00482acf881a6c45f711b741007d9c003485cdd3f2030c0bf1c4db",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:c9c680476866614d7c461ca5235ceb2011f90df761c61dcbe7b5890a8acd1d60",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1688,6 +2363,11 @@
             "1": {
               "checksum": "sha256:4b3570176189185045e5ade5753cc77cf2d156ef26112177adf4cdbffa4f61fc",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:7320c71f28df1082e46ca5542fb054f7d7130faea3066e643571b66fa29c89f1",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1698,11 +2378,16 @@
       "name": "Energiegenossenschaft Diemtigtal",
       "tariffs": {
         "standard": {
-          "name": "Standard",
+          "name": "easy + NS DT",
           "revisions": {
             "1": {
               "checksum": "sha256:59eadb4d7b84114313e6240d38c33bd4401796d1fbe409aef053632fdb7c9c79",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a18f1b260f6eb0593b3b87baeedccfedb35f026eca4798c398d8bc4b65bd5ab2",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1733,6 +2418,41 @@
             "1": {
               "checksum": "sha256:ffacb2ed6976e41d94e9c6e3e9cdbb99c096de6ba7d0166edff2329bb57dfba3",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:af3e5ef4feb7756476fccfc00714d5e3d091a6db901fdb81523f98ffa55b5260",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "eug-elektra-untergaeu-genossenschaft": {
+      "name": "eug Elektra Untergäu Genossenschaft",
+      "tariffs": {
+        "standard": {
+          "name": "eug BasisMix + eug Basis",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2f83bb5ef80bc018eea30dd26845206ff97b02ce069ded68ba86757b8cc43b1d",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ev-energieversorgung-biberist": {
+      "name": "EV Energieversorgung Biberist",
+      "tariffs": {
+        "standard": {
+          "name": "Biberstrom + Basistarif < 50'000",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d7c624d285c12b64c65901db3547aacaa3d98a36b3d7bc9623ccd9a45de059e8",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1743,11 +2463,16 @@
       "name": "EV Gebenstorf AG",
       "tariffs": {
         "standard": {
-          "name": "KN 26",
+          "name": "Tarif KN",
           "revisions": {
             "1": {
               "checksum": "sha256:99861013939b62f5b2d6b3421397704bcf383a53b3c8aefe9d17617ef982fd42",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:b3996091f04afa408bd32bb1efe8f37a0f757e4a8ecc9f079b835c9d13252999",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1763,6 +2488,21 @@
             "1": {
               "checksum": "sha256:3452ad34321396a3e57989199ff5ff60f4dbedac75acb92c8e4f631984d31541",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ew-lachen-ag": {
+      "name": "EW Lachen AG",
+      "tariffs": {
+        "standard": {
+          "name": "EMN 050",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:482e9073a8635e2ea281c0146725fbf736408c85bf000b370def3dcecedbb4d7",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1793,6 +2533,11 @@
             "1": {
               "checksum": "sha256:fa8f590394d5cb786626c5735df992752e464c6fce6d0ae5acc95655ca27b46d",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:7fb6321a8067b8f28066a9546cefbcc220a63413a1919d0d2fef1563b10ef39d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1838,6 +2583,11 @@
             "1": {
               "checksum": "sha256:2fbbd6c205497a3e00c3bffc01d551b3a03bd64e3ded16c7b37187bfaa396047",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:6515350f899271d3a7d916ab5a5b4daa7cc91ebb19d034f30ea76433b44a37a0",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1853,6 +2603,11 @@
             "1": {
               "checksum": "sha256:b19ab747e70a1733dc4c18a5da3dfac2ec1f705b4269a26a14490e67fa666fa9",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:7c382c24aec1d1c91175893ef7c6887ca910fed9ed736b5224dc4cc9a4018d8c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1868,6 +2623,11 @@
             "1": {
               "checksum": "sha256:ebe5145943a9ad0d9ec85d83cb143c758fd948da8c1e4d86705765098652249b",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:24f5258480650a23c26826e3ea7e47e588b5c4b764413a8f702618023dde9c3a",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1883,6 +2643,11 @@
             "1": {
               "checksum": "sha256:de3f706a5fe791d1c6ff700be8fb8e5ee3e8fcb0d76330b0320acda0ce07c52e",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a433e797af09b3f9150e78a815a6d238839e53be7820ffcd09b6ab9f78a48ac0",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1908,11 +2673,31 @@
       "name": "Gemeinde Bargen BE, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "Energie Bargen + Standard NS",
+          "name": "Energie Bargen + NS Standard",
           "revisions": {
             "1": {
               "checksum": "sha256:531e2ac2b7d0e38e154720db181e4d1e6d0be5f412163393fd7481c869a000f7",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:87f8c693c61756c8c90e18e60e5aae8470e193728eb798421d13c705f539fceb",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gemeinde-bellikon": {
+      "name": "Gemeinde Bellikon",
+      "tariffs": {
+        "standard": {
+          "name": "KN - Haushalt/Firmen (E) + KN - Haushalt/Firmen (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:09ecd0b2e80c2c18305345e181faf3146071538cd29b68eeb70368180c46d7ff",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1928,6 +2713,11 @@
             "1": {
               "checksum": "sha256:5c9075f11d6cc03daec31ccabd539e5ef7312a39a68d09ef0c87bddfd9749fa4",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:fbd81b027994849fa2476ebd9b0b117fc1b55a724a01349b64dbb1cf77fe89ef",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1943,6 +2733,26 @@
             "1": {
               "checksum": "sha256:48e453e43073b3b1a0d5927f57bc0f695dfeda329eabc70818222838abd46566",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:b25615522ca64b8cb9233decc2d9bc81fa64b3387c9452399a70f3ac88e32ae6",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gemeinde-brienzwiler-elekrizitaet": {
+      "name": "Gemeinde Brienzwiler, Elekrizität",
+      "tariffs": {
+        "standard": {
+          "name": "Standard",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7023ebf9fda4a3d971fb7298261f9dfbe179dfbb570dfd52393137335c80c211",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1958,6 +2768,11 @@
             "1": {
               "checksum": "sha256:33df014d1a1a3609cf33e76264d5ba23c42672cd97b9e0a535cbaa86925e322d",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:0b4474b6200e667b766f53458606529ef5ed9ead53d9aa3674a088de90ad11ac",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1968,11 +2783,31 @@
       "name": "Gemeinde Diessenhofen, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "Basistarif",
+          "name": "010 Basistarif",
           "revisions": {
             "1": {
               "checksum": "sha256:88b9050863300f49c7bd1a805574cd99e2bc06fc707e31896977fc753a1a5a9c",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:d9425eaa061e5cedd18af8bbe79e67035e84eaae30cde10e0f288b384ada8bb3",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gemeinde-eichberg-elektra": {
+      "name": "Gemeinde Eichberg, Elektra",
+      "tariffs": {
+        "standard": {
+          "name": "Haushalt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7dbc11d34d0a3a5098b317f0051541683ccddb790d7ecdf0f6dc3905900d85e6",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1983,11 +2818,16 @@
       "name": "Gemeinde Eriswil, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "Standard + NS Standard",
+          "name": "E Standard + NS Standard",
           "revisions": {
             "1": {
               "checksum": "sha256:d23b792dd5216326484483b7e1218e686d9270e6eefa97886eceeffed1c44d3a",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a1d8fc26ee0fea28076dce4ccaf1fb72877fef7361f8e8af0a93a48231f3844a",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2013,11 +2853,31 @@
       "name": "Gemeinde Fehraltorf, Elektrizität",
       "tariffs": {
         "standard": {
-          "name": "Fehraltorfer Strom ET E + Fehraltorfer Strom ET N",
+          "name": "Fehraltorfer Strom + Fehraltorfer Strom ET N",
           "revisions": {
             "1": {
               "checksum": "sha256:39d7e4973b5d1e08c17acf1d91d2748be622d6b2491d9bc7e8fafe2033bd4f50",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:0a560fc94e150f6effd0a758ecb05b532e9828eb646ef7beff0d2c53448cc384",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gemeinde-gondo-zwischenberg-stromversorgung": {
+      "name": "Gemeinde Gondo-Zwischenberg, Stromversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "HA Basis",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c428f3f0e725b5ce34edc13c5254222602a7639d5ef15c4393a672de3f9158f0",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2039,15 +2899,35 @@
         }
       }
     },
+    "gemeinde-killwangen-elektrizitaetsversorgung": {
+      "name": "Gemeinde Killwangen, Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "primastrom + OL7",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c20136c1894eca9ed1b3250a69f304275847dd0a4dd8ba73d80c0e46847eaaa6",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "gemeinde-lantsch-lenz-elektrizitaetsversorgung": {
       "name": "Gemeinde Lantsch/Lenz, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "Privat",
+          "name": "Privat Haushaltungen",
           "revisions": {
             "1": {
               "checksum": "sha256:859ba825d7a75f1fe8a4851d775ec00b7c83be650d5fb27ca22de13dc57a43b6",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a01649e0588b74a37536ebf161d1d8767abf1db9d171560c60996bac2cc53e2f",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2063,6 +2943,11 @@
             "1": {
               "checksum": "sha256:9f5f3cafc7e16d2247aaef13a47392dd97837a139f1ff56715e172d7ccfc752c",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:3fb97908a5882b45ef12ba77f3a5b0c55be3829bb55d98630a5abdb9c04c1eb5",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2073,11 +2958,16 @@
       "name": "Gemeinde Murgenthal, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "Standard + NS Standard",
+          "name": "Standard",
           "revisions": {
             "1": {
               "checksum": "sha256:f70a9676678a5497aaa63ee4acd41164df4ea26cc6706a7b7bfcc70acde7810c",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:b5f8404aaeea5ca16ff05da53859375a1dd2fb5dac56c82f125196fc9b3074f0",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2093,6 +2983,26 @@
             "1": {
               "checksum": "sha256:dbf7ad400fb0835101478ddffd99be0e396ddc846ad73001675cef6c3fb17eed",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e4763998f91702cf9922d2300265c2ec6d9737c49f7f1eeb98fa78078fc8ba74",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gemeinde-oberwil-lieli-elektrizitaetsversorgung": {
+      "name": "Gemeinde Oberwil-Lieli, Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "Tarif KN",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c7dc5093c0b5b99333e6dcf551eac6df75b2426d067af1bd0d6847864b869ab3",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2108,6 +3018,11 @@
             "1": {
               "checksum": "sha256:f5c5e33866858e03dffbc0f2285b8f267009c674cddf2712071c1a3630c43554",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:0c0f70539e7806d966a430a73d221e54f6a2e682911db07826e6ee7667c7b6bd",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2118,11 +3033,31 @@
       "name": "Gemeinde Rupperswil, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "KN (Energie) + KN (Netz)",
+          "name": "KN",
           "revisions": {
             "1": {
               "checksum": "sha256:8ff875d972c5a8a4b75b93fd44bd416eb3fc32d9ee6c637e6a3db474b80b5577",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:d93c98eb8efabef87b14714fe55a3e512cec9074213a1040e2938b080716aa7d",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gemeinde-s-chanf-energia-s-chanf": {
+      "name": "Gemeinde S-chanf Energia S-chanf",
+      "tariffs": {
+        "standard": {
+          "name": "Energie + Netznutzung",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ecee8f2b35be3b7276e4da5e0104fb02da4a40e2e05c5658e48d9b1e36d8db6d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2133,11 +3068,16 @@
       "name": "Gemeinde Salenstein, Stromversorgung",
       "tariffs": {
         "standard": {
-          "name": "Grundpreis",
+          "name": "Haushalt",
           "revisions": {
             "1": {
               "checksum": "sha256:80f2b508920c36ea10afb9eb8940ced637a61ad6fdf7c6edc9c81255c9ddef2f",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:5210f6ccacb9fd1886d3e1ccdca85b380921e0218d564f9148106e2e4130a7d9",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2153,6 +3093,11 @@
             "1": {
               "checksum": "sha256:68a7026470dafb07f79e86b7b853f4d919bb1237555f3b2d80e9e4820287d39c",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a27ab3bc6f212b39a4515757969446c378f76bcc451243f84e52c3e9c9e1c329",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2168,6 +3113,11 @@
             "1": {
               "checksum": "sha256:21a4c7350cc291b037f29e3209889c1ac39d1c93eee176a4b593ea7a73025a54",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:8f621b0639ed79e9b9c02338e7958efc5d5abf5839997a6157ad69fa12816456",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2189,6 +3139,21 @@
         }
       }
     },
+    "gemeinde-schuebelbach-elektroversorgung": {
+      "name": "Gemeinde Schübelbach, Elektroversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "EMN 050",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:25bdff7ecd2db5cf39a85cbe855d400b8f96a3c50f01fa13263e58be7fb38a0b",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "gemeinde-simplon-dorf-elektrizitaetsversorgung": {
       "name": "Gemeinde Simplon Dorf, Elektrizitätsversorgung",
       "tariffs": {
@@ -2198,6 +3163,11 @@
             "1": {
               "checksum": "sha256:c3f1512a864ac85320412a906063452c47e4579e95484bf29561018300d898c1",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:c48d15858bfd56c747c11661786bcb465e2f9f38cad31772a194d441384dfb18",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2213,6 +3183,11 @@
             "1": {
               "checksum": "sha256:edc4d801827fa34058e7dc85ee306a6b91577ab24e7781bef03611f34f9e60c0",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:b3658002459ac3480bfe87629ed365843a7ba9b12e81499348dcf16df9fee5de",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2228,6 +3203,26 @@
             "1": {
               "checksum": "sha256:dd1e9191b2a1f242c630eab16c30e7c6159c6627bf95d9dffeee21628876913c",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:9086dd1b47baba8a98b7571b29b1642bdb3dfdbf014d681fc5bc42afb975ff36",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gemeinde-thalheim-elektrizitaetsversorgung": {
+      "name": "Gemeinde Thalheim, Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "EVT Basis",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:13b863f34f296ee8aab61e6d504a182f769a043a40b36ea7b73583750b480f76",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2243,6 +3238,11 @@
             "1": {
               "checksum": "sha256:8f0eeea3a07385e45c27a7fb16438c18b8eb7f0ec75b2928c5435ddd1bd30cd4",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:5a0ec2ddcb40feea717a8a8174ff9dfd8ad48a754e437906a50f76372d7a13d4",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2258,6 +3258,11 @@
             "1": {
               "checksum": "sha256:e9353eafd7e5cef73418771f14f737da9bbca23931487ea20de4948bdb24a6ae",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:6ff52d022c733bee7d1d4980345cf9aa2261eec102ec51cb7cdba0ac53d3f1fb",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2273,6 +3278,11 @@
             "1": {
               "checksum": "sha256:30d124204b0a6bb39299d698753e201fde03aee992950101fb4f7d3c304dc53d",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:4a406721d039375baeb06301d038e589ddbd5e2d109c16ffd1b77ca301d2d51e",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2303,6 +3313,26 @@
             "1": {
               "checksum": "sha256:67744fb735612fc804393a56dfe6ac50a4bd36ce7e11228bb16fb7d782f59985",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:d1b73896b36d27a862045244b5740d2368d19d1df70ff7575a578ae92aadc015",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gemeinde-wuppenau-elektrizitaetsversorgung": {
+      "name": "Gemeinde Wuppenau, Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "Standard Wasser",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ca4236e23d4bf49ba6162b32c11e4f0ec6c58844dcdb14528d5a217f9446350f",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2313,11 +3343,16 @@
       "name": "Gemeindebetriebe Lotzwil, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "Energie ET + Standard",
+          "name": "Standard",
           "revisions": {
             "1": {
               "checksum": "sha256:ad60a242b952d455ddf406f157ac24a6a7085b7f5c9f7ebae15d4ab4bf11b8cd",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:5d50e6d719f3e156d9fa289f9c0e893c7691c9d5829d5e79aeb71714e05ffb92",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2328,11 +3363,16 @@
       "name": "Gemeindewerke Rüti (ZH)",
       "tariffs": {
         "standard": {
-          "name": "GWR Wasserenergie HGL",
+          "name": "GWR Aqua Schweiz (HGL) + Haushalt, Gewerbe und Landwirtschaft (HGL)",
           "revisions": {
             "1": {
               "checksum": "sha256:14ef7abaa316003826c1c0c3f536ecee9aa5394f69ed7a2ef7c82f0bf9602f4f",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:ce6d6a86d77a46667aaaa73c2fcba22352a91079ae7d8c5eaf21b11be4a00ea8",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2348,6 +3388,21 @@
             "1": {
               "checksum": "sha256:229329a2a1f6178604e2cbd0450ccc2100879f3466f87c7e861f5ffc5f118c31",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "genossenschaft-elektra-buchen-teuffenthal-ebt": {
+      "name": "Genossenschaft \"Elektra\" Buchen-Teuffenthal (EBT)",
+      "tariffs": {
+        "standard": {
+          "name": "Naturstrom H + Haushalt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:31c3609ecfdc19e8da99248b7bff2a11b24114989fc93dc855161070f6bd2f21",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2403,11 +3458,16 @@
       "name": "Genossenschaft Elektra, Jegenstorf",
       "tariffs": {
         "standard": {
-          "name": "elektraaqua+ + elektra b",
+          "name": "elektra standard + elektra b",
           "revisions": {
             "1": {
               "checksum": "sha256:7ea9e1bc568ac67539e17cbbcc847d95d76a65b6c556a78f70f2822a5e0cde45",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a4734d3940f8aa2cc5596bfefee3b81e7c423165820fb125a12766233353ce9b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2423,6 +3483,11 @@
             "1": {
               "checksum": "sha256:e2bc80a7ee74363fa670ad3f3f532bb696c6c987f7b029e723a1e9f933997988",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e104cb51ba45923041285557a41a87e7953997a1e5b578690cdc50b7180fb297",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2453,6 +3518,11 @@
             "1": {
               "checksum": "sha256:2bd01a60059bce475f92ec218dce16d4c39044b97de7e4d6119428e0ca3ad903",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e302ce570585af52d388d51acaaf938114e4b4b7d7bd36290e4bc97d1b8a90bf",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2468,6 +3538,26 @@
             "1": {
               "checksum": "sha256:a6119444f51f58f12e152e558f676f62bee3f758166f154ac7dffdb34cb86ce8",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:fc6b513826238b2577b98c0c7e7c19e0b7d825583e1f11f06e969d7924e96c4f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "genossenschaft-elektra-sissach": {
+      "name": "Genossenschaft Elektra Sissach",
+      "tariffs": {
+        "standard": {
+          "name": "Basis Mix + N-Basis",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:78a490a181d8883aaf5b64b87aebfc10643bc5078dc6065534dd56e3b871928e",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2498,6 +3588,11 @@
             "1": {
               "checksum": "sha256:22fe87673b5fc8582017ae4753c30653fccaf61eb1f9874eb2b6985ccd33df24",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:52b075593c9c732e043be21e28a9d34aebfa5ab975b438c79084f7cd74515e9b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2543,6 +3638,26 @@
             "1": {
               "checksum": "sha256:40dedded85cb9d20fd0b67fe1c7e694f9988ffbea0c8c670031be09d841939e1",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:1a76b3da3011592d357fd0241f11fce01e3857b1ba8788f5dbd3500852888542",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "henergie-haerkingen-heh": {
+      "name": "HEnergie Härkingen HEH",
+      "tariffs": {
+        "standard": {
+          "name": "E_Haushaltkunden + NS_Haushaltkunden",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2125f18cc31ee7a9ebff8059395657cfc38705374804b8d2d986a70ee220536f",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2553,11 +3668,16 @@
       "name": "IB Langenthal AG",
       "tariffs": {
         "standard": {
-          "name": "BasisStrom + NS T1",
+          "name": "BasisStrom bis 50 MWh + NS T1",
           "revisions": {
             "1": {
               "checksum": "sha256:ece5fd43640a81a8a261782ab4c220ec1d28995112fa88c5b76e17e33d709c29",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:af32a1eb7977d5bbc075183030c6fdb814ef6d4a8509aa24bf7a8e9696199647",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2573,6 +3693,11 @@
             "1": {
               "checksum": "sha256:a101302b3f2b72e26d93812a399777558e5ceb85838be74b9d578474198fac69",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:1f6bd505340bc9b71870a7f890f99a386493f1bb4eef9643671921a627ac33ad",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2583,11 +3708,16 @@
       "name": "IBC Energie Wasser Chur (IBC)",
       "tariffs": {
         "standard": {
-          "name": "VivaPower Grischa + Strom Netz H",
+          "name": "VivaPower Grischa + Stromnetz H",
           "revisions": {
             "1": {
               "checksum": "sha256:c05e4f9eb1468052cb93676a02dec2f23ed04613b9fd311c7471383c5e258236",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:4452019f55b965ec733a1677c35222042e1cde6999657c663f2def3bb37b3ec9",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2603,6 +3733,11 @@
             "1": {
               "checksum": "sha256:6acf7d3186d1072f6e5cec8c49f8a4e61819f0cd9151a645725135ef885f668e",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:c7209e0a76998e9fa06400f6aa1ccc0bff2fa1d0645e079155b37d33735a69d5",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2613,11 +3748,16 @@
       "name": "Industrielle Betriebe Huttwil AG",
       "tariffs": {
         "standard": {
-          "name": "Energie Standard + NS Standard",
+          "name": "easy + NS Standard",
           "revisions": {
             "1": {
               "checksum": "sha256:2ff406c77ae882604538168b66e931dff1757aafa2f5d42c8753f4df15c742ef",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:f91fbd554e423702c349f3dc52ea671b224e6ffdfc3fa9be44623fcd01fb6a36",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2633,6 +3773,41 @@
             "1": {
               "checksum": "sha256:0a3e334330e1f941fff3b70920c5b9bebdce33949dd74ac2e9be58201292736b",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:fcb5b9da89cbc1668ddf2af5ee2096c9123299af5c8348800cea27a5dbb33603",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "industrielle-betriebe-kloten-ag": {
+      "name": "Industrielle Betriebe Kloten AG",
+      "tariffs": {
+        "standard": {
+          "name": "ibk.classic Energie + 7 ibk.classic Netz",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:631bdb29f3954771db328d66f7c3774ed0412bfcac34c5b62cf4a9f4a7481e1a",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "infrastruktur-zuerichsee-ag": {
+      "name": "Infrastruktur Zürichsee AG",
+      "tariffs": {
+        "standard": {
+          "name": "Basis erneuerbar + Basis SMART",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a7732bd53c75a2c859e8358348d0f41e8808d0c39a9aab9cfbd319c495a037aa",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2648,6 +3823,11 @@
             "1": {
               "checksum": "sha256:556a3bc316f4020408c021beb9eccdddcf23b5dd97ea04cd334f89427684d9a6",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:026a66b44354f25baa3875a688383caadf91dc30e38f4806f9453a666fb87480",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2678,6 +3858,11 @@
             "1": {
               "checksum": "sha256:60056f63cbcf6605ef7638de167038ea424c4d209fb11bdda8793596b5a26fa9",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:d6c554a530156fa4c9593e8768d2224af6714a7245e407424536e493476de948",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2693,6 +3878,11 @@
             "1": {
               "checksum": "sha256:89b956d5fa629da4e063a38535bde893ba9b2228e090c43793e25c4ce8e8ca96",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:2612fc91b9e13373b45c7ae14083392af2e5ac6941290a8d98869cd161b273a0",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2714,6 +3904,36 @@
         }
       }
     },
+    "netzulg-ag": {
+      "name": "NetZulg AG",
+      "tariffs": {
+        "standard": {
+          "name": "Mischstrom H + Haushalt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1d833a69b15727760cf95f6dc68075e23050e74add199346d775fb0afc341352",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ovra-electrica-medel-elektrizitaetswerk": {
+      "name": "Ovra Electrica Medel, Elektrizitätswerk",
+      "tariffs": {
+        "standard": {
+          "name": "Netzebene 7",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1faf350799352c43d36227ce93bbfd283059e52804f6d3e5a02defea9818e5c7",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "polit-gemeinde-muensterlingen-elektra": {
       "name": "Polit. Gemeinde Münsterlingen, Elektra",
       "tariffs": {
@@ -2723,6 +3943,11 @@
             "1": {
               "checksum": "sha256:5b172bf579af7e816161a3b489a9245793f05e262e287617ad1e42847695e3d8",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:1d02f8d8aefd2da410774c18c52b27a29f002d5e6f9e0b258b7e2517f47efbfc",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2738,6 +3963,11 @@
             "1": {
               "checksum": "sha256:65eec4fb6bbc2b9cefca9d27557c15d539ee1ef7beee66b07fa696ae13f54468",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:c86c7818d317690dad47b2eee6ed0f0c48c746ebfe4a25a3456021f223ad4faa",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2768,6 +3998,11 @@
             "1": {
               "checksum": "sha256:061e471a11234d5741c36f4f9b391b6d7886157cc01a0a5409f7cb3f89910428",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e13516cba3f0457c439163b979be5fefa91e24862dd00204cdbed1501f25d3ab",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2778,11 +4013,16 @@
       "name": "Politische Gemeinde Bettwiesen, Elektra",
       "tariffs": {
         "standard": {
-          "name": "Haushalt Basis",
+          "name": "Haushalt (E) + Haushalt (N)",
           "revisions": {
             "1": {
               "checksum": "sha256:5b7990e663743597f61b83810067b968bb4d5aeed07f862555ad7dc84e4f7318",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:be5e49737a53e7804874a6db342dae525d4c014cdb34108a077cc28ccabc7bbd",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2798,6 +4038,11 @@
             "1": {
               "checksum": "sha256:1976a9dfaf05d03d8314aea78271f6e7ade64d2cc4b531ae50013bdf2c770aa8",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:127726b4a271e8a4f7d6b37b889d706031060c27d91ed51b9184d916a7e6b66b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2808,11 +4053,16 @@
       "name": "Politische Gemeinde Bottighofen, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "N7 - Grundtarif",
+          "name": "Haushalt (E) + Haushalt (N)",
           "revisions": {
             "1": {
               "checksum": "sha256:0187f76ee9ba95b604f03d88ffbe795693685181c6d090f5a2fe6eb068ca6470",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:68d7cb01619834206786c74a7244a1d0c642c84e7e1f5d9ac8174bf4376f934e",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2823,11 +4073,16 @@
       "name": "Politische Gemeinde Bürglen TG, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "Tarif Allgemein (E) + Tarif Allgemein (N)",
+          "name": "Haushalt (E) + Haushalt (N)",
           "revisions": {
             "1": {
               "checksum": "sha256:cf27ed07b7fdc1e4405491a4472955a66957fa35d5d0fdd0b8855c19839f5d9a",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:cac527008f1bb7a1e4cb977ec5a81847a1c789c4fd02d2c7e5c5c76640a6a71b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2843,6 +4098,26 @@
             "1": {
               "checksum": "sha256:f757206754fdc0fdea6b431e061199bd328b2c9c10b4b57f2e3a3539dcb6cc45",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:1f5ecc3a6edaf35b15e1d3850a8a797646f2c964f98942e72bcc3be493e34020",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "politische-gemeinde-diepoldsau-elektrizitaetsversorgung": {
+      "name": "Politische Gemeinde Diepoldsau, Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "Premium",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:57a7d451baf81b9fa33e975b135032dfbed8b9227fea57906cf8d7200fa09ae2",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2858,6 +4133,41 @@
             "1": {
               "checksum": "sha256:7dde891b014d599c73c273bc5a913bb069699d9d614da8509260c0e688547456",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:f13239072a624939fb2e7faac0efea43e5f8cf0a2206536d5a2b063e12bd9423",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "politische-gemeinde-eschenz-elektrizitaetswerk": {
+      "name": "Politische Gemeinde Eschenz, Elektrizitätswerk",
+      "tariffs": {
+        "standard": {
+          "name": "Haushalt (E) + Haushalt (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:957bddefa81c65abbf56782df64530b12c63afe118af1762f810b045775842fe",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "politische-gemeinde-gachnang-elektrizitaetversorgung": {
+      "name": "Politische Gemeinde Gachnang, Elektrizitätversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "Niederspannungstarif < 50 MWh pro Jahr",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:559aff89bd1811253d365779e9c5227f6bf1d53d6d3c5b792210d94b4657e62f",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2868,11 +4178,16 @@
       "name": "Politische Gemeinde Gottlieben, Elektrizitätsversorgung",
       "tariffs": {
         "standard": {
-          "name": "Haushalttarif Grundpreis",
+          "name": "Grundpreis (E) + Grundpreis (N)",
           "revisions": {
             "1": {
               "checksum": "sha256:a56eb203f9a488f374a4a8a550be8b837cf829af7ed45379709cbee60021d47c",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:6f273ec31da93dca7b8f067b2afc480e86fa6409e898242c18b00df7fc6257ea",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2933,6 +4248,11 @@
             "1": {
               "checksum": "sha256:30986742c57d7bc1bf8490a93cd3446dea4564b6bf58e5e9b99add9fd067fdca",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:0efcecdb64fb6e30836dd04a7609a81ae7a895cbc855b4f1a751dc1f7b598e2d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2948,6 +4268,11 @@
             "1": {
               "checksum": "sha256:4d13cb1320b5f4e93176620c4c66ad0f62b805012776112d674c23ee41696108",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:6ca4f41f130c14f6941a7c9feab0298119bfe337f1f21fa34dbff8addb273a5c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2993,6 +4318,11 @@
             "1": {
               "checksum": "sha256:285867315f0fcf809fc2909fb2614a127cf403c5de9072279d675c073cff4d0b",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:491216fd8ef3f82b4aab4154115b3b08d30bffdd4e799af358df132b52d86aad",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3008,6 +4338,11 @@
             "1": {
               "checksum": "sha256:01dedb32907e56679a49f611ee41da46f7356c98168452087fc86b902a805b9e",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:db62d981932c448966ba248246929c95398e5d91e4550f2c406bece3726781a8",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3038,6 +4373,11 @@
             "1": {
               "checksum": "sha256:efd80cdb0a77b9ab79d6143c2465847a0854aad516ff006ecb53ae93c3dc07d4",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:5c743d3c0aca6d069b5c0b9ed202b7c5e5fe7f22b135a7e745147bd02adcec88",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3053,6 +4393,11 @@
             "1": {
               "checksum": "sha256:13454397e249835a0607063cb659808ee8c1d2ed92a1e41373d6cc77e6c20746",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:faf620d5a4b3dd7a7bd44351cb607376c1a7b767a2837ecafc8caed769d933cb",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3083,6 +4428,26 @@
             "1": {
               "checksum": "sha256:fcce6e81e7ff80ae84ed87da3c5a096cd4648428e97692d32575840b30d647e8",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:62e6836775b094184b222043b4c4d3efc58e076423de15002bb3fac73cbd5358",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "politische-gemeinde-rickenbach-tg-elektrizitaetsversorgung": {
+      "name": "Politische Gemeinde Rickenbach TG Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "Haushalt (E) + Haushalt (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:97d51cda1af477cd8a0e16ef89d122e329ce52b296471da950eca64052c8007b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3128,6 +4493,11 @@
             "1": {
               "checksum": "sha256:f086bc2f26302f3350d8620c3ab85bfdb0874af390630bc916ffb660348efa68",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:60b1797cfc3a922717a627f695814a60b15ff1024be79991e50e8258ac082d6f",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3173,6 +4543,26 @@
             "1": {
               "checksum": "sha256:4bc64c98ea9d55dc4f4665f25c2c49c2dd53c63e4d3b7cb9dc2038e269ca5275",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:6037bc45b4736c4d6c437a983bb0a301a05c371a919bb9da54d0927a4361271d",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "politische-gemeinde-waeldi-werkbetrieb": {
+      "name": "Politische Gemeinde Wäldi, Werkbetrieb",
+      "tariffs": {
+        "standard": {
+          "name": "Basic (E) + Basic (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e4f0e88ab2d33e767889ee76ebd41aacb5347f810829dff00db73d250d8caf74",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3183,11 +4573,16 @@
       "name": "Politische Gemeinde Wigoltingen, Elektrizitätswerk",
       "tariffs": {
         "standard": {
-          "name": "Grundpreis",
+          "name": "Grundpreis (E) + Grundpreis (N)",
           "revisions": {
             "1": {
               "checksum": "sha256:74b753b6fa3ad20db6848de59764c5dac0713926ca0ad3744cdffa837b42929e",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:70080c87edf4a26d0dce1ba39e2d56fc673bf47c828a58288600549a59d37a34",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3203,6 +4598,11 @@
             "1": {
               "checksum": "sha256:4db6491e298e08b1a5254eb833d5e58f7c0eb226ba7430bf87ef9bd12b7ae583",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:9d78b2ee6cbf2cf19132b8f38aecc5ab8d2d69b3dcbb6fbb29f269a74168622b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3218,6 +4618,11 @@
             "1": {
               "checksum": "sha256:a64db2054e20e1b2452a04a3795e045a31e7ae90395eff3fe5f325d558dddc4a",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:571d6899a1487027d5e5a0fc8791295b8a3529819c5af5212c6ca8095fe81c63",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3293,6 +4698,11 @@
             "1": {
               "checksum": "sha256:594e8173410e1f37326af36603ec2497f7a8c39c40ac7cacb540e19398e348d7",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:10af4d78a52203d8e77d790c9c34c1dd4c49e1430f3e2360b1c0119abe4ad8b0",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3308,6 +4718,11 @@
             "1": {
               "checksum": "sha256:fbe032a070b4ccd8ceac806ff677b8785dca23555966edb08e5c53a420ee5a4b",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:8031bd347a4140a3c82d45d1e20cff9e61564c0c7f550c7f1eaf38d98ded26ad",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3323,6 +4738,11 @@
             "1": {
               "checksum": "sha256:38dc3bd31e6a91b30014f7901ab8cb72016fe27c6d55f55526db5e7a0cfd2cb0",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:afe75709bbb532eef8856f7e77686e3e527740d282800a25dea6101c72664822",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3338,6 +4758,11 @@
             "1": {
               "checksum": "sha256:97f75bf0e2b7dffed165403a6dc93f5624c24d314f3b9f383638cd928f4c4d82",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:3aa537a6716415517f27dab59dd9e1f12b961b9c565d7fc6ec16bd4893c9b682",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3353,6 +4778,26 @@
             "1": {
               "checksum": "sha256:322485666144b563580c5953e4a0708b4b5d91fd0c24f6aa5fb20099bc54246e",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:56536be67f1a90c36d170364e16fc5e8ada3e6a8d1028be67bd4b3587215f056",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tbs-strom-ag": {
+      "name": "TBS Strom AG",
+      "tariffs": {
+        "standard": {
+          "name": "ETHG blu + Haushalt/Gewerbe (ETHG)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f25f28ea80363ee2a9f698ab61a94ac9c31c61d627827bb6c179e4abc6f4780e",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3368,6 +4813,11 @@
             "1": {
               "checksum": "sha256:2f52ca4edeee2d8c601ce8fc723bae1425fd517ae2a2120d20c4b8a3c436b3a8",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:8c399ccf7d3bce4a3d19fd2d0613546569daeb9db361959df954aeadbfe8399d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3383,6 +4833,11 @@
             "1": {
               "checksum": "sha256:5fe4a5d7b2dbe107fa4302d045baaeb56426add9f5b2bd4d9c4b6a7e5ae10d7a",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:40d8ec76d383a5f731eda66dbc818c38156e5e7ccd7cc8ee1751905c8acc113c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3404,6 +4859,21 @@
         }
       }
     },
+    "technische-betriebe-grabs-energie-strom-wasser": {
+      "name": "Technische Betriebe Grabs, Energie, Strom, Wasser",
+      "tariffs": {
+        "standard": {
+          "name": "Premium",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:999a49de1ab6bd0cc167b1d7e915856a3379dff0f24279a4be66f72c5cc9c3cb",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "technische-betriebe-kemmental-stromverkauf": {
       "name": "Technische Betriebe Kemmental, Stromverkauf",
       "tariffs": {
@@ -3413,6 +4883,21 @@
             "1": {
               "checksum": "sha256:d79c29ebd2f5e8e41a7ee408e2aeebf248a20c816cdc05415759a8ceff4af64b",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "technische-betriebe-seon-ag": {
+      "name": "Technische Betriebe Seon AG",
+      "tariffs": {
+        "standard": {
+          "name": ".basic (E) + EH (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:12d2893bc734822b6977c601894434cc174985711b86b1e9cbb4c8d39164f0ad",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3438,11 +4923,31 @@
       "name": "Thurplus",
       "tariffs": {
         "standard": {
-          "name": "Tarif 1 Basistarif + Tarif 1 Basis",
+          "name": "Tarif 1",
           "revisions": {
             "1": {
               "checksum": "sha256:3b1fe383c55df20c9d4c3f832180571e2181b546d391ea6ce3058ccc34f9bef4",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:07012bf1611af63e13e0c5c9fc0f1523a3db1d4256a5940e6500cc55422e6816",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "wasser-und-elektrizitaetswerk-steinhausen-ag": {
+      "name": "Wasser- und Elektrizitätswerk Steinhausen AG",
+      "tariffs": {
+        "standard": {
+          "name": "Haushalte Standard",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7ebfc1d7967d169bd8416ede62c3e1d060836cdd5ce6afc493f3d2d90ba6b19b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3458,6 +4963,11 @@
             "1": {
               "checksum": "sha256:0095b8bef03b556ae7af045f6056eaf862d2511da1be86a7bcd4fcf3f2329782",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:3a61724485229e3ff2c128f299869cae5a115eeeaec345f16e0fdd9acb5a97c1",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3473,6 +4983,11 @@
             "1": {
               "checksum": "sha256:7ea00bc79ba3d63a82b35ff01f8c21f10b21ee0bee06511d98adc48b123462a3",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:39be90a4fbc58fb62ae1f86d18241cf2e2dfa17cfcf9066f5c50652be4215166",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -3488,6 +5003,11 @@
             "1": {
               "checksum": "sha256:ef6647f58334e83bfda4516933c054ea51f08a67e05b1121e73246f3ff920f73",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:684c3a871571e4b9ca7a6b688223d54fd35a00370ebe15ad2907be663b704e1d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }

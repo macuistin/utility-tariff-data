@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Basic (E) + Basic (N)",
+  "provider": "Gemeinde Teufenthal, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l5260e49c5e",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Teufenthal (AG)",
+      "rates": {
+        "All day": "0.2465"
+      },
+      "standing": "0.460274"
+    }
+  }
+}

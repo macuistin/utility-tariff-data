@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Standard + Standard NS",
+  "provider": "Energie AG Sumiswald",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "le7c4770c2e",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Sumiswald",
+      "rates": {
+        "All day": "0.2825"
+      },
+      "standing": "0.575342"
+    }
+  }
+}

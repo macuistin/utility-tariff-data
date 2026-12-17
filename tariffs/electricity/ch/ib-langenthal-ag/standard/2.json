@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "BasisStrom bis 50 MWh + NS T1",
+  "provider": "IB Langenthal AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l29236c6b8a",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Langenthal",
+      "rates": {
+        "All day": "0.2705"
+      },
+      "standing": "0.506301"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "NSN  (E) + NSN (N)",
+  "provider": "ELEKTRA REMETSCHWIL, Genossenschaft",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l8a61774c3c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Remetschwil",
+      "rates": {
+        "All day": "0.2275"
+      },
+      "standing": "0.328767"
+    }
+  }
+}

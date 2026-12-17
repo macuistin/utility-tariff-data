@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Classic Normal",
+  "provider": "Einwohnergemeinde Bettwil, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l931b86f528",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Bettwil",
+      "rates": {
+        "All day": "0.2153"
+      },
+      "standing": "0.493151"
+    }
+  }
+}

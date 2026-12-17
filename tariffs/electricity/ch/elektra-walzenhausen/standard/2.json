@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt und Gewerbe",
+  "provider": "Elektra Walzenhausen",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lc397673380",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Oberegg, Walzenhausen",
+      "rates": {
+        "All day": "0.2485"
+      },
+      "standing": "0.394521"
+    }
+  }
+}

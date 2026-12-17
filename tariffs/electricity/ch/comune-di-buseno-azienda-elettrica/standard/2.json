@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Categoria A",
+  "provider": "Comune di Buseno, Azienda Elettrica",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lcde4da9547",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Buseno",
+      "rates": {
+        "All day": "0.2345"
+      },
+      "standing": "0.553425"
+    }
+  }
+}

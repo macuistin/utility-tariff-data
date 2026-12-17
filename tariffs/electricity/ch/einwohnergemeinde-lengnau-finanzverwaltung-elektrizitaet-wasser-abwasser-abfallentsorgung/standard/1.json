@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Standard + NS Standard",
+  "provider": "Einwohnergemeinde Lengnau, Finanzverwaltung, Elektrizität-, Wasser-, Abwasser-, Abfallentsorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Lengnau (BE)",
+      "rates": {
+        "All day": "0.2835"
+      },
+      "standing": "0.429589"
+    }
+  }
+}

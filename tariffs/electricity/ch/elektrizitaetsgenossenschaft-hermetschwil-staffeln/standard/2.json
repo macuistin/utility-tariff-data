@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EHS - power (E) + EHS - power (N)",
+  "provider": "Elektrizitätsgenossenschaft Hermetschwil-Staffeln",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6348bc540b",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Bremgarten (AG)",
+      "rates": {
+        "All day": "0.225"
+      },
+      "standing": "0.394521"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "primastrom + OL7",
+  "provider": "Gemeinde Killwangen, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Killwangen",
+      "rates": {
+        "All day": "0.231"
+      },
+      "standing": "0.460274"
+    }
+  }
+}

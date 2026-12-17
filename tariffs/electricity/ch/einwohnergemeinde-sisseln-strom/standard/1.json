@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "NSO (E) + NSO (N)",
+  "provider": "Einwohnergemeinde Sisseln, Strom",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Sisseln",
+      "rates": {
+        "All day": "0.1743"
+      },
+      "standing": "0.272877"
+    }
+  }
+}

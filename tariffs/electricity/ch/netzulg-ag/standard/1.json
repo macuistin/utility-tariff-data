@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "name": "Mischstrom H + Haushalt",
+  "provider": "NetZulg AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "High"
+    },
+    {
+      "hours": "00:00-07:00",
+      "name": "Low"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Low 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Steffisburg",
+      "rates": {
+        "High": "0.2805",
+        "Low": "0.2705",
+        "Low 2": "0.2705"
+      },
+      "standing": "0.425753"
+    }
+  }
+}

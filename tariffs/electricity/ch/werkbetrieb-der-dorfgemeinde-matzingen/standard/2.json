@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt (E) + Haushalt (N)",
+  "provider": "Werkbetrieb der Dorfgemeinde Matzingen",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "ld921f5fd80",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Matzingen",
+      "rates": {
+        "All day": "0.2265"
+      },
+      "standing": "0.328767"
+    }
+  }
+}

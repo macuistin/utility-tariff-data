@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Einheitstarif",
+  "provider": "Gemeinde Thusis, Energieversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l8b95e06d88",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Thusis",
+      "rates": {
+        "All day": "0.1486"
+      },
+      "standing": "0.123288"
+    }
+  }
+}

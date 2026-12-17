@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "ST - Haushalt < 50'000",
+  "provider": "Genossenschaft Elektra Roggwil-Freidorf",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l3ea8edd351",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Roggwil (TG)",
+      "rates": {
+        "All day": "0.2911"
+      },
+      "standing": "0.493151"
+    }
+  }
+}

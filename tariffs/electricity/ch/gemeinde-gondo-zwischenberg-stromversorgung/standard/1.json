@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "HA Basis",
+  "provider": "Gemeinde Gondo-Zwischenberg, Stromversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Zwischbergen",
+      "rates": {
+        "All day": "0.0965"
+      },
+      "standing": "0.157808"
+    }
+  }
+}

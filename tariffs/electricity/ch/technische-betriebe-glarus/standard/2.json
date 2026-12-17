@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "tb.grid mix",
+  "provider": "Technische Betriebe Glarus",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l8551acb92d",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Glarus",
+      "rates": {
+        "All day": "0.2375"
+      },
+      "standing": "0.345205"
+    }
+  }
+}

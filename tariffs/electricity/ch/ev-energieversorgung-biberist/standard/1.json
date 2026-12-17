@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Biberstrom + Basistarif < 50'000",
+  "provider": "EV Energieversorgung Biberist",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Biberist",
+      "rates": {
+        "All day": "0.221"
+      },
+      "standing": "0.591781"
+    }
+  }
+}

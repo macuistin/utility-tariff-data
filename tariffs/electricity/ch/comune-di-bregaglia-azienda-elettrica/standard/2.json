@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Tariffa 1",
+  "provider": "Comune di Bregaglia, Azienda Elettrica",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "la8ae7f2e70",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Bregaglia",
+      "rates": {
+        "All day": "0.153"
+      },
+      "standing": "0.394521"
+    }
+  }
+}

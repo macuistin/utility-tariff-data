@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Einheitstarif + NS Einheitstarif",
+  "provider": "Elektrizitätsgenossenschaft Schüpbach",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l784f59e92d",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-903": {
+      "label": "Lauperswil",
+      "rates": {
+        "All day": "0.2815"
+      },
+      "standing": "0.328767"
+    },
+    "bfs-907": {
+      "label": "Signau",
+      "rates": {
+        "All day": "0.289"
+      },
+      "standing": "0.328767"
+    }
+  }
+}

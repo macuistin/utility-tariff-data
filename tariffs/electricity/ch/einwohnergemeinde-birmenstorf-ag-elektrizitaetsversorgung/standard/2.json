@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "HG (E) + HG (N)",
+  "provider": "Einwohnergemeinde Birmenstorf AG, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l7a9e1dbf4d",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Birmenstorf (AG)",
+      "rates": {
+        "All day": "0.188"
+      },
+      "standing": "0.460274"
+    }
+  }
+}

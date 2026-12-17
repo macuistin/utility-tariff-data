@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt (E) + Haushalt (N)",
+  "provider": "Politische Gemeinde Hüttwilen, Elektrizitätswerk",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lb7372740a4",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Hüttwilen",
+      "rates": {
+        "All day": "0.2655"
+      },
+      "standing": "0.322192"
+    }
+  }
+}

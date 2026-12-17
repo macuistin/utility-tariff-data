@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Categoria A",
+  "provider": "Media Mesolcina Energia",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l30bd2b061a",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Grono, Lostallo, Soazza",
+      "rates": {
+        "All day": "0.2185"
+      },
+      "standing": "0.553425"
+    }
+  }
+}

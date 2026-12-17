@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Energie Port + Netztarif Standard",
+  "provider": "Einwohnergemeinde Port, Elektrizitätversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l039bd45de2",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Port",
+      "rates": {
+        "All day": "0.2735"
+      },
+      "standing": "0.542466"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Primaria + Trasporto Energia",
+  "provider": "Azienda Elettrica Comunale Bedretto, Commercio Energia Elettrica",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Bedretto",
+      "rates": {
+        "All day": "0.2257"
+      },
+      "standing": "0.347945"
+    }
+  }
+}

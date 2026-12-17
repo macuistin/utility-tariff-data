@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EKW basic Energie + EKW basic Netz",
+  "provider": "Elektra Korporation EKW",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l944cbb99d3",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Wolfhalden",
+      "rates": {
+        "All day": "0.2355"
+      },
+      "standing": "0.749589"
+    }
+  }
+}

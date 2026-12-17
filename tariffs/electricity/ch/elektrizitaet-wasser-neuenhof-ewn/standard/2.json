@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "primastrom + OL7",
+  "provider": "Elektrizität Wasser Neuenhof ewn",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lb1f9d51c03",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Neuenhof",
+      "rates": {
+        "All day": "0.216"
+      },
+      "standing": "0.410959"
+    }
+  }
+}

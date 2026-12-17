@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Catégorie 1",
+  "provider": "Sinergy Infrastructure SA",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l8ab5b4fad9",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-6136": {
+      "label": "Martigny",
+      "rates": {
+        "All day": "0.2025"
+      },
+      "standing": "0.401096"
+    },
+    "bfs-6137": {
+      "label": "Martigny-Combe",
+      "rates": {
+        "All day": "0.1945"
+      },
+      "standing": "0.401096"
+    }
+  }
+}

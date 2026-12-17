@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Kleinbezüger (E) + Kleinbezüger (N)",
+  "provider": "Gemeinde Büttikon, Abt. Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l478720b65c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Büttikon",
+      "rates": {
+        "All day": "0.2975"
+      },
+      "standing": "0.328767"
+    }
+  }
+}

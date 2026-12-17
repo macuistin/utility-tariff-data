@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Tarif NE 7 , Einheitstarif",
+  "provider": "Gemeinde Rheinwald, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lb2c16ae5b5",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Rheinwald",
+      "rates": {
+        "All day": "0.1605"
+      },
+      "standing": "0.361644"
+    }
+  }
+}

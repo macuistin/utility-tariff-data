@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Energie Basis + Basis",
+  "provider": "Elektrizitätswerk Göschenen",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l1f0e1c6707",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Göschenen",
+      "rates": {
+        "All day": "0.146"
+      },
+      "standing": "0.19726"
+    }
+  }
+}

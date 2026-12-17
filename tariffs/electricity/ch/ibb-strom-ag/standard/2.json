@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Basis",
+  "provider": "IBB Strom AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l32ae7fd5d9",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-4092": {
+      "label": "Birr, Brugg, Habsburg, Hausen (AG), Lupfig, Rüfenach",
+      "rates": {
+        "All day": "0.2189"
+      },
+      "standing": "0.394521"
+    }
+  }
+}

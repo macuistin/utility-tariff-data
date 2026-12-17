@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "ECO + Haushalt & Gewerbe",
+  "provider": "StWZ Energie AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "le05e81eb6d",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "bfs-4285": {
+      "label": "Strengelbach",
+      "rates": {
+        "All day": "0.251"
+      },
+      "standing": "0.427397"
+    },
+    "bfs-4289": {
+      "label": "Zofingen",
+      "rates": {
+        "All day": "0.249"
+      },
+      "standing": "0.427397"
+    }
+  }
+}

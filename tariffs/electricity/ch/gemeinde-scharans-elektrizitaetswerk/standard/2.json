@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Einheitstarif",
+  "provider": "Gemeinde Scharans, Elektrizitätswerk",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l5d4c53cd47",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Scharans",
+      "rates": {
+        "All day": "0.2935"
+      },
+      "standing": "0.154521"
+    }
+  }
+}

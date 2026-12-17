@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "E IBI + N IBI Mini",
+  "provider": "Industrielle Betriebe Interlaken (IBI) AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l20a44807a4",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Interlaken, Matten bei Interlaken, Unterseen",
+      "rates": {
+        "All day": "0.2442"
+      },
+      "standing": "0.397808"
+    }
+  }
+}

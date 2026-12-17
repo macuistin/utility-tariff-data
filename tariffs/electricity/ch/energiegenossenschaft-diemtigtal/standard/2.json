@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "easy + NS DT",
+  "provider": "Energiegenossenschaft Diemtigtal",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lb2ea7ffb09",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Diemtigen",
+      "rates": {
+        "All day": "0.2585"
+      },
+      "standing": "0.565479"
+    }
+  }
+}

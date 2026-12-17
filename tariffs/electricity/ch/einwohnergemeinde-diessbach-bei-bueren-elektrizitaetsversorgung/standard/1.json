@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "easy erneuerbar + NS ET",
+  "provider": "Einwohnergemeinde Diessbach bei Büren, Elektrizitätsversorgung",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s92dd59c32c",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Diessbach bei Büren",
+      "rates": {
+        "All day": "0.28"
+      },
+      "standing": "0.567123"
+    }
+  }
+}
