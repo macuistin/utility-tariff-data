@@ -1,11 +1,11 @@
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 # United Kingdom: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 12 providers and 166 tariffs. 132 current, 0 upcoming, 34 ended, as of the date above.
+- Held: 12 providers and 167 tariffs. 132 current, 0 upcoming, 35 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -54,7 +54,8 @@ Last updated: 2026-12-15
 | E.ON Next | Next Secure Fixed 12m v106 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | l3566a3354e |
 | E.ON Next | Next Secure Fixed 12m v107 | import | Ended | 2026-11-24 | 2026-11-25 | 1 | 2026-11-24 | l441482e134 |
 | E.ON Next | Next Secure Fixed 12m v108 | import | Ended | 2026-11-25 | 2026-12-03 | 1 | 2026-11-25 | l666874802b |
-| E.ON Next | Next Secure Fixed 12m v109 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l2fa6d5bfe0 |
+| E.ON Next | Next Secure Fixed 12m v109 | import | Ended | 2026-12-03 | 2026-12-16 | 1 | 2026-12-03 | l2fa6d5bfe0 |
+| E.ON Next | Next Secure Fixed 12m v110 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | sfba2a4994c |
 | E.ON Next | Next Secure Fixed 24m v61 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | lc5b874b4ad |
 | E.ON Next | Next Secure Fixed 24m v62 | import | Ended | 2026-11-24 | 2026-12-03 | 1 | 2026-11-24 | lc51abeda36 |
 | E.ON Next | Next Secure Fixed 24m v63 | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l44a2d1532a |

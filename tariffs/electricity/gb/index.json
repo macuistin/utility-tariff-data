@@ -790,11 +790,23 @@
         },
         "eon-next-next-secure-fixed-12m-v109": {
           "name": "Next Secure Fixed 12m v109",
+          "replaced_by": "eon-next/eon-next-next-secure-fixed-12m-v110",
           "replaces": "eon-next/eon-next-next-secure-fixed-12m-v108",
           "revisions": {
             "1": {
-              "checksum": "sha256:b8cd88b23c849d2f3f8643557c222bf94cb6e04a5e0003f6b2b6737b4a1fc7ac",
+              "checksum": "sha256:892d2e2b128b2f453e2064764adadc77b786c8f5ab52ac4c31ee1fa84cc4f7ea",
               "effective_from": "2026-12-03",
+              "effective_to": "2026-12-16"
+            }
+          }
+        },
+        "eon-next-next-secure-fixed-12m-v110": {
+          "name": "Next Secure Fixed 12m v110",
+          "replaces": "eon-next/eon-next-next-secure-fixed-12m-v109",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c743192d5cd6ca5886c0fe3233071c2e56226f3c744b23f32ad791eda0d9857c",
+              "effective_from": "2026-12-16",
               "effective_to": null
             }
           }
