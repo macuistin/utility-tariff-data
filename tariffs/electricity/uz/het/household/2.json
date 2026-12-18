@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "name": "Household",
+  "provider": "Hududiy elektr tarmoqlari (HET)",
+  "effective_from": "2024-05-01",
+  "effective_to": "2025-04-30",
+  "source": {
+    "id": "sc714e798c2",
+    "url": "https://powercompare.org/country/uz/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "first_200_kwh": {
+                "from_kwh": "0",
+                "price": "450",
+                "upto_kwh": "200"
+              },
+              "from_1001_to_5000_kwh": {
+                "from_kwh": "1000",
+                "price": "1350",
+                "upto_kwh": "5000"
+              },
+              "from_201_to_1000_kwh": {
+                "from_kwh": "200",
+                "price": "900",
+                "upto_kwh": "1000"
+              },
+              "from_5001_to_10000_kwh": {
+                "from_kwh": "5000",
+                "price": "1575",
+                "upto_kwh": "10000"
+              },
+              "over_10000_kwh": {
+                "from_kwh": "10000",
+                "price": "1800"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month",
+            "pricing": "marginal"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "450"
+      },
+      "standing": "0"
+    }
+  }
+}

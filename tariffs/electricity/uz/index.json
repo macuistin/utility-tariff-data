@@ -39,5 +39,61 @@
       "percent": "$country.vat_percent"
     }
   },
-  "providers": {}
+  "providers": {
+    "het": {
+      "name": "Hududiy elektr tarmoqlari (HET)",
+      "tariffs": {
+        "household": {
+          "name": "Household",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8a69c1808f178c9cc1b80de8b04627d59a5703b3025f50efcf89fd7fe8ba10d6",
+              "effective_from": "2023-10-01",
+              "effective_to": "2024-04-30"
+            },
+            "2": {
+              "checksum": "sha256:427ba3096ce2cc079ae64ddd6348514694ac97ae3b4ef4ce805eed5d26a75133",
+              "effective_from": "2024-05-01",
+              "effective_to": "2025-04-30"
+            },
+            "3": {
+              "checksum": "sha256:6916882dbedf42581024ea43f943d86ff003ea2b303403dfbe4d460af41defb5",
+              "effective_from": "2025-05-01",
+              "effective_to": "2026-05-31"
+            },
+            "4": {
+              "checksum": "sha256:9cf7e853aa8bf72128b26f145ed213e4bb3c03b8b51de71878a04f68cd4655dd",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        },
+        "household-electric-stove": {
+          "name": "Household, electric cooker in a multi-storey building or dormitory",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3d669ab32af37775655e4283d64461d9765e52ce6a7199cc9be5cf76b340175e",
+              "effective_from": "2023-10-01",
+              "effective_to": "2024-04-30"
+            },
+            "2": {
+              "checksum": "sha256:cb642b5699948823f33898ea41c3d3a3adab473ad8310de5f8063a56348b80b7",
+              "effective_from": "2024-05-01",
+              "effective_to": "2025-04-30"
+            },
+            "3": {
+              "checksum": "sha256:ec23106a63a8d5431bb1d9798d090ecf16a8c0165a0ee48a3beace7500d5db59",
+              "effective_from": "2025-05-01",
+              "effective_to": "2026-05-31"
+            },
+            "4": {
+              "checksum": "sha256:afaf8c19c1f55ad23ecfe5f5409e92b151e75a2366118c14fde7107851469851",
+              "effective_from": "2026-06-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }
