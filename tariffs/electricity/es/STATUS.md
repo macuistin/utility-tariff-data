@@ -1,11 +1,11 @@
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 # Spain: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Only the energy prices by period are held, with VAT and the electricity tax on them. The power term, priced per kW of contracted power per year and billed by the day, is not held, nor are the meter rental, the social bonus financing and promotions, so a bill is short of those. Indexed offers (PVPC), offers with the supplier's own hours, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.
-- Held: 30 providers and 70 tariffs. 56 current, 0 upcoming, 14 ended, as of the date above.
+- Held: 30 providers and 70 tariffs. 58 current, 0 upcoming, 12 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -36,8 +36,8 @@ Last updated: 2026-12-17
 | energyavm.es | TELEFÓNICO. FLEXIBLE 3 PERIODOS | import | Current | 2026-10-07 | open | 3 | 2026-12-17 | sc3b69ae384 |
 | energyavm.es | TELEFÓNICO. PRECIO NOCHE Y FINDES | import | Ended | 2026-09-08 | 2026-12-04 | 2 | 2026-11-29 | l4eaeb399f2 |
 | energyavm.es | TELEFÓNICO. PRECIO ÚNICO | import | Current | 2026-10-07 | open | 3 | 2026-12-17 | sc3b69ae384 |
-| estabanell.com | Tarifa con discriminación horaria | import | Ended | 2026-11-01 | 2026-12-04 | 2 | 2026-11-29 | l4eaeb399f2 |
-| estabanell.com | Tarifa de luz 24 horas | import | Ended | 2026-11-01 | 2026-12-04 | 2 | 2026-11-29 | l4eaeb399f2 |
+| estabanell.com | Tarifa con discriminación horaria | import | Current | 2026-11-01 | open | 3 | 2026-12-01 | sc3b69ae384 |
+| estabanell.com | Tarifa de luz 24 horas | import | Current | 2026-11-01 | open | 3 | 2026-12-01 | sc3b69ae384 |
 | fenieenergia.es | Fijo 3 Periodos 2.0TD | import | Ended | 2026-11-16 | 2026-12-17 | 2 | 2026-12-01 | lb774f290db |
 | fenieenergia.es | Fijo Energético 1P 2.0TD | import | Ended | 2026-12-01 | 2026-12-17 | 1 | 2026-12-01 | lb774f290db |
 | fenieenergia.es | Fijo Energético 3P 2.0TD | import | Ended | 2026-11-16 | 2026-12-17 | 2 | 2026-12-01 | lb774f290db |

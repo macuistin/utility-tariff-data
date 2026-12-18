@@ -28,6 +28,7 @@ Last updated: 2026-12-02
 | Denmark | DK | partial | 2026-11-17 | [DK](dk/STATUS.md) |
 | Dominican Republic | DO | partial | 2026-12-01 | [DO](do/STATUS.md) |
 | Ecuador | EC | partial | 2026-12-02 | [EC](ec/STATUS.md) |
+| Egypt | EG | partial | 2026-12-18 | [EG](eg/STATUS.md) |
 | Estonia | EE | partial | 2026-12-01 | [EE](ee/STATUS.md) |
 | Ethiopia | ET | partial | 2026-11-27 | [ET](et/STATUS.md) |
 | Finland | FI | partial | 2026-12-01 | [FI](fi/STATUS.md) |
@@ -90,6 +91,7 @@ Last updated: 2026-12-02
 | Turkey | TR | partial | 2026-11-27 | [TR](tr/STATUS.md) |
 | United States | US | partial | 2026-11-16 | [US](us/STATUS.md) |
 | Uruguay | UY | partial | 2026-11-21 | [UY](uy/STATUS.md) |
+| Uzbekistan | UZ | partial | 2026-12-18 | [UZ](uz/STATUS.md) |
 | Thailand | TH | partial | 2026-11-27 | [TH](th/STATUS.md) |
 | Vietnam | VN | partial | 2026-11-27 | [VN](vn/STATUS.md) |
 | Zambia | ZM | partial | 2026-11-18 | [ZM](zm/STATUS.md) |

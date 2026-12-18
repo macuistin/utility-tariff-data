@@ -5,7 +5,7 @@
   "timezone": "Europe/Ljubljana",
   "vat_percent": "22",
   "availability": "partial",
-  "reason": "Only GEN-I's single-tariff energy price and monthly fee are held. The network charge, levies and other suppliers are not, so a bill priced from this plan is below a real bill.",
+  "reason": "Two plans are held. GEN-I's single-tariff energy price and monthly fee, and the regulator's network charge per kWh for a low-voltage connection (households) by time block, from 1 January 2027. The network charge per kW of billing power, the levies and other suppliers are not held, so a bill priced from these plans is below a real bill.",
   "inputs": {
     "bill_start_day": {
       "default": 1,
@@ -36,6 +36,45 @@
         }
       },
       "percent": "$country.vat_percent"
+    }
+  },
+  "holidays": {
+    "source": "https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi/",
+    "years": {
+      "2027": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-02-08",
+        "2027-03-28",
+        "2027-03-29",
+        "2027-04-27",
+        "2027-05-01",
+        "2027-05-02",
+        "2027-05-16",
+        "2027-06-25",
+        "2027-08-15",
+        "2027-10-31",
+        "2027-11-01",
+        "2027-12-25",
+        "2027-12-26"
+      ],
+      "2028": [
+        "2028-01-01",
+        "2028-01-02",
+        "2028-02-08",
+        "2028-04-16",
+        "2028-04-17",
+        "2028-04-27",
+        "2028-05-01",
+        "2028-05-02",
+        "2028-06-04",
+        "2028-06-25",
+        "2028-08-15",
+        "2028-10-31",
+        "2028-11-01",
+        "2028-12-25",
+        "2028-12-26"
+      ]
     }
   },
   "providers": {

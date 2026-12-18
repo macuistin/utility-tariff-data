@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "country": "EG",
+  "currency": "EGP",
+  "timezone": "Africa/Cairo",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "Only the regulated residential tariff set by the electricity regulator (EgyptERA), the same for every distribution company: two steps up to 100 kWh a month, three steps counted from zero up to 650 kWh, then one price for every kWh up to 1,000 kWh and above it, with the monthly customer service fee of the step reached. Taxes, stamp duties and fees the regulator lists beside the tariff are not held, and neither are commercial, agricultural and high-voltage tariffs, so the bill is not complete.",
+  "reason_local": {
+    "language": "ar",
+    "text": "التعريفة المنزلية المنظمة التي يحددها جهاز تنظيم مرفق الكهرباء فقط، وهي واحدة لكل شركات التوزيع: شريحتان حتى 100 ك.و.س شهرياً، وثلاث شرائح تُحسب من الصفر حتى 650 ك.و.س، ثم سعر واحد لكل الاستهلاك حتى 1000 ك.و.س وما فوقها، مع رسم خدمة العملاء الشهري للشريحة التي يصل إليها الاستهلاك. الضرائب ورسوم الدمغة والرسوم المذكورة بجانب التعريفة غير مدرجة، وكذلك التعريفات التجارية والزراعية والجهد العالي."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": true
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

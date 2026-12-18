@@ -5,7 +5,7 @@
   "timezone": "Asia/Karachi",
   "vat_percent": "18",
   "availability": "partial",
-  "reason": "Only the residential tariff for homes with a sanctioned load up to 5 kW, protected or unprotected, from the notified uniform tariff that every distribution company applies (read from the table IESCO publishes, as the notification is a scanned image). Prices are rupees per kWh by the slab of the month's use, plus 18% general sales tax. The fixed charge per kW of sanctioned load, the quarterly and monthly fuel adjustments, electricity duty, the television fee, lifeline, time of use and prepaid tariffs, and K-Electric's own area are not held, so a bill is lower than the real one.",
+  "reason": "Only the residential tariff for homes with a sanctioned load up to 5 kW, protected or unprotected, from the notified uniform tariff that every distribution company applies (read from the table IESCO publishes, as the notification is a scanned image). Prices are rupees per kWh by the slab of the month's use, plus 18% general sales tax. The fixed charge per kW of sanctioned load, the monthly fuel adjustment, the quarterly adjustment after February 2027, electricity duty, the television fee, lifeline, time of use and prepaid tariffs, and K-Electric's own area are not held, so a bill is lower than the real one.",
   "inputs": {
     "bill_start_day": {
       "default": 1,
@@ -32,6 +32,16 @@
       }
     }
   },
+  "quarterly_adjustment": [
+    {
+      "value": "0"
+    },
+    {
+      "effective_from": "2026-12-01",
+      "effective_to": "2027-03-01",
+      "value": "1.1948"
+    }
+  ],
   "providers": {
     "nepra-discos": {
       "name": "NEPRA uniform tariff (distribution companies)",

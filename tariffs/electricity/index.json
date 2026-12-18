@@ -269,9 +269,21 @@
       "reason": "Only the household network price list of Elektrilevi, the network company for about 85% of customers: the transfer price and the monthly fee by main fuse, in four packages, with the state charges the network company collects (renewable energy fee, excise and security-of-supply charge). It holds no energy price, so pair it with a supplier's plan, and none is held yet (Estonian supply is market contracts). The 1 February 2027 list, other network companies, connections above 63 A and large customers are not held.",
       "tariffs": 4
     },
+    "EG": {
+      "availability": "partial",
+      "checksum": "sha256:d57377a18ff0c63defbc809daa03bdb83fe84b9813f2019ce358d837ece87a68",
+      "path": "eg/index.json",
+      "providers": 0,
+      "reason": "Only the regulated residential tariff set by the electricity regulator (EgyptERA), the same for every distribution company: two steps up to 100 kWh a month, three steps counted from zero up to 650 kWh, then one price for every kWh up to 1,000 kWh and above it, with the monthly customer service fee of the step reached. Taxes, stamp duties and fees the regulator lists beside the tariff are not held, and neither are commercial, agricultural and high-voltage tariffs, so the bill is not complete.",
+      "reason_local": {
+        "language": "ar",
+        "text": "التعريفة المنزلية المنظمة التي يحددها جهاز تنظيم مرفق الكهرباء فقط، وهي واحدة لكل شركات التوزيع: شريحتان حتى 100 ك.و.س شهرياً، وثلاث شرائح تُحسب من الصفر حتى 650 ك.و.س، ثم سعر واحد لكل الاستهلاك حتى 1000 ك.و.س وما فوقها، مع رسم خدمة العملاء الشهري للشريحة التي يصل إليها الاستهلاك. الضرائب ورسوم الدمغة والرسوم المذكورة بجانب التعريفة غير مدرجة، وكذلك التعريفات التجارية والزراعية والجهد العالي."
+      },
+      "tariffs": 0
+    },
     "ES": {
       "availability": "partial",
-      "checksum": "sha256:8a50412b6fbc78503052aba97f3d40c0a679a3071aafc7912bad11d4b679bb28",
+      "checksum": "sha256:ad4bdda60a1251766768015dc6386bce0ca9a33bdb673dd99d8d5da87b8fdec3",
       "path": "es/index.json",
       "providers": 30,
       "reason": "Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Only the energy prices by period are held, with VAT and the electricity tax on them. The power term, priced per kW of contracted power per year and billed by the day, is not held, nor are the meter rental, the social bonus financing and promotions, so a bill is short of those. Indexed offers (PVPC), offers with the supplier's own hours, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.",
@@ -642,10 +654,10 @@
     },
     "PK": {
       "availability": "partial",
-      "checksum": "sha256:49e9cbdd4b35667d9ec221bb89082fb60f32ebb2654b783d1e65e12e90c20e20",
+      "checksum": "sha256:c34c138680fde76449aa66918baea0f945b102e2eaf3a635b30810511c3ef2ff",
       "path": "pk/index.json",
       "providers": 1,
-      "reason": "Only the residential tariff for homes with a sanctioned load up to 5 kW, protected or unprotected, from the notified uniform tariff that every distribution company applies (read from the table IESCO publishes, as the notification is a scanned image). Prices are rupees per kWh by the slab of the month's use, plus 18% general sales tax. The fixed charge per kW of sanctioned load, the quarterly and monthly fuel adjustments, electricity duty, the television fee, lifeline, time of use and prepaid tariffs, and K-Electric's own area are not held, so a bill is lower than the real one.",
+      "reason": "Only the residential tariff for homes with a sanctioned load up to 5 kW, protected or unprotected, from the notified uniform tariff that every distribution company applies (read from the table IESCO publishes, as the notification is a scanned image). Prices are rupees per kWh by the slab of the month's use, plus 18% general sales tax. The fixed charge per kW of sanctioned load, the monthly fuel adjustment, the quarterly adjustment after February 2027, electricity duty, the television fee, lifeline, time of use and prepaid tariffs, and K-Electric's own area are not held, so a bill is lower than the real one.",
       "tariffs": 2
     },
     "PL": {
@@ -723,10 +735,10 @@
     },
     "SI": {
       "availability": "partial",
-      "checksum": "sha256:f88c3784b824401206d07973dd4b75f7d0e9f8e045003d2c0d976b714058f26d",
+      "checksum": "sha256:f1c91ffc1606c92fd1c0361b6ddaa4cbab6064b750858669bfba6394ff0c161d",
       "path": "si/index.json",
       "providers": 1,
-      "reason": "Only GEN-I's single-tariff energy price and monthly fee are held. The network charge, levies and other suppliers are not, so a bill priced from this plan is below a real bill.",
+      "reason": "Two plans are held. GEN-I's single-tariff energy price and monthly fee, and the regulator's network charge per kWh for a low-voltage connection (households) by time block, from 1 January 2027. The network charge per kW of billing power, the levies and other suppliers are not held, so a bill priced from these plans is below a real bill.",
       "tariffs": 1
     },
     "SK": {
@@ -839,6 +851,15 @@
         "text": "Solo se incluye la tarifa Residencial Simple de UTE, tomada del decreto anual de tarifas. No se incluyen las tarifas opcionales por horario ni la tarifa de consumo básico, que está cerrada. La factura necesita la potencia contratada del cliente en kW."
       },
       "tariffs": 1
+    },
+    "UZ": {
+      "availability": "partial",
+      "checksum": "sha256:adeedfabbd8a3b1ef7ea73edabfcda61e77d94834ffc7edfe79db32ef45af2f4",
+      "complete_bill": true,
+      "path": "uz/index.json",
+      "providers": 0,
+      "reason": "Only the household price of Hududiy elektr tarmoqlari (HET), the state distribution company, from its tariff announcements: blocks of a month's use priced in so'm per kWh with VAT included, for a home with an electric cooker in a multi-storey building or dormitory and for every other home, from the flat price of October 2023 to the rise of 1 June 2026. VAT at 12% is the 2026 rate the Deputy Prime Minister gave; the announcements do not state it. No standing charge appears. Industrial, commercial and budget consumers are not held.",
+      "tariffs": 0
     },
     "VN": {
       "availability": "partial",
