@@ -1,0 +1,329 @@
+{
+  "schema": 1,
+  "name": "Network charge, energy only, low-voltage connection",
+  "provider": "Energy Agency of Slovenia (AGEN-RS)",
+  "component": "network",
+  "effective_from": "2027-01-01",
+  "effective_to": "2027-12-31",
+  "source": {
+    "id": "s7ef726b6d1",
+    "url": "https://powercompare.org/country/si/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Block 5"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "06:00-12:00",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Block 3, lower season, weekday 06-12"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "12:00-17:00",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Block 4, lower season, weekday 12-17"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "17:00-22:00",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Block 3, lower season, weekday 17-22"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "holidays": "weekend",
+      "hours": "06:00-12:00",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Block 4, lower season, work-free day 06-12"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "holidays": "weekend",
+      "hours": "17:00-22:00",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Block 4, lower season, work-free day 17-22"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "00:00-06:00",
+      "months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "name": "Block 3, higher season, weekday 00-06"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "06:00-12:00",
+      "months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "name": "Block 1, higher season, weekday 06-12"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "12:00-17:00",
+      "months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "name": "Block 2, higher season, weekday 12-17"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "17:00-20:00",
+      "months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "name": "Block 1, higher season, weekday 17-20"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "20:00-22:00",
+      "months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "name": "Block 2, higher season, weekday 20-22"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "holidays": "weekend",
+      "hours": "22:00-00:00",
+      "months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "name": "Block 3, higher season, weekday 22-00"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "holidays": "weekend",
+      "hours": "00:00-06:00",
+      "months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "name": "Block 4, higher season, work-free day 00-06"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "holidays": "weekend",
+      "hours": "06:00-12:00",
+      "months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "name": "Block 3, higher season, work-free day 06-12"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "holidays": "weekend",
+      "hours": "12:00-17:00",
+      "months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "name": "Block 4, higher season, work-free day 12-17"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "holidays": "weekend",
+      "hours": "17:00-22:00",
+      "months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "name": "Block 3, higher season, work-free day 17-22"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "holidays": "weekend",
+      "hours": "22:00-00:00",
+      "months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "name": "Block 4, higher season, work-free day 22-00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Block 1, higher season, weekday 06-12": "0.02174",
+        "Block 1, higher season, weekday 17-20": "0.02174",
+        "Block 2, higher season, weekday 12-17": "0.02114",
+        "Block 2, higher season, weekday 20-22": "0.02114",
+        "Block 3, higher season, weekday 00-06": "0.01969",
+        "Block 3, higher season, weekday 22-00": "0.01969",
+        "Block 3, higher season, work-free day 06-12": "0.01969",
+        "Block 3, higher season, work-free day 17-22": "0.01969",
+        "Block 3, lower season, weekday 06-12": "0.01969",
+        "Block 3, lower season, weekday 17-22": "0.01969",
+        "Block 4, higher season, work-free day 00-06": "0.01626",
+        "Block 4, higher season, work-free day 12-17": "0.01626",
+        "Block 4, higher season, work-free day 22-00": "0.01626",
+        "Block 4, lower season, weekday 12-17": "0.01626",
+        "Block 4, lower season, work-free day 06-12": "0.01626",
+        "Block 4, lower season, work-free day 17-22": "0.01626",
+        "Block 5": "0.01886"
+      },
+      "standing": "0"
+    }
+  }
+}

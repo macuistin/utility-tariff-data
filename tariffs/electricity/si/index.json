@@ -78,6 +78,22 @@
     }
   },
   "providers": {
+    "agen-rs": {
+      "name": "Energy Agency of Slovenia (AGEN-RS)",
+      "tariffs": {
+        "network-group-0-15-minute": {
+          "component": "network",
+          "name": "Network charge, energy only, low-voltage connection",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bebbb0c28ecea566239a5e4474221f279253b3903f050d7b13a6a12046367d75",
+              "effective_from": "2027-01-01",
+              "effective_to": "2027-12-31"
+            }
+          }
+        }
+      }
+    },
     "gen-i": {
       "name": "GEN-I",
       "tariffs": {

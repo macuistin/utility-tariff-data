@@ -271,15 +271,15 @@
     },
     "EG": {
       "availability": "partial",
-      "checksum": "sha256:d57377a18ff0c63defbc809daa03bdb83fe84b9813f2019ce358d837ece87a68",
+      "checksum": "sha256:c1e78a11cdf04947b1de687910b36a146dd513984fdc8554dcda1c329734aa6c",
       "path": "eg/index.json",
-      "providers": 0,
+      "providers": 1,
       "reason": "Only the regulated residential tariff set by the electricity regulator (EgyptERA), the same for every distribution company: two steps up to 100 kWh a month, three steps counted from zero up to 650 kWh, then one price for every kWh up to 1,000 kWh and above it, with the monthly customer service fee of the step reached. Taxes, stamp duties and fees the regulator lists beside the tariff are not held, and neither are commercial, agricultural and high-voltage tariffs, so the bill is not complete.",
       "reason_local": {
         "language": "ar",
         "text": "التعريفة المنزلية المنظمة التي يحددها جهاز تنظيم مرفق الكهرباء فقط، وهي واحدة لكل شركات التوزيع: شريحتان حتى 100 ك.و.س شهرياً، وثلاث شرائح تُحسب من الصفر حتى 650 ك.و.س، ثم سعر واحد لكل الاستهلاك حتى 1000 ك.و.س وما فوقها، مع رسم خدمة العملاء الشهري للشريحة التي يصل إليها الاستهلاك. الضرائب ورسوم الدمغة والرسوم المذكورة بجانب التعريفة غير مدرجة، وكذلك التعريفات التجارية والزراعية والجهد العالي."
       },
-      "tariffs": 0
+      "tariffs": 1
     },
     "ES": {
       "availability": "partial",
@@ -601,7 +601,7 @@
     },
     "NL": {
       "availability": "partial",
-      "checksum": "sha256:eb2d136df385999ce5856f22534cb884a531f156f7b186f272478d73a9b9d924",
+      "checksum": "sha256:9414686680a590adba79852ca9adf5469489b147ad1ac52f2cd10a1b1e3fc192",
       "path": "nl/index.json",
       "providers": 8,
       "reason": "Network charges of the three largest grid operators, Liander, Stedin and Enexis, for a metered connection of up to 1 x 10 A, up to 3 x 25 A, 3 x 35 or 3 x 40 A, 3 x 50 A, 3 x 63 A and 3 x 80 A, from each operator's 2026 tariff sheet, plus supply plans on their own: the Greenchoice variable model contract, and the dynamic contracts of Tibber, ANWB Energie, easyEnergy and SamSam, which add the supplier's purchasing fee to the day-ahead market price. A supply plan carries the energy tax and the yearly tax reduction. A network plan alone is a bill without the energy and must not be shown as a full bill; pair a supply plan with a network plan. Prices are before 21% VAT, which the country bill adds. Other suppliers, other operators, unmetered connections and connections above 3 x 80 A are not held.",
@@ -735,11 +735,11 @@
     },
     "SI": {
       "availability": "partial",
-      "checksum": "sha256:f1c91ffc1606c92fd1c0361b6ddaa4cbab6064b750858669bfba6394ff0c161d",
+      "checksum": "sha256:3b419eaba42a2ae59bf0daac84f1d64a53f0964b4d8d4007219442a01a08a76e",
       "path": "si/index.json",
-      "providers": 1,
+      "providers": 2,
       "reason": "Two plans are held. GEN-I's single-tariff energy price and monthly fee, and the regulator's network charge per kWh for a low-voltage connection (households) by time block, from 1 January 2027. The network charge per kW of billing power, the levies and other suppliers are not held, so a bill priced from these plans is below a real bill.",
-      "tariffs": 1
+      "tariffs": 2
     },
     "SK": {
       "availability": "partial",

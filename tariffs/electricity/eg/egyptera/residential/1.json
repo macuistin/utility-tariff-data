@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "name": "Residential",
+  "provider": "Regulated household tariff (EgyptERA)",
+  "effective_from": "2026-08-01",
+  "source": {
+    "id": "sefb6e3f44f",
+    "url": "https://powercompare.org/country/eg/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "cases": {
+        "over_1000": {
+          "of": {
+            "blocks": {
+              "block_1": {
+                "fixed": "40",
+                "from_kwh": "0",
+                "price": "2.74"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month",
+            "pricing": "whole"
+          }
+        },
+        "to_100": {
+          "of": {
+            "blocks": {
+              "block_1": {
+                "fixed": "1",
+                "from_kwh": "0",
+                "price": "0.68",
+                "upto_kwh": "50"
+              },
+              "block_2": {
+                "fixed": "2",
+                "from_kwh": "50",
+                "price": "0.98"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month",
+            "pricing": "marginal"
+          },
+          "upto_kwh": "100"
+        },
+        "to_1000": {
+          "of": {
+            "blocks": {
+              "block_1": {
+                "fixed": "25",
+                "from_kwh": "0",
+                "price": "2.41"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month",
+            "pricing": "whole"
+          },
+          "upto_kwh": "1000"
+        },
+        "to_650": {
+          "of": {
+            "blocks": {
+              "block_1": {
+                "fixed": "6",
+                "from_kwh": "0",
+                "price": "1.15",
+                "upto_kwh": "200"
+              },
+              "block_2": {
+                "fixed": "11",
+                "from_kwh": "200",
+                "price": "1.73",
+                "upto_kwh": "350"
+              },
+              "block_3": {
+                "fixed": "15",
+                "from_kwh": "350",
+                "price": "2.14"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "month",
+            "pricing": "marginal"
+          },
+          "upto_kwh": "650"
+        }
+      },
+      "kind": "by_total",
+      "limits": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.68"
+      },
+      "standing": "0"
+    }
+  }
+}

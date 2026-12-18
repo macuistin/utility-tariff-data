@@ -36,5 +36,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "egyptera": {
+      "name": "Regulated household tariff (EgyptERA)",
+      "tariffs": {
+        "residential": {
+          "name": "Residential",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8b0be3d78166f8e3162b590cfbb2ee63b3c0b407561a05dde4dea34c2a6d5f58",
+              "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }
