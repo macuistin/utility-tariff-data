@@ -1,0 +1,94 @@
+{
+ "credit": "Table attributed to IEA data for 2023 by a secondary compilation. Not checked against the IEA original, which is not open.",
+ "fetched": "2026-12-19",
+ "licence": "unknown",
+ "note": "Fallback for countries with no official per-household figure found. A mean, not a typical value. Official figures for other countries from the same table differ from the national ones by up to a fifth (Japan, Ireland), so treat as an order of magnitude. Replace when an official figure is found.",
+ "period": "2023",
+ "quality": "secondary",
+ "rows": [
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "CN"
+   },
+   "unit": "kWh",
+   "value": "2180"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "HK"
+   },
+   "unit": "kWh",
+   "value": "4900"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "ID"
+   },
+   "unit": "kWh",
+   "value": "1720"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "IN"
+   },
+   "unit": "kWh",
+   "value": "1005"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "MY"
+   },
+   "unit": "kWh",
+   "value": "4456"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "PH"
+   },
+   "unit": "kWh",
+   "value": "1324"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "RU"
+   },
+   "unit": "kWh",
+   "value": "2879"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "ZA"
+   },
+   "unit": "kWh",
+   "value": "2614"
+  }
+ ],
+ "schema": 1,
+ "service": "household-usage",
+ "source": "secondary-iea-compilation",
+ "source_url": "https://shrinkthatfootprint.com/average-household-electricity-consumption/"
+}

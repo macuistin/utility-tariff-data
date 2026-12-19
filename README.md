@@ -12,3 +12,7 @@ licence marked `to-confirm` has not been read on the source page.
 
 `eurostat-derived` is calculated by us from two Eurostat tables. It is a mean, includes electric
 heating, and its gas figure is spread over all households.
+
+`quality` on a file: absent means the figure comes from the publishing body itself. `secondary` means a
+compilation we could not check against the original, used only where no official figure was found.
+Show it as an estimate and never beside an official figure as if it were the same kind of number.
