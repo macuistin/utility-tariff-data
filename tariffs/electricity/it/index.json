@@ -94,6 +94,9 @@
       ]
     }
   },
+  "supplier_pages": {
+    "octopus-energy-italia": "https://octopusenergy.it/offerta/tariffe"
+  },
   "providers": {
     "100energia-srl": {
       "name": "100ENERGIA SRL",
@@ -5668,6 +5671,7 @@
     },
     "octopus-energy-italia": {
       "name": "Octopus Energy Italia",
+      "supplier_page": "https://octopusenergy.it/offerta/tariffe",
       "tariffs": {
         "octopus-fissa-12m": {
           "name": "Octopus Fissa 12M, Residence, registered home",

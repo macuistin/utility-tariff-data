@@ -36,9 +36,13 @@
       }
     }
   },
+  "supplier_pages": {
+    "heron": "https://heron.gr/energy/electricity/"
+  },
   "providers": {
     "heron": {
       "name": "HERON",
+      "supplier_page": "https://heron.gr/energy/electricity/",
       "tariffs": {
         "basic-home": {
           "name": "Basic Home",

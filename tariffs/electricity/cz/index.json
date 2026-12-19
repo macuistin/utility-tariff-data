@@ -42,9 +42,15 @@
       "percent": "$country.vat_percent"
     }
   },
+  "supplier_pages": {
+    "cez-distribuce": "https://www.cezdistribuce.cz/cs/pro-zakazniky/potrebuji-vyresit/stavajici-pripojeni/zmena-distribucni-sazby/jednoduchy-prehled-distribucnich-sazeb",
+    "eg-d": "https://www.egd.cz/cenik-sluzeb-sazeb-elektriny",
+    "predistribuce": "https://www.predistribuce.cz/cs/distribucni-sit/ceny/"
+  },
   "providers": {
     "cez-distribuce": {
       "name": "ČEZ Distribuce (distributor)",
+      "supplier_page": "https://www.cezdistribuce.cz/cs/pro-zakazniky/potrebuji-vyresit/stavajici-pripojeni/zmena-distribucni-sazby/jednoduchy-prehled-distribucnich-sazeb",
       "tariffs": {
         "d01d": {
           "name": "Regulated charges, D01d, single tariff, small use",
@@ -70,6 +76,7 @@
     },
     "eg-d": {
       "name": "EG.D (distributor)",
+      "supplier_page": "https://www.egd.cz/cenik-sluzeb-sazeb-elektriny",
       "tariffs": {
         "d01d": {
           "name": "Regulated charges, D01d, single tariff, small use",
@@ -95,6 +102,7 @@
     },
     "predistribuce": {
       "name": "PREdistribuce (distributor)",
+      "supplier_page": "https://www.predistribuce.cz/cs/distribucni-sit/ceny/",
       "tariffs": {
         "d01d": {
           "name": "Regulated charges, D01d, single tariff, small use",

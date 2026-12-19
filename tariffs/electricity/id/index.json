@@ -36,9 +36,13 @@
       }
     }
   },
+  "supplier_pages": {
+    "pln": "https://www.pln.co.id/customer-en/electricity-tariffs-en/tariff-adjustment-en"
+  },
   "providers": {
     "pln": {
       "name": "PLN (Perusahaan Listrik Negara)",
+      "supplier_page": "https://www.pln.co.id/customer-en/electricity-tariffs-en/tariff-adjustment-en",
       "tariffs": {
         "r-1-1300-va": {
           "name": "Residential R-1/TR 1,300 VA, regular (postpaid)",

@@ -32,9 +32,13 @@
       }
     }
   },
+  "supplier_pages": {
+    "belco": "https://belco.bm/know-your-rate-and-bill/"
+  },
   "providers": {
     "belco": {
       "name": "BELCO",
+      "supplier_page": "https://belco.bm/know-your-rate-and-bill/",
       "tariffs": {
         "residential": {
           "name": "Residential",

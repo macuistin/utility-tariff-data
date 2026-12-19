@@ -32,9 +32,13 @@
       }
     }
   },
+  "supplier_pages": {
+    "smeg": "https://www.smeg.mc/tarifs-electricite/"
+  },
   "providers": {
     "smeg": {
       "name": "SMEG",
+      "supplier_page": "https://www.smeg.mc/tarifs-electricite/",
       "tariffs": {
         "go-base-12-kva": {
           "name": "Tarif GO, base option, 12 kVA",

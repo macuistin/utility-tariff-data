@@ -36,6 +36,17 @@
       }
     }
   },
+  "supplier_pages": {
+    "audax-renovables": "https://www.audaxenergy.pt/pt/tarifas/particulares/",
+    "dourogas": "https://dourogas.pt/as-nossas-ofertas/",
+    "edp-comercial": "https://www.edp.pt/particulares/energia/tarifarios/",
+    "endesa": "https://www.endesa.pt/particulares/planos",
+    "galp": "https://www.galp.com/pt/casa/planos-eletricidade-e-gas/eletricidade-mais-barata",
+    "goldenergy": "https://goldenergy.pt/precos-de-referencia/",
+    "jaf-plus": "https://jafplus.pt/particulares/tarifarios/",
+    "plenitude": "https://eniplenitude.pt/gas/melhores-tarifas-gas/",
+    "repsol": "https://www.repsol.pt/contratacao-online/inicio/"
+  },
   "units": {
     "gas": {
       "display": "kWh"
@@ -44,6 +55,7 @@
   "providers": {
     "audax-renovables": {
       "name": "Audax Renovables",
+      "supplier_page": "https://www.audaxenergy.pt/pt/tarifas/particulares/",
       "tariffs": {
         "audax-06": {
           "name": "TOP T1 - Fixo de 12 meses",
@@ -94,6 +106,7 @@
     },
     "dourogas": {
       "name": "Dourogás",
+      "supplier_page": "https://dourogas.pt/as-nossas-ofertas/",
       "tariffs": {
         "dourogas-01": {
           "name": "Gás Natural - MAIS POUPANÇA",
@@ -159,6 +172,7 @@
     },
     "edp-comercial": {
       "name": "EDP Comercial",
+      "supplier_page": "https://www.edp.pt/particulares/energia/tarifarios/",
       "tariffs": {
         "edpc-83": {
           "name": "Gás",
@@ -194,6 +208,7 @@
     },
     "endesa": {
       "name": "Endesa",
+      "supplier_page": "https://www.endesa.pt/particulares/planos",
       "tariffs": {
         "end-01": {
           "name": "Quero+ Gás",
@@ -374,6 +389,7 @@
     },
     "galp": {
       "name": "Galp",
+      "supplier_page": "https://www.galp.com/pt/casa/planos-eletricidade-e-gas/eletricidade-mais-barata",
       "tariffs": {
         "galp-146": {
           "name": "Plano COMBINA GásNatural (DD) + NOS (Inclui descontos associados ao pagamento por débito direto)",
@@ -439,6 +455,7 @@
     },
     "goldenergy": {
       "name": "Goldenergy",
+      "supplier_page": "https://goldenergy.pt/precos-de-referencia/",
       "tariffs": {
         "gold-09": {
           "name": "Monogás ACP+ (Apenas para clientes ACP)",
@@ -589,6 +606,7 @@
     },
     "jaf-plus": {
       "name": "JAF Plus",
+      "supplier_page": "https://jafplus.pt/particulares/tarifarios/",
       "tariffs": {
         "jafplus-02": {
           "name": "Mais Energia (Mais Energia)",
@@ -619,6 +637,7 @@
     },
     "plenitude": {
       "name": "Plenitude",
+      "supplier_page": "https://eniplenitude.pt/gas/melhores-tarifas-gas/",
       "tariffs": {
         "eniplenitude-07": {
           "name": "TARIFA ENERGY (GAS)",
@@ -724,6 +743,7 @@
     },
     "repsol": {
       "name": "Repsol",
+      "supplier_page": "https://www.repsol.pt/contratacao-online/inicio/",
       "tariffs": {
         "repsol-100": {
           "name": "VIVA Gás Natural FE (VIVA Gás Natural - 2% Desc (FE))",

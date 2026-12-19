@@ -36,6 +36,14 @@
       "percent": "$country.vat_percent"
     }
   },
+  "supplier_pages": {
+    "edf": "https://www.edfenergy.com/gas-and-electricity/price-cap-predictions",
+    "eon-next": "https://www.eonnext.com/tariffs",
+    "good-energy": "https://www.goodenergy.co.uk/good-energy-tariffs/",
+    "octopus-energy": "https://octopus.energy/smart/",
+    "ofgem-price-cap": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-and-standing-charges-explained",
+    "utility-warehouse": "https://uw.co.uk/energy"
+  },
   "units": {
     "gas": {
       "display": "kWh"
@@ -296,6 +304,7 @@
     },
     "edf": {
       "name": "EDF",
+      "supplier_page": "https://www.edfenergy.com/gas-and-electricity/price-cap-predictions",
       "tariffs": {
         "edf-simply-fixed-2yr-jan2029": {
           "name": "Simply Fixed 2Yr Jan29",
@@ -465,6 +474,7 @@
     },
     "eon-next": {
       "name": "E.ON Next",
+      "supplier_page": "https://www.eonnext.com/tariffs",
       "tariffs": {
         "eon-next-next-direct-fixed-18m-v2": {
           "name": "Next Direct Fixed 18m v2",
@@ -672,6 +682,7 @@
     },
     "good-energy": {
       "name": "Good Energy",
+      "supplier_page": "https://www.goodenergy.co.uk/good-energy-tariffs/",
       "tariffs": {
         "18m-exclusive-renewal-fix-nov26": {
           "name": "Good Energy 18m Exclusive Renewal Fix Nov26",
@@ -739,6 +750,7 @@
     },
     "octopus-energy": {
       "name": "Octopus Energy",
+      "supplier_page": "https://octopus.energy/smart/",
       "tariffs": {
         "octopus-oe-fix-12m-26-11-09": {
           "name": "Octopus 12M Fixed November 2026 v2",
@@ -890,6 +902,7 @@
     },
     "ofgem-price-cap": {
       "name": "Ofgem price cap",
+      "supplier_page": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-and-standing-charges-explained",
       "tariffs": {
         "ofgem-gas-cap-direct-debit-and-other": {
           "name": "Gas price cap, direct debit and other",
@@ -1023,6 +1036,7 @@
     },
     "utility-warehouse": {
       "name": "Utility Warehouse",
+      "supplier_page": "https://uw.co.uk/energy",
       "tariffs": {
         "fixed-104": {
           "name": "Fixed 104",

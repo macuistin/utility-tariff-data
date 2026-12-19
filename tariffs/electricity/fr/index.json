@@ -251,9 +251,13 @@
       "to": "2026-12-17"
     }
   },
+  "supplier_pages": {
+    "edf": "https://particulier.edf.fr/fr/accueil/electricite-gaz/tarif-bleu.html"
+  },
   "providers": {
     "edf": {
       "name": "EDF (tarif réglementé Bleu)",
+      "supplier_page": "https://particulier.edf.fr/fr/accueil/electricite-gaz/tarif-bleu.html",
       "tariffs": {
         "edf-tarif-bleu-base-12kva": {
           "name": "Tarif Bleu, option Base, 12 kVA",

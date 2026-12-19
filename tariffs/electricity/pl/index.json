@@ -42,9 +42,14 @@
       "percent": "$country.vat_percent"
     }
   },
+  "supplier_pages": {
+    "enea": "https://www.enea.pl/dla-domu/oferta",
+    "energa-obrot": "https://www.energa.pl/dom/umowy/taryfa"
+  },
   "providers": {
     "enea": {
       "name": "Enea",
+      "supplier_page": "https://www.enea.pl/dla-domu/oferta",
       "tariffs": {
         "g11": {
           "name": "G11, Enea Operator network",
@@ -60,6 +65,7 @@
     },
     "energa-obrot": {
       "name": "Energa-Obrót",
+      "supplier_page": "https://www.energa.pl/dom/umowy/taryfa",
       "tariffs": {
         "g11": {
           "name": "G11, Energa-Operator network",

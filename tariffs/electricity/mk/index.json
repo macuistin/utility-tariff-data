@@ -32,9 +32,13 @@
       }
     }
   },
+  "supplier_pages": {
+    "evn-home": "https://www.evn.mk/AboutInvoices/TariffSystem.aspx"
+  },
   "providers": {
     "evn-home": {
       "name": "EVN Home",
+      "supplier_page": "https://www.evn.mk/AboutInvoices/TariffSystem.aspx",
       "tariffs": {
         "household": {
           "name": "Household",
