@@ -1,0 +1,109 @@
+{
+ "credit": "ElCom, Wegleitung zur Tarifdeklaration fuer Tarife 2027, section 7.3.2.",
+ "fetched": "2026-12-19",
+ "licence": "to-confirm",
+ "note": "Standard households H1 to H8 used for the published tariff comparison.",
+ "period": "2027",
+ "rows": [
+  {
+   "energy": "electricity",
+   "level": "profile",
+   "note": "2-room flat, electric stove",
+   "per": "household-year",
+   "profile": "H1",
+   "scope": {
+    "country": "CH"
+   },
+   "unit": "kWh",
+   "value": "1600"
+  },
+  {
+   "energy": "electricity",
+   "level": "profile",
+   "note": "4-room flat, electric stove",
+   "per": "household-year",
+   "profile": "H2",
+   "scope": {
+    "country": "CH"
+   },
+   "unit": "kWh",
+   "value": "2500"
+  },
+  {
+   "energy": "electricity",
+   "level": "profile",
+   "note": "4-room flat, electric stove and electric boiler",
+   "per": "household-year",
+   "profile": "H3",
+   "scope": {
+    "country": "CH"
+   },
+   "unit": "kWh",
+   "value": "4500"
+  },
+  {
+   "energy": "electricity",
+   "level": "profile",
+   "note": "5-room flat, electric stove and tumble dryer, no electric boiler",
+   "per": "household-year",
+   "profile": "H4",
+   "scope": {
+    "country": "CH"
+   },
+   "unit": "kWh",
+   "value": "4500"
+  },
+  {
+   "energy": "electricity",
+   "level": "profile",
+   "note": "5-room house, electric stove, boiler and tumble dryer",
+   "per": "household-year",
+   "profile": "H5",
+   "scope": {
+    "country": "CH"
+   },
+   "unit": "kWh",
+   "value": "7500"
+  },
+  {
+   "energy": "electricity",
+   "level": "profile",
+   "note": "5-room house, boiler, dryer and electric resistance heating",
+   "per": "household-year",
+   "profile": "H6",
+   "scope": {
+    "country": "CH"
+   },
+   "unit": "kWh",
+   "value": "25000"
+  },
+  {
+   "energy": "electricity",
+   "level": "profile",
+   "note": "5-room house, boiler, dryer and 5 kW heat pump",
+   "per": "household-year",
+   "profile": "H7",
+   "scope": {
+    "country": "CH"
+   },
+   "unit": "kWh",
+   "value": "13000"
+  },
+  {
+   "energy": "electricity",
+   "level": "profile",
+   "note": "large, highly electrified owner-occupied flat",
+   "per": "household-year",
+   "profile": "H8",
+   "scope": {
+    "country": "CH"
+   },
+   "unit": "kWh",
+   "value": "7500"
+  }
+ ],
+ "schema": 1,
+ "service": "household-usage",
+ "source": "elcom-standard-households",
+ "source_url": "https://www.elcom.admin.ch/dam/de/sd-web/r2cyvoFjFaT1/Wegleitung%20zur%20Tarifdeklaration%20f%C3%BCr%20Tarife%202027%20-%20DE.pdf"
+}

@@ -1,0 +1,68 @@
+{
+ "credit": "Australian Energy Regulator, Default Market Offer 2026-27 information kit.",
+ "fetched": "2026-12-19",
+ "licence": "to-confirm",
+ "note": "Benchmark annual use of a residential customer, by distribution network.",
+ "period": "2026",
+ "rows": [
+  {
+   "energy": "electricity",
+   "level": "typical",
+   "per": "household-year",
+   "scope": {
+    "country": "AU",
+    "region": "Ausgrid"
+   },
+   "unit": "kWh",
+   "value": "3900"
+  },
+  {
+   "energy": "electricity",
+   "level": "typical",
+   "per": "household-year",
+   "scope": {
+    "country": "AU",
+    "region": "Endeavour"
+   },
+   "unit": "kWh",
+   "value": "4900"
+  },
+  {
+   "energy": "electricity",
+   "level": "typical",
+   "per": "household-year",
+   "scope": {
+    "country": "AU",
+    "region": "Essential"
+   },
+   "unit": "kWh",
+   "value": "4600"
+  },
+  {
+   "energy": "electricity",
+   "level": "typical",
+   "per": "household-year",
+   "scope": {
+    "country": "AU",
+    "region": "Energex"
+   },
+   "unit": "kWh",
+   "value": "4600"
+  },
+  {
+   "energy": "electricity",
+   "level": "typical",
+   "per": "household-year",
+   "scope": {
+    "country": "AU",
+    "region": "SA Power Networks"
+   },
+   "unit": "kWh",
+   "value": "4000"
+  }
+ ],
+ "schema": 1,
+ "service": "household-usage",
+ "source": "aer-dmo",
+ "source_url": "https://www.aer.gov.au/system/files/2026-05/Information%20Kit%20-%20Default%20Market%20Offer%20-%202026-27_0.pdf"
+}

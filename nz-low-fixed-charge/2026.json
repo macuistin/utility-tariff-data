@@ -1,0 +1,36 @@
+{
+ "credit": "Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004, NZ Parliamentary Counsel Office.",
+ "fetched": "2026-12-19",
+ "licence": "to-confirm",
+ "note": "Legal definition of the average consumer. A low-use consumer uses less than this.",
+ "period": "2026",
+ "rows": [
+  {
+   "energy": "electricity",
+   "level": "typical",
+   "note": "average consumer, outside the Lower South",
+   "per": "household-year",
+   "scope": {
+    "country": "NZ"
+   },
+   "unit": "kWh",
+   "value": "8000"
+  },
+  {
+   "energy": "electricity",
+   "level": "typical",
+   "note": "average consumer, Lower South",
+   "per": "household-year",
+   "scope": {
+    "country": "NZ",
+    "region": "Lower South"
+   },
+   "unit": "kWh",
+   "value": "9000"
+  }
+ ],
+ "schema": 1,
+ "service": "household-usage",
+ "source": "nz-low-fixed-charge",
+ "source_url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/272/en/latest/"
+}

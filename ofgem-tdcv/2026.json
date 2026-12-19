@@ -1,0 +1,109 @@
+{
+ "credit": "Ofgem, Review of typical domestic consumption values: decision. Crown copyright, Open Government Licence.",
+ "fetched": "2026-12-19",
+ "licence": "OGL-UK-3.0",
+ "note": "Typical domestic consumption values in force from 1 July 2026.",
+ "period": "2026",
+ "rows": [
+  {
+   "energy": "electricity",
+   "level": "low",
+   "note": "single-rate meter",
+   "per": "household-year",
+   "scope": {
+    "country": "GB"
+   },
+   "unit": "kWh",
+   "value": "1600"
+  },
+  {
+   "energy": "electricity",
+   "level": "typical",
+   "note": "single-rate meter",
+   "per": "household-year",
+   "scope": {
+    "country": "GB"
+   },
+   "unit": "kWh",
+   "value": "2500"
+  },
+  {
+   "energy": "electricity",
+   "level": "high",
+   "note": "single-rate meter",
+   "per": "household-year",
+   "scope": {
+    "country": "GB"
+   },
+   "unit": "kWh",
+   "value": "3800"
+  },
+  {
+   "energy": "electricity",
+   "level": "low",
+   "note": "multi-rate meter",
+   "per": "household-year",
+   "scope": {
+    "country": "GB"
+   },
+   "unit": "kWh",
+   "value": "1900"
+  },
+  {
+   "energy": "electricity",
+   "level": "typical",
+   "note": "multi-rate meter",
+   "per": "household-year",
+   "scope": {
+    "country": "GB"
+   },
+   "unit": "kWh",
+   "value": "3400"
+  },
+  {
+   "energy": "electricity",
+   "level": "high",
+   "note": "multi-rate meter",
+   "per": "household-year",
+   "scope": {
+    "country": "GB"
+   },
+   "unit": "kWh",
+   "value": "6100"
+  },
+  {
+   "energy": "gas",
+   "level": "low",
+   "per": "household-year",
+   "scope": {
+    "country": "GB"
+   },
+   "unit": "kWh",
+   "value": "6000"
+  },
+  {
+   "energy": "gas",
+   "level": "typical",
+   "per": "household-year",
+   "scope": {
+    "country": "GB"
+   },
+   "unit": "kWh",
+   "value": "9500"
+  },
+  {
+   "energy": "gas",
+   "level": "high",
+   "per": "household-year",
+   "scope": {
+    "country": "GB"
+   },
+   "unit": "kWh",
+   "value": "14000"
+  }
+ ],
+ "schema": 1,
+ "service": "household-usage",
+ "source": "ofgem-tdcv",
+ "source_url": "https://www.ofgem.gov.uk/sites/default/files/2026-05/Review%20of%20typical%20domestic%20consumption%20values%20decision.pdf"
+}

@@ -1,0 +1,166 @@
+{
+ "credit": "Ministry of the Environment of Japan, FY2023 household CO2 emission statistics.",
+ "fetched": "2026-12-19",
+ "licence": "to-confirm",
+ "note": "Financial year 2023 averages per household.",
+ "period": "2023",
+ "rows": [
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "JP"
+   },
+   "unit": "kWh",
+   "value": "3911"
+  },
+  {
+   "energy": "gas",
+   "level": "mean",
+   "note": "city gas",
+   "per": "household-year",
+   "scope": {
+    "country": "JP"
+   },
+   "unit": "m3",
+   "value": "177"
+  },
+  {
+   "energy": "gas",
+   "level": "mean",
+   "note": "LP gas",
+   "per": "household-year",
+   "scope": {
+    "country": "JP"
+   },
+   "unit": "m3",
+   "value": "23"
+  },
+  {
+   "energy": "heating-oil",
+   "level": "mean",
+   "note": "kerosene",
+   "per": "household-year",
+   "scope": {
+    "country": "JP"
+   },
+   "unit": "l",
+   "value": "119"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "JP",
+    "region": "Hokkaido"
+   },
+   "unit": "kWh",
+   "value": "3747"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "JP",
+    "region": "Tohoku"
+   },
+   "unit": "kWh",
+   "value": "4478"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "JP",
+    "region": "Kanto-Koshin"
+   },
+   "unit": "kWh",
+   "value": "3600"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "JP",
+    "region": "Hokuriku"
+   },
+   "unit": "kWh",
+   "value": "5300"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "JP",
+    "region": "Tokai"
+   },
+   "unit": "kWh",
+   "value": "3956"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "JP",
+    "region": "Kinki"
+   },
+   "unit": "kWh",
+   "value": "3769"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "JP",
+    "region": "Chugoku"
+   },
+   "unit": "kWh",
+   "value": "4450"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "JP",
+    "region": "Shikoku"
+   },
+   "unit": "kWh",
+   "value": "4572"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "JP",
+    "region": "Kyushu"
+   },
+   "unit": "kWh",
+   "value": "4042"
+  },
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "JP",
+    "region": "Okinawa"
+   },
+   "unit": "kWh",
+   "value": "3578"
+  }
+ ],
+ "schema": 1,
+ "service": "household-usage",
+ "source": "jp-moe-household-co2",
+ "source_url": "https://www.env.go.jp/earth/ondanka/kateico2tokei/energy/detail/01/"
+}

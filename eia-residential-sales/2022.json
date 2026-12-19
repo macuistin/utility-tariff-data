@@ -1,0 +1,47 @@
+{
+ "credit": "U.S. Energy Information Administration, how much electricity does an American home use.",
+ "fetched": "2026-12-19",
+ "licence": "US-public-domain",
+ "note": "Sales per residential customer. Rooftop solar lowers it.",
+ "period": "2022",
+ "rows": [
+  {
+   "energy": "electricity",
+   "level": "mean",
+   "per": "household-year",
+   "scope": {
+    "country": "US"
+   },
+   "unit": "kWh",
+   "value": "10791"
+  },
+  {
+   "energy": "electricity",
+   "level": "high",
+   "note": "highest state",
+   "per": "household-year",
+   "scope": {
+    "country": "US",
+    "region": "Louisiana"
+   },
+   "unit": "kWh",
+   "value": "14774"
+  },
+  {
+   "energy": "electricity",
+   "level": "low",
+   "note": "lowest state",
+   "per": "household-year",
+   "scope": {
+    "country": "US",
+    "region": "Hawaii"
+   },
+   "unit": "kWh",
+   "value": "6178"
+  }
+ ],
+ "schema": 1,
+ "service": "household-usage",
+ "source": "eia-residential-sales",
+ "source_url": "https://www.eia.gov/tools/FAQs/faq.php?id=97&t=3"
+}
