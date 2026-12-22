@@ -6,13 +6,236 @@
   "currency": "USD",
   "unit": "l",
   "price_date": "2026-12-07",
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "credit": "Source: U.S. Energy Information Administration (EIA). EIA does not endorse this store.",
   "conversion": {
     "from_unit": "gal",
     "litres_per_unit": "3.785411784",
     "note": "Prices are converted from US dollars per US gallon by this store. EIA does not publish them per litre."
   },
+  "corrections": [
+    {
+      "read": "2026-12-15",
+      "rows": [
+        {
+          "label": "average",
+          "scope": {
+            "area": "R10"
+          },
+          "price": "1.350183",
+          "source_price": "5.111"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "area": "R1X"
+          },
+          "price": "1.320596",
+          "source_price": "4.999"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "area": "R1Y"
+          },
+          "price": "1.377393",
+          "source_price": "5.214"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "area": "R1Z"
+          },
+          "price": "1.380563",
+          "source_price": "5.226"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "area": "R20"
+          },
+          "price": "1.202247",
+          "source_price": "4.551"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "country": "US"
+          },
+          "price": "1.344107",
+          "source_price": "5.088"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "CT"
+          },
+          "price": "1.255346",
+          "source_price": "4.752"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "DE"
+          },
+          "price": "1.437360",
+          "source_price": "5.441"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "IA"
+          },
+          "price": "1.177943",
+          "source_price": "4.459"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "IN"
+          },
+          "price": "1.211229",
+          "source_price": "4.585"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "KY"
+          },
+          "price": "1.303161",
+          "source_price": "4.933"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "MA"
+          },
+          "price": "1.354938",
+          "source_price": "5.129"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "MD"
+          },
+          "price": "1.415434",
+          "source_price": "5.358"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "ME"
+          },
+          "price": "1.331427",
+          "source_price": "5.04"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "MI"
+          },
+          "price": "1.182698",
+          "source_price": "4.477"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "MN"
+          },
+          "price": "1.215456",
+          "source_price": "4.601"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "NC"
+          },
+          "price": "1.369732",
+          "source_price": "5.185"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "NE"
+          },
+          "price": "1.101333",
+          "source_price": "4.169"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "NH"
+          },
+          "price": "1.366826",
+          "source_price": "5.174"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "NJ"
+          },
+          "price": "1.385847",
+          "source_price": "5.246"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "NY"
+          },
+          "price": "1.416491",
+          "source_price": "5.362"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "OH"
+          },
+          "price": "1.223117",
+          "source_price": "4.63"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "PA"
+          },
+          "price": "1.295500",
+          "source_price": "4.904"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "RI"
+          },
+          "price": "1.324294",
+          "source_price": "5.013"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "VA"
+          },
+          "price": "1.389017",
+          "source_price": "5.258"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "VT"
+          },
+          "price": "1.304482",
+          "source_price": "4.938"
+        },
+        {
+          "label": "average",
+          "scope": {
+            "state": "WI"
+          },
+          "price": "1.171339",
+          "source_price": "4.434"
+        }
+      ]
+    }
+  ],
   "rows": [
     {
       "label": "average",
@@ -35,24 +258,24 @@
       "scope": {
         "area": "R1Y"
       },
-      "price": "1.377393",
-      "source_price": "5.214"
+      "price": "1.377657",
+      "source_price": "5.215"
     },
     {
       "label": "average",
       "scope": {
         "area": "R1Z"
       },
-      "price": "1.380563",
-      "source_price": "5.226"
+      "price": "1.375280",
+      "source_price": "5.206"
     },
     {
       "label": "average",
       "scope": {
         "area": "R20"
       },
-      "price": "1.202247",
-      "source_price": "4.551"
+      "price": "1.201983",
+      "source_price": "4.55"
     },
     {
       "label": "average",
@@ -91,8 +314,8 @@
       "scope": {
         "state": "IN"
       },
-      "price": "1.211229",
-      "source_price": "4.585"
+      "price": "1.209380",
+      "source_price": "4.578"
     },
     {
       "label": "average",
@@ -115,8 +338,8 @@
       "scope": {
         "state": "MD"
       },
-      "price": "1.415434",
-      "source_price": "5.358"
+      "price": "1.419396",
+      "source_price": "5.373"
     },
     {
       "label": "average",
@@ -147,8 +370,8 @@
       "scope": {
         "state": "NC"
       },
-      "price": "1.369732",
-      "source_price": "5.185"
+      "price": "1.357316",
+      "source_price": "5.138"
     },
     {
       "label": "average",
@@ -171,8 +394,8 @@
       "scope": {
         "state": "NJ"
       },
-      "price": "1.385847",
-      "source_price": "5.246"
+      "price": "1.386375",
+      "source_price": "5.248"
     },
     {
       "label": "average",
@@ -219,16 +442,16 @@
       "scope": {
         "state": "VT"
       },
-      "price": "1.304482",
-      "source_price": "4.938"
+      "price": "1.304217",
+      "source_price": "4.937"
     },
     {
       "label": "average",
       "scope": {
         "state": "WI"
       },
-      "price": "1.171339",
-      "source_price": "4.434"
+      "price": "1.169754",
+      "source_price": "4.428"
     }
   ]
 }
