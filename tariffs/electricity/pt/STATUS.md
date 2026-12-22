@@ -1,4 +1,4 @@
-Last updated: 2026-12-15
+Last updated: 2026-12-22
 
 # Portugal: electricity tariff status
 
@@ -9,16 +9,16 @@ Last updated: 2026-12-15
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Audax Renovables | TOP T0 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l465105b74c |
-| Audax Renovables | TOP T0 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l465105b74c |
-| Audax Renovables | TOP T1 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l465105b74c |
-| Audax Renovables | TOP T1 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l465105b74c |
-| Audax Renovables | TOP T2 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l465105b74c |
-| Audax Renovables | TOP T2 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l465105b74c |
-| Audax Renovables | TOP T3 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l465105b74c |
-| Audax Renovables | TOP T3 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l465105b74c |
-| Audax Renovables | TOP T4 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l465105b74c |
-| Audax Renovables | TOP T4 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l465105b74c |
+| Audax Renovables | TOP T0 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l465105b74c |
+| Audax Renovables | TOP T0 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l465105b74c |
+| Audax Renovables | TOP T1 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l465105b74c |
+| Audax Renovables | TOP T1 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l465105b74c |
+| Audax Renovables | TOP T2 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l465105b74c |
+| Audax Renovables | TOP T2 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l465105b74c |
+| Audax Renovables | TOP T3 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l465105b74c |
+| Audax Renovables | TOP T3 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l465105b74c |
+| Audax Renovables | TOP T4 - Fixo de 12 meses, simple | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l465105b74c |
+| Audax Renovables | TOP T4 - Fixo de 12 meses, two-rate, daily cycle | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l465105b74c |
 | EDP Comercial | Eletricidade - Oferta de Preço Fixo durante 12 meses, simple | import | Current | 2026-05-07 | open | 1 | 2026-05-07 | l465105b74c |
 | EDP Comercial | Eletricidade - Oferta de Preço Fixo durante 12 meses, two-rate, daily cycle | import | Current | 2026-05-07 | open | 1 | 2026-05-07 | l465105b74c |
 | EDP Comercial | Eletricidade - Parceria Pingo Doce, simple | import | Current | 2026-05-07 | open | 1 | 2026-05-07 | l465105b74c |
@@ -52,8 +52,8 @@ Last updated: 2026-12-15
 | Endesa | Quero+ Luz + Plano Amigo (DD), two-rate, daily cycle | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
 | Endesa | Tarifa Stores luz + Plano Amigo, simple | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
 | Endesa | Tarifa Stores luz + Plano Amigo, two-rate, daily cycle | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
-| Endesa | Tarifa Tranquilidade + Plano Amigo, simple | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
-| Endesa | Tarifa Tranquilidade + Plano Amigo, two-rate, daily cycle | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
+| Endesa | Tarifa Tranquilidade + Plano Amigo, simple | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l465105b74c |
+| Endesa | Tarifa Tranquilidade + Plano Amigo, two-rate, daily cycle | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l465105b74c |
 | Endesa | Quero+ Luz (FD), simple | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
 | Endesa | Quero+ Luz (FD), two-rate, daily cycle | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
 | Endesa | Quero+ Luz + Plano Amigo (FD), simple | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
@@ -76,8 +76,8 @@ Last updated: 2026-12-15
 | Endesa | Tarifa Happy + Plano Amigo, two-rate, daily cycle | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
 | Endesa | Tarifa Simples, simple | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
 | Endesa | Tarifa Simples + Plano Amigo, simple | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
-| Endesa | Tarifa Tranquilidade, simple | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
-| Endesa | Tarifa Tranquilidade, two-rate, daily cycle | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
+| Endesa | Tarifa Tranquilidade, simple | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l465105b74c |
+| Endesa | Tarifa Tranquilidade, two-rate, daily cycle | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l465105b74c |
 | Endesa | Tarifa Stores luz, simple | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
 | Endesa | Tarifa Stores luz, two-rate, daily cycle | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l465105b74c |
 | ERSE regulated tariff (CUR) | Simple tariff, mainland, up to 20.7 kVA | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l9b9d92ef33 |
