@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Companion + Perks 6, CenterPoint Houston",
+  "provider": "Companion Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "l586268666b",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0369"
+      },
+      "standing": "0"
+    }
+  }
+}

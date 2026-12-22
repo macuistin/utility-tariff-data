@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Gexa Eco Choice 6, CenterPoint Houston",
+  "provider": "Gexa Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "l8d466e982e",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0369"
+      },
+      "standing": "0"
+    }
+  }
+}

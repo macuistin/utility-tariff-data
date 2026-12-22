@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Frontier Power Saver 6, TNMP",
+  "provider": "Frontier Utilities",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "l73a192a9e4",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0411"
+      },
+      "standing": "0"
+    }
+  }
+}

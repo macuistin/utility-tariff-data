@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Confident Renter 12, AEP Texas Central",
+  "provider": "Abundance Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-12-21",
+  "source": {
+    "id": "s27e907fdee",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0586"
+      },
+      "standing": "0"
+    }
+  }
+}

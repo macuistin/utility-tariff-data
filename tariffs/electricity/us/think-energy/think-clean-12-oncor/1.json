@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "name": "Think Clean 12, Oncor",
+  "provider": "Think Energy",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TX"
+  ],
+  "effective_from": "2026-10-05",
+  "source": {
+    "id": "s27e907fdee",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "base": {
+          "amount": "4.95",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        },
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0664"
+      },
+      "standing": "0"
+    }
+  }
+}
