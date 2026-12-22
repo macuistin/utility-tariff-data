@@ -1,4 +1,4 @@
-Last updated: 2026-12-17
+Last updated: 2026-12-22
 
 # Portugal: gas tariff status
 
@@ -7,9 +7,9 @@ Last updated: 2026-12-17
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Audax Renovables | TOP T1 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l728aa6e576 |
-| Audax Renovables | TOP T2 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l728aa6e576 |
-| Audax Renovables | TOP T3 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 2 | 2026-11-23 | l728aa6e576 |
+| Audax Renovables | TOP T1 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l728aa6e576 |
+| Audax Renovables | TOP T2 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l728aa6e576 |
+| Audax Renovables | TOP T3 - Fixo de 12 meses | import | Current | 2026-11-16 | open | 3 | 2026-12-14 | l728aa6e576 |
 | Dourogás | Gás Natural - MAIS POUPANÇA | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | l728aa6e576 |
 | Dourogás | TARIFARIO_MAISLEVE | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | l728aa6e576 |
 | Dourogás | TARIFARIO_SIMPLES | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | l728aa6e576 |
@@ -17,22 +17,22 @@ Last updated: 2026-12-17
 | EDP Comercial | Gás | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | EDP Comercial | Gás DD+FE (desconto por débito direto e fatura eletrónica) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | EDP Comercial | Gás DD ou FE (desconto por débito direto ou fatura eletrónica) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
-| Endesa | Quero+ Gás | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Quero+ Gás + Plano Amigo | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Quero+ Gás (DD) | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Quero+ Gás + Plano Amigo (DD) | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Quero+ Gás (FD) | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Quero+ Gás + Plano Amigo (FD) | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Quero+ Gás (FD + DD) | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Quero+ Gás + Plano Amigo (FD + DD) | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Tarifa Aniversário | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Tarifa Aniversário + Plano Amigo | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Tarifa Digital gás | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Tarifa Digital gás + Plano Amigo | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Tarifa + Gás | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Tarifa +Gás + Plano Amigo | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Tarifa Stores gás | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
-| Endesa | Tarifa Stores gás + Plano Amigo | import | Current | 2026-10-15 | open | 1 | 2026-10-15 | l728aa6e576 |
+| Endesa | Quero+ Gás | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Quero+ Gás + Plano Amigo | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Quero+ Gás (DD) | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Quero+ Gás + Plano Amigo (DD) | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Quero+ Gás (FD) | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Quero+ Gás + Plano Amigo (FD) | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Quero+ Gás (FD + DD) | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Quero+ Gás + Plano Amigo (FD + DD) | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Tarifa Aniversário | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Tarifa Aniversário + Plano Amigo | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Tarifa Digital gás | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Tarifa Digital gás + Plano Amigo | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Tarifa + Gás | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Tarifa +Gás + Plano Amigo | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Tarifa Stores gás | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Tarifa Stores gás + Plano Amigo | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
 | ERSE regulated tariff (CUR) | Transitional gas tariff, up to 10,000 m3 a year | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | Galp | Plano COMBINA GásNatural (DD) + NOS (Inclui descontos associados ao pagamento por débito direto) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
 | Galp | Plano COMBINA GásNatural (DD) (Inclui descontos associados ao pagamento por débito direto) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l728aa6e576 |
