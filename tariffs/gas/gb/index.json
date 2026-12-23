@@ -684,23 +684,47 @@
       "name": "Good Energy",
       "supplier_page": "https://www.goodenergy.co.uk/good-energy-tariffs/",
       "tariffs": {
-        "18m-exclusive-renewal-fix-nov26": {
-          "name": "Good Energy 18m Exclusive Renewal Fix Nov26",
+        "18m-exclusive-renewal-fix-jan27": {
+          "name": "Good Energy 18m Exclusive Renewal Fix Jan27",
+          "replaces": "good-energy/18m-exclusive-renewal-fix-nov26",
           "revisions": {
             "1": {
-              "checksum": "sha256:5fea7ddba391f4704c9cb3a27fbd49b21a3234374febd98b54a0f81413a5156e",
-              "effective_from": "2026-11-05",
+              "checksum": "sha256:6668cf663ac54d1f42842f3433620f23528e5d14cac758d885128a80bb2a056a",
+              "effective_from": "2026-12-22",
               "effective_to": null
+            }
+          }
+        },
+        "18m-exclusive-renewal-fix-nov26": {
+          "name": "Good Energy 18m Exclusive Renewal Fix Nov26",
+          "replaced_by": "good-energy/18m-exclusive-renewal-fix-jan27",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2bc8d6817d752d67f36c19b7ff06d45794987a7efb42d4d5c73f9d9d5e45692f",
+              "effective_from": "2026-11-05",
+              "effective_to": "2026-12-22"
             }
           }
         },
         "18m-fix-dec26": {
           "name": "Good Energy 18m Fix Dec26",
+          "replaced_by": "good-energy/18m-fix-jan27",
           "replaces": "good-energy/18m-fix-nov26",
           "revisions": {
             "1": {
-              "checksum": "sha256:4a85e5c46a82d79248b4658b514b41087f76e3a852b1b0f1ffc7d1ff29af0091",
+              "checksum": "sha256:b5e6ba46f375fe4049da49ca396081012031a264d5575349d4f2519236101e3e",
               "effective_from": "2026-11-25",
+              "effective_to": "2026-12-22"
+            }
+          }
+        },
+        "18m-fix-jan27": {
+          "name": "Good Energy 18m Fix Jan27",
+          "replaces": "good-energy/18m-fix-dec26",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b13e4bc48eebbbb95ab65dd4e70eb6d1b84fe9b93930051444864a8007b82c30",
+              "effective_from": "2026-12-22",
               "effective_to": null
             }
           }

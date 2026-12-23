@@ -1,9 +1,9 @@
-Last updated: 2026-12-17
+Last updated: 2026-12-23
 
 # United Kingdom: gas tariff status
 
 - Coverage: available.
-- Held: 9 providers and 101 tariffs. 42 current, 0 upcoming, 59 ended, as of the date above.
+- Held: 9 providers and 103 tariffs. 42 current, 0 upcoming, 61 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -61,8 +61,10 @@ Last updated: 2026-12-17
 | E.ON Next | Next Secure Fixed 12m v110 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s1ba0e3a8e8 |
 | E.ON Next | Next Secure Fixed 24m v62 | import | Ended | 2026-11-24 | 2026-12-04 | 1 | 2026-11-24 | ld7f1439945 |
 | E.ON Next | Next Secure Fixed 24m v63 | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | ld6fb9dae42 |
-| Good Energy | Good Energy 18m Exclusive Renewal Fix Nov26 | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | l1db07ad324 |
-| Good Energy | Good Energy 18m Fix Dec26 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | lfb6e97db85 |
+| Good Energy | Good Energy 18m Exclusive Renewal Fix Jan27 | import | Current | 2026-12-22 | open | 1 | 2026-12-22 | s48588b03b6 |
+| Good Energy | Good Energy 18m Exclusive Renewal Fix Nov26 | import | Ended | 2026-11-05 | 2026-12-22 | 1 | 2026-11-05 | l1db07ad324 |
+| Good Energy | Good Energy 18m Fix Dec26 | import | Ended | 2026-11-25 | 2026-12-22 | 1 | 2026-11-25 | lfb6e97db85 |
+| Good Energy | Good Energy 18m Fix Jan27 | import | Current | 2026-12-22 | open | 1 | 2026-12-22 | s48588b03b6 |
 | Good Energy | Good Energy 18m Fix Nov26 | import | Ended | 2026-10-29 | 2026-11-25 | 1 | 2026-10-29 | l20f76e6c25 |
 | Good Energy | Good Energy Standard | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s48588b03b6 |
 | my london | my london flexible plan | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l1ebedd6641 |
