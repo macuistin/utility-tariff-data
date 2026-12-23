@@ -310,6 +310,26 @@
               "effective_to": null
             }
           }
+        },
+        "000446esffp28xxplacetdomestfixee": {
+          "name": "AGESP ENERGIA SRL PLACET Fissa Energia Elettrica Domest, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fc9cf337cab2f0569e8797f8703814c29b1ba85dfc0134ef79a7cc07843e429d",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000446esffp28xxplacetdomestfixee-non-residente": {
+          "name": "AGESP ENERGIA SRL PLACET Fissa Energia Elettrica Domest, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a3a0ac07d430805e28a907301eaa63a117c0102f4e2b4492c04122f83ed68f48",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -1855,6 +1875,46 @@
               "effective_to": null
             }
           }
+        },
+        "000139esffp01xxw79155wr000000000": {
+          "name": "DOLOMITI ENERGIA PLACET FISSO LUCE CASA, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a829ad3c4c59d9a51aca6fd9947ed0e73d6a1414e3dba020b6d1bddcd4b48756",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000139esffp01xxw79155wr000000000-f1-f23": {
+          "name": "DOLOMITI ENERGIA PLACET FISSO LUCE CASA, F1 F23, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ae472ff9574e29f8d8e845004215abf91729664e96748543c5dc7fe6e1ac8dad",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000139esffp01xxw79155wr000000000-f1-f23-non-residente": {
+          "name": "DOLOMITI ENERGIA PLACET FISSO LUCE CASA, F1 F23, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f3fef076dad52a272e47d8ac729d8e7109dc8a5b96a2cb8f09a6c8c3b4e32d93",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000139esffp01xxw79155wr000000000-non-residente": {
+          "name": "DOLOMITI ENERGIA PLACET FISSO LUCE CASA, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e5296a962351bdd74f517de2443445bf52c0a4466a53404675c1955b0adeb1ed",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -1987,6 +2047,46 @@
             "1": {
               "checksum": "sha256:085bf82f92db3d68d0ae565db7538146773fd2c906a4917c6ca47fc4b142beff",
               "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        },
+        "000362esffp01xxtp26z2d000000c000": {
+          "name": "E.ON PLACET Fissa Luce Domestici, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:48527b713dbee2afa038b589bbfd91d91b5c33cf917705ba77aa661c03f1f387",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000362esffp01xxtp26z2d000000c000-f1-f23": {
+          "name": "E.ON PLACET Fissa Luce Domestici, F1 F23, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:87dd2f45ed4982744fade343b96f008c168f0df925c917306f02fee9fee15b99",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000362esffp01xxtp26z2d000000c000-f1-f23-non-residente": {
+          "name": "E.ON PLACET Fissa Luce Domestici, F1 F23, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5b957e02438e86f3f7e90770d5489f4ee5202827577a2d6e3ca89d756dbae8d8",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000362esffp01xxtp26z2d000000c000-non-residente": {
+          "name": "E.ON PLACET Fissa Luce Domestici, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:890beb4c4d5277cc9ffde3567da3dd260c714c17c2eb3e3ca39c88ac59174c0a",
+              "effective_from": "2026-12-23",
               "effective_to": null
             }
           }
@@ -2127,6 +2227,31 @@
             "1": {
               "checksum": "sha256:afdccd61060dba501e8d5d60902d5fd21719af7659048267a3f2ecaa3d7f6358",
               "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "egogreen-srl": {
+      "name": "Egogreen Srl",
+      "tariffs": {
+        "036064esffp03xxpla00000000000002": {
+          "name": "Egogreen PLACET fissa Luce domestico, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:abe32829359ffa6c2fec7b2c489201611c9b0338567d02ea57bfce5c10f2ad01",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "036064esffp03xxpla00000000000002-non-residente": {
+          "name": "Egogreen PLACET fissa Luce domestico, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d9568c8cf978298b25e6a4ffb33220aa8bd47cf25074784ad90a302ee2ae9a16",
+              "effective_from": "2026-12-23",
               "effective_to": null
             }
           }
@@ -2382,6 +2507,46 @@
             "1": {
               "checksum": "sha256:4f074d310c42350f043255c6a2a99561d6b9e95e4a8ade9c948afda086b07c90",
               "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        },
+        "000142esffp01xxresecan0000125597": {
+          "name": "Enel Energia PLACET Fissa Luce Consumer, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:16a063ad55401e7f7cae8980f869baeceaa8188632b3838f5aee53150754a021",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000142esffp01xxresecan0000125597-f1-f23": {
+          "name": "Enel Energia PLACET Fissa Luce Consumer, F1 F23, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e7e818626d633136510d84d6a747edc6631f6ac8f283e4ce0fb81a9f3fe50b6f",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000142esffp01xxresecan0000125597-f1-f23-non-residente": {
+          "name": "Enel Energia PLACET Fissa Luce Consumer, F1 F23, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d47200cce371f369de3284bbbed9332c7c905af51b2c156d959daba9e17d868a",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000142esffp01xxresecan0000125597-non-residente": {
+          "name": "Enel Energia PLACET Fissa Luce Consumer, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:408382202b5081f9701bc42e7d2386a0b4f83476f7566f57993884c9dbcac4a0",
+              "effective_from": "2026-12-23",
               "effective_to": null
             }
           }
@@ -3053,6 +3218,71 @@
         }
       }
     },
+    "engie-italia-s-p-a": {
+      "name": "ENGIE ITALIA S.p.A.",
+      "tariffs": {
+        "001714esffp12xxplfd0001200000000": {
+          "name": "Engie Placet fissa domestici, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6e082053b46f5c834d5ccbe02d8713e6145c7f0b76aab5ed80faf26ad997168e",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "001714esffp12xxplfd0001200000000-f1-f2-f3": {
+          "name": "Engie Placet fissa domestici, F1 F2 F3, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7d32e8b8a3f2f944ba449e11a38803d1ac15239d1f8cec1c45173d6e00dce2ff",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "001714esffp12xxplfd0001200000000-f1-f2-f3-non-residente": {
+          "name": "Engie Placet fissa domestici, F1 F2 F3, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3b0cf669c9a884da3eecd4faddd28374c1a2fff2c1070623ea138d6c629c97ee",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "001714esffp12xxplfd0001200000000-f1-f23": {
+          "name": "Engie Placet fissa domestici, F1 F23, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:55517073d0eba9a42a8a96189a826279d3bb55ada794506c8c4cce447f2449d8",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "001714esffp12xxplfd0001200000000-f1-f23-non-residente": {
+          "name": "Engie Placet fissa domestici, F1 F23, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1e1937f30cf389bdd01b6661f4c94149745dfb11780d6fdc01a13f2a934b82d4",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "001714esffp12xxplfd0001200000000-non-residente": {
+          "name": "Engie Placet fissa domestici, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:46db12bc99a0cfbe0ec4c6dd8dcc09d9ca59ffa8c286cb9e60d3e7c51dd13778",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "enjoy-energy-srl": {
       "name": "ENJOY ENERGY SRL",
       "tariffs": {
@@ -3432,6 +3662,31 @@
             "1": {
               "checksum": "sha256:1269736c979ee45a1cd5cd6da524f633a02bedfd4000806aa7fd162906b5849b",
               "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "exalto-energy-innovation-srl": {
+      "name": "EXALTO ENERGY & INNOVATION SRL",
+      "tariffs": {
+        "044148esffp01xxplacetfissodom001": {
+          "name": "Offerta Placet Fisso Domestico, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7833715ea3e2c5918b764ec94c29e0e3b72de2ec8d0f3c50103a93966588dbf8",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "044148esffp01xxplacetfissodom001-non-residente": {
+          "name": "Offerta Placet Fisso Domestico, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5427c19f3cde45f54ece551740eb043ad009b014776dc560cca79240daddaff4",
+              "effective_from": "2026-12-23",
               "effective_to": null
             }
           }
@@ -5111,6 +5366,26 @@
               "effective_to": null
             }
           }
+        },
+        "000670esffp59xxeleplacetfissadom": {
+          "name": "PLACET EE A PREZZO FISSO DOMESTICO LIBERO, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:33c69e0d622de5efa8c14f3273051c41aa5f940bdfbda515c622271bc1a29688",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000670esffp59xxeleplacetfissadom-non-residente": {
+          "name": "PLACET EE A PREZZO FISSO DOMESTICO LIBERO, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:de23cfaadc5ffc2637035264f966e8330946244eaea588c7be8979015a47a662",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -5663,6 +5938,46 @@
             "1": {
               "checksum": "sha256:baa6b6a76d8e3de356f503312e03bd9838444e1394bfa4ae4801679a98eab6cf",
               "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        },
+        "020443esffp01xxplacetdofix122026": {
+          "name": "NWG Energia Placet Fissa Energia Elettrica Domestico, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:07e5ee09603a0223aa64d3ed6386e230ea5f308aaddf935379bc8d6c24a014d4",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "020443esffp01xxplacetdofix122026-f1-f23": {
+          "name": "NWG Energia Placet Fissa Energia Elettrica Domestico, F1 F23, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:411eaa6d6836a907506c874aaafc97de934f801a8a7c771d0b122a3946f58e13",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "020443esffp01xxplacetdofix122026-f1-f23-non-residente": {
+          "name": "NWG Energia Placet Fissa Energia Elettrica Domestico, F1 F23, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5d6532ef02583c4654de05df7bec84a2003d27d1aa4ef2af09905f54ac6d58d6",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "020443esffp01xxplacetdofix122026-non-residente": {
+          "name": "NWG Energia Placet Fissa Energia Elettrica Domestico, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c700ea0a808e520e30db8c1466522790d2722b84748011c198bcc7dad79267d8",
+              "effective_from": "2026-12-23",
               "effective_to": null
             }
           }
@@ -6915,6 +7230,51 @@
         }
       }
     },
+    "sg-energia-s-p-a-a-socio-unico": {
+      "name": "SG Energia S.p.A. a Socio Unico",
+      "tariffs": {
+        "003167esffp01xxplfe1001251250109": {
+          "name": "SG ENERGIA SG ENERGIA PLACET FISSA LUCE Domestici, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1b9261fd455d265ffdd3ed9b077113adde7142a38c324e38be2873c1e30b16a7",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "003167esffp01xxplfe1001251250109-f1-f23": {
+          "name": "SG ENERGIA SG ENERGIA PLACET FISSA LUCE Domestici, F1 F23, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7438c6a3a88c00fc340776220703fe10d7e64119f734fbc9ce6602578f7590c9",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "003167esffp01xxplfe1001251250109-f1-f23-non-residente": {
+          "name": "SG ENERGIA SG ENERGIA PLACET FISSA LUCE Domestici, F1 F23, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:53b900c3f7efd498ec1bfef216c773d0c7e2fe8d39f3be73bf24c5b03c98f499",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "003167esffp01xxplfe1001251250109-non-residente": {
+          "name": "SG ENERGIA SG ENERGIA PLACET FISSA LUCE Domestici, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:25c561c54102caa3c29c46d6bd57036195ed944f248903dfcaf096efb658407c",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "sienergia-srl": {
       "name": "Sienergia srl",
       "tariffs": {
@@ -7092,6 +7452,46 @@
               "effective_to": null
             }
           }
+        },
+        "000753esffp12xxp0107pb4045261217": {
+          "name": "PLACET LUCE FISSA DOMESTICI, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4d3b73a6f09dd008ce27f888b177def98ddec0f378454c8a97e251926210798c",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000753esffp12xxp0107pb4045261217-f1-f23": {
+          "name": "PLACET LUCE FISSA DOMESTICI, F1 F23, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ad4c998a660cf2a2c059b70c1b893ac04950504c40ace7f22b8956dd05aecd1a",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000753esffp12xxp0107pb4045261217-f1-f23-non-residente": {
+          "name": "PLACET LUCE FISSA DOMESTICI, F1 F23, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4a9c45866e43d5df0c3a7aa11ccbf43c59e36a7d38d7b3c3be2e573f5706fa8c",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000753esffp12xxp0107pb4045261217-non-residente": {
+          "name": "PLACET LUCE FISSA DOMESTICI, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:da52b4116225a37728302b5bc0cf46f582aaa910ffd0ce86f54f4c3d18450ae5",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -7229,6 +7629,51 @@
             "1": {
               "checksum": "sha256:9e782ce1f79ff4ef102047e8152c4193deb1ae066b1c1cd99647d55ac051acab",
               "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "solgas-s-p-a": {
+      "name": "SOLGAS S.P.A.",
+      "tariffs": {
+        "001346esfmp01xxplfe1001251250109": {
+          "name": "SOLGAS PLACET FISSA LUCE Domestici, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fd0418706661cf61720c7cd8fa192154e3dea62ab85b0ad4edcc2be5ac9ea048",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "001346esfmp01xxplfe1001251250109-f1-f23": {
+          "name": "SOLGAS PLACET FISSA LUCE Domestici, F1 F23, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:68ca6594c2c662616b51ad1d1726682e503d3c9e2b2706f78f1805b0fe2e70a9",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "001346esfmp01xxplfe1001251250109-f1-f23-non-residente": {
+          "name": "SOLGAS PLACET FISSA LUCE Domestici, F1 F23, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9e68ef3a5bfc972f7ff1f894304622764ae2ec0ff1adbaca851a55a826c84ae7",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "001346esfmp01xxplfe1001251250109-non-residente": {
+          "name": "SOLGAS PLACET FISSA LUCE Domestici, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d4624c711055c3ad7b48e3ebc9bbfa8ab11065c45ac52c8b89f6234f153f71ab",
+              "effective_from": "2026-12-23",
               "effective_to": null
             }
           }
@@ -7777,6 +8222,46 @@
               "effective_to": null
             }
           }
+        },
+        "000652esffp57xxoplaceteefd171226": {
+          "name": "VIVIGAS PLACET FISSO ENERGIA ELETTRICA DOMESTICO, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:421159a8e4381562198c147f696d8690da87ad1cd20715ea9cb8e78e9187ffb3",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000652esffp57xxoplaceteefd171226-f1-f23": {
+          "name": "VIVIGAS PLACET FISSO ENERGIA ELETTRICA DOMESTICO, F1 F23, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0d6769c1dc15762d7d0e33cd7dfb511e649592995a343fbe3e818613c6c8a599",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000652esffp57xxoplaceteefd171226-f1-f23-non-residente": {
+          "name": "VIVIGAS PLACET FISSO ENERGIA ELETTRICA DOMESTICO, F1 F23, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:42a3b983122ae8320bbe2dcbdbd9bc7bc23b58d35bd8055c811763262385bd33",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "000652esffp57xxoplaceteefd171226-non-residente": {
+          "name": "VIVIGAS PLACET FISSO ENERGIA ELETTRICA DOMESTICO, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:310f2b033814bbf24e9807215d2c53bb8ed66bf885cc209931c36d77f76a1084",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -8007,6 +8492,46 @@
               "effective_to": null
             }
           }
+        },
+        "029748esfmp01xx261222ldplafix000": {
+          "name": "NeN PLACET fissa luce domestico, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c3255d92aa04716c7c25360d218d4f4cba61d0a4b75ea19380d0b2ab4f253799",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "029748esfmp01xx261222ldplafix000-f1-f23": {
+          "name": "NeN PLACET fissa luce domestico, F1 F23, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3a6a4b9f176b5e84dcb6bba636adb25e35afc32e0b393e61a8348be8cb411362",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "029748esfmp01xx261222ldplafix000-f1-f23-non-residente": {
+          "name": "NeN PLACET fissa luce domestico, F1 F23, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0431784996d7d5b359013bc861cb37fa540b5ff27c41faf66cf733c6f19e9796",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "029748esfmp01xx261222ldplafix000-non-residente": {
+          "name": "NeN PLACET fissa luce domestico, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cca1211f9c1dace361cab0473f75c831ac829a31f9067e5ce3485345d0d89792",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -8049,6 +8574,51 @@
             "1": {
               "checksum": "sha256:4106526dd8cd46199178128cff4a1f2d93edc84f74f596757c93f7d4ff6c840b",
               "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "yes-energy-s-r-l-societ-benefit": {
+      "name": "YES ENERGY S.R.L. SOCIETÀ BENEFIT",
+      "tariffs": {
+        "024296esffp01xxpl417294975843000": {
+          "name": "PLACET PER LA TUA CASA, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d3367ccb3a6515c47ac572795725f7ef526f8b576333eec256543be08634bca2",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "024296esffp01xxpl417294975843000-f1-f23": {
+          "name": "PLACET PER LA TUA CASA, F1 F23, Residence, registered home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fa42c973a6d448d75293069bb291d64c303afca30dd47028607ba566a7097d98",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "024296esffp01xxpl417294975843000-f1-f23-non-residente": {
+          "name": "PLACET PER LA TUA CASA, F1 F23, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b4f87434e9dafb6a544f74064562f0369ad4c929cbbc16d108e0644783840fe4",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "024296esffp01xxpl417294975843000-non-residente": {
+          "name": "PLACET PER LA TUA CASA, Other homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c0c01d91bcd4514376387fc7383a9f43adc40acda1a30cb8f028794c902d1ecf",
+              "effective_from": "2026-12-23",
               "effective_to": null
             }
           }

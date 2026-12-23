@@ -1,4 +1,4 @@
-Last updated: 2026-12-16
+Last updated: 2026-12-23
 
 # Italy: electricity tariff status
 
@@ -6,7 +6,7 @@ Last updated: 2026-12-16
 
 - Coverage: partial. The regulated household service (tutele graduali) from ARERA, single-rate and time-of-use (F1, F2, F3) prices, and the fixed-price household electricity offers of Octopus Energy Italia, from its tariff page. Each bill holds the supplier's energy and fixed fee, the ARERA network and system charges, excise and VAT, and needs the contracted power. It does not hold the TV licence (canone Rai), which is charged separately. Not held: other suppliers, offers indexed to the wholesale price, offers with separate F1 and F23 prices, offers that can only be taken by phone, the vulnerable-customer service and gas offers. The ARERA Portale Offerte, which lists every offer, refuses automated requests.
 - Bill: complete. Each tariff held prices a whole bill, and only coverage is partial.
-- Held: 220 providers and 685 tariffs. 685 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 226 providers and 739 tariffs. 739 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,8 @@ Last updated: 2026-12-16
 | AGES TRADE SPA | AGES_TRADE_PLACET-FIX-ELE-DOM-CASA, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | AGESP ENERGIA SRL | AGESP ENERGIA SRL PLACET Fissa Energia Elettrica Domest, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | AGESP ENERGIA SRL | AGESP ENERGIA SRL PLACET Fissa Energia Elettrica Domest, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| AGESP ENERGIA SRL | AGESP ENERGIA SRL PLACET Fissa Energia Elettrica Domest, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| AGESP ENERGIA SRL | AGESP ENERGIA SRL PLACET Fissa Energia Elettrica Domest, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | AGF ENERGY S.P.A. | AGF_PLACET_EE_DOM_FIX, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | AGF ENERGY S.P.A. | AGF_PLACET_EE_DOM_FIX, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | AJO' ENERGIA S.R.L. | AJO PLACET CASA FIX LUCE, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
@@ -160,6 +162,10 @@ Last updated: 2026-12-16
 | DOLOMITI ENERGIA MERCATO SPA | DOLOMITI ENERGIA PLACET FISSO LUCE CASA, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | DOLOMITI ENERGIA MERCATO SPA | DOLOMITI ENERGIA PLACET FISSO LUCE CASA, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | DOLOMITI ENERGIA MERCATO SPA | DOLOMITI ENERGIA PLACET FISSO LUCE CASA, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| DOLOMITI ENERGIA MERCATO SPA | DOLOMITI ENERGIA PLACET FISSO LUCE CASA, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| DOLOMITI ENERGIA MERCATO SPA | DOLOMITI ENERGIA PLACET FISSO LUCE CASA, F1 F23, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| DOLOMITI ENERGIA MERCATO SPA | DOLOMITI ENERGIA PLACET FISSO LUCE CASA, F1 F23, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| DOLOMITI ENERGIA MERCATO SPA | DOLOMITI ENERGIA PLACET FISSO LUCE CASA, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | DUFERCO ENERGIA SPA | Duferco Energia Placet Fissa Domestico EE Mono, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | DUFERCO ENERGIA SPA | Duferco Energia Placet Fissa Domestico EE Mono, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | DUFERCO ENERGIA SPA | Duferco Energia Placet Fissa Domestico EE Mono, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
@@ -172,6 +178,10 @@ Last updated: 2026-12-16
 | E.ON Energia S.p.A. | E.ON PLACET Fissa Luce Domestici, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | E.ON Energia S.p.A. | E.ON PLACET Fissa Luce Domestici, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | E.ON Energia S.p.A. | E.ON PLACET Fissa Luce Domestici, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| E.ON Energia S.p.A. | E.ON PLACET Fissa Luce Domestici, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| E.ON Energia S.p.A. | E.ON PLACET Fissa Luce Domestici, F1 F23, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| E.ON Energia S.p.A. | E.ON PLACET Fissa Luce Domestici, F1 F23, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| E.ON Energia S.p.A. | E.ON PLACET Fissa Luce Domestici, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | ECOENERGIA S.R.L. | ECO1PLACETFIXEEDOM, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | ECOENERGIA S.R.L. | ECO1PLACETFIXEEDOM, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Ecogreen S.r.l. | PLACET PER LA TUA CASA, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
@@ -184,6 +194,8 @@ Last updated: 2026-12-16
 | EGOENERGIA SRL | PLACET ENERGIA DOMESTICO FISSO, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | EGOENERGIA SRL | PLACET ENERGIA DOMESTICO FISSO, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | EGOENERGIA SRL | PLACET ENERGIA DOMESTICO FISSO, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| Egogreen Srl | Egogreen PLACET fissa Luce domestico, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| Egogreen Srl | Egogreen PLACET fissa Luce domestico, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | ELETTRA LUCE E GAS SRL | PLACET DO EE FISSA, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | ELETTRA LUCE E GAS SRL | PLACET DO EE FISSA, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | ELIT Energia S.r.l. | ELIT PLACET_CASA FISSA ENERGIA, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
@@ -206,6 +218,10 @@ Last updated: 2026-12-16
 | Enel Energia S.p.A. | Enel Energia Placet Fissa Luce Consumer, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Enel Energia S.p.A. | Enel Energia Placet Fissa Luce Consumer, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Enel Energia S.p.A. | Enel Energia Placet Fissa Luce Consumer, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| Enel Energia S.p.A. | Enel Energia PLACET Fissa Luce Consumer, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| Enel Energia S.p.A. | Enel Energia PLACET Fissa Luce Consumer, F1 F23, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| Enel Energia S.p.A. | Enel Energia PLACET Fissa Luce Consumer, F1 F23, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| Enel Energia S.p.A. | Enel Energia PLACET Fissa Luce Consumer, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | ENERCOM | ENERCOM PLACET FISSA LUCE CASA, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | ENERCOM | ENERCOM PLACET FISSA LUCE CASA, F1 F2 F3, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | ENERCOM | ENERCOM PLACET FISSA LUCE CASA, F1 F2 F3, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
@@ -264,6 +280,12 @@ Last updated: 2026-12-16
 | Enertoscana Srl | Placet Domestico Fix, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Enertoscana Srl | Placet Domestico Fix, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Enertoscana Srl | Placet Domestico Fix, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| ENGIE ITALIA S.p.A. | Engie Placet fissa domestici, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| ENGIE ITALIA S.p.A. | Engie Placet fissa domestici, F1 F2 F3, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| ENGIE ITALIA S.p.A. | Engie Placet fissa domestici, F1 F2 F3, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| ENGIE ITALIA S.p.A. | Engie Placet fissa domestici, F1 F23, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| ENGIE ITALIA S.p.A. | Engie Placet fissa domestici, F1 F23, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| ENGIE ITALIA S.p.A. | Engie Placet fissa domestici, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | ENJOY ENERGY SRL | DWPLAFXWEW0125W1X, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | ENJOY ENERGY SRL | DWPLAFXWEW0125W1X, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Enna Next Italia s.r.l. | PPD PLACET DOMESTICI HOME FISSO EE, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
@@ -298,6 +320,8 @@ Last updated: 2026-12-16
 | EVISO S.P.A. | PLACET EVISO LUCE DOMESTICO FISSA 2022, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | EVISO S.P.A. | PLACET EVISO LUCE DOMESTICO FISSA 2022, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | EVISO S.P.A. | PLACET EVISO LUCE DOMESTICO FISSA 2022, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| EXALTO ENERGY & INNOVATION SRL | Offerta Placet Fisso Domestico, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| EXALTO ENERGY & INNOVATION SRL | Offerta Placet Fisso Domestico, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | Exergia S.p.A. | Exergia Placet Fissa Luce Domestico, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Exergia S.p.A. | Exergia Placet Fissa Luce Domestico, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Exergia S.p.A. | Exergia Placet Fissa Luce Domestico, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
@@ -441,6 +465,8 @@ Last updated: 2026-12-16
 | MEGAWATT LUCE & GAS S.R.L. | PLACET PER LA TUA CASA, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | metamer srl | PLACET EE A PREZZO FISSO DOMESTICO LIBERO, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | metamer srl | PLACET EE A PREZZO FISSO DOMESTICO LIBERO, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| metamer srl | PLACET EE A PREZZO FISSO DOMESTICO LIBERO, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| metamer srl | PLACET EE A PREZZO FISSO DOMESTICO LIBERO, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | METANO NORD S.P.A. | Metano Nord Placet Fissa Ele domestici, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | METANO NORD S.P.A. | Metano Nord Placet Fissa Ele domestici, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | METANO NORD S.P.A. | Metano Nord Placet Fissa Ele domestici, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
@@ -489,6 +515,10 @@ Last updated: 2026-12-16
 | NWG ENERGIA S.P.A. SOCIETÀ BENEFIT | NWG Energia Placet Fissa Energia Elettrica Domestico, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | NWG ENERGIA S.P.A. SOCIETÀ BENEFIT | NWG Energia Placet Fissa Energia Elettrica Domestico, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | NWG ENERGIA S.P.A. SOCIETÀ BENEFIT | NWG Energia Placet Fissa Energia Elettrica Domestico, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| NWG ENERGIA S.P.A. SOCIETÀ BENEFIT | NWG Energia Placet Fissa Energia Elettrica Domestico, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| NWG ENERGIA S.P.A. SOCIETÀ BENEFIT | NWG Energia Placet Fissa Energia Elettrica Domestico, F1 F23, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| NWG ENERGIA S.P.A. SOCIETÀ BENEFIT | NWG Energia Placet Fissa Energia Elettrica Domestico, F1 F23, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| NWG ENERGIA S.P.A. SOCIETÀ BENEFIT | NWG Energia Placet Fissa Energia Elettrica Domestico, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | Octopus Energy Italia | Octopus Fissa 12M, Residence, registered home | import | Current | 2026-11-26 | open | 5 | 2026-12-15 | l07031d97c8 |
 | Octopus Energy Italia | Octopus Fissa 12M, Other homes | import | Current | 2026-11-29 | open | 3 | 2026-12-15 | l07031d97c8 |
 | Octopus Energy Italia | Octopus Fissa 24M, Residence, registered home | import | Current | 2026-11-26 | open | 4 | 2026-12-15 | l07031d97c8 |
@@ -591,6 +621,10 @@ Last updated: 2026-12-16
 | SEV S.P.A. | SEV PLACET FISSA ENERGIA ELETTRICA DOMESTICA, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Sfera Energia SRL | Sfera Energia PLACET fissa Luce domestico, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Sfera Energia SRL | Sfera Energia PLACET fissa Luce domestico, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| SG Energia S.p.A. a Socio Unico | SG ENERGIA SG ENERGIA PLACET FISSA LUCE Domestici, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| SG Energia S.p.A. a Socio Unico | SG ENERGIA SG ENERGIA PLACET FISSA LUCE Domestici, F1 F23, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| SG Energia S.p.A. a Socio Unico | SG ENERGIA SG ENERGIA PLACET FISSA LUCE Domestici, F1 F23, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| SG Energia S.p.A. a Socio Unico | SG ENERGIA SG ENERGIA PLACET FISSA LUCE Domestici, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | Sienergia srl | SIENERGIA_PLACET_FIX_E_VAR_EE_DOMESTICI_1, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Sienergia srl | SIENERGIA_PLACET_FIX_E_VAR_EE_DOMESTICI_1, F1 F2 F3, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Sienergia srl | SIENERGIA_PLACET_FIX_E_VAR_EE_DOMESTICI_1, F1 F2 F3, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
@@ -607,6 +641,10 @@ Last updated: 2026-12-16
 | SINERGAS S.P.A. | PLACET LUCE FISSA DOMESTICI, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | SINERGAS S.P.A. | PLACET LUCE FISSA DOMESTICI, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | SINERGAS S.P.A. | PLACET LUCE FISSA DOMESTICI, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| SINERGAS S.P.A. | PLACET LUCE FISSA DOMESTICI, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| SINERGAS S.P.A. | PLACET LUCE FISSA DOMESTICI, F1 F23, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| SINERGAS S.P.A. | PLACET LUCE FISSA DOMESTICI, F1 F23, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| SINERGAS S.P.A. | PLACET LUCE FISSA DOMESTICI, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | SKY ENERGY SRL | SKY ENERGY PLACET FISSA EE DOMESTICI CASA, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | SKY ENERGY SRL | SKY ENERGY PLACET FISSA EE DOMESTICI CASA, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | SMG S.r.l. | SMG PLACET FISSO LUCE DOMESTICO, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
@@ -619,6 +657,10 @@ Last updated: 2026-12-16
 | Società Nolana per Imprese Elettriche S.p.A. | SNIE PLACET_A, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Società Nolana per Imprese Elettriche S.p.A. | SNIE PLACET_A, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Società Nolana per Imprese Elettriche S.p.A. | SNIE PLACET_A, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| SOLGAS S.P.A. | SOLGAS PLACET FISSA LUCE Domestici, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| SOLGAS S.P.A. | SOLGAS PLACET FISSA LUCE Domestici, F1 F23, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| SOLGAS S.P.A. | SOLGAS PLACET FISSA LUCE Domestici, F1 F23, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| SOLGAS S.P.A. | SOLGAS PLACET FISSA LUCE Domestici, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | Sorgenia S.p.A. | Sorgenia Placet Fissa Luce Domestico, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Sorgenia S.p.A. | Sorgenia Placet Fissa Luce Domestico, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Sprint Energy Srl | PLACET_DOM_FIX_EE_2, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
@@ -665,6 +707,10 @@ Last updated: 2026-12-16
 | Vivigas S.p.A. | VIVIGAS PLACET FISSO ENERGIA ELETTRICA DOMESTICO, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Vivigas S.p.A. | VIVIGAS PLACET FISSO ENERGIA ELETTRICA DOMESTICO, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Vivigas S.p.A. | VIVIGAS PLACET FISSO ENERGIA ELETTRICA DOMESTICO, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| Vivigas S.p.A. | VIVIGAS PLACET FISSO ENERGIA ELETTRICA DOMESTICO, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| Vivigas S.p.A. | VIVIGAS PLACET FISSO ENERGIA ELETTRICA DOMESTICO, F1 F23, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| Vivigas S.p.A. | VIVIGAS PLACET FISSO ENERGIA ELETTRICA DOMESTICO, F1 F23, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| Vivigas S.p.A. | VIVIGAS PLACET FISSO ENERGIA ELETTRICA DOMESTICO, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | VOLT & GAS ITALIA S.R.L: | PLA_DOM_FIX, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | VOLT & GAS ITALIA S.R.L: | PLA_DOM_FIX, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Volty S.r.l. | PLACET FISSA EN. ELETTRICA - USI DOMESTICI, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
@@ -685,10 +731,18 @@ Last updated: 2026-12-16
 | YADA ENERGIA S.R.L | NeN PLACET fissa luce domestico, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | YADA ENERGIA S.R.L | NeN PLACET fissa luce domestico, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | YADA ENERGIA S.R.L | NeN PLACET fissa luce domestico, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| YADA ENERGIA S.R.L | NeN PLACET fissa luce domestico, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| YADA ENERGIA S.R.L | NeN PLACET fissa luce domestico, F1 F23, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| YADA ENERGIA S.R.L | NeN PLACET fissa luce domestico, F1 F23, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| YADA ENERGIA S.R.L | NeN PLACET fissa luce domestico, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | YEE S.r.l. | YES PLACET FISSA LUCE DOMESTICI, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | YEE S.r.l. | YES PLACET FISSA LUCE DOMESTICI, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | YEE S.r.l. | YES PLACET FISSA LUCE DOMESTICI, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | YEE S.r.l. | YES PLACET FISSA LUCE DOMESTICI, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
+| YES ENERGY S.R.L. SOCIETÀ BENEFIT | PLACET PER LA TUA CASA, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| YES ENERGY S.R.L. SOCIETÀ BENEFIT | PLACET PER LA TUA CASA, F1 F23, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| YES ENERGY S.R.L. SOCIETÀ BENEFIT | PLACET PER LA TUA CASA, F1 F23, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
+| YES ENERGY S.R.L. SOCIETÀ BENEFIT | PLACET PER LA TUA CASA, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | Yes Energy Srl | PLACET PER LA TUA CASA, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Yes Energy Srl | PLACET PER LA TUA CASA, F1 F23, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
 | Yes Energy Srl | PLACET PER LA TUA CASA, F1 F23, Other homes | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
