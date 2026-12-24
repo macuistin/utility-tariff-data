@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "name": "NightSaver Standard Green",
+  "provider": "Electric Ireland",
+  "effective_from": "2026-12-23",
+  "source": {
+    "id": "la7dd310a3e",
+    "url": "https://powercompare.org/country/ie/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "levy": {
+            "amount": "0.5559",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Day"
+    },
+    {
+      "hours": "23:00-08:00",
+      "name": "Night"
+    }
+  ],
+  "areas": {
+    "rural": {
+      "label": "Rural",
+      "rates": {
+        "Day": "0.35752",
+        "Night": "0.176253"
+      },
+      "standing": "1.097205"
+    },
+    "urban": {
+      "label": "Urban",
+      "rates": {
+        "Day": "0.35752",
+        "Night": "0.176253"
+      },
+      "standing": "0.900219"
+    }
+  }
+}

@@ -1,4 +1,4 @@
-Last updated: 2026-12-17
+Last updated: 2026-12-24
 
 # Ireland: electricity tariff status
 
@@ -54,8 +54,8 @@ Last updated: 2026-12-17
 | Electric Ireland | Home Electric + SST Saver 14% | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | l56eb692538 |
 | Electric Ireland | Home Electric + SST Saver 16% | import | Current | 2026-10-01 | open | 2 | 2026-11-13 | led0fb23d18 |
 | Electric Ireland | Microgen Export | export | Current | 2026-11-13 | open | 1 | 2026-11-13 | l66a0c8437d |
-| Electric Ireland | NightSaver Standard Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | la7dd310a3e |
-| Electric Ireland | Standard, 24hr Standard Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | la7dd310a3e |
+| Electric Ireland | NightSaver Standard Green | import | Current | 2026-11-09 | open | 4 | 2026-12-23 | la7dd310a3e |
+| Electric Ireland | Standard, 24hr Standard Green | import | Current | 2026-11-09 | open | 4 | 2026-12-23 | la7dd310a3e |
 | Energia | 24 Hour | import | Current | 2026-10-12 | open | 1 | 2026-10-12 | l07f112726a |
 | Energia | Day Night | import | Current | 2026-10-16 | open | 1 | 2026-10-16 | l07f112726a |
 | Energia | Dual Fuel 24 Hour (electricity) | import | Current | 2026-10-12 | open | 1 | 2026-10-12 | l07f112726a |
