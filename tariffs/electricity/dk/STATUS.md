@@ -1,11 +1,11 @@
-Last updated: 2026-12-21
+Last updated: 2026-12-24
 
 # Denmark: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.
-- Held: 45 providers and 69 tariffs. 66 current, 0 upcoming, 3 ended, as of the date above.
+- Held: 45 providers and 69 tariffs. 67 current, 0 upcoming, 2 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -32,12 +32,12 @@ Last updated: 2026-12-21
 | Energidrift | Fastpris | import | Current | 2026-09-01 | 2027-02-28 | 2 | 2026-12-03 | l7fe47150fc |
 | EnergiX | Fast X+ | import | Current | 2025-09-29 | 2027-09-30 | 2 | 2026-12-03 | l7fe47150fc |
 | ENLY | Grøn Fast | import | Current | 2025-09-19 | 2039-08-01 | 2 | 2026-12-02 | l7fe47150fc |
-| EWII Energi | Fastpris | import | Current | 2026-09-01 | 2027-01-06 | 2 | 2026-12-01 | l7fe47150fc |
-| Fair Strøm | Fair fast | import | Current | 2026-02-10 | 2030-02-01 | 1 | 2026-02-10 | l7fe47150fc |
+| EWII Energi | Fastpris | import | Current | 2026-09-01 | 2027-01-06 | 3 | 2026-12-18 | l7fe47150fc |
+| Fair Strøm | Fair fast | import | Current | 2026-02-10 | 2030-02-01 | 2 | 2026-12-18 | l7fe47150fc |
 | FLOW Elnet A/S | Nettarif C (FE1 NT-01), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2026-12-01 | l06c3f40920 |
 | Hammel Elforsyning Net A/S | Nettarif C (C-Tarif), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | l06c3f40920 |
-| Jysk Energi | Fast Grøn Strøm | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | l7fe47150fc |
-| Jysk Energi | Fast Strøm | import | Current | 2026-10-01 | 2026-12-31 | 1 | 2026-10-01 | l7fe47150fc |
+| Jysk Energi | Fast Grøn Strøm | import | Current | 2026-10-01 | 2027-03-31 | 2 | 2026-12-21 | l7fe47150fc |
+| Jysk Energi | Fast Strøm | import | Current | 2026-10-01 | 2027-03-31 | 2 | 2026-12-21 | l7fe47150fc |
 | Jysk Energi | Tryg Vedvarende Strøm | import | Current | 2026-11-04 | 2027-01-15 | 2 | 2026-11-04 | l7fe47150fc |
 | Konstant Net A/S - 151 | Nettarif C (C_FBTNTR_B), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | l06c3f40920 |
 | Konstant Net A/S - 245 | Nettarif C (C_FBTNTR_B), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | l06c3f40920 |
@@ -58,7 +58,7 @@ Last updated: 2026-12-21
 | NRGi Elhandel | NRGi Kvartal med klima | import | Current | 2025-11-07 | 2027-04-09 | 3 | 2026-12-11 | l7fe47150fc |
 | Ørsted Erhverv | Fast MånedsEl +Vind | import | Current | 2026-11-01 | 2026-12-31 | 2 | 2026-12-01 | l7fe47150fc |
 | Ørsted Erhverv | Flexpris | import | Current | 2026-11-01 | 2026-12-31 | 2 | 2026-12-01 | l7fe47150fc |
-| OK | OK El Fastpris | import | Ended | 2026-11-23 | 2026-12-21 | 3 | 2026-12-14 | l7fe47150fc |
+| OK | OK El Fastpris | import | Current | 2026-11-23 | 2026-12-28 | 4 | 2026-12-21 | l7fe47150fc |
 | Radius Elnet A/S | Nettarif C (DT_C_01), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | l06c3f40920 |
 | RAH Net A/S | Nettarif C (RAH-C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-11-28 | l06c3f40920 |
 | Ravdex A/S | Nettarif C (NT-C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | l06c3f40920 |

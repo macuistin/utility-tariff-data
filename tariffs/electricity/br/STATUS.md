@@ -1,4 +1,4 @@
-Last updated: 2026-12-15
+Last updated: 2026-12-24
 
 # Brazil: electricity tariff status
 
@@ -30,12 +30,12 @@ Last updated: 2026-12-15
 | ELFSM | Residential conventional (B1) | import | Current | 2026-09-22 | open | 1 | 2026-09-22 | ldb9bcd44ad |
 | Enel RJ | Residential conventional (B1) | import | Current | 2026-03-15 | open | 1 | 2026-03-15 | ldb9bcd44ad |
 | Enel SP | Residential conventional (B1) | import | Current | 2026-07-04 | open | 2 | 2026-11-29 | ldb9bcd44ad |
-| Energisa AC | Residential conventional (B1) | import | Current | 2026-08-26 | open | 1 | 2026-08-26 | ldb9bcd44ad |
+| Energisa AC | Residential conventional (B1) | import | Current | 2026-08-26 | open | 2 | 2026-12-12 | ldb9bcd44ad |
 | Energisa Minas Rio | Residential conventional (B1) | import | Current | 2026-06-22 | open | 1 | 2026-06-22 | ldb9bcd44ad |
 | Energisa MS | Residential conventional (B1) | import | Current | 2026-04-24 | open | 1 | 2026-04-24 | ldb9bcd44ad |
 | Energisa MT | Residential conventional (B1) | import | Current | 2026-04-08 | open | 1 | 2026-04-08 | ldb9bcd44ad |
 | Energisa PB | Residential conventional (B1) | import | Current | 2026-08-28 | open | 1 | 2026-08-28 | ldb9bcd44ad |
-| Energisa RO | Residential conventional (B1) | import | Current | 2026-08-26 | open | 1 | 2026-08-26 | ldb9bcd44ad |
+| Energisa RO | Residential conventional (B1) | import | Current | 2026-08-26 | open | 2 | 2026-12-12 | ldb9bcd44ad |
 | Energisa SE | Residential conventional (B1) | import | Current | 2026-04-22 | open | 1 | 2026-04-22 | ldb9bcd44ad |
 | Energisa Sul Sudeste | Residential conventional (B1) | import | Current | 2026-07-12 | open | 1 | 2026-07-12 | ldb9bcd44ad |
 | Equatorial CEEE | Residential conventional (B1) | import | Current | 2026-11-22 | open | 1 | 2026-11-22 | ldb9bcd44ad |

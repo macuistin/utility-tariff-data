@@ -135,7 +135,7 @@
     },
     "BR": {
       "availability": "partial",
-      "checksum": "sha256:ec1c8cb1da74cbe75b63891b8140e46395605727af923f19848b67be1aa2780b",
+      "checksum": "sha256:7119c3c4fe4bc2fecdeb5f85e0c0dfd2b91468f4d6637fb7481e66f0e1f05535",
       "path": "br/index.json",
       "providers": 46,
       "reason": "Each distributor's residential conventional tariff. Taxes (ICMS, PIS and COFINS) and the monthly tariff flag surcharge are not in the prices, so a bill priced from them is below a real bill, except for Enel SP, whose plan adds ICMS by consumption and the mean PIS and COFINS rate from its own tax page. The white tariff, low-income and pre-paid tariffs are not held.",
@@ -246,7 +246,7 @@
     },
     "DK": {
       "availability": "partial",
-      "checksum": "sha256:78a4ce6f3955e5f52d6f83d92d1afecb7b6044a5ecdc1f2b05fbc82c8bdd6e6b",
+      "checksum": "sha256:d9b332468b59b591254ce56aca70f23922461d5e32bfef106d93223325debc8f",
       "path": "dk/index.json",
       "providers": 45,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.",

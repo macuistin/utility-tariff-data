@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Fair fast",
+  "provider": "Fair Strøm",
+  "component": "supply",
+  "effective_from": "2026-12-18",
+  "effective_to": "2030-02-01",
+  "source": {
+    "id": "l7fe47150fc",
+    "url": "https://powercompare.org/country/dk/electricity/"
+  },
+  "prices_include_tax": false,
+  "reprices": 1,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.592"
+      },
+      "standing": "0"
+    }
+  }
+}

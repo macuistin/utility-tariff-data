@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Residential conventional (B1)",
+  "provider": "Energisa AC",
+  "regions": [
+    "BR-AC"
+  ],
+  "effective_from": "2026-12-12",
+  "source": {
+    "id": "ldb9bcd44ad",
+    "url": "https://powercompare.org/country/br/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.89063"
+      },
+      "standing": "0"
+    }
+  }
+}
