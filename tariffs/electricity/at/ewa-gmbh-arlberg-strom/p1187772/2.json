@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Arlbergstrom Privat",
+  "provider": "EWA GmbH - Arlberg Strom",
+  "effective_from": "2026-12-24",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "ewa-energie-und-wirtschaftsbetriebe-der-gemeinde-st-anton-gmbh": {
+      "label": "Grid area of EWA Energie- und Wirtschaftsbetriebe der Gemeinde St. Anton GmbH, grid costs included",
+      "rates": {
+        "All day": "0.182564"
+      },
+      "standing": "0.352025"
+    }
+  }
+}

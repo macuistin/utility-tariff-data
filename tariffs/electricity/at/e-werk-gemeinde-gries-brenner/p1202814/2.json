@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "FAIR+PLUS PRIVAT",
+  "provider": "E-Werk Gemeinde Gries/Brenner",
+  "effective_from": "2026-12-24",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerk-der-gemeinde-gries-am-brenner": {
+      "label": "Grid area of Elektrizitätswerk der Gemeinde Gries am Brenner, grid costs included",
+      "rates": {
+        "All day": "0.182564"
+      },
+      "standing": "0.310205"
+    }
+  }
+}

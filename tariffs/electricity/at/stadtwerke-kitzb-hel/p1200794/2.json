@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "KitzAktuell 07.23",
+  "provider": "Stadtwerke Kitzbühel",
+  "effective_from": "2026-12-24",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "stadtwerke-kitzbuhel": {
+      "label": "Grid area of Stadtwerke Kitzbühel, grid costs included",
+      "rates": {
+        "All day": "0.294924"
+      },
+      "standing": "0.480967"
+    }
+  }
+}

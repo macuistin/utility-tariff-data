@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "strom.PLUS ET",
+  "provider": "Elektrizitätswerke Reutte AG",
+  "effective_from": "2026-12-24",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerke-reutte-ag": {
+      "label": "Grid area of Elektrizitätswerke Reutte AG, grid costs included",
+      "rates": {
+        "All day": "0.21285"
+      },
+      "standing": "0.439559"
+    }
+  }
+}

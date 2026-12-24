@@ -5,7 +5,7 @@ Last updated: 2026-12-24
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.
-- Held: 170 providers and 581 tariffs. 580 current, 0 upcoming, 1 ended, as of the date above.
+- Held: 172 providers and 583 tariffs. 582 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -54,6 +54,8 @@ Last updated: 2026-12-24
 | Austin Utilities | Residential Service (110) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l58ab7581db |
 | Avista Utilities | Schedule 1 Residential Service | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | lee3c03eaba |
 | Avista Utilities | Schedule 1 Residential Service | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | leefe7b469d |
+| BGE | BGE standard offer supply, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s6c85a9e741 |
+| BGE | BGE delivery, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s6c85a9e741 |
 | BKV Energy | Daisy 12, AEP Texas Central | import | Current | 2026-12-02 | open | 3 | 2026-12-18 | l91c05ee911 |
 | BKV Energy | Daisy 12, AEP Texas North | import | Current | 2026-12-02 | open | 3 | 2026-12-18 | le0b0e3c29b |
 | BKV Energy | Daisy 12, CenterPoint Houston | import | Current | 2026-12-02 | open | 3 | 2026-12-18 | l31902696b9 |

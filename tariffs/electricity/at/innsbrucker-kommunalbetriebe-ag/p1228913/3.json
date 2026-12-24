@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "IKB-comfort",
+  "provider": "Innsbrucker Kommunalbetriebe AG",
+  "effective_from": "2026-12-24",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "innsbrucker-kommunalbetriebe-ag": {
+      "label": "Grid area of Innsbrucker Kommunalbetriebe AG, grid costs included",
+      "rates": {
+        "All day": "0.22771"
+      },
+      "standing": "0.376482"
+    }
+  }
+}

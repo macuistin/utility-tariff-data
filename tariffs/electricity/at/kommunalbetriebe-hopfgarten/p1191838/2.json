@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "KBH Privat",
+  "provider": "Kommunalbetriebe Hopfgarten",
+  "effective_from": "2026-12-24",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "kommunalbetriebe-hopfgarten-gmbh": {
+      "label": "Grid area of Kommunalbetriebe Hopfgarten GmbH, grid costs included",
+      "rates": {
+        "All day": "0.185842"
+      },
+      "standing": "0.346532"
+    }
+  }
+}

@@ -1316,6 +1316,44 @@
         }
       }
     },
+    "bge-default-supply": {
+      "name": "BGE",
+      "tariffs": {
+        "residential-standard-offer": {
+          "component": "supply",
+          "name": "BGE standard offer supply, residential",
+          "regions": [
+            "US-MD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3e5c9ee17e0c58328e6e22fc2d131ba9540f725bd2b47f5f47b5ddd475d82288",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "bge-delivery": {
+      "name": "BGE",
+      "tariffs": {
+        "residential-delivery": {
+          "component": "network",
+          "name": "BGE delivery, residential",
+          "regions": [
+            "US-MD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:37f206d541970538d24e0975a6bd046b409a6b9168deeb7ee853c99bea1ba34c",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "bkv-energy": {
       "name": "BKV Energy",
       "supplier_page": "https://bkvenergy.com/compare-texas-electricity-plans/",

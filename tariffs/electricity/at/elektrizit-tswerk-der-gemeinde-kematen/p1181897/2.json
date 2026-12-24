@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "KematenÖko Home",
+  "provider": "Elektrizitätswerk der Gemeinde Kematen",
+  "effective_from": "2026-12-24",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "gemeinde-kematen": {
+      "label": "Grid area of Gemeinde Kematen, grid costs included",
+      "rates": {
+        "All day": "0.143853"
+      },
+      "standing": "0.34157"
+    }
+  }
+}

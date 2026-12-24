@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "BGE delivery, residential",
+  "provider": "BGE",
+  "component": "network",
+  "regions": [
+    "US-MD"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s6c85a9e741",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "empower": {
+          "amount": "0.0131",
+          "kind": "per_kwh"
+        },
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "fixed": {
+          "amount": "10",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.04859"
+      },
+      "standing": "0"
+    }
+  }
+}

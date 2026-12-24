@@ -44,7 +44,7 @@
     },
     "AT": {
       "availability": "partial",
-      "checksum": "sha256:3c155d20afc032f1e156793020a68ffa9eec27759f8f173a707b5c7dc69f7b4a",
+      "checksum": "sha256:4f6232f37e6a8607742b145fc2c11ac74fe6aaed203e33b0c1459bebb87b2936",
       "path": "at/index.json",
       "providers": 107,
       "reason": "The electricity products of E-Control's tariff calculator. The area all holds the supplier's energy price and base charge alone. For 110 grid operators an area of the operator's name adds the grid charges, the levies and the municipal tax, so a bill is complete apart from VAT and any discounts. Discounts are not held.",
@@ -52,7 +52,7 @@
         "language": "de",
         "text": "Die Strom-Produkte des Tarifkalkulators der E-Control. Der Bereich all enthält nur Energiepreis und Grundpreis des Lieferanten. Für 110 Netzbetreiber gibt es einen Bereich mit dem Namen des Betreibers, der Netzentgelte, Abgaben und die Gemeindeabgabe enthält; eine Rechnung ist damit bis auf die Umsatzsteuer und etwaige Rabatte vollständig. Rabatte sind nicht enthalten."
       },
-      "tariffs": 152
+      "tariffs": 153
     },
     "AU": {
       "availability": "partial",
@@ -319,7 +319,7 @@
     },
     "FI": {
       "availability": "partial",
-      "checksum": "sha256:e04dbf98dae85b742d4a40b69878f11587056588bc4c5871b1be707d2f2ed66c",
+      "checksum": "sha256:64e2e89d713b95ea98786b58ccc0938e12ba57b0009388e15324dfce02aa6655",
       "complete_bill": "paired",
       "path": "fi/index.json",
       "providers": 2,
@@ -863,11 +863,11 @@
     },
     "US": {
       "availability": "partial",
-      "checksum": "sha256:c7e244dff9e59b3e8d27d07f4f9632e2985b5f60571b1ca1a82cc329ef10a77c",
+      "checksum": "sha256:61670cbb0337e432bf31fef1425bc79168daf026968ec6c45ae50e9e21c762ba",
       "path": "us/index.json",
-      "providers": 170,
+      "providers": 172,
       "reason": "Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.",
-      "tariffs": 581
+      "tariffs": 583
     },
     "UY": {
       "availability": "partial",
