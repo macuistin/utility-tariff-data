@@ -86,6 +86,9 @@
       "tariffs": {
         "agl-agd812606mr-vec": {
           "name": "Residential Smart Saver (Westpac) - New To AGL (Powercor)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:5f34186863bfdf6a4ea7ca6d88147f37f611e28f0a69a6c001911967ad343adf",
@@ -93,7 +96,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:14d475bab5f254311d648d4e3aa06fb3522ec003af162d9a08815d767a51c146",
+              "checksum": "sha256:7ea45faeea641f677914cd55e290c0b63e6c112ad07e2be18e81f3c8ff21f9d3",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -102,9 +105,12 @@
         "agl-agd812606mr-vec-export": {
           "direction": "export",
           "name": "Residential Smart Saver (Westpac) - New To AGL (Powercor) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:d18aab36a9a3d8a3d70dc3d2ba31892bb797c1afbbb8a063ee6935b1bed98cd7",
+              "checksum": "sha256:4eb39ac7b150ec26094bfae89d763258bb44c1efdfebe4f5d30b11ba886de9a1",
               "effective_from": "2026-11-09",
               "effective_to": null
             }
@@ -112,6 +118,9 @@
         },
         "agl-agd812608mr-vec": {
           "name": "Residential Smart Saver (Westpac) - New To AGL (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:b44f275b29accf11b33bd9cabda61342c1f1f41f63f9b64465f5833fc0369ed1",
@@ -119,7 +128,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:e1000ccef1392b6c7741ebeeadd0e35df0edaf5875965f0ee71552c66573bf48",
+              "checksum": "sha256:22e388539b49d2e6d5f12c10597ba87837b94dba24652bc53db87fd474e73f2d",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -128,9 +137,12 @@
         "agl-agd812608mr-vec-export": {
           "direction": "export",
           "name": "Residential Smart Saver (Westpac) - New To AGL (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:37687d7aa4df5f160037b06a04304e11c8ce65532d883bfa183286be52daadd8",
+              "checksum": "sha256:934eb9d849a4a05226347b295792f7840e1438b1b9e23caa8557258e3aa7e5b7",
               "effective_from": "2026-11-09",
               "effective_to": null
             }
@@ -169,9 +181,12 @@
       "tariffs": {
         "alinta-ali1115535mre8-eme": {
           "name": "SolarBalance Choice - Single Rate + CL (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:ec42ad0c243d3b85157501da10687987dc122048c1a01703e19437064b25183a",
+              "checksum": "sha256:dfbab0d22d937a86802a3cbd8205727d0395010e68e67f1ac6ee075b78af1161",
               "effective_from": "2026-11-24",
               "effective_to": null
             }
@@ -179,9 +194,12 @@
         },
         "alinta-ali1115536mre8-eme": {
           "name": "SolarBalance Choice - Demand Single Rate (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:fa1d2b33b784a119b1127d9fdef9e11331ca2fbd11bd5aaea384d86def1be23d",
+              "checksum": "sha256:d65d69070c36cfe78afc26baa793800ff053888055fb95722ff193ff83e1e960",
               "effective_from": "2026-11-24",
               "effective_to": null
             }
@@ -189,9 +207,12 @@
         },
         "alinta-ali1115537mre8-eme": {
           "name": "SolarBalance Choice - Time of Use (Interval) (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:fca97f0859ff5d354efa91a940c0d94594007d2173f44e03d9838a1f85fd49b2",
+              "checksum": "sha256:c05739dac093333889973992ecdc7eb42988dec75c6371a8855f09699e2bface",
               "effective_from": "2026-11-24",
               "effective_to": null
             }
@@ -199,9 +220,12 @@
         },
         "alinta-ali1151047mre5-eme": {
           "name": "SolarBalance Ready - Time of Use + CL (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:101d3433770b9f638dfa495fac54da3e13bae455bc7a1f7cd1647bc671c55aca",
+              "checksum": "sha256:f10f3dc9f05f2fc3629c55d20434d68ec205d3cd8d8769db9a1da1cda663557a",
               "effective_from": "2026-11-24",
               "effective_to": null
             }
@@ -209,9 +233,12 @@
         },
         "alinta-ali1151048mre5-eme": {
           "name": "SolarBalance Ready - Demand Single Rate + CL (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:8efc18fd33b50e09aa5cb495d0256ea9f62043a1a0dc410ab23516ea3f1c212f",
+              "checksum": "sha256:bbb814c4ad1c49b249b0b0798b4984947c1d0c6c35cb8234c0a7b35966ca7bd3",
               "effective_from": "2026-11-24",
               "effective_to": null
             }
@@ -219,9 +246,12 @@
         },
         "alinta-ali1151049mre5-eme": {
           "name": "SolarBalance Ready - Demand Single Rate (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:de72f4c80f0567b677f2bdd626ce4bda7988e4695ed945cf1344b1c0c48d646d",
+              "checksum": "sha256:dc704acff7d1c2014e56fbe0fa2e54a48e6933ba5bed15ad41904174c8e21521",
               "effective_from": "2026-11-24",
               "effective_to": null
             }
@@ -275,9 +305,12 @@
       "tariffs": {
         "amber-amb1126141mre2-eme": {
           "name": "Amber Plan (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:1b092ad73230a90b6d42926782914e6362676f665d8235f90c18690eeff96f51",
+              "checksum": "sha256:7b3323dd9a9e0cac2568c21bea6358891cbfc83492d54c8fb256757dbb8b66ee",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -285,9 +318,12 @@
         },
         "amber-amb1126144mre2-eme": {
           "name": "Amber Plan (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:acd5b0672883b996e1834f984e440a5f204237bf0c0db251fea89c8dbff55597",
+              "checksum": "sha256:2f20c983a44cd95040bdd783f239cc4f9fff502b58de351c7cb72fc8c2113b51",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -295,9 +331,12 @@
         },
         "amber-amb1126147mre2-eme": {
           "name": "CommBank Yello (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:b4392602285b8ebe59c3ece9da10129b84336fc2016cbbf118cdcca25f7c636e",
+              "checksum": "sha256:31f92c82ce79992ad88f7fb606a1e225c5be2c0493d75d6eed462fdefc60cb45",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -305,9 +344,12 @@
         },
         "amber-amb1126150mre2-eme": {
           "name": "CommBank Yello (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:e8ddb7d9088b223098f800eb4ee9219f9b2037670d973891cfcdfe5deca700ea",
+              "checksum": "sha256:9dd47afe74c257180ef19ea2ad30853554318b8357dcdcd0cf9ff3817a6491b0",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -315,9 +357,12 @@
         },
         "amber-amb1126153mre2-eme": {
           "name": "CommBank Yello Plus (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:ef8474f1898c19ca826a666a317e37a4e3f022a254247f532ea577ba6fb8b23b",
+              "checksum": "sha256:0dd2d2cfe8bccdebc0a8588abcdbad7a804a450591f4c0abb44f7230a8b065e0",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -325,9 +370,12 @@
         },
         "amber-amb1126156mre2-eme": {
           "name": "CommBank Yello Plus (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:16d96aa0e594b14c4b93c1b5a3eedb2d4035af20cc1ce027688df2f3d23e885c",
+              "checksum": "sha256:1797d617521d1204c36bca2e00c8806f331091ae32f00a36fd88fa878bcfad90",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -335,6 +383,9 @@
         },
         "amber-amb1202045mre1-eme": {
           "name": "Solar Only: Variable Prices (estimate only) (Endeavour)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:355497b80e1d9456c2e274b1e97f7e67e4961384605f5a3b8ad2925185ce9656",
@@ -342,7 +393,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:91583d29ce08a3d9880d1e06afb9763bacef1ba05e2a672d1048d1a0b9c49e16",
+              "checksum": "sha256:fb17c3cea3780177f01e67ada693a69eb0c8488dc32c234889f56f43a037757a",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -351,9 +402,12 @@
         "amber-amb1202045mre1-eme-export": {
           "direction": "export",
           "name": "Solar Only: Variable Prices (estimate only) (Endeavour) export",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:27b0a2d8e1ea6ae71415dabf6e855a8f3dfe864ebf8b8c12f68b6fcec642ff21",
+              "checksum": "sha256:8839019b4f35708b80fce8f5e637cdd5ed32d67ac769a40997c4fafb040c5532",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -361,6 +415,9 @@
         },
         "amber-amb1202053mre1-eme": {
           "name": "Solar Only + CBA Yello: Variable Prices (estimate only) (Essential Energy Standard)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:b9c8433d16dc56df5796790c17baca74acda9281fb7ac7a74bc2d600e2153449",
@@ -368,7 +425,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:fb241d82794dde1782f3daeb3134c11a4a70df5c4ac07834b9993c8c7c3b24ce",
+              "checksum": "sha256:ebaf0b4b22a3087a89f1db443573f5d90e79285adf6982b0f4b24de21b1aa754",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -377,9 +434,12 @@
         "amber-amb1202053mre1-eme-export": {
           "direction": "export",
           "name": "Solar Only + CBA Yello: Variable Prices (estimate only) (Essential Energy Standard) export",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:510af4cb0ba083fe47502430b42389d130713c9a513654e9652475cb8e3e9cbe",
+              "checksum": "sha256:9146d463fa09bfcb3fcf8c00646d03470f7e4b8b70064dc4377cc8a8b090ca22",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -387,6 +447,9 @@
         },
         "amber-amb1202054mre1-eme": {
           "name": "Solar Only + CBA Yello: Variable Prices (estimate only) (Evoenergy)",
+          "regions": [
+            "AU-ACT"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:4832869a7707c1461694a46e509af718e8751881114d31c05a1c2d324f76e210",
@@ -394,7 +457,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:253f2d18e24dffac71d335201f2fd0d66687dce70a6e1e72f41b4d31c03143d5",
+              "checksum": "sha256:ad42623bb7c9359a376d61f52c37f20452eb2662a67522875ba157c62a5ecb94",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -403,9 +466,12 @@
         "amber-amb1202054mre1-eme-export": {
           "direction": "export",
           "name": "Solar Only + CBA Yello: Variable Prices (estimate only) (Evoenergy) export",
+          "regions": [
+            "AU-ACT"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:86814d82405d230e3aa3f6e39265613a1b34c675ae2405232442ffd663b90331",
+              "checksum": "sha256:59e61553914db5ef1cc78cc1cb942b8968110b99eaddd543a44ee04c17d845cd",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -413,9 +479,12 @@
         },
         "amber-amb1202086mre1-eme": {
           "name": "No Feed-In + CBA Yello Plus: Variable Prices (estimate) (Ausgrid)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:40d54074ac82fcbf71f25d242fac95289a70954f1c15446b7bee04bf7d155ca0",
+              "checksum": "sha256:1cb0064999d227ffaa65db1c3fd1f4ed1a4207353917a272ec1ca6711ae00cb1",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -535,9 +604,12 @@
       "tariffs": {
         "covau-cov1122672mre2-eme": {
           "name": "Freedom Residential Anytime + CL(41) & CL(61) (TasNetworks)",
+          "regions": [
+            "AU-TAS"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:bb55efed836b19a497a3989bbbcf649d250939159688b9edc9e3a1e3cd72e67a",
+              "checksum": "sha256:7f6bd65e886e76caed448ac9dce9f3d03183794b9f0cf873a66c640958104ad5",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -545,9 +617,12 @@
         },
         "covau-cov1147465mre2-eme": {
           "name": "Freedom Residential TOU + CL1 (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:26a07e715534387d40bf81e8209c821ad951a1faeac16432583473a6fae3c89c",
+              "checksum": "sha256:1cf971f8f7e87d6a535c07047d0d4bac89740c1cdca0ce8482febb58ebc60ee1",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -555,9 +630,12 @@
         },
         "covau-cov1147497mre2-eme": {
           "name": "Freedom Residential Single (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:6f21ff840f56e8bfb5fe54563bb32a1be1b5f3b43f60a25fcc2e4ea9d23160e0",
+              "checksum": "sha256:04f05b2ef5f1373c40bbc65a2439c4e3cb9ec18cc7803742243b9e859d2e0d52",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -565,9 +643,12 @@
         },
         "covau-cov1147893mre2-eme": {
           "name": "Freedom Residential Flexible + CL (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:4d8bba8bcd54f781c8a07b014ed32f553b30e71421a0126157d2511d68865e72",
+              "checksum": "sha256:01ac4f7f435d8fe5ac19618bf297d257e6e7ea6cce226e741b21d70af4e28c94",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -581,6 +662,9 @@
       "tariffs": {
         "dodo-dod1042545mre2-eme": {
           "name": "Real Deal (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:f6029ae1d5d42addca2a7e41d9fe1b18fe9c573efcd79f06124ba2db25787459",
@@ -588,7 +672,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:5625f07175ff569555116b995e8f63a3e85753cf5abc24acb059446f237e571e",
+              "checksum": "sha256:4d5fec291d0c6aa5c2415d424caf4d6fa8c9a4ae5cfe7687dc1f525266643149",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -597,9 +681,12 @@
         "dodo-dod1042545mre2-eme-export": {
           "direction": "export",
           "name": "Real Deal (Essential Energy Far West + Essential Energy Standard + Essential Energy) export",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:b0f44e6643ef2acd19efe90c35f31461e4cd4b9669cbd6268de05b581677e949",
+              "checksum": "sha256:21a588e56dde04744b56a391e5729173bba3714e1a29c4f028b8f9ff826dad46",
               "effective_from": "2026-07-27",
               "effective_to": null
             }
@@ -607,6 +694,9 @@
         },
         "dodo-dod1209524mre1-eme": {
           "name": "Real Deal (Endeavour)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:fe274bb21d2b86001e80bceea75b83fca0d1819bd95a99cc0d1aaa1a87f08c91",
@@ -614,7 +704,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:46f5a6f09594280bb63870efac380aa28086303020458660d7a91181f125d948",
+              "checksum": "sha256:a1088ad976c0c341380a0c1a4f6eb6ed10dd99cc1575eb34539592d830459dbf",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -623,9 +713,12 @@
         "dodo-dod1209524mre1-eme-export": {
           "direction": "export",
           "name": "Real Deal (Endeavour) export",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:1e920220b1c9dfbca02e10cd01e1dbc4622a51a36fb8bf40862fa033ca3fbab8",
+              "checksum": "sha256:031298fe9a4861e2bab54f25224fda2826b64eb545354d2ad427900dafd21be3",
               "effective_from": "2026-10-17",
               "effective_to": null
             }
@@ -633,6 +726,9 @@
         },
         "dodo-dod1209526mre1-eme": {
           "name": "Real Deal (Ausgrid)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:370a36a1bbb1b1c8189a9af581ee0f4a5ad33c3d1fb1def602b6264490c58dd3",
@@ -640,7 +736,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:d02c427684439a712da38a21c83475cdb7260234332d0aa674d65523099bfc1f",
+              "checksum": "sha256:05dc73047548745e04b9cf146574b48dd0316f7ff362f699fc26db6a713bc7c5",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -649,9 +745,12 @@
         "dodo-dod1209526mre1-eme-export": {
           "direction": "export",
           "name": "Real Deal (Ausgrid) export",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:a24fd67711b6b9d16f850fa2167aab78881ebde70d1e349cecdf831b623bfaad",
+              "checksum": "sha256:44f2a91e47f1ed7e830ac6028c5b0ab96067fdc0902b2176751bd3dd105cf6ca",
               "effective_from": "2026-10-17",
               "effective_to": null
             }
@@ -659,9 +758,12 @@
         },
         "dodo-dod1209546mre1-eme": {
           "name": "Real Deal (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:5c17edaad737b5dea59b9c39de7679898c648a9a3cab62f340208818f4b0b5fb",
+              "checksum": "sha256:b3f29035028be4094ed96b1f04317f39f647c2c035030e112169e47a25e2d09b",
               "effective_from": "2026-10-17",
               "effective_to": null
             }
@@ -670,9 +772,12 @@
         "dodo-dod1209546mre1-eme-export": {
           "direction": "export",
           "name": "Real Deal (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:08219d0a2f6e9c7e21d5c1583a5e6fb48178cb8833c0d0ea6fcca1ecf8175f36",
+              "checksum": "sha256:83ea19c957a84e1427de9357b1fd787c7ea1f7cc34b627c53c651e6032764acb",
               "effective_from": "2026-10-17",
               "effective_to": null
             }
@@ -680,6 +785,9 @@
         },
         "dodo-dod771012mr-vec": {
           "name": "Real Deal - Time of Use with Controlled Load (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:ec139a3c532a2a347e5d90a9aaf8306b01d80f2d084684d9f894457c5b0e1e05",
@@ -690,7 +798,7 @@
               ]
             },
             "2": {
-              "checksum": "sha256:019e011d3c0a0872a8f63f75953599b1cdbd10c6c148b227a1b54c66bda24827",
+              "checksum": "sha256:cf136e0fef71f3501745b41111ce2097f3290c9d63e712537faf5ea6a1bfee9b",
               "effective_from": "2026-11-13",
               "effective_to": null,
               "requires": [
@@ -702,9 +810,12 @@
         "dodo-dod771012mr-vec-export": {
           "direction": "export",
           "name": "Real Deal - Time of Use with Controlled Load (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:8448455672d6883ff89fbd58626bbfcca061654e3b4866fade66cef478d21f69",
+              "checksum": "sha256:16d0091a21f072845b43547a19bd593c93030943d571101ba3d59b6f59619118",
               "effective_from": "2026-07-26",
               "effective_to": null
             }
@@ -712,6 +823,9 @@
         },
         "dodo-dod771014mr-vec": {
           "name": "Real Deal - Time of Use with Controlled Load (Powercor)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:f0f55de4c110d71e11ab289bfd733221330494c7859f362fc77f4a95b4ad25b9",
@@ -722,7 +836,7 @@
               ]
             },
             "2": {
-              "checksum": "sha256:46cefef4165eaec8a702c24fb4a4022d3ec1199fb259c298f5f35c0e82912dc5",
+              "checksum": "sha256:316562019e98bb1407f240639fa339b13a03e25b5d16c3d758361fed3f2cbe6a",
               "effective_from": "2026-11-13",
               "effective_to": null,
               "requires": [
@@ -734,9 +848,12 @@
         "dodo-dod771014mr-vec-export": {
           "direction": "export",
           "name": "Real Deal - Time of Use with Controlled Load (Powercor) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:48b33bac993063e753111ec3c05f5272930fcb0fc1464847b6e54f44c7e41ca7",
+              "checksum": "sha256:09495bf325ffe39e133d051331ecb1dfded565de78661ab203138af5942cf7ed",
               "effective_from": "2026-07-26",
               "effective_to": null
             }
@@ -744,9 +861,12 @@
         },
         "dodo-dod810845mr-vec": {
           "name": "Real Deal - Single Rate with Controlled Load (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:5b54f9d0839c89d7e400375d1a4ac55d7cb178098179fc5882fae09c13b7faa6",
+              "checksum": "sha256:b73dd60444a15fa76fde18d46cc89fba52dba72d3ff3025374af43dac7867e2a",
               "effective_from": "2026-10-16",
               "effective_to": null,
               "requires": [
@@ -762,9 +882,12 @@
       "tariffs": {
         "energyaustralia-ene1000000mre6-eme": {
           "name": "Balance Plan - My Connect - 7 Day TOU (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:44196a0edd3de11ce116dfa6e3387790ddc4847a5e41b1e6a49c2574b9770b2e",
+              "checksum": "sha256:00057822f9633ae84960f9f3a7128124f622421cba567ad3e0aa773ab71b15a5",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -773,9 +896,12 @@
         "energyaustralia-ene1000000mre6-eme-export": {
           "direction": "export",
           "name": "Balance Plan - My Connect - 7 Day TOU (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:6fb197b15fe8c7b9f0c1f69ce05214ada0b5adb2225d8f3ea4b8b69906ab8465",
+              "checksum": "sha256:323e3aebdf5716e4875dc2db2d9804e50cd2ae6905f4626b2887c9b1c9416d2b",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -783,9 +909,12 @@
         },
         "energyaustralia-ene1000001mre6-eme": {
           "name": "Balance Plan - My Connect - 7 Day TOU + CL 1 & 2 (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:5bfdb9f08e9239bde122447f042d45e0a8fb980f46615f3d98d5d3e6e0dbfc8a",
+              "checksum": "sha256:980ef3cde150ca344eab43b61914ebd84722116ee8676bc2e996fa6edb2e18ba",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -794,9 +923,12 @@
         "energyaustralia-ene1000001mre6-eme-export": {
           "direction": "export",
           "name": "Balance Plan - My Connect - 7 Day TOU + CL 1 & 2 (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:2647142f5ff86ff2765ce6b8a0e69d88a7f15f85163924390daea5100a8a91ed",
+              "checksum": "sha256:464a35ce510bb3bc2c5548e1f2cc8eb0f6ce94eb80b77a406eaacee672794003",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -804,9 +936,12 @@
         },
         "energyaustralia-ene1000002mre6-eme": {
           "name": "Balance Plan - My Connect - 7 Day TOU + CL 1 (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:08be94d90177988a64197cd36f3e81b52e260ec18bd12e56018631119368a500",
+              "checksum": "sha256:aca2a33ac01bfefd0477f652d67955490530089c0f04291db36ebe8dd800e927",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -815,9 +950,12 @@
         "energyaustralia-ene1000002mre6-eme-export": {
           "direction": "export",
           "name": "Balance Plan - My Connect - 7 Day TOU + CL 1 (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:a5ba88cec011df209e1a7b06d24741729ba174e9d70e314775876af078d69477",
+              "checksum": "sha256:7df763b64d3ae040fa555b9351753ab813055c7c8cbf1462ba3099e84a64d316",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -825,9 +963,12 @@
         },
         "energyaustralia-ene360412mre29-eme": {
           "name": "Solar Max (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:886c886662ef4573a2cacd22152c67535890d53c0d060deb4e3843709985bc02",
+              "checksum": "sha256:ee4c507caa29a369da82bcafeed7d048d5dfd1396e7eec85cb93494cabb28e94",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -835,9 +976,12 @@
         },
         "energyaustralia-ene360418mre29-eme": {
           "name": "Solar Max (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:d455f4f336e528d6a2b8eabdaf6e706c40ec135b8ec7046209fe77d921bd5ef8",
+              "checksum": "sha256:6ff7ef6a11c431a8428b3ca40d58a514c509b84be4df16cd807534bf17c114c8",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -845,9 +989,12 @@
         },
         "energyaustralia-ene360428mre29-eme": {
           "name": "Solar Max (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:4b775d72985d9bbe09007cf3dc822c182f9aa886766604a201000f8442123c7e",
+              "checksum": "sha256:420e4fb2f1a4cf1e9251fa136274f3e23fdf65ccad1300e31518f3b9894e07f4",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1119,9 +1266,12 @@
       "tariffs": {
         "flipped-fea1154590mre2-eme": {
           "name": "Anytime Switched On 2.2! Controlled Load (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:80361e4e9c1063147abd36eab05242b0302650bccfda9dea2257c159e65c5d43",
+              "checksum": "sha256:0aaa22af0bbbfcdb6c390ec4db7334c2d91e3df7af6338e795d13c24230e2300",
               "effective_from": "2026-09-15",
               "effective_to": null,
               "requires": [
@@ -1133,9 +1283,12 @@
         "flipped-fea1154590mre2-eme-export": {
           "direction": "export",
           "name": "Anytime Switched On 2.2! Controlled Load (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:868fa42a2fcdaec346ba9802a8beddd0b6e058d3a8ac33c8ea1a7d2b8ac4eadb",
+              "checksum": "sha256:cca335d6749aee274db0bddbef0793e910356cec6c99723ec8a40cee6946fcff",
               "effective_from": "2026-09-15",
               "effective_to": null
             }
@@ -1143,9 +1296,12 @@
         },
         "flipped-fea1154591mre2-eme": {
           "name": "Freedom Switched On 2.2! Controlled Load (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:4cb61ec1dfbe2d391e28b8c9f0392bc448af1794c207b01429213bb86dcfe5dd",
+              "checksum": "sha256:8d87f8f8366fd6c24ed1f9f300edf03e91a6da11cf30921b173a7a602df1b864",
               "effective_from": "2026-09-15",
               "effective_to": null,
               "requires": [
@@ -1157,9 +1313,12 @@
         "flipped-fea1154591mre2-eme-export": {
           "direction": "export",
           "name": "Freedom Switched On 2.2! Controlled Load (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:907f069ff9b4e58cfb2014a1351fe16d7e8a289639d95e83fc2a9445231a9016",
+              "checksum": "sha256:bf70464f579071336accd83d83b042617d0ff6cc05d9114cb6fe6f19390fa60f",
               "effective_from": "2026-09-15",
               "effective_to": null
             }
@@ -1167,9 +1326,12 @@
         },
         "flipped-fea1154604mre2-eme": {
           "name": "Anytime Switched On 2.2! (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:94244a6cd33bd935aa8c4dc6644a3ea320e59cf9da09c792487fc28c8c6d1a41",
+              "checksum": "sha256:3b77e5e3ff043040f2610cbc6856992dd9797f17f9c047c70187f1f7c4d710e1",
               "effective_from": "2026-09-15",
               "effective_to": null
             }
@@ -1178,9 +1340,12 @@
         "flipped-fea1154604mre2-eme-export": {
           "direction": "export",
           "name": "Anytime Switched On 2.2! (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:3b60138095ba6b4df5ae3abbc86789d91bac9dffe9d00c63b4ac8c4342a3fce3",
+              "checksum": "sha256:fb4d6f7216dd2d335a1bed327056ba08865740570f7c8fe85e0f96708564e03f",
               "effective_from": "2026-09-15",
               "effective_to": null
             }
@@ -1188,9 +1353,12 @@
         },
         "flipped-fea1154613mre2-eme": {
           "name": "Anytime Switched On 2.2! Controlled Load (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:1f16aa9cf10d45fe695281dc2c49f50eae75477e55fa9751ad4bc85370529baf",
+              "checksum": "sha256:026622b1ddb7b4bd9d9cb3db06575e69369bd967a6033025510ae025e1f983c2",
               "effective_from": "2026-09-15",
               "effective_to": null,
               "requires": [
@@ -1202,9 +1370,12 @@
         "flipped-fea1154613mre2-eme-export": {
           "direction": "export",
           "name": "Anytime Switched On 2.2! Controlled Load (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:919aa909620d231807fff7688305453f574b76b7ac1eec24dae273c782659d8b",
+              "checksum": "sha256:a8465b2fdee71324d5af06fc217fcad8fb234831f2134f0af00ef247fb9f1dc9",
               "effective_from": "2026-09-15",
               "effective_to": null
             }
@@ -1212,9 +1383,12 @@
         },
         "flipped-fea1154617mre2-eme": {
           "name": "Anytime Switched On 2.2! (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:d8b5d2aa82f761ec01c4824c1f5dc185d981b4332c94bd5fc07be6347adaeb0f",
+              "checksum": "sha256:365cd3d8bfc617777d8fb929f5587743dd37a62f987c76573cfee8c7406c3251",
               "effective_from": "2026-09-15",
               "effective_to": null
             }
@@ -1223,9 +1397,12 @@
         "flipped-fea1154617mre2-eme-export": {
           "direction": "export",
           "name": "Anytime Switched On 2.2! (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:361735dccc1276f258afe99f50a8380a6bc99c854e1783c7e6bd70a9eaec1533",
+              "checksum": "sha256:71dbdea89059607d8d603af197621b26a74dc3f88c4d65be7c2dfa1f3ae4a272",
               "effective_from": "2026-09-15",
               "effective_to": null
             }
@@ -1233,6 +1410,9 @@
         },
         "flipped-fea1159370mre2-eme": {
           "name": "Anytime Switched On 2.2! (Essential Energy Standard)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:f2a8525d5710dca4cbc19543c36ac906591b9feb6b52ecaf3b43dbedb96ecb62",
@@ -1240,7 +1420,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:7db6898b4d9cad90c1d493feb10e729ce3e9edf2b470361b7bdc61179bc761b8",
+              "checksum": "sha256:49a03d2a056afe4237e77ce5c6dce1fa898e7eb32ad4d70387e53b6add67504e",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -1249,9 +1429,12 @@
         "flipped-fea1159370mre2-eme-export": {
           "direction": "export",
           "name": "Anytime Switched On 2.2! (Essential Energy Standard) export",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:c94c0d66426db63d9fcb61b082fe4d8471f86acf5f5f960142eee616334abc8c",
+              "checksum": "sha256:5c67505bfb7b846741bd9110f639359ae17ab37b8cffa7a0479fcb260dbda9e9",
               "effective_from": "2026-09-15",
               "effective_to": null
             }
@@ -1259,9 +1442,12 @@
         },
         "flipped-fea1174524mre1-eme": {
           "name": "Freedom Switched On 2.3! (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:faace98edc92315a2ef9c075d4ed0db54679e028732514d2d3a3dbdb11186e08",
+              "checksum": "sha256:59f5ff08409b0cc140db3cb55eaa8c9fafa75010aac13ff1c5a7775850ac00b1",
               "effective_from": "2026-09-22",
               "effective_to": null
             }
@@ -1270,9 +1456,12 @@
         "flipped-fea1174524mre1-eme-export": {
           "direction": "export",
           "name": "Freedom Switched On 2.3! (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:44ea361f133f2af1ca54e1bd4ca528e6704e3cff691eadbaf9200c7711fe3bb6",
+              "checksum": "sha256:49c6a164e030f9b36d982061a5c18818bd0eb024f35a99af63f3fc54dd6fef17",
               "effective_from": "2026-09-22",
               "effective_to": null
             }
@@ -1408,9 +1597,12 @@
       "tariffs": {
         "kogan-kog1060392mre2-eme": {
           "name": "Kogan Energy with free FIRST (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:e33b0ab7d757412b3ce50d49eb7795610dcc7c20018b6fd116eeff08f5d3048c",
+              "checksum": "sha256:bc565bd43d1f7047e03f63644c9137e6918a322f4188f434cd5f88f073bc2749",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1419,9 +1611,12 @@
         "kogan-kog1060392mre2-eme-export": {
           "direction": "export",
           "name": "Kogan Energy with free FIRST (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:6834cec328d3b0edc6662cedf8b311381f373d88b9b2242ceaeb8b05c760cfe4",
+              "checksum": "sha256:cce18e1cde3c029ef871866dfa113d24dc545c27351ced7f3eb9973b985415c6",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1429,9 +1624,12 @@
         },
         "kogan-kog1060393mre2-eme": {
           "name": "Kogan Energy with free FIRST (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:9ac547432e093d16f7760d3337dd05310d5ce6a99edae9badaf3885137b09c2a",
+              "checksum": "sha256:1cb3f3396dc72366f360258e57fcf228beccf0dc33552f9bcfc277a1d9e8adc8",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1440,9 +1638,12 @@
         "kogan-kog1060393mre2-eme-export": {
           "direction": "export",
           "name": "Kogan Energy with free FIRST (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:56d4241d4381d1f0617e95718ac8c38cf2295ec5bd71e36f3bdaaa68487b4ecf",
+              "checksum": "sha256:c8b8d649f7d8a05c899b554debe4d0fb655fd22e8efb15c07744b3f09e3d96bf",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1450,9 +1651,12 @@
         },
         "kogan-kog1060394mre2-eme": {
           "name": "Kogan Energy with free FIRST (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:f810485e4aacfe827e5885eec94b3da6ab95ec795df059c0d39798df67e36267",
+              "checksum": "sha256:1eb550d41f00b1acb0bd090d947cf72e128bf3983b3f4d19d295f6811584e921",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1461,9 +1665,12 @@
         "kogan-kog1060394mre2-eme-export": {
           "direction": "export",
           "name": "Kogan Energy with free FIRST (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:f63711ebf7955a04e8652d215c79788c872fff30607498b8d0e84a78a5b5f04f",
+              "checksum": "sha256:6e3a37bff91eaea8b4cd33893e89252b5189b295f7c6392bf23ab6056680256a",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1497,9 +1704,12 @@
         },
         "kogan-kog1060613mre2-eme": {
           "name": "Kogan Energy Basic (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:26b60cd3e9d378cdc693d2a5f5d44970d3a5c1573f179aeddc409763c26cd5a6",
+              "checksum": "sha256:ac989375c6386f8a83a5d137ba6609f47b3110d3182c278e455798f7400e9075",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1508,9 +1718,12 @@
         "kogan-kog1060613mre2-eme-export": {
           "direction": "export",
           "name": "Kogan Energy Basic (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:ebd076a848b097f59732a7d48892f1cf832b3c33ec52aeebcf7e72eacc86e015",
+              "checksum": "sha256:5733811a3e12944e99b63c3bbab3ce35130ddb35628610d3ca1a7c0712c0f13d",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1518,9 +1731,12 @@
         },
         "kogan-kog1060614mre2-eme": {
           "name": "Kogan Energy Basic (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:10c62bacd74f023f06eb2040eda01b62676d6656d9336b199dde5a1beacce510",
+              "checksum": "sha256:7a85fd1617ddc48d4a0c19652bfc18e6712a65899a39947706bd462282d7cb01",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1529,9 +1745,12 @@
         "kogan-kog1060614mre2-eme-export": {
           "direction": "export",
           "name": "Kogan Energy Basic (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:ba74f2a4be4ac0f7cddfcc664329a887eb73c9b6f7e7ae886315e0ed3dbf63b5",
+              "checksum": "sha256:e2ffe2359f0960a4c0e3edb040b534f10da9e56681217fa07fe7a35eabbffc6c",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1539,9 +1758,12 @@
         },
         "kogan-kog1060615mre2-eme": {
           "name": "Kogan Energy Basic (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:95f0dc4cff6e77f768752f905067f13911be232785bd8cb8e3d8ee9d20968a7d",
+              "checksum": "sha256:3148ef72605998c793d4027be6374794a7a6bc947285299d772a33aef0d2ffb8",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1550,9 +1772,12 @@
         "kogan-kog1060615mre2-eme-export": {
           "direction": "export",
           "name": "Kogan Energy Basic (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:ba79bd1d7c8b2c667ea0e825826a0fdeb69fe7d62c796ccafc41685b04d94597",
+              "checksum": "sha256:a5ed169866f1783509b248e5d9e57af0d7962ae298c6ae09da4f83e92f368d0d",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1560,9 +1785,12 @@
         },
         "kogan-po2808865mr-vec": {
           "name": "Kogan Shift (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:98eb95d479b78ec7a88d618b256f36c0b66b23f4373052181bc55b5dbcd427b2",
+              "checksum": "sha256:207c0f631a1be0461ffb4b5d01969574a51e6778d9dddf4d58fbd77593bb0a38",
               "effective_from": "2026-09-30",
               "effective_to": null
             }
@@ -1570,9 +1798,12 @@
         },
         "kogan-po2808868mr-vec": {
           "name": "Kogan Shift (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:09f5701edae3f8244cfe6a8fd9fc90a650c65dcfa40b0b8e6d34ed4ef3e8cf61",
+              "checksum": "sha256:4dfb289f8956c07797a0cd64822a88506fac9b75ae2e2b82a2cd667291b91ba9",
               "effective_from": "2026-09-30",
               "effective_to": null
             }
@@ -1580,9 +1811,12 @@
         },
         "kogan-po2808870mr-vec": {
           "name": "Kogan Shift (Citipower)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:0b72344e8ea7211fd11816e2d0b1d6be1ede27d7353578606ddfc2ad3ffa900c",
+              "checksum": "sha256:b051b92efaeca628973232ccf23e69811836e9a0c0f032a69f6e8b0ce1651629",
               "effective_from": "2026-09-30",
               "effective_to": null
             }
@@ -1590,9 +1824,12 @@
         },
         "kogan-po2808872mr-vec": {
           "name": "Kogan Shift (Powercor)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:95dffffd99602be55935b13853c97d98e94b72256dc2b6d360d901497983bfd7",
+              "checksum": "sha256:7dfeeccf660019de04311c291eb03843fd58b210cc2d65fcb861e56245a1ed0e",
               "effective_from": "2026-09-30",
               "effective_to": null
             }
@@ -1600,9 +1837,12 @@
         },
         "kogan-po2808874mr-vec": {
           "name": "Kogan Shift (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:77ba9c3f06b2dc8ecc5c7e1f72d0da2e32da564dafa00ecd0a6d64524addb439",
+              "checksum": "sha256:2d8f2db5965b09a61391ef29dba7cf788ceb11649f4b7522eda350dd78aea8f6",
               "effective_from": "2026-09-30",
               "effective_to": null
             }
@@ -1866,9 +2106,12 @@
       "tariffs": {
         "momentum-mom1151208mre3-eme": {
           "name": "Suit Yourself Electricity (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:3cabd4fa9e065f0689f80d2ed930c4b28e07e972966ec56e68ae8624998ef5ea",
+              "checksum": "sha256:c461e9dceac788c546b9c317c6272fbe267a8e09c3fd6b847eaf92f969b0ea7b",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1877,9 +2120,12 @@
         "momentum-mom1151208mre3-eme-export": {
           "direction": "export",
           "name": "Suit Yourself Electricity (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:b77658b1e7b59baad0df8a2cdcba5ec82c9848518fc8b9ab3a427880c87f26fc",
+              "checksum": "sha256:774b476f7940ac93f468a447e8d33a4c9f35894690f104502d5ec7eac6a8fb37",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1887,9 +2133,12 @@
         },
         "momentum-mom1151228mre2-eme": {
           "name": "Suit Yourself Electricity (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:0a0982ab42e75cc06f5f851d168a32c081be4cc3621631522f081df5fa4990e4",
+              "checksum": "sha256:cfbf8eda2c6747a5f4684f74497a8706ed11c57391fe2cb67a34e918bf6958bf",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1898,9 +2147,12 @@
         "momentum-mom1151228mre2-eme-export": {
           "direction": "export",
           "name": "Suit Yourself Electricity (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:51a6177513b71b245973734438e3a7e0047a13a1ed41e8580973fec66b45b3c9",
+              "checksum": "sha256:e20fc5efe1ada7b9bfdfeae3ccfcae882a95bc1760f08180c6397e88f3ad07ac",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1908,9 +2160,12 @@
         },
         "momentum-mom1151229mre2-eme": {
           "name": "Suit Yourself Electricity (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:bbb2287440eac80f6cf4b2f2de1296fd60c772f613daf838f50d3653d7a330ad",
+              "checksum": "sha256:28bf29efdcf5a6d788a549c191f647fee011db73e540c091c9b4fcdc86651e6e",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1919,9 +2174,12 @@
         "momentum-mom1151229mre2-eme-export": {
           "direction": "export",
           "name": "Suit Yourself Electricity (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:79a86c9cbf013f3a84e3ada88988cc85628cef2010f7605a51bbf64a087ada24",
+              "checksum": "sha256:fd51eb7eb0f25b6f27ac5609c6ac98d710b3dbffb31770b32377007a85b7887f",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1929,9 +2187,12 @@
         },
         "momentum-mom1151248mre2-eme": {
           "name": "Suit Yourself Electricity (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:18c27c263fbcf1b3e0431de6d1891131f38ebcbef02e496e51aa26dcd9dd8ae1",
+              "checksum": "sha256:db8df58bcffb442aaf1a44636f75568435d0454715d2afe87c5fc083dde2efa9",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1940,9 +2201,12 @@
         "momentum-mom1151248mre2-eme-export": {
           "direction": "export",
           "name": "Suit Yourself Electricity (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:28ee86bb202a2cc7fd189772b85c136dc85b08eac20c7e571109d2b433c22f5d",
+              "checksum": "sha256:971000f82085bc1666b4ce6d753b6dc83e7f447f30e24b718385e2709e14b862",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1950,9 +2214,12 @@
         },
         "momentum-mom1151250mre2-eme": {
           "name": "Suit Yourself Electricity (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:7be57ce859260bc154ec64465720cc1eeefbc8fd62b055b2cc8ef9976f93738d",
+              "checksum": "sha256:2bd89f536151ea5d5c3f4cffdc388a110a3e7e64cbf709005595ead67a545643",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1961,9 +2228,12 @@
         "momentum-mom1151250mre2-eme-export": {
           "direction": "export",
           "name": "Suit Yourself Electricity (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:d194ffef1256841738cc042a9fe4001bc31811c914e7d53a6df312ff774da51c",
+              "checksum": "sha256:dfe91cf7acf7e6b7eaa7a1471b097c7c2c99ca1c7230cf8b7365e007a48ccb85",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1971,9 +2241,12 @@
         },
         "momentum-mom1151384mre2-eme": {
           "name": "Suit Yourself Electricity (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:58d642a54efe65ffe9ea62f1fa8b8f6fb60e0cb23e9c51fe1529a12472499fa4",
+              "checksum": "sha256:34d1313c62de9ee8a0a59502db6419fc1de8cbd9d3791e6479eb94ac8ef2f2ea",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1982,9 +2255,12 @@
         "momentum-mom1151384mre2-eme-export": {
           "direction": "export",
           "name": "Suit Yourself Electricity (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:2c4ef22d448bd8469d5e1726feb8f624df517453b92c01cec64e43317831738d",
+              "checksum": "sha256:96fd4320df627ca9933be6479b2d754cebd254aa3dc93f2d49444122a87b2bb5",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1992,6 +2268,9 @@
         },
         "momentum-mom1162853mre2-eme": {
           "name": "Bill Boss Electricity (Endeavour)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:49fe4dfc00bd58b775fe15d2f45f24bb3951741532ca982939fe2ee337f181c1",
@@ -1999,7 +2278,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:87d8ef4c4cd484ddf04217e42b9f2b813a568a8461842b2b31aff931fa795e99",
+              "checksum": "sha256:9350e51f40da85fd24fd1732a7f8afdc474450f503dcd5fd6fcb85b5bf3e28a0",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2008,9 +2287,12 @@
         "momentum-mom1162853mre2-eme-export": {
           "direction": "export",
           "name": "Bill Boss Electricity (Endeavour) export",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:f0af64bd0ff46f409fafa028bd0ea2a3d60bf8016fd0e8beff46fceae176a72e",
+              "checksum": "sha256:1d70108d9147d7573e4b448912e9bf24f687cad2f19ce3a6ea25eb9b878cf162",
               "effective_from": "2026-11-02",
               "effective_to": null
             }
@@ -2018,6 +2300,9 @@
         },
         "momentum-mom1162870mre2-eme": {
           "name": "Bill Boss Electricity (Essential Energy + Essential Energy Standard + Essential Energy Far West)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:2f3850f1a9f40432f60417c0108e712ebf2f692643231a4226bfb73f47a5f017",
@@ -2025,7 +2310,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:1f38bc033b361008932883c36c0a0aa9043169ae00fde5d4ccfc2cf4c780090a",
+              "checksum": "sha256:dea23f6f46ec9b4ad16af8f93486fc5c983f166a79f656ece5c4c80a7364edb3",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2034,9 +2319,12 @@
         "momentum-mom1162870mre2-eme-export": {
           "direction": "export",
           "name": "Bill Boss Electricity (Essential Energy + Essential Energy Standard + Essential Energy Far West) export",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:0d4b674e4c53f6227d8cbfa6a7e0b7d004322db20a905da80d271a2cb919c9a6",
+              "checksum": "sha256:ab4a95f62850f88cbe945e0a2beb0d79904c6399c77e16a130b350fe218feba1",
               "effective_from": "2026-11-02",
               "effective_to": null
             }
@@ -2044,6 +2332,9 @@
         },
         "momentum-mom811849mr-vec": {
           "name": "Bill Boss Electricity (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:4399f9d458894b013c3cc78265765bc3e7e14b7914948c8fef68c98e9995288f",
@@ -2051,7 +2342,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:82168d2cd2194cd917c66393a5628c477d4b4d9789b82611005ec25049e64582",
+              "checksum": "sha256:1b591b659d46354897dfca6e360981f911aee8444a5cb5645610062c86bb8091",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2060,9 +2351,12 @@
         "momentum-mom811849mr-vec-export": {
           "direction": "export",
           "name": "Bill Boss Electricity (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:e85766c3993b8da4f518cd33125d424e6e02a50276413a90e2e8fb2562840a99",
+              "checksum": "sha256:de46c59a57dd6a602a8796d3dce346ee871b6bf9ce9058d425df07d749855ac0",
               "effective_from": "2026-11-01",
               "effective_to": null
             }
@@ -2076,6 +2370,9 @@
       "tariffs": {
         "nectr-nec802183mr-vec": {
           "name": "Nectr GreenPower TOU - Citipower - October 2026 (Citipower)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:ff051ff7313743f634f527e4762c6e8c3dfd02d2bd537f342097b3cd76ea1315",
@@ -2083,7 +2380,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:31e197e5037cc355719bc7952e4cd14c6ec21191d9d0add173882854d558b349",
+              "checksum": "sha256:57693028496af726e9294c1f5216baefc88fff66d923579da4b3b8568980fe44",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2092,9 +2389,12 @@
         "nectr-nec802183mr-vec-export": {
           "direction": "export",
           "name": "Nectr GreenPower TOU - Citipower - October 2026 (Citipower) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:78411dd8f4a2ec4af9d3db44186d73a4b0d8b8980648f6bf6e095a601c52c6f4",
+              "checksum": "sha256:187d5c539652c885f9cd17fdd6bfa5eea5ecc7cb556f870175405355394d172d",
               "effective_from": "2026-09-30",
               "effective_to": null
             }
@@ -2102,6 +2402,9 @@
         },
         "nectr-nec802185mr-vec": {
           "name": "Nectr GreenPower TOU - Jemena - October 2026 (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:72543e2fac4a1f699dab3176c65e8b6f99e6333c1700d15e44b76f42a9abe341",
@@ -2109,7 +2412,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:9c0d2b71f2148d9fb0b1e0c6006add028f2a5ef2c324721dfeb467e81cd06ad2",
+              "checksum": "sha256:ae3bfb9a4553d753f9103e593ccac6884fedb12eeeef7b02a766ca09569d8f9f",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2118,9 +2421,12 @@
         "nectr-nec802185mr-vec-export": {
           "direction": "export",
           "name": "Nectr GreenPower TOU - Jemena - October 2026 (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:b44f6cd58745ad46c2f1adcf28f47142e38397ac562119c064d70f9afbd565fb",
+              "checksum": "sha256:555a79db25b77be12771c9b4608e57224fcb6530a75ec707d43ee284d1ea9961",
               "effective_from": "2026-09-30",
               "effective_to": null
             }
@@ -2128,6 +2434,9 @@
         },
         "nectr-nec802188mr-vec": {
           "name": "Nectr GreenPower TOU + CL - Powercor - October 2026 (Powercor)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:bb1c3efd0cf21ed4a6a840e3827fcdf6e9f946e7a4c03d1156a4f11ef1d8ef04",
@@ -2135,7 +2444,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:5596122bac8951f6870b677330fffca937ce2e1f30d14e42be57e650ca177098",
+              "checksum": "sha256:2485c69bb4489329628943914039ae7aa65cced7558ec7b39c8c4e8bf535e770",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2144,9 +2453,12 @@
         "nectr-nec802188mr-vec-export": {
           "direction": "export",
           "name": "Nectr GreenPower TOU + CL - Powercor - October 2026 (Powercor) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:98e20613cbf41780830a3bd6cdb34ad4afccfccdc705c902e0cfc19cb2c7ba02",
+              "checksum": "sha256:e03cbe25755ec68ef3fe6668792838f96b40c29f28681472931abccf1c5ac101",
               "effective_from": "2026-09-30",
               "effective_to": null
             }
@@ -2154,6 +2466,9 @@
         },
         "nectr-nec802189mr-vec": {
           "name": "Nectr GreenPower TOU - United Energy - October 2026 (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:9e064e5fbf1430aee9c1ca125793fe69b9d9c6312f4db3f5a53283f621aee478",
@@ -2161,7 +2476,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:489ac26e8003f314948bbe2f4cf1522718496660253ef20d3c45e6322f7f4d75",
+              "checksum": "sha256:eebf5e4890d6a5007b7a09a5a1b2b50e69b0c78c2e956d6d95085757792ed648",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2170,9 +2485,12 @@
         "nectr-nec802189mr-vec-export": {
           "direction": "export",
           "name": "Nectr GreenPower TOU - United Energy - October 2026 (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:b78ad40c9635d7eaa5751449d6ef7882a37d2c63c7a6cae602d344f77ed39957",
+              "checksum": "sha256:b111d56fe89d55d8b2dbc8f45371bd208ccecd324199cf1d87db6f7201ad89c9",
               "effective_from": "2026-09-30",
               "effective_to": null
             }
@@ -2180,6 +2498,9 @@
         },
         "nectr-ntr1042706mre2-eme": {
           "name": "Battery Evening Export TOU + CL 1 - November 2026 (Essential Energy + Essential Energy Standard + Essential Energy Far West)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:2c40f121b808277c490aa18270a0e12fcb03d6f2e9f6fa9488450ff222f0a582",
@@ -2187,7 +2508,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:91cb84f128722fa28271f27e2436e0e25c29b757bba1c8679d06eca36c5569d1",
+              "checksum": "sha256:9972f6d479daa378e27a3ecd2e814a211c802850a3588bdbbd449aef3b6bffed",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2196,9 +2517,12 @@
         "nectr-ntr1042706mre2-eme-export": {
           "direction": "export",
           "name": "Battery Evening Export TOU + CL 1 - November 2026 (Essential Energy + Essential Energy Standard + Essential Energy Far West) export",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:ed5e325be1afca95e160675eacc4696490fcdafd81e79da05e26827ad5b6f1ec",
+              "checksum": "sha256:4db2ea24239737925da74f36c96df43c51e6cf049427e8c7811047e227ff18ad",
               "effective_from": "2026-11-09",
               "effective_to": null
             }
@@ -2206,9 +2530,12 @@
         },
         "nectr-ntr1042711mre1-eme": {
           "name": "Battery Evening Export TOU - November 2026 (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:9a6dc7a524e12a68cdb58d6e557415ea5c09150985409d0b70975832b4fd2f0c",
+              "checksum": "sha256:4046e74db3a2833dd90fe56f7528ac0e15f05291ec2e0b69de8f84d65b0d50bc",
               "effective_from": "2026-11-25",
               "effective_to": null
             }
@@ -2217,9 +2544,12 @@
         "nectr-ntr1042711mre1-eme-export": {
           "direction": "export",
           "name": "Battery Evening Export TOU - November 2026 (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:4c949988d605204a4aca6d23f08049a7273d1286f9074ce2739379ed2199a1f3",
+              "checksum": "sha256:0e01f4568266d4603515ea2192f32ee83ba5d1dea5e9bd9f3e21df7d9e7e7823",
               "effective_from": "2026-11-25",
               "effective_to": null
             }
@@ -2227,9 +2557,12 @@
         },
         "nectr-ntr1042712mre1-eme": {
           "name": "Battery Evening Export TOU + CL 1 - November 2026 (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:91c183af5d5528ff8830bacdcf32903d93746550414b6d74e9f3e9acf01cda62",
+              "checksum": "sha256:f57053fbd87b11b37532d82d1b6f264fe1b3be23d931970f774f3261cc67612c",
               "effective_from": "2026-11-25",
               "effective_to": null
             }
@@ -2238,9 +2571,12 @@
         "nectr-ntr1042712mre1-eme-export": {
           "direction": "export",
           "name": "Battery Evening Export TOU + CL 1 - November 2026 (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:e1b99422c2de80b407fe9cb4653c72f9e64541cd6ff74a45d3195025a17d1b5d",
+              "checksum": "sha256:21d6c12ec98436840e371d06ff6471396df8795b31c5fbeeb4f41099ae885ecd",
               "effective_from": "2026-11-25",
               "effective_to": null
             }
@@ -2248,9 +2584,12 @@
         },
         "nectr-ntr1042713mre1-eme": {
           "name": "Battery Evening Export TOU + CL 2 - November 2026 (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:e24ef2d8be57be2116f33b0b723de8d02b8ff2ed3b0914cac84ef2e4118ae7f7",
+              "checksum": "sha256:1046bc4b48de186f7edf4b257e8923eccb3b238e1c9f3905b8c8f751993d9e68",
               "effective_from": "2026-11-25",
               "effective_to": null
             }
@@ -2259,9 +2598,12 @@
         "nectr-ntr1042713mre1-eme-export": {
           "direction": "export",
           "name": "Battery Evening Export TOU + CL 2 - November 2026 (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:8d49ccf612313f01a19ef26663462b90991affbdf4764b807e14889fa2ad23f3",
+              "checksum": "sha256:fbf1ffe48fda39818febf64d353d6c4e4b597e597883518c88bde760398d6190",
               "effective_from": "2026-11-25",
               "effective_to": null
             }
@@ -2269,9 +2611,12 @@
         },
         "nectr-ntr1154734mre1-eme": {
           "name": "Nectr GreenPower - August 2026 (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:00e04ff275dcba60e43488e8a70ae2edbbd25db573185a44f2b61e11e398efe0",
+              "checksum": "sha256:5b3e64d161c002aeb82c1e64a8de69f49c4467692c74281998ff5da47d07f51e",
               "effective_from": "2026-08-07",
               "effective_to": null
             }
@@ -2279,9 +2624,12 @@
         },
         "nectr-ntr1154735mre1-eme": {
           "name": "Nectr GreenPower + CL 1 - August 2026 (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:ca88e1dde49d635bcd9936e6439158e7e317a7ed9fe5ac13e2248f8d8c7a25f8",
+              "checksum": "sha256:7d5df6e7de6a367cd853778294f953d90493f4c44b32714d24e41023bf85c0cf",
               "effective_from": "2026-08-07",
               "effective_to": null
             }
@@ -2289,9 +2637,12 @@
         },
         "nectr-ntr1154736mre1-eme": {
           "name": "Nectr GreenPower + CL 2 - August 2026 (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:af76b432a33d087d0863be9a171b4269b1d6f62bebb1321ce6b316e63f45c121",
+              "checksum": "sha256:94a526f1eee6bcfa6ba8fc0f13fe3c0b8921865d6cb9a6a37f66123a058b0f63",
               "effective_from": "2026-08-07",
               "effective_to": null
             }
@@ -2304,6 +2655,9 @@
       "tariffs": {
         "origin-or2811883mr-vec": {
           "name": "Origin Night Shift - Oct'26 (Time of Use) (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:5fbe67d50c4076a8d43863a0dedc6d9741adb831dafee77fe31965867b4b1312",
@@ -2311,7 +2665,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:fdc2a7514c159de7a0e596a5618bf5198bcd1380dcfcb667b7f5d0c08445ed06",
+              "checksum": "sha256:e184e6036f8c9904980a89ea197f4d20887f8e17b8a3d384eb2c3309c0159d61",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2320,9 +2674,12 @@
         "origin-or2811883mr-vec-export": {
           "direction": "export",
           "name": "Origin Night Shift - Oct'26 (Time of Use) (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:adc9857126d389b69cffd073c9f2df48f6b87ecdfd1ddf94345c31e85f1cbe3b",
+              "checksum": "sha256:cf387bfe6d5d58af7461d165a5b62d4c1b93f3109c18dda5bd7f505ce2784fea",
               "effective_from": "2026-10-29",
               "effective_to": null
             }
@@ -2330,6 +2687,9 @@
         },
         "origin-or2811887mr-vec": {
           "name": "Origin Night Shift - Oct'26 (Time of Use) (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:dbf3d31ecbb6fc0cb6c6391996396f870742e64fd57f76e0e0c2e88ee94bdb2e",
@@ -2337,7 +2697,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:89d0a58c5b8e702f525b03fcdbc8809ca1aae64a3fa644bdec91e3e069acd20b",
+              "checksum": "sha256:a8fe7414c912e2cd49619b5a1648bda6cf3f4c7746a47357b88d131441c74177",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2346,9 +2706,12 @@
         "origin-or2811887mr-vec-export": {
           "direction": "export",
           "name": "Origin Night Shift - Oct'26 (Time of Use) (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:cb132b3e66c35d7362b90b3d984cdced70d521b69ed681031974310968a379fb",
+              "checksum": "sha256:04a1decd46fad7d1b8cc49258f48759d3e50cc03427cf057d98046f3f44b387e",
               "effective_from": "2026-10-29",
               "effective_to": null
             }
@@ -2356,9 +2719,12 @@
         },
         "origin-ori1133145mre2-eme": {
           "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:95924bd0b05d2f1dd5809cdafd04fe43f7f5b271ef068ec58c8b9a26f25b1f1a",
+              "checksum": "sha256:77877389b41eb91dd96a8f80b686b018dd78972c09d039dc2b3f417ceef2d7dd",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2367,9 +2733,12 @@
         "origin-ori1133145mre2-eme-export": {
           "direction": "export",
           "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:6e8ebd17bf050f2d827ae3622cd2ba5c62302e9bf50bbc60c7716696ba38679e",
+              "checksum": "sha256:188d318b4da7b8f24dc58f6ec2a6c0505cb9b844384e01a6e27df35e72ba4395",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2377,9 +2746,12 @@
         },
         "origin-ori1133159mre2-eme": {
           "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:4224f67b536fe98bc1fa999c183c777508957ef1227048cfeb1722bf268fc0f5",
+              "checksum": "sha256:ffd2694d166d141aed9f258ba61036bc3c8790bc9eedbb4f7c6c39f8b5038feb",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2388,9 +2760,12 @@
         "origin-ori1133159mre2-eme-export": {
           "direction": "export",
           "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:56590bd5dfa5a490fc881071452d6570afe88e902e6dcf456ff541b0bac7d07d",
+              "checksum": "sha256:e72ab9c96f2fbe8e188365059b30edaa9cb014271f9433804838ecdb0c5aef64",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2398,9 +2773,12 @@
         },
         "origin-ori1133160mre2-eme": {
           "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:a4fd72ead274a94e6fe3787bc597f8e0db18ae9aa1ee44ffef7a78f1512fdccb",
+              "checksum": "sha256:5395c980feca76f7e7fcd46fd94743373001d0c95144e7d1434f9c64de179981",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2409,9 +2787,12 @@
         "origin-ori1133160mre2-eme-export": {
           "direction": "export",
           "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:4f1dca0caf762836b000ba794b0b298ddb0abcc1152a01c953e7c3586a244f9f",
+              "checksum": "sha256:ae2233817a17826c9ce3765588b8bdab5815890728fa9e27a4f2bd555e164ce6",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2419,9 +2800,12 @@
         },
         "origin-ori1133162mre2-eme": {
           "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:acb76613de83e5cc666004e3b1b92af6b053ba608a64e8b481ce7aee02267fa2",
+              "checksum": "sha256:2a25a36f123231a4f2750953faf9d969626041afb6ec576bf08441da6443facd",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2430,9 +2814,12 @@
         "origin-ori1133162mre2-eme-export": {
           "direction": "export",
           "name": "Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:d7802caffc4c5274368235d9db60e4fdc7d51a2ebe726655e27afde2d28214b1",
+              "checksum": "sha256:e588e5555adbe64c0870cc87c0352fb68e2c76721900289e414aecc43c61c822",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2440,6 +2827,9 @@
         },
         "origin-ori1206293mre1-eme": {
           "name": "Origin Battery Earner (Ausgrid)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:8b88696e55ae980ab1b72e8afa94cd2178be3d0ce6dfa7f1268a182482e7edc3",
@@ -2447,7 +2837,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:15be5881c8cb298e6d732a2676ed1cfaf894bf05450d5371540cd3168aa595bd",
+              "checksum": "sha256:258ea36337704da269c0e3f8f3a7872fa352f5818b1b8e4db2303afd3ec6e617",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2456,9 +2846,12 @@
         "origin-ori1206293mre1-eme-export": {
           "direction": "export",
           "name": "Origin Battery Earner (Ausgrid) export",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:7a9580d3b00555e9317b3f8e1a10bcb556539814db13d922e066fa0adcee696b",
+              "checksum": "sha256:bea4b8331eb7d15ae003833f49882a1e292c9a2a505d3b10ff0c1ca42af85870",
               "effective_from": "2026-10-27",
               "effective_to": null
             }
@@ -2466,6 +2859,9 @@
         },
         "origin-ori1206306mre1-eme": {
           "name": "Origin Battery Earner (Essential Energy + Essential Energy Standard + Essential Energy Far West)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:aa9a794afdd4da927a4ce223e9f224358f0d0780e191d4bb11746034ae5907a9",
@@ -2473,7 +2869,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:eef3811b91fe20ce8cc26347381758a296cc1937400c49414d61725d924d7da6",
+              "checksum": "sha256:659baf550f4ea033802e408f2f509e26c9689301e6f4e289c5e5e3a2fe692db2",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2482,9 +2878,12 @@
         "origin-ori1206306mre1-eme-export": {
           "direction": "export",
           "name": "Origin Battery Earner (Essential Energy + Essential Energy Standard + Essential Energy Far West) export",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:07416638794927b1ce847b3657637e6fa5905fa858f105f462d172d3d65639fb",
+              "checksum": "sha256:39af3b153ad2178e4f5885f931ccf7ec87dc2a7c33f1e4434b774e8c4a607b59",
               "effective_from": "2026-10-27",
               "effective_to": null
             }
@@ -2497,6 +2896,9 @@
       "tariffs": {
         "powershop-pod803031mr-vec": {
           "name": "Switch Saver (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:453aa4f54b481d327cda6be59a8f44eb28b9f9370eab66a9ae8ae832c93b6dcb",
@@ -2504,7 +2906,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:1079630af4f79f452cf93a8bd5390a8156d423869d48e5b07e717c5403c438ab",
+              "checksum": "sha256:259101e354b84f25752c54b6668adb872f023d0d16dc8121b4ee8a591659b0a3",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2513,9 +2915,12 @@
         "powershop-pod803031mr-vec-export": {
           "direction": "export",
           "name": "Switch Saver (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:d8e057802fa511192671884b138b7530095129cc9062ccbc6cb8af84073c1dfa",
+              "checksum": "sha256:347996e00cdb9893f0807e2de27299de357ba9a1093959a42383d00b31f20434",
               "effective_from": "2026-09-30",
               "effective_to": null
             }
@@ -2523,6 +2928,9 @@
         },
         "powershop-pod803038mr-vec": {
           "name": "Switch Saver (Powercor)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:ef4b30b352d97a7ab84fcf405dc9e4a562506ab7f056c24047dbb09e909f0eb9",
@@ -2530,7 +2938,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:1de8fd89cf52fa2d1e4aae49bf4294109ca57761497779cfe44ac18ff962d340",
+              "checksum": "sha256:fb703fd1fab991a7b7d7ab3bb3a36b04c509c2ed568154af635c8fc9b73a3f65",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2539,9 +2947,12 @@
         "powershop-pod803038mr-vec-export": {
           "direction": "export",
           "name": "Switch Saver (Powercor) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:60666810586d905145d78ea647e7f3b422a8e7361c6fe1619f3dfd4c069a0537",
+              "checksum": "sha256:fd4af0c92c7893c8861f3ab711999d269c7f838ac8a194c332a573a1848658b9",
               "effective_from": "2026-09-30",
               "effective_to": null
             }
@@ -2549,6 +2960,9 @@
         },
         "powershop-psh1060223mre3-eme": {
           "name": "Power House (Essential Energy + Essential Energy Standard + Essential Energy Far West)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:d4c08492ba68a6eaff22bec7fd1942739b8350b78b5044599248a3dfbd9729c8",
@@ -2556,7 +2970,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:aa29cd094a488a31a35d17ab94c014dac3fcad28a035d63d0b96af685ceaff4f",
+              "checksum": "sha256:1d7f8b85e41c875be897353256f3d0c88ed8ff7ce9af56d43dc690c6fd737729",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2565,9 +2979,12 @@
         "powershop-psh1060223mre3-eme-export": {
           "direction": "export",
           "name": "Power House (Essential Energy + Essential Energy Standard + Essential Energy Far West) export",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:cf2b1c815ad3b6bf2ff942fcf483be664d5025b31cf775a400c41724f4013e47",
+              "checksum": "sha256:fe800fc85d2404e6d17741a6767cebf2e6a615839e483715377081987d844696",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2575,9 +2992,12 @@
         },
         "powershop-psh1060368mre3-eme": {
           "name": "Switch Saver (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:77d04d3e57b5c5ae016d02e65bd0f067757dff9c01feede9f5dffd6997379a1f",
+              "checksum": "sha256:f1dbc96f4a74c9e7f3560f7a96f3885f39531cc000cc43cb420c993dcf745b8c",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2586,9 +3006,12 @@
         "powershop-psh1060368mre3-eme-export": {
           "direction": "export",
           "name": "Switch Saver (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:adf0a50ff716fa0f82e51ef636727580675178f04daf94e8519d47451a0ef46c",
+              "checksum": "sha256:357aab5396643b9c5f345cc98202115d8ff97ca99fd5263f42d4ed2b59eda069",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2596,9 +3019,12 @@
         },
         "powershop-psh1060369mre3-eme": {
           "name": "Switch Saver (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:04c368e206a12d049b25bcc3272fac6011058fcbaabaec7eecc8e1f61d440261",
+              "checksum": "sha256:f58f4364734096966f5441c29680ccf44163faf24e663ec16487ad1008231b82",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2607,9 +3033,12 @@
         "powershop-psh1060369mre3-eme-export": {
           "direction": "export",
           "name": "Switch Saver (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:36df9cb77ca84fe8783913fe694dc75dba2f249682fc1ceacba6ce16a0330bb2",
+              "checksum": "sha256:b1da1a8a9169cd8e97850a6e72d0f7064734758e026b82cd5acba52cd0b1d33a",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2617,9 +3046,12 @@
         },
         "powershop-psh1060370mre2-eme": {
           "name": "Power House (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:97c010bb74bf5441a61153ac563ca2a4f3f255661f1a92204128dc18e123e681",
+              "checksum": "sha256:e8e7e2d521f5f214fc2001f23816fadf0a6183975f54c05158ea3a760783e664",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2628,9 +3060,12 @@
         "powershop-psh1060370mre2-eme-export": {
           "direction": "export",
           "name": "Power House (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:eee7873ade2fabe39d2ff004160faa2dbeec8f2673370116508b424e2db8baab",
+              "checksum": "sha256:c00bcc6b512ff989651ab82bc4271299e681be7c610c5509849dd204b3e95bc5",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2751,9 +3186,12 @@
       "tariffs": {
         "tango-tan1118935mre2-eme": {
           "name": "Home Select (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:0488be3b4dde7e492c2e4182247e63fe6c38d41569e938494f47d7b65be07238",
+              "checksum": "sha256:fcbce15f31aa746477d61900261d050ddcc8d37d957441ac835472cd86e79618",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2761,6 +3199,9 @@
         },
         "tango-tan804547mr-vec": {
           "name": "Bonus Booster (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:03ae23c196881ad4398dbb839ac2ca6aab211765389f8ced032f487f0e2e3da8",
@@ -2768,7 +3209,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:e0db42536b44a86d1f797c6a9d5fd32161d263063f8d3ddcf7275e50a3633d50",
+              "checksum": "sha256:4a39ef92e598470a233454229ecab7675ec50d8d06b4f73c6275c8af33f3a32f",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2777,9 +3218,12 @@
         "tango-tan804547mr-vec-export": {
           "direction": "export",
           "name": "Bonus Booster (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:68a5f242e9ce6208a8e1853dd07699e11b8cfcfe5eefc307594dd7b28580c3d2",
+              "checksum": "sha256:5a1c732626bd733862d20694ea7d4ee1789b46a907be70fb74c5618eebcb6407",
               "effective_from": "2026-09-28",
               "effective_to": null
             }
@@ -2787,6 +3231,9 @@
         },
         "tango-tan804558mr-vec": {
           "name": "Bonus Booster (Powercor)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:025a4540176556e95d81fc318d193e4aaa4a3ae714a109f06779ca3cf4e1a452",
@@ -2794,7 +3241,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:b01cd288508f2934b018effb390bc34ab6536289adaa42265f5a015dcad7007f",
+              "checksum": "sha256:1a3ecec3c3a9b9b13528af7f8fce69464ad46d8952b2bcab3921b9375d464cfe",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2803,9 +3250,12 @@
         "tango-tan804558mr-vec-export": {
           "direction": "export",
           "name": "Bonus Booster (Powercor) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:102d52a41bd35da780affe76458c32a7d8523316910f4e6b0449e93101a8d62a",
+              "checksum": "sha256:f410dc8ea7fc611a910a46492e589137b5aef6c14b0e138f3e3ee962aceb0c16",
               "effective_from": "2026-09-28",
               "effective_to": null
             }
@@ -2813,6 +3263,9 @@
         },
         "tango-tan804560mr-vec": {
           "name": "Bonus Booster (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:764299a6e8e94aa9607f0d2bbbb8e5f06984488640edc4f67969c2c962dbef41",
@@ -2820,7 +3273,7 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:ff5a55e8a7ac796cf33a4613b75975d780e4776354af03148e3c8bbb8bd6e84f",
+              "checksum": "sha256:efc72c60c450b8ed71967366f58f45e2f1a505643d26e75f349c59406ee66243",
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -2829,9 +3282,12 @@
         "tango-tan804560mr-vec-export": {
           "direction": "export",
           "name": "Bonus Booster (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:777b4c05ba2e285728191dca501f0e8dfbc5d57f2fc94a9a6f9a23d5778aec65",
+              "checksum": "sha256:47feb416c821861252cee6b7e631c7eafa9dfc614c11a5816a84da323508be1f",
               "effective_from": "2026-09-28",
               "effective_to": null
             }
@@ -2839,9 +3295,12 @@
         },
         "tango-tan918711mre3-eme": {
           "name": "Home Select (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:7f41cb1bc939e20c0144f60b827a3d4cd18d592dab5e33e23f474f73fd5eeefd",
+              "checksum": "sha256:2c8dc5e2aa729436850bd7d02082500b6967c10e838e55a86fd33d34e152c660",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2849,9 +3308,12 @@
         },
         "tango-tan918714mre3-eme": {
           "name": "Home Select (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:2c84c92374fcb4266482075fdf3910f9fd2eb0c39274d86dd58613586f658da2",
+              "checksum": "sha256:f3cee93d60902e482b74e7c81ec6374f2c4e4c685b791de79f7041f7229b9b91",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2859,9 +3321,12 @@
         },
         "tango-tan918721mre3-eme": {
           "name": "Home Select (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:e5049829d086935a263f3617a72133bd35d7ea28e9f44d197d581efa9c9fb3b7",
+              "checksum": "sha256:d5f02104a4072e5a7ede4a0ade15f627b1dc9ee56402e2c5d4e6e602d9e768d9",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2869,9 +3334,12 @@
         },
         "tango-tan918722mre3-eme": {
           "name": "Home Select (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:09f2c192b9fd045cc737b8228d553223f0a477ffd78615e2e576fa4b17a19cdc",
+              "checksum": "sha256:66994f20d8f5ee578e9fa762a8e458aad020a2615ca2bfacaa14ce4bbb5bb123",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2879,9 +3347,12 @@
         },
         "tango-tan918723mre3-eme": {
           "name": "Home Select (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:d566d7b9f871cd65a7fe76e42a3db81acfc74685ff1502d1bdc690a8040ce242",
+              "checksum": "sha256:80709c24c55739fceb30850cc3b43997e386857987acbb0aae8f59de9ecb8d4e",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2889,9 +3360,12 @@
         },
         "tango-tan919358mre3-eme": {
           "name": "Home Select (Endeavour)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:4eafcecca6c0804f4eb40bd96d404848ddcafa3ebd7c9d58f23e550615e17adf",
+              "checksum": "sha256:636d37c21ed6568889eb67679625e4cfc019905e3cae5e7453c28ad53bc1ede8",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -2899,9 +3373,12 @@
         },
         "tango-tan919360mre3-eme": {
           "name": "Home Select (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+          "regions": [
+            "AU-NSW"
+          ],
           "revisions": {
             "1": {
-              "checksum": "sha256:940c2c43eb507be693045b118311d383564430c32cdc54292cc93f887bb02193",
+              "checksum": "sha256:4757bf9bf7ea8dd075a38c0fade963c15a50189735b536939b4db584745f648d",
               "effective_from": "2026-10-01",
               "effective_to": null
             }
