@@ -866,23 +866,47 @@
       "name": "Good Energy",
       "supplier_page": "https://www.goodenergy.co.uk/good-energy-tariffs/",
       "tariffs": {
-        "18m-exclusive-renewal-fix-nov26": {
-          "name": "Good Energy 18m Exclusive Renewal Fix Nov26",
+        "18m-exclusive-renewal-fix-jan27": {
+          "name": "Good Energy 18m Exclusive Renewal Fix Jan27",
+          "replaces": "good-energy/18m-exclusive-renewal-fix-nov26",
           "revisions": {
             "1": {
-              "checksum": "sha256:df4e05b51eec2fc27edf4927460ccb9a487d91ffaef7161b700ab7f43b18f6cf",
-              "effective_from": "2026-11-05",
+              "checksum": "sha256:fbebc3c38cade7c62cf17a0eb87c4fbd6f87ee778f950060b14534d174e15890",
+              "effective_from": "2026-12-22",
               "effective_to": null
+            }
+          }
+        },
+        "18m-exclusive-renewal-fix-nov26": {
+          "name": "Good Energy 18m Exclusive Renewal Fix Nov26",
+          "replaced_by": "good-energy/18m-exclusive-renewal-fix-jan27",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:18e5e0b9338a929f6440be8927f935ad9df0f351183c3877544de3875f60248f",
+              "effective_from": "2026-11-05",
+              "effective_to": "2026-12-22"
             }
           }
         },
         "18m-fix-dec26": {
           "name": "Good Energy 18m Fix Dec26",
+          "replaced_by": "good-energy/18m-fix-jan27",
           "replaces": "good-energy/18m-fix-nov26",
           "revisions": {
             "1": {
-              "checksum": "sha256:7302c2e5aca705010bbf2144a7c8aff7b8908cd024f660b6b08abc3edbcf8430",
+              "checksum": "sha256:29b34759c5bb320b3b06c6addb254d843291fc059486e1f97ff4d19101f3b8e7",
               "effective_from": "2026-11-25",
+              "effective_to": "2026-12-22"
+            }
+          }
+        },
+        "18m-fix-jan27": {
+          "name": "Good Energy 18m Fix Jan27",
+          "replaces": "good-energy/18m-fix-dec26",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c4a1fc0d1c72b031f540337c40ad60e2e8226bc728b21ec0b2eeca4de33693eb",
+              "effective_from": "2026-12-22",
               "effective_to": null
             }
           }
@@ -902,19 +926,35 @@
           "name": "Good Energy EV Charge Fix 12m Nov26",
           "revisions": {
             "1": {
-              "checksum": "sha256:be4d80f6d3938cda45e00b481fc164cda4c625b7de326fcbdf8fac5e438494ef",
+              "checksum": "sha256:3b1c81cc9bd66e5cec52cef1ddf89cc6cd6cddf64401bd244d1743f2db49a04e",
               "effective_from": "2026-10-30",
-              "effective_to": null
+              "effective_to": "2026-12-24"
             }
           }
         },
         "ev-charge-fix-18m-dec26": {
           "name": "Good Energy EV Charge Fix 18m Dec26",
+          "replaced_by": "good-energy/ev-charge-fix-18m-jan27",
           "revisions": {
             "1": {
-              "checksum": "sha256:13ff69347eacaa05de670110fe124bc01125c9359834b899401c2bbd272d1614",
+              "checksum": "sha256:48947bcbda35626be9b9bbe8269d54213bfb3129ea6a630569805b2fe0f11a16",
               "effective_from": "2026-11-25",
-              "effective_to": null
+              "effective_to": "2026-12-22"
+            }
+          }
+        },
+        "ev-charge-fix-18m-jan27": {
+          "name": "Good Energy EV Charge Fix 18m Jan27",
+          "replaces": "good-energy/ev-charge-fix-18m-dec26",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:72085e4adfe69966a6b627cf56aa0094732ee1120fd8d36ba44aee050adc4905",
+              "effective_from": "2026-12-22",
+              "effective_to": null,
+              "requires": [
+                "electric_vehicle",
+                "smart_meter"
+              ]
             }
           }
         },
@@ -933,9 +973,9 @@
           "name": "Good Energy Heat Pump Fix 12m Nov26",
           "revisions": {
             "1": {
-              "checksum": "sha256:0340aab6a94578aee41ee4a9abfe75ab2d6496ad0cfb4231df3aa47a8d3bb514",
+              "checksum": "sha256:6e1eda3c06188c830ca745b74b886717f140e608bb23c68df941e6fa2cbe74b2",
               "effective_from": "2026-10-23",
-              "effective_to": null
+              "effective_to": "2026-12-24"
             }
           }
         },
@@ -988,12 +1028,28 @@
         },
         "zapmap-exclusive-ev-bundle-dec26": {
           "name": "Zapmap Exclusive EV Bundle Dec26",
+          "replaced_by": "good-energy/zapmap-exclusive-ev-bundle-jan27",
           "replaces": "good-energy/zapmap-exclusive-ev-bundle-nov26",
           "revisions": {
             "1": {
-              "checksum": "sha256:50f241e3c895e445f311d1e8e91825777de2680ecbc339d111838a73aa53ea5f",
+              "checksum": "sha256:de33b5f4b012cdc694fdaf5c2c4be4c96dc3d27472fcf9cc3479db2a05278c1e",
               "effective_from": "2026-11-25",
-              "effective_to": null
+              "effective_to": "2026-12-23"
+            }
+          }
+        },
+        "zapmap-exclusive-ev-bundle-jan27": {
+          "name": "Zapmap Exclusive EV Bundle Jan27",
+          "replaces": "good-energy/zapmap-exclusive-ev-bundle-dec26",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d9f679c4d35c0b2ed805fd142b692a9fd3fda256b7b87a01efb4b6d958aac782",
+              "effective_from": "2026-12-23",
+              "effective_to": null,
+              "requires": [
+                "electric_vehicle",
+                "smart_meter"
+              ]
             }
           }
         },

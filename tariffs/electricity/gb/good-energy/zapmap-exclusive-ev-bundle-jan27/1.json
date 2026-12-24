@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "name": "Zapmap Exclusive EV Bundle Jan27",
+  "provider": "Good Energy",
+  "requires": [
+    "electric_vehicle",
+    "smart_meter"
+  ],
+  "effective_from": "2026-12-23",
+  "source": {
+    "id": "sca21a158da",
+    "url": "https://powercompare.org/country/gb/electricity/"
+  },
+  "replaces": "good-energy/zapmap-exclusive-ev-bundle-dec26",
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "00:00-05:00",
+      "name": "Off-peak"
+    }
+  ],
+  "areas": {
+    "a": {
+      "label": "Eastern England (A)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.4014"
+      },
+      "region": "GSP-A",
+      "standing": "0.5926"
+    },
+    "b": {
+      "label": "East Midlands (B)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.3726"
+      },
+      "region": "GSP-B",
+      "standing": "0.5993"
+    },
+    "c": {
+      "label": "London (C)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.4033"
+      },
+      "region": "GSP-C",
+      "standing": "0.4788"
+    },
+    "d": {
+      "label": "Merseyside and North Wales (D)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.4118"
+      },
+      "region": "GSP-D",
+      "standing": "0.7302"
+    },
+    "e": {
+      "label": "West Midlands (E)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.3747"
+      },
+      "region": "GSP-E",
+      "standing": "0.6479"
+    },
+    "f": {
+      "label": "North East England (F)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.3799"
+      },
+      "region": "GSP-F",
+      "standing": "0.7006"
+    },
+    "g": {
+      "label": "North West England (G)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.39"
+      },
+      "region": "GSP-G",
+      "standing": "0.5694"
+    },
+    "h": {
+      "label": "Southern England (H)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.4023"
+      },
+      "region": "GSP-H",
+      "standing": "0.5884"
+    },
+    "j": {
+      "label": "South East England (J)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.4022"
+      },
+      "region": "GSP-J",
+      "standing": "0.6103"
+    },
+    "k": {
+      "label": "South Wales (K)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.3903"
+      },
+      "region": "GSP-K",
+      "standing": "0.6413"
+    },
+    "l": {
+      "label": "South Western England (L)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.3973"
+      },
+      "region": "GSP-L",
+      "standing": "0.6573"
+    },
+    "m": {
+      "label": "Yorkshire (M)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.4014"
+      },
+      "region": "GSP-M",
+      "standing": "0.6798"
+    },
+    "n": {
+      "label": "Southern Scotland (N)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.3935"
+      },
+      "region": "GSP-N",
+      "standing": "0.6918"
+    },
+    "p": {
+      "label": "Northern Scotland (P)",
+      "rates": {
+        "Off-peak": "0.075",
+        "Peak": "0.3786"
+      },
+      "region": "GSP-P",
+      "standing": "0.6417"
+    }
+  }
+}
