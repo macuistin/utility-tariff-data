@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "name": "Residential Enhanced Time of Day (D1.2)",
+  "provider": "DTE Electric",
+  "timezone": "America/Detroit",
+  "regions": [
+    "US-MI"
+  ],
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2026-09-01",
+  "source": {
+    "id": "s282e064f8d",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "Michigan sales tax",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "energy_by_band"
+              },
+              "power_supply_cost_recovery": {
+                "amount": "0.01877",
+                "kind": "per_kwh"
+              },
+              "service_charge": {
+                "amount": "8.5",
+                "kind": "per_period",
+                "per": "month",
+                "share": "whole"
+              },
+              "surcharges": {
+                "amount": "0.011374",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "percent": "4"
+        },
+        "low_income_fund": {
+          "amount": "1.5",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Winter off-peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "11:00-19:00",
+      "name": "Winter on-peak"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Summer off-peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "11:00-19:00",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "Summer on-peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Summer off-peak": "0.15182",
+        "Summer on-peak": "0.25929",
+        "Winter off-peak": "0.14967",
+        "Winter on-peak": "0.23413"
+      },
+      "standing": "0"
+    }
+  }
+}

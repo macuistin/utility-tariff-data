@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-23
 
 # Electricity tariffs: status of every country
 
@@ -16,6 +16,7 @@ Last updated: 2026-12-02
 | Bermuda | BM | partial | 2026-11-18 | [BM](bm/STATUS.md) |
 | Bosnia and Herzegovina | BA | partial | 2026-12-01 | [BA](ba/STATUS.md) |
 | Brazil | BR | partial | 2026-11-18 | [BR](br/STATUS.md) |
+| Brunei | BN | partial | 2026-12-23 | [BN](bn/STATUS.md) |
 | Bulgaria | BG | partial | 2026-11-26 | [BG](bg/STATUS.md) |
 | Cameroon | CM | partial | 2026-11-18 | [CM](cm/STATUS.md) |
 | Canada | CA | partial | 2026-11-17 | [CA](ca/STATUS.md) |
@@ -30,6 +31,7 @@ Last updated: 2026-12-02
 | Ecuador | EC | partial | 2026-12-02 | [EC](ec/STATUS.md) |
 | Egypt | EG | partial | 2026-12-18 | [EG](eg/STATUS.md) |
 | Estonia | EE | partial | 2026-12-01 | [EE](ee/STATUS.md) |
+| Eswatini | SZ | partial | 2026-12-23 | [SZ](sz/STATUS.md) |
 | Ethiopia | ET | partial | 2026-11-27 | [ET](et/STATUS.md) |
 | Finland | FI | partial | 2026-12-01 | [FI](fi/STATUS.md) |
 | France | FR | partial | 2026-11-11 | [FR](fr/STATUS.md) |
@@ -37,6 +39,7 @@ Last updated: 2026-12-02
 | Germany | DE | partial | 2026-11-24 | [DE](de/STATUS.md) |
 | Ghana | GH | partial | 2026-11-27 | [GH](gh/STATUS.md) |
 | Greece | GR | partial | 2026-11-27 | [GR](gr/STATUS.md) |
+| Guyana | GY | partial | 2026-12-23 | [GY](gy/STATUS.md) |
 | Iceland | IS | partial | 2026-11-18 | [IS](is/STATUS.md) |
 | India | IN | partial | 2026-11-18 | [IN](in/STATUS.md) |
 | Hungary | HU | partial | 2026-12-02 | [HU](hu/STATUS.md) |

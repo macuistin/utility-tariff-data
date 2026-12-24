@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "name": "Residential Non-Transmitting Meter (RSM)",
+  "provider": "Consumers Energy",
+  "timezone": "America/Detroit",
+  "regions": [
+    "US-MI"
+  ],
+  "requires": [
+    "non_smart_meter"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "s282e064f8d",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "Michigan sales tax",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy_1": {
+                "bands": [
+                  "June to September"
+                ],
+                "blocks": {
+                  "block1": {
+                    "from_kwh": "0",
+                    "price": "0.176329",
+                    "upto_kwh": "600"
+                  },
+                  "block2": {
+                    "from_kwh": "600",
+                    "price": "0.245237"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month"
+              },
+              "energy_2": {
+                "bands": [
+                  "October to May"
+                ],
+                "blocks": {
+                  "block1": {
+                    "from_kwh": "0",
+                    "price": "0.176329"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month"
+              },
+              "power_supply_cost_recovery": {
+                "amount": "0.01456",
+                "kind": "per_kwh"
+              },
+              "service_charge": {
+                "amount": "8",
+                "kind": "per_period",
+                "per": "month",
+                "share": "whole"
+              },
+              "surcharges": {
+                "amount": "0.014397",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "percent": "4"
+        },
+        "low_income_fund": {
+          "amount": "1.5",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "October to May"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "June to September"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "June to September": "0.176329",
+        "October to May": "0.176329"
+      },
+      "standing": "0"
+    }
+  }
+}

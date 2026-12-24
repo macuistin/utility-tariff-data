@@ -1,11 +1,11 @@
-Last updated: 2026-12-22
+Last updated: 2026-12-24
 
 # United States: electricity tariff status
 
 [All countries](../STATUS.md)
 
-- Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.
-- Held: 168 providers and 573 tariffs. 572 current, 0 upcoming, 1 ended, as of the date above.
+- Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.
+- Held: 170 providers and 581 tariffs. 580 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -205,6 +205,10 @@ Last updated: 2026-12-22
 | Constellation Newenergy Inc | Simple Switch 7, CenterPoint Houston | import | Current | 2026-12-09 | open | 1 | 2026-12-09 | s27e907fdee |
 | Constellation Newenergy Inc | Simple Switch 7, Oncor | import | Current | 2026-12-02 | open | 3 | 2026-12-16 | s27e907fdee |
 | Constellation Newenergy Inc | Simple Switch 7, TNMP | import | Current | 2026-12-02 | open | 2 | 2026-12-16 | s27e907fdee |
+| Consumers Energy | Residential Nighttime Savers (RPM) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s282e064f8d |
+| Consumers Energy | Residential Non-Transmitting Meter (RSM) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s282e064f8d |
+| Consumers Energy | Residential Smart Hours (RSH) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s282e064f8d |
+| Consumers Energy | Residential Summer On-Peak Basic (RSP) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s282e064f8d |
 | Cuivre River Electric Coop Inc | Residential | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | l4c5297c2e6 |
 | Cullman Electric Cooperative | Residential Rate Class | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | l9ec372fd15 |
 | Dakota Electric Association | Residential member rates, final rates | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | l83fbff537c |
@@ -272,6 +276,10 @@ Last updated: 2026-12-22
 | Discount Power | Saver 7, TNMP | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | la9eb2c2bed |
 | Dominion Energy South Carolina | Rate 8 Residential Service | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | la6b5e2d8e9 |
 | Virginia Electric and Power Company (Dominion Energy Virginia) | Schedule 1 Residential Service | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | l65b8c23b84 |
+| DTE Electric | Residential Enhanced Time of Day (D1.2) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | s282e064f8d |
+| DTE Electric | Residential Non-Transmitting Meter (D1) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | s282e064f8d |
+| DTE Electric | Residential Overnight Savers (D1.13) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | s282e064f8d |
+| DTE Electric | Residential Standard Time of Day (D1.11) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | s282e064f8d |
 | Duke Energy Florida | Rate Schedule RS-1 Residential Service (Sheet 6.120) | import | Current | 2026-09-01 | open | 4 | 2026-12-17 | l0d1d5a8437 |
 | Duke Energy Kentucky | Rate RS Residential Service (Sheet 30) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | l9c29c5ccf3 |
 | Entergy Mississippi Inc | Residential Service Single Phase (RS-40C) | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | lec224ca21d |

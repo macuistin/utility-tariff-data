@@ -1,10 +1,10 @@
-Last updated: 2026-12-18
+Last updated: 2026-12-24
 
 # Spain: electricity tariff status
 
 [All countries](../STATUS.md)
 
-- Coverage: partial. Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Only the energy prices by period are held, with VAT and the electricity tax on them. The power term, priced per kW of contracted power per year and billed by the day, is not held, nor are the meter rental, the social bonus financing and promotions, so a bill is short of those. Indexed offers (PVPC), offers with the supplier's own hours, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.
+- Coverage: partial. Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Plan revisions from late November 2026 hold the energy prices by period, the power term (priced per kW of contracted power per year and billed by the day), the regulated single-phase meter rental, the social bonus financing, the electricity tax and VAT. Earlier revisions, and plans that ended without a newer one, hold the energy prices, the electricity tax and VAT only, so a bill for those is short. Promotions, indexed offers (PVPC), offers with the supplier's own hours, three-phase and owned meters, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.
 - Held: 30 providers and 70 tariffs. 58 current, 0 upcoming, 12 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |

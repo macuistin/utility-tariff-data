@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "country": "GY",
+  "currency": "GYD",
+  "timezone": "America/Guyana",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "Only the residential rate of Guyana Power and Light for homes using more than 75 kWh: a fixed charge, taken as monthly, and one price per kWh. Electricity is zero-rated for VAT. The life line rate for smaller homes is not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

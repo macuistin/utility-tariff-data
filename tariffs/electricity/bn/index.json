@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "country": "BN",
+  "currency": "BND",
+  "timezone": "Asia/Brunei",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "Only the residential tariff (Tariff A) of the Department of Electrical Services, four blocks in force since 2012. The blocks are taken as monthly, which the page does not say. No fixed charge or tax is stated for households.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}

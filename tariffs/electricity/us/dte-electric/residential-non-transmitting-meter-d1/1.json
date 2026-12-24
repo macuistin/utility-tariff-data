@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "name": "Residential Non-Transmitting Meter (D1)",
+  "provider": "DTE Electric",
+  "timezone": "America/Detroit",
+  "regions": [
+    "US-MI"
+  ],
+  "requires": [
+    "non_smart_meter"
+  ],
+  "effective_from": "2026-09-01",
+  "source": {
+    "id": "s282e064f8d",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "Michigan sales tax",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy_1": {
+                "bands": [
+                  "All day"
+                ],
+                "blocks": {
+                  "block1": {
+                    "from_kwh": "0",
+                    "price": "0.18508",
+                    "upto_kwh": "17"
+                  },
+                  "block2": {
+                    "from_kwh": "17",
+                    "price": "0.19807"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "day"
+              },
+              "power_supply_cost_recovery": {
+                "amount": "0.01877",
+                "kind": "per_kwh"
+              },
+              "service_charge": {
+                "amount": "8.5",
+                "kind": "per_period",
+                "per": "month",
+                "share": "whole"
+              },
+              "surcharges": {
+                "amount": "0.011406",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "percent": "4"
+        },
+        "low_income_fund": {
+          "amount": "1.5",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.18508"
+      },
+      "standing": "0"
+    }
+  }
+}

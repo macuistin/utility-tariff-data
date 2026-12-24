@@ -5,7 +5,7 @@
   "timezone": "America/New_York",
   "vat_percent": "0",
   "availability": "partial",
-  "reason": "Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices, so a bill carries no tax line. The United States keeps four main time zones, so a tariff names its own.",
+  "reason": "Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.",
   "inputs": {
     "bill_start_day": {
       "default": 1,
@@ -3858,6 +3858,75 @@
         }
       }
     },
+    "consumers-energy": {
+      "name": "Consumers Energy",
+      "tariffs": {
+        "residential-nighttime-savers-rpm": {
+          "name": "Residential Nighttime Savers (RPM)",
+          "regions": [
+            "US-MI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:11198184975429f765d7a77352d24e3fcd97e696984daad840dd7cc33c9fa0da",
+              "effective_from": "2026-10-01",
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
+            }
+          }
+        },
+        "residential-non-transmitting-meter-rsm": {
+          "name": "Residential Non-Transmitting Meter (RSM)",
+          "regions": [
+            "US-MI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3faab5b364d19775f4ca3e23cc948c35246bc8ab38e2bc102d0ac1ba3505b27a",
+              "effective_from": "2026-10-01",
+              "effective_to": null,
+              "requires": [
+                "non_smart_meter"
+              ]
+            }
+          }
+        },
+        "residential-smart-hours-rsh": {
+          "name": "Residential Smart Hours (RSH)",
+          "regions": [
+            "US-MI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:55061202eff8b2494033dcca389cdd60eda35b4334f3cab8dc9c5fd9d8a98c3c",
+              "effective_from": "2026-10-01",
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
+            }
+          }
+        },
+        "residential-summer-on-peak-rsp": {
+          "name": "Residential Summer On-Peak Basic (RSP)",
+          "regions": [
+            "US-MI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:842063f9f4bd2b4c36726bf6688c5d5db3a7fb95ab12c23ac04511220e654a48",
+              "effective_from": "2026-10-01",
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
+            }
+          }
+        }
+      }
+    },
     "cuivre-river-electric-coop-inc": {
       "name": "Cuivre River Electric Coop Inc",
       "supplier_page": "https://www.cuivre.com/residential",
@@ -4837,6 +4906,75 @@
               "checksum": "sha256:40b39c57b678b9b9cdeb8c94242a224f0228cd457a27918a972ed414e240b3d2",
               "effective_from": "2026-11-01",
               "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "dte-electric": {
+      "name": "DTE Electric",
+      "tariffs": {
+        "residential-enhanced-tou-d1-2": {
+          "name": "Residential Enhanced Time of Day (D1.2)",
+          "regions": [
+            "US-MI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5f3e2a4d8ec5ea2bcb6addaf29e59e20050973104a1da9bcdc541be03e487871",
+              "effective_from": "2026-09-01",
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
+            }
+          }
+        },
+        "residential-non-transmitting-meter-d1": {
+          "name": "Residential Non-Transmitting Meter (D1)",
+          "regions": [
+            "US-MI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1ae0f682458c38b63cd049d2a7680cfc85a4f3e6d7c245a1a5b53e82415e7173",
+              "effective_from": "2026-09-01",
+              "effective_to": null,
+              "requires": [
+                "non_smart_meter"
+              ]
+            }
+          }
+        },
+        "residential-overnight-savers-d1-13": {
+          "name": "Residential Overnight Savers (D1.13)",
+          "regions": [
+            "US-MI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:63c307d410f8c40d79328a38d20d65eea5b5c18e749fe226882b28139b2652d9",
+              "effective_from": "2026-09-01",
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
+            }
+          }
+        },
+        "residential-standard-tou-d1-11": {
+          "name": "Residential Standard Time of Day (D1.11)",
+          "regions": [
+            "US-MI"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:508f54ede02f6365fb5bb7dbfe31c591687b250f5b83467bd2d415df988fbf5c",
+              "effective_from": "2026-09-01",
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         }
