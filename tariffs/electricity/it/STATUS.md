@@ -1,4 +1,4 @@
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 # Italy: electricity tariff status
 
@@ -519,10 +519,10 @@ Last updated: 2026-12-23
 | NWG ENERGIA S.P.A. SOCIETÀ BENEFIT | NWG Energia Placet Fissa Energia Elettrica Domestico, F1 F23, Residence, registered home | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | NWG ENERGIA S.P.A. SOCIETÀ BENEFIT | NWG Energia Placet Fissa Energia Elettrica Domestico, F1 F23, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
 | NWG ENERGIA S.P.A. SOCIETÀ BENEFIT | NWG Energia Placet Fissa Energia Elettrica Domestico, Other homes | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s9eccef641d |
-| Octopus Energy Italia | Octopus Fissa 12M, Residence, registered home | import | Current | 2026-11-26 | open | 5 | 2026-12-15 | l07031d97c8 |
-| Octopus Energy Italia | Octopus Fissa 12M, Other homes | import | Current | 2026-11-29 | open | 3 | 2026-12-15 | l07031d97c8 |
-| Octopus Energy Italia | Octopus Fissa 24M, Residence, registered home | import | Current | 2026-11-26 | open | 4 | 2026-12-15 | l07031d97c8 |
-| Octopus Energy Italia | Octopus Fissa 24M, Other homes | import | Current | 2026-11-29 | open | 2 | 2026-12-15 | l07031d97c8 |
+| Octopus Energy Italia | Octopus Fissa 12M, Residence, registered home | import | Current | 2026-11-26 | open | 6 | 2026-12-24 | l07031d97c8 |
+| Octopus Energy Italia | Octopus Fissa 12M, Other homes | import | Current | 2026-11-29 | open | 4 | 2026-12-24 | l07031d97c8 |
+| Octopus Energy Italia | Octopus Fissa 24M, Residence, registered home | import | Current | 2026-11-26 | open | 5 | 2026-12-24 | l07031d97c8 |
+| Octopus Energy Italia | Octopus Fissa 24M, Other homes | import | Current | 2026-11-29 | open | 3 | 2026-12-24 | l07031d97c8 |
 | Octopus Energy Italia | PLACET Fissa Domestico, Residence, registered home | import | Current | 2026-11-26 | open | 2 | 2026-11-29 | l07031d97c8 |
 | Octopus Energy Italia | PLACET Fissa Domestico, Other homes | import | Current | 2026-11-29 | open | 1 | 2026-11-29 | l07031d97c8 |
 | OCTOPUS ENERGY ITALIA SRL | Octopus Energy PLACET Fissa Energia Elettrica Domestico, Residence, registered home | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s9eccef641d |
