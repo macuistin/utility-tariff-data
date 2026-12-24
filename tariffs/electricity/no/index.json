@@ -1388,6 +1388,11 @@
               "checksum": "sha256:eec1fee0d177b901d11d0c88ee2cc12a34ec29ca0522f555e180640106950389",
               "effective_from": "2026-11-24",
               "effective_to": "2026-12-16"
+            },
+            "2": {
+              "checksum": "sha256:2be6e3875d887d4d483b31f19c037fff6a5b8453e63eaf08df1ef2854425a944",
+              "effective_from": "2026-12-24",
+              "effective_to": null
             }
           }
         },
@@ -2684,6 +2689,11 @@
             "1": {
               "checksum": "sha256:3554f2971434e32c59c118afc45905c0c5da54829323557399b81b675033bd95",
               "effective_from": "2026-11-16",
+              "effective_to": "2026-12-22"
+            },
+            "2": {
+              "checksum": "sha256:858ade8ce60453d72a50061bd529b0d5cd4d13a0db6625925d406260fe627c99",
+              "effective_from": "2026-12-22",
               "effective_to": null
             }
           }
@@ -2695,6 +2705,11 @@
             "1": {
               "checksum": "sha256:3412a0f51e7b80f00454281240f7e091311bf9aa3914a79ed6f4c1f3143c0a6d",
               "effective_from": "2026-11-16",
+              "effective_to": "2026-12-22"
+            },
+            "2": {
+              "checksum": "sha256:bfe1562d55699d4cf4fc3cfe330b559a96db1d11cc000dfc65ed2957beb542bf",
+              "effective_from": "2026-12-22",
               "effective_to": null
             }
           }
@@ -2706,6 +2721,11 @@
             "1": {
               "checksum": "sha256:b3480ea05307ccbf546d92dac7fcaae5dde5d2395172162a58fbab8dbb9074f7",
               "effective_from": "2026-11-16",
+              "effective_to": "2026-12-22"
+            },
+            "2": {
+              "checksum": "sha256:530bed75512beb62b8a3c49d2c2245088406a872f5eaba76df93106751116bdd",
+              "effective_from": "2026-12-22",
               "effective_to": null
             }
           }
@@ -4230,9 +4250,9 @@
           "name": "Fornybar Energi - Spotpris",
           "revisions": {
             "1": {
-              "checksum": "sha256:cbcdef2ddbf6aafc598de2b4d7513cff3f8d8d51aef14a7a9bbb64525eb570b7",
+              "checksum": "sha256:bdfe7c9cdf0ba15be90c20fe1ebb7401339c2d482b0fbe3b08f7220ff1d0c515",
               "effective_from": "2026-11-28",
-              "effective_to": null
+              "effective_to": "2026-12-24"
             }
           }
         },
@@ -4514,6 +4534,11 @@
             "4": {
               "checksum": "sha256:b46c309c71044de1ffb67a0a4998c6b885ddfc072f55212cf2a04e4373d34e10",
               "effective_from": "2026-12-14",
+              "effective_to": "2026-12-21"
+            },
+            "5": {
+              "checksum": "sha256:b5c97b3eea9a1a2e06260a2034512807560b80a588cf6c0562f6060cec406258",
+              "effective_from": "2026-12-21",
               "effective_to": null
             }
           }
@@ -4546,6 +4571,11 @@
             "2": {
               "checksum": "sha256:5dd36dbeeda2628bad7ac281091b46109bca56f305dec242b51bcece104a213c",
               "effective_from": "2026-12-14",
+              "effective_to": "2026-12-21"
+            },
+            "3": {
+              "checksum": "sha256:d5ad3a7c22929cc5d00dc6d41b39f96b53e54af787ba75240e62eff86e180a07",
+              "effective_from": "2026-12-21",
               "effective_to": null
             }
           }
@@ -4984,9 +5014,12 @@
           "name": "Smart strømavtale - Elbil",
           "revisions": {
             "1": {
-              "checksum": "sha256:2e2831dd2366a208826c2ce196ccf202c680acf595958f19ef58e3a7bb69d229",
+              "checksum": "sha256:f3c6e97eccd7cc8c4312ed31ada7e65a5f1fb1c8aa1056814f31a9776238137f",
               "effective_from": "2026-11-28",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "electric_vehicle"
+              ]
             }
           }
         }
@@ -5251,6 +5284,11 @@
             "2": {
               "checksum": "sha256:d0e773bfd53c9b554639b2c8b90e7c9c404a0a18d08bcc41a647a728c34112f5",
               "effective_from": "2026-12-16",
+              "effective_to": "2026-12-22"
+            },
+            "3": {
+              "checksum": "sha256:b84e60325c1cf641ba292bf9e6a2c777cf76d2281db3485fbca5e8fb8db136fa",
+              "effective_from": "2026-12-22",
               "effective_to": null
             }
           }

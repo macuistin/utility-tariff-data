@@ -3,6 +3,9 @@
   "name": "Smart strømavtale - Elbil",
   "provider": "Tibber",
   "component": "supply",
+  "requires": [
+    "electric_vehicle"
+  ],
   "effective_from": "2026-11-28",
   "source": {
     "id": "l6038efe539",

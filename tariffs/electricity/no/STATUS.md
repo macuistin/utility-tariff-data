@@ -1,4 +1,4 @@
-Last updated: 2026-12-17
+Last updated: 2026-12-24
 
 # Norway: electricity tariff status
 
@@ -98,7 +98,7 @@ Last updated: 2026-12-17
 | Fitjar Kraftlag SA | Solstraum (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6038efe539 |
 | Fitjar Kraftlag SA | Spot time for time | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | FJELLNETT AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
-| Fjordkraft AS | Forutsigbar Strømpris | import | Ended | 2026-11-24 | 2026-12-16 | 1 | 2026-11-24 | l6038efe539 |
+| Fjordkraft AS | Forutsigbar Strømpris | import | Current | 2026-11-24 | open | 2 | 2026-12-24 | l6038efe539 |
 | Fjordkraft AS | Garantistrøm | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | l6038efe539 |
 | Fjordkraft AS | Garantistrøm Nord | import | Current | 2026-11-24 | open | 2 | 2026-12-16 | l413a3c3428 |
 | Fjordkraft AS | Spotpris Nord | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
@@ -202,9 +202,9 @@ Last updated: 2026-12-17
 | Ishavskraft AS | Spotpris privat n | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l413a3c3428 |
 | Ishavskraft AS | Spotpris privat s | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Ishavskraft AS | Spotpris Sør | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
-| Istad Kraft AS | Istad Fast 1 år | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | l1cf94b0707 |
-| Istad Kraft AS | Istad Fast 2 år | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | l1cf94b0707 |
-| Istad Kraft AS | Istad Fast 3 år | import | Current | 2026-11-16 | open | 1 | 2026-11-16 | l1cf94b0707 |
+| Istad Kraft AS | Istad Fast 1 år | import | Current | 2026-11-16 | open | 2 | 2026-12-22 | l1cf94b0707 |
+| Istad Kraft AS | Istad Fast 2 år | import | Current | 2026-11-16 | open | 2 | 2026-12-22 | l1cf94b0707 |
+| Istad Kraft AS | Istad Fast 3 år | import | Current | 2026-11-16 | open | 2 | 2026-12-22 | l1cf94b0707 |
 | Istad Kraft AS | Istad Kraft Web | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Istad Kraft AS | Istad Lokal | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Istad Kraft AS | Istad Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
@@ -319,7 +319,7 @@ Last updated: 2026-12-17
 | REN Røros Strøm AS | Ren Strøm  | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | REN Røros Strøm AS | Røros spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | RK Energi og Fiber As | Elbilavtale - Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
-| RK Energi og Fiber As | Fornybar Energi - Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
+| RK Energi og Fiber As | Fornybar Energi - Spotpris | import | Ended | 2026-11-28 | 2026-12-24 | 1 | 2026-11-28 | l6038efe539 |
 | RK Energi og Fiber As | Markedskraft - Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | RK Energi og Fiber As | Plusskundeavtale (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6038efe539 |
 | RK NETT AS | Nettleie husholdning, Telemark | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
@@ -340,9 +340,9 @@ Last updated: 2026-12-17
 | Smart Energi | Spot Time | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Smart Energi | Varmepumpestrøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Sodvin AS | Fastpris 1 år | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l1cf94b0707 |
-| Sodvin AS | Fastprisavtale Private NO3 12 mnd | import | Current | 2026-11-23 | open | 4 | 2026-12-14 | l1cf94b0707 |
+| Sodvin AS | Fastprisavtale Private NO3 12 mnd | import | Current | 2026-11-23 | open | 5 | 2026-12-21 | l1cf94b0707 |
 | Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Ended | 2026-11-23 | 2026-12-07 | 2 | 2026-12-01 | l1cf94b0707 |
-| Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Current | 2026-12-07 | open | 2 | 2026-12-14 | l1cf94b0707 |
+| Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Current | 2026-12-07 | open | 3 | 2026-12-21 | l1cf94b0707 |
 | Sodvin AS | Sodvin Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Sodvin AS | VIP timespot  | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | SØR AURDAL ENERGI AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
@@ -392,7 +392,7 @@ Last updated: 2026-12-17
 | UVDAL KRAFTFORSYNING SA | Nettleie husholdning, Buskerud | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | VANG ENERGIVERK AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | VANG ENERGIVERK AS | Nettleie husholdning, Vestland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
-| Varanger KraftMarked AS | Fastpris 1 år | import | Current | 2026-08-28 | open | 2 | 2026-12-16 | l413a3c3428 |
+| Varanger KraftMarked AS | Fastpris 1 år | import | Current | 2026-08-28 | open | 3 | 2026-12-22 | l413a3c3428 |
 | Varanger KraftMarked AS | Fastpris 2 år | import | Current | 2026-08-28 | open | 1 | 2026-08-28 | l413a3c3428 |
 | Varanger KraftMarked AS | Solstrøm (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l413a3c3428 |
 | Varanger KraftMarked AS | Spotavtale | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
