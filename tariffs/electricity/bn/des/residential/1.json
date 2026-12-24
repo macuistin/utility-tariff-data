@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "name": "Residential (Tariff A)",
+  "provider": "Department of Electrical Services",
+  "effective_from": "2012-01-01",
+  "source": {
+    "id": "s84497c42b1",
+    "url": "https://powercompare.org/country/bn/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.01",
+              "upto_kwh": "600"
+            },
+            "block2": {
+              "from_kwh": "600",
+              "price": "0.08",
+              "upto_kwh": "2000"
+            },
+            "block3": {
+              "from_kwh": "2000",
+              "price": "0.1",
+              "upto_kwh": "4000"
+            },
+            "block4": {
+              "from_kwh": "4000",
+              "price": "0.12"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.01"
+      },
+      "standing": "0"
+    }
+  }
+}

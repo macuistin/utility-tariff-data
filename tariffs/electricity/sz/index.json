@@ -32,5 +32,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "eec": {
+      "name": "Eswatini Electricity Company",
+      "tariffs": {
+        "s1-domestic": {
+          "name": "S1 Domestic",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7cc1baadbe616dba08152d9b9bf134209f589d3e0eb1bb81fff37f670030417d",
+              "effective_from": "2026-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

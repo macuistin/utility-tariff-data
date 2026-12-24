@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "name": "Residential, over 75 kWh",
+  "provider": "Guyana Power and Light",
+  "effective_from": "2021-04-11",
+  "source": {
+    "id": "s9248971c78",
+    "url": "https://powercompare.org/country/gy/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "fixed": {
+          "amount": "351.04",
+          "kind": "per_period",
+          "per": "month",
+          "share": "days_in_period"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "43.43"
+      },
+      "standing": "0"
+    }
+  }
+}

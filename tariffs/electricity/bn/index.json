@@ -32,5 +32,21 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "des": {
+      "name": "Department of Electrical Services",
+      "tariffs": {
+        "residential": {
+          "name": "Residential (Tariff A)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:db967c1c2eead56638a248a50910bf5447a4d328da9d88928fd6a89f0683dab9",
+              "effective_from": "2012-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }
