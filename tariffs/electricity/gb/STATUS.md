@@ -1,11 +1,11 @@
-Last updated: 2026-12-17
+Last updated: 2026-12-24
 
 # United Kingdom: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 12 providers and 173 tariffs. 72 current, 0 upcoming, 101 ended, as of the date above.
+- Held: 12 providers and 177 tariffs. 72 current, 0 upcoming, 105 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -164,19 +164,23 @@ Last updated: 2026-12-17
 | Utility Warehouse | Fixed 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | lcef045b220 |
 | Utility Warehouse | Fixed 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | lc37681ab9b |
 | Utility Warehouse | Fixed 106 | import | Ended | 2026-12-02 | 2026-12-16 | 1 | 2026-12-02 | la88de75cf3 |
-| Utility Warehouse | Fixed 108 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s1e5db75b17 |
+| Utility Warehouse | Fixed 108 | import | Ended | 2026-12-16 | 2026-12-23 | 1 | 2026-12-16 | s1e5db75b17 |
+| Utility Warehouse | Fixed 109 | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s1e5db75b17 |
 | Utility Warehouse | Fixed Essentials 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | l5fd8192ac6 |
 | Utility Warehouse | Fixed Essentials 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | l3c15c58716 |
 | Utility Warehouse | Fixed Essentials 106 | import | Ended | 2026-12-02 | 2026-12-16 | 1 | 2026-12-02 | lc4eaccc741 |
-| Utility Warehouse | Fixed Essentials 108 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s1e5db75b17 |
+| Utility Warehouse | Fixed Essentials 108 | import | Ended | 2026-12-16 | 2026-12-23 | 1 | 2026-12-16 | s1e5db75b17 |
+| Utility Warehouse | Fixed Essentials 109 | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s1e5db75b17 |
 | Utility Warehouse | Fixed Saver 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | lc24c6ddc4f |
 | Utility Warehouse | Fixed Saver 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | l538ab322d7 |
 | Utility Warehouse | Fixed Saver 106 | import | Ended | 2026-12-02 | 2026-12-16 | 1 | 2026-12-02 | lb81cf5affc |
-| Utility Warehouse | Fixed Saver 108 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s1e5db75b17 |
+| Utility Warehouse | Fixed Saver 108 | import | Ended | 2026-12-16 | 2026-12-23 | 1 | 2026-12-16 | s1e5db75b17 |
+| Utility Warehouse | Fixed Saver 109 | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s1e5db75b17 |
 | Utility Warehouse | Fixed Start 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | lba8d0c720f |
 | Utility Warehouse | Fixed Start 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | ldb8729ed81 |
 | Utility Warehouse | Fixed Start 106 | import | Ended | 2026-12-02 | 2026-12-16 | 1 | 2026-12-02 | l638d37441d |
-| Utility Warehouse | Fixed Start 108 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s1e5db75b17 |
+| Utility Warehouse | Fixed Start 108 | import | Ended | 2026-12-16 | 2026-12-23 | 1 | 2026-12-16 | s1e5db75b17 |
+| Utility Warehouse | Fixed Start 109 | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s1e5db75b17 |
 | Utility Warehouse | Smart Export Guarantee Bundle (UW energy plus two or more services) | export | Current | 2024-10-01 | open | 1 | 2024-10-01 | l788e9fdac2 |
 | Utility Warehouse | Smart Export Guarantee Standard (anyone) | export | Current | 2022-05-01 | open | 1 | 2022-05-01 | l788e9fdac2 |
 | Utility Warehouse | Variable Double Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | lc4f0c9c58d |

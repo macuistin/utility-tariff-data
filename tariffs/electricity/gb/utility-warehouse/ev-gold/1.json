@@ -3,6 +3,10 @@
   "name": "EV Gold",
   "provider": "Utility Warehouse",
   "timezone": "UTC",
+  "requires": [
+    "electric_vehicle",
+    "smart_meter"
+  ],
   "effective_from": "2026-10-01",
   "source": {
     "id": "l3647a3896a",
