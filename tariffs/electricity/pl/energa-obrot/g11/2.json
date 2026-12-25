@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "name": "G11, Energa-Operator network",
+  "provider": "Energa-Obrót",
+  "effective_from": "2027-01-01",
+  "effective_to": "2027-12-31",
+  "source": {
+    "id": "s8947d87971",
+    "url": "https://powercompare.org/country/pl/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "1-phase-1200-2800": {
+      "label": "G11, single-phase supply, 1,200 to 2,800 kWh a year",
+      "rates": {
+        "All day": "0.88961"
+      },
+      "standing": "1.020164"
+    },
+    "1-phase-500-1200": {
+      "label": "G11, single-phase supply, 500 to 1,200 kWh a year",
+      "rates": {
+        "All day": "0.88961"
+      },
+      "standing": "0.794301"
+    },
+    "1-phase-over-2800": {
+      "label": "G11, single-phase supply, over 2,800 kWh a year",
+      "rates": {
+        "All day": "0.88961"
+      },
+      "standing": "1.246027"
+    },
+    "1-phase-under-500": {
+      "label": "G11, single-phase supply, under 500 kWh a year",
+      "rates": {
+        "All day": "0.88961"
+      },
+      "standing": "0.596384"
+    },
+    "3-phase-1200-2800": {
+      "label": "G11, three-phase supply, 1,200 to 2,800 kWh a year",
+      "rates": {
+        "All day": "0.88961"
+      },
+      "standing": "1.149699"
+    },
+    "3-phase-500-1200": {
+      "label": "G11, three-phase supply, 500 to 1,200 kWh a year",
+      "rates": {
+        "All day": "0.88961"
+      },
+      "standing": "0.923836"
+    },
+    "3-phase-over-2800": {
+      "label": "G11, three-phase supply, over 2,800 kWh a year",
+      "rates": {
+        "All day": "0.88961"
+      },
+      "standing": "1.375562"
+    },
+    "3-phase-under-500": {
+      "label": "G11, three-phase supply, under 500 kWh a year",
+      "rates": {
+        "All day": "0.88961"
+      },
+      "standing": "0.725918"
+    }
+  }
+}
