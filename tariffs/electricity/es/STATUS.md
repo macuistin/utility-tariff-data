@@ -1,11 +1,11 @@
-Last updated: 2026-12-24
+Last updated: 2026-12-25
 
 # Spain: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Plan revisions from late November 2026 hold the energy prices by period, the power term (priced per kW of contracted power per year and billed by the day), the regulated single-phase meter rental, the social bonus financing, the electricity tax and VAT. Earlier revisions, and plans that ended without a newer one, hold the energy prices, the electricity tax and VAT only, so a bill for those is short. Promotions, indexed offers (PVPC), offers with the supplier's own hours, three-phase and owned meters, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.
-- Held: 30 providers and 70 tariffs. 58 current, 0 upcoming, 12 ended, as of the date above.
+- Held: 30 providers and 70 tariffs. 61 current, 0 upcoming, 9 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -39,9 +39,9 @@ Last updated: 2026-12-24
 | estabanell.com | Tarifa con discriminación horaria | import | Current | 2026-11-01 | open | 3 | 2026-12-01 | sc3b69ae384 |
 | estabanell.com | Tarifa de luz 24 horas | import | Current | 2026-11-01 | open | 3 | 2026-12-01 | sc3b69ae384 |
 | fenieenergia.es | Fijo 3 Periodos 2.0TD | import | Ended | 2026-11-16 | 2026-12-17 | 2 | 2026-12-01 | lb774f290db |
-| fenieenergia.es | Fijo Energético 1P 2.0TD | import | Ended | 2026-12-01 | 2026-12-17 | 1 | 2026-12-01 | lb774f290db |
-| fenieenergia.es | Fijo Energético 3P 2.0TD | import | Ended | 2026-11-16 | 2026-12-17 | 2 | 2026-12-01 | lb774f290db |
-| fenieenergia.es | Fijo Uniprecio 2.0TD | import | Ended | 2026-12-01 | 2026-12-17 | 1 | 2026-12-01 | lb774f290db |
+| fenieenergia.es | Fijo Energético 1P 2.0TD | import | Current | 2026-12-01 | open | 2 | 2026-12-25 | sc3b69ae384 |
+| fenieenergia.es | Fijo Energético 3P 2.0TD | import | Current | 2026-11-16 | open | 3 | 2026-12-25 | sc3b69ae384 |
+| fenieenergia.es | Fijo Uniprecio 2.0TD | import | Current | 2026-12-01 | open | 2 | 2026-12-25 | sc3b69ae384 |
 | iberdrola.es | 2.0TD Plan Online 3 Precios (0-10kW) | import | Current | 2026-11-16 | open | 2 | 2026-11-29 | l4eaeb399f2 |
 | imaginaenergia.com | PLAN BASE NOCHE Y FINDES | import | Current | 2026-11-23 | open | 3 | 2026-12-10 | sc3b69ae384 |
 | imaginaenergia.com | PLAN BASE NOCHE Y FINDES 4-8 MWh | import | Current | 2026-11-23 | open | 2 | 2026-11-29 | l4eaeb399f2 |
@@ -65,11 +65,11 @@ Last updated: 2026-12-24
 | numinarion.com | Tarifa Honesta Premium | import | Current | 2026-11-26 | open | 1 | 2026-11-26 | lb774f290db |
 | numinarion.com | Tarifa Honesta Premium Plus | import | Current | 2026-11-26 | open | 1 | 2026-11-26 | lb774f290db |
 | numinarion.com | Tarifa Tranquilidad | import | Current | 2026-11-26 | open | 1 | 2026-11-26 | lb774f290db |
-| octopusenergy.es | OCTOPUS 3 | import | Current | 2026-10-02 | open | 4 | 2026-12-17 | sc3b69ae384 |
-| octopusenergy.es | OCTOPUS GO (Vehículo eléctrico) | import | Current | 2026-06-16 | open | 4 | 2026-12-17 | sc3b69ae384 |
-| octopusenergy.es | OCTOPUS RELAX | import | Current | 2026-07-27 | open | 4 | 2026-12-15 | sc3b69ae384 |
+| octopusenergy.es | OCTOPUS 3 | import | Current | 2026-10-02 | open | 5 | 2026-12-25 | sc3b69ae384 |
+| octopusenergy.es | OCTOPUS GO (Vehículo eléctrico) | import | Current | 2026-06-16 | open | 5 | 2026-12-25 | sc3b69ae384 |
+| octopusenergy.es | OCTOPUS RELAX | import | Current | 2026-07-27 | open | 5 | 2026-12-25 | sc3b69ae384 |
 | octopusenergy.es | Octopus Relax Dúo | import | Current | 2026-11-22 | open | 2 | 2026-12-17 | sc3b69ae384 |
-| octopusenergy.es | OCTOPUS SOLAR | import | Current | 2026-09-01 | open | 4 | 2026-12-15 | sc3b69ae384 |
+| octopusenergy.es | OCTOPUS SOLAR | import | Current | 2026-09-01 | open | 5 | 2026-12-25 | sc3b69ae384 |
 | papernest.es | Tarifa 24h | import | Current | 2026-09-01 | open | 2 | 2026-11-29 | l4eaeb399f2 |
 | qener.es | 2.0 TD Fija | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | l01094dff40 |
 | urusenergy.com | URUS 3P | import | Ended | 2026-11-01 | 2026-12-04 | 2 | 2026-11-29 | l4eaeb399f2 |
