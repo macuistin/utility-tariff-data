@@ -382,6 +382,14 @@
       "reason": "Only the residential rate of Guyana Power and Light for homes using more than 75 kWh: a fixed charge, taken as monthly, and one price per kWh. Electricity is zero-rated for VAT. The life line rate for smaller homes is not held.",
       "tariffs": 1
     },
+    "HN": {
+      "availability": "partial",
+      "checksum": "sha256:0565f543867144700c571d2f4495168cc8b5e75375540d97899a8bf921008b70",
+      "path": "hn/index.json",
+      "providers": 1,
+      "reason": "Only the residential tariff of the Empresa Nacional de Energía Eléctrica, from the regulator's page of the tariffs in force: a fixed monthly charge, a price for the first 50 kWh and another for the rest, revised each quarter. Sales tax on homes over a high monthly use and municipal street lighting are not held, so it is not a whole bill.",
+      "tariffs": 1
+    },
     "HR": {
       "availability": "partial",
       "checksum": "sha256:419880fdb04c6fe65e2907f2ef4f88e47bbb59decc4332c7e6afe9fad1b8af2f",
@@ -796,14 +804,14 @@
     },
     "TH": {
       "availability": "partial",
-      "checksum": "sha256:4ea962176007aa1155d81df0f68e0f61b4070e194ea3488234a40b0dcd5283e6",
+      "checksum": "sha256:fcfb9b9209d29c8bb17d981f6e40a5aa01fe28920e85490ca79ba43f557c444c",
       "complete_bill": true,
       "path": "th/index.json",
       "providers": 0,
-      "reason": "Only the normal residential rate (types 1.1 and 1.2) of the Metropolitan Electricity Authority, which serves Bangkok, Nonthaburi and Samut Prakan, from its tariff and Ft pages. A month of 150 kWh or less is priced by type 1.1 and a larger month by type 1.2. The automatic tariff adjustment (Ft) is read for the month of each run, and VAT of 7% is added, so the held bill is the whole bill: energy, service charge, Ft and VAT. The 7% is kept to 30 September 2027 by Royal Decree No. 807 B.E. 2569. The time-of-use rate, the free-electricity entitlement, and the Provincial Electricity Authority area (the rest of Thailand) are not held.",
+      "reason": "Only the normal residential rate of the two distributors is held: the Metropolitan Electricity Authority (Bangkok, Nonthaburi and Samut Prakan) and the Provincial Electricity Authority (every other province), from their tariff and Ft publications. A month of 150 kWh or less is priced by the small table and a larger month by the other; the authorities move a home between them after three months in a row, so a month near 150 kWh can differ from the bill. The automatic tariff adjustment (Ft) is read for the month of each run, and VAT of 7% is added, so the held bill is the whole bill: energy, service charge, Ft and VAT. The 7% is kept to 30 September 2027 by Royal Decree No. 807 B.E. 2569. The time-of-use rate and the free-electricity entitlement are not held.",
       "reason_local": {
         "language": "th",
-        "text": "มีเฉพาะอัตราปกติบ้านอยู่อาศัย (ประเภท 1.1 และ 1.2) ของการไฟฟ้านครหลวง ซึ่งให้บริการกรุงเทพมหานคร นนทบุรี และสมุทรปราการ จากหน้าอัตราค่าไฟฟ้าและค่า Ft ของ กฟน. เดือนที่ใช้ไม่เกิน 150 หน่วยคิดตามประเภท 1.1 และเดือนที่ใช้มากกว่านั้นคิดตามประเภท 1.2 ค่า Ft อ่านตามเดือนของการอัปเดตแต่ละครั้ง และบวกภาษีมูลค่าเพิ่ม 7% ยังไม่มีอัตราตามช่วงเวลา (TOU) สิทธิ์ใช้ไฟฟ้าฟรี และพื้นที่ของการไฟฟ้าส่วนภูมิภาค (ส่วนอื่นของประเทศ)"
+        "text": "มีเฉพาะอัตราปกติบ้านอยู่อาศัยของการไฟฟ้านครหลวง (กรุงเทพมหานคร นนทบุรี และสมุทรปราการ) และการไฟฟ้าส่วนภูมิภาค (จังหวัดอื่นทั้งหมด) จากประกาศอัตราค่าไฟฟ้าและค่า Ft เดือนที่ใช้ไม่เกิน 150 หน่วยคิดตามตารางผู้ใช้น้อย และเดือนที่ใช้มากกว่านั้นคิดตามอีกตาราง การไฟฟ้าจะเปลี่ยนประเภทหลังใช้ติดต่อกัน 3 เดือน เดือนที่ใช้ใกล้ 150 หน่วยจึงอาจต่างจากบิลจริง ค่า Ft อ่านตามเดือนของการอัปเดตแต่ละครั้ง และบวกภาษีมูลค่าเพิ่ม 7% ยังไม่มีอัตราตามช่วงเวลา (TOU) และสิทธิ์ใช้ไฟฟ้าฟรี"
       },
       "tariffs": 0
     },

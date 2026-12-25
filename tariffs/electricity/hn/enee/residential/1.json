@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "name": "Residential",
+  "provider": "Empresa Nacional de Energía Eléctrica",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "se43b2b88a4",
+    "url": "https://powercompare.org/country/hn/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "blocks": {
+            "block_1": {
+              "from_kwh": "0",
+              "price": "5.0031",
+              "upto_kwh": "50"
+            },
+            "block_2": {
+              "from_kwh": "50",
+              "price": "6.5102"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "fixed": {
+          "amount": "59.74",
+          "kind": "per_period",
+          "per": "month",
+          "share": "days_in_period"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "5.0031"
+      },
+      "standing": "0"
+    }
+  }
+}

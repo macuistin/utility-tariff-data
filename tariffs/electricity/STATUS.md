@@ -1,4 +1,4 @@
-Last updated: 2026-12-23
+Last updated: 2026-12-25
 
 # Electricity tariffs: status of every country
 
@@ -40,6 +40,7 @@ Last updated: 2026-12-23
 | Ghana | GH | partial | 2026-11-27 | [GH](gh/STATUS.md) |
 | Greece | GR | partial | 2026-11-27 | [GR](gr/STATUS.md) |
 | Guyana | GY | partial | 2026-12-23 | [GY](gy/STATUS.md) |
+| Honduras | HN | partial | 2026-12-25 | [HN](hn/STATUS.md) |
 | Iceland | IS | partial | 2026-11-18 | [IS](is/STATUS.md) |
 | India | IN | partial | 2026-11-18 | [IN](in/STATUS.md) |
 | Hungary | HU | partial | 2026-12-02 | [HU](hu/STATUS.md) |

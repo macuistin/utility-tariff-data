@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "country": "HN",
+  "currency": "HNL",
+  "timezone": "America/Tegucigalpa",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "Only the residential tariff of the Empresa Nacional de Energía Eléctrica, from the regulator's page of the tariffs in force: a fixed monthly charge, a price for the first 50 kWh and another for the rest, revised each quarter. Sales tax on homes over a high monthly use and municipal street lighting are not held, so it is not a whole bill.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {
+    "enee": {
+      "name": "Empresa Nacional de Energía Eléctrica",
+      "tariffs": {
+        "residential": {
+          "name": "Residential",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7240f57edcec969ac5af4d6a601a0ac8b4f82628db804150e63b17a682fdac77",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}
