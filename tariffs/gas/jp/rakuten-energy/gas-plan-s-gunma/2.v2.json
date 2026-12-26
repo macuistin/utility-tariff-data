@@ -1,0 +1,104 @@
+{
+  "schema": 2,
+  "name": "Gas Plan S, Gunma area (群馬地区)",
+  "provider": "Rakuten Energy (楽天エナジー)",
+  "service": "gas",
+  "regions": [
+    "JP-10"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s240821e443",
+    "url": "https://powercompare.org/country/jp/gas/"
+  },
+  "bill": {
+    "total": {
+      "drop_fraction": true,
+      "kind": "tax",
+      "mode": "included",
+      "name": "消費税",
+      "of": {
+        "cases": {
+          "band_1": {
+            "of": {
+              "kind": "sum",
+              "of": {
+                "basic": {
+                  "amount": "909",
+                  "kind": "per_period",
+                  "per": "month",
+                  "round": "none",
+                  "share": "days_in_period"
+                },
+                "energy": {
+                  "amount": "15.9696",
+                  "kind": "per_kwh",
+                  "round": "none"
+                }
+              },
+              "round": "none"
+            },
+            "upto_kwh": "300"
+          },
+          "band_2": {
+            "of": {
+              "kind": "sum",
+              "of": {
+                "basic": {
+                  "amount": "1446.1",
+                  "kind": "per_period",
+                  "per": "month",
+                  "round": "none",
+                  "share": "days_in_period"
+                },
+                "energy": {
+                  "amount": "14.2456",
+                  "kind": "per_kwh",
+                  "round": "none"
+                }
+              },
+              "round": "none"
+            },
+            "upto_kwh": "6250"
+          },
+          "band_3": {
+            "of": {
+              "kind": "sum",
+              "of": {
+                "basic": {
+                  "amount": "7762.3",
+                  "kind": "per_period",
+                  "per": "month",
+                  "round": "none",
+                  "share": "days_in_period"
+                },
+                "energy": {
+                  "amount": "13.236",
+                  "kind": "per_kwh",
+                  "round": "none"
+                }
+              },
+              "round": "none"
+            }
+          }
+        },
+        "kind": "by_total",
+        "limits": "month"
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "14.2456"
+      },
+      "standing": "0"
+    }
+  }
+}

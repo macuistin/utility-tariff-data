@@ -193,5 +193,118 @@
       "source": "https://energy.rakuten.co.jp/gas/terms/agreement-kanto.html"
     }
   },
-  "providers": {}
+  "providers": {
+    "rakuten-energy": {
+      "name": "Rakuten Energy (楽天エナジー)",
+      "tariffs": {
+        "gas-plan-s-gunma": {
+          "name": "Gas Plan S, Gunma area (群馬地区)",
+          "regions": [
+            "JP-10"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:72e4740fad54970d33981ddc4685342724ef31359c243e33d77550b979ebfdfd",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01",
+              "forms": {
+                "2": "sha256:c4884e06dec07deb23272bfa142bba7aacdabd69c202784b7e4666f8292812a6"
+              }
+            },
+            "2": {
+              "checksum": "sha256:bd4482804cbb901efe0ed796cccedc7a80032e5c3e1005c6536531aa2eadcbca",
+              "effective_from": "2027-01-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:9608c62084f9c168f9482abd6f2ec3c4f4fbff0d0161f84ece8f10b7eabe25db"
+              }
+            }
+          }
+        },
+        "gas-plan-s-kansai": {
+          "name": "Gas Plan S, Osaka area, Kansai Electric (関西電力)",
+          "regions": [
+            "JP-25",
+            "JP-26",
+            "JP-27",
+            "JP-28",
+            "JP-29"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:98b3559ece2862988784cb52712276ea609a0a4a27746e26019e5b5cf7a60b85",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01",
+              "forms": {
+                "2": "sha256:3bdd5e36de0e56a0334eaa377c133f01006aae6c163acfa8a3278a88bec0fd73"
+              }
+            },
+            "2": {
+              "checksum": "sha256:b9554820bb0382810dc25b44d7c559098978faf25ec652ee0645a9c211ad24d7",
+              "effective_from": "2027-01-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:6ee708aea5ec234c412514e74d3c23eaee867d54d4b5c24c9bed7adaee148622"
+              }
+            }
+          }
+        },
+        "gas-plan-s-toho": {
+          "name": "Gas Plan S, Nagoya area, Toho Gas (東邦ガス)",
+          "regions": [
+            "JP-21",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7b6ae9de1b21658df1eac6eef5569ee562c6295b2897bd3474601c00d636b4b2",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01",
+              "forms": {
+                "2": "sha256:9e2d6d1685b17c23dea5ec37cf4f6eb6c96774b5fbd7db76ad339463939aa076"
+              }
+            },
+            "2": {
+              "checksum": "sha256:7268cd710898c319dae985f985b50038748dfbe55cd7b11b9afea0a531dbb1f6",
+              "effective_from": "2027-01-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:cfd765f6adcd766496a0620ca9e42981c98c4e6a7176368ac9ea8a7c53f1fc6d"
+              }
+            }
+          }
+        },
+        "gas-plan-s-tokyo": {
+          "name": "Gas Plan S, Tokyo area (東京地区等)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f916b787e9fe456c14597517196f7a3ea74ab8f61fae4df2af7fcd225e2b71fe",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01",
+              "forms": {
+                "2": "sha256:1f6dbabcb8e8117836bfe08bbd812896cbb2f8807328c4fc010a607bcb48c7e6"
+              }
+            },
+            "2": {
+              "checksum": "sha256:850da3d186df2f56ca23b00868dc78efdfffd84c9f06600a21372e29b41fa377",
+              "effective_from": "2027-01-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:84238049a4f6a79ee1f386c52aa25720204f8610862a3fec5d33361a16ab2302"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
 }

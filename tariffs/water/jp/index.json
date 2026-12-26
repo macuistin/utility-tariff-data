@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "country": "JP",
+  "currency": "JPY",
+  "timezone": "Asia/Tokyo",
+  "vat_percent": "10",
+  "availability": "partial",
+  "reason": "Water and sewerage for households in the 23 wards of Tokyo with a 13, 20 or 25 mm pipe, from the Tokyo Waterworks page. Other areas and larger pipes are not held.",
+  "reason_local": {
+    "language": "ja",
+    "text": "東京23区の一般家庭（呼び径13・20・25ミリ）の水道料金と下水道料金を東京都水道局のページから読み取っています。他の地域と30ミリ以上は対象外です。"
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "消費税",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "regions": {
+    "JP-01": {
+      "name": "Hokkaido"
+    },
+    "JP-02": {
+      "name": "Aomori"
+    },
+    "JP-03": {
+      "name": "Iwate"
+    },
+    "JP-04": {
+      "name": "Miyagi"
+    },
+    "JP-05": {
+      "name": "Akita"
+    },
+    "JP-06": {
+      "name": "Yamagata"
+    },
+    "JP-07": {
+      "name": "Fukushima"
+    },
+    "JP-08": {
+      "name": "Ibaraki"
+    },
+    "JP-09": {
+      "name": "Tochigi"
+    },
+    "JP-10": {
+      "name": "Gunma"
+    },
+    "JP-11": {
+      "name": "Saitama"
+    },
+    "JP-12": {
+      "name": "Chiba"
+    },
+    "JP-13": {
+      "name": "Tokyo"
+    },
+    "JP-14": {
+      "name": "Kanagawa"
+    },
+    "JP-15": {
+      "name": "Niigata"
+    },
+    "JP-16": {
+      "name": "Toyama"
+    },
+    "JP-17": {
+      "name": "Ishikawa"
+    },
+    "JP-18": {
+      "name": "Fukui"
+    },
+    "JP-19": {
+      "name": "Yamanashi"
+    },
+    "JP-20": {
+      "name": "Nagano"
+    },
+    "JP-21": {
+      "name": "Gifu"
+    },
+    "JP-22": {
+      "name": "Shizuoka"
+    },
+    "JP-23": {
+      "name": "Aichi"
+    },
+    "JP-24": {
+      "name": "Mie"
+    },
+    "JP-25": {
+      "name": "Shiga"
+    },
+    "JP-26": {
+      "name": "Kyoto"
+    },
+    "JP-27": {
+      "name": "Osaka"
+    },
+    "JP-28": {
+      "name": "Hyogo"
+    },
+    "JP-29": {
+      "name": "Nara"
+    },
+    "JP-30": {
+      "name": "Wakayama"
+    },
+    "JP-31": {
+      "name": "Tottori"
+    },
+    "JP-32": {
+      "name": "Shimane"
+    },
+    "JP-33": {
+      "name": "Okayama"
+    },
+    "JP-34": {
+      "name": "Hiroshima"
+    },
+    "JP-35": {
+      "name": "Yamaguchi"
+    },
+    "JP-36": {
+      "name": "Tokushima"
+    },
+    "JP-37": {
+      "name": "Kagawa"
+    },
+    "JP-38": {
+      "name": "Ehime"
+    },
+    "JP-39": {
+      "name": "Kochi"
+    },
+    "JP-40": {
+      "name": "Fukuoka"
+    },
+    "JP-41": {
+      "name": "Saga"
+    },
+    "JP-42": {
+      "name": "Nagasaki"
+    },
+    "JP-43": {
+      "name": "Kumamoto"
+    },
+    "JP-44": {
+      "name": "Oita"
+    },
+    "JP-45": {
+      "name": "Miyazaki"
+    },
+    "JP-46": {
+      "name": "Kagoshima"
+    },
+    "JP-47": {
+      "name": "Okinawa"
+    }
+  },
+  "units": {
+    "water": {
+      "display": "m3"
+    }
+  },
+  "providers": {
+    "tokyo-waterworks": {
+      "name": "Tokyo Waterworks (東京都水道局)",
+      "tariffs": {
+        "household-13mm": {
+          "name": "Water and sewerage, 23 wards, 13 mm pipe",
+          "regions": [
+            "JP-13"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:48f13b2f5716883597ec7b7f578ce78ed437ff1e997f0fac0d3ec5bc7e74746f",
+              "effective_from": "2019-10-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:c36266bafe714275cee1fdbdc1461c84c6adbdc6a284ec346d38d3f0b3d72bca"
+              }
+            }
+          }
+        },
+        "household-20mm": {
+          "name": "Water and sewerage, 23 wards, 20 mm pipe",
+          "regions": [
+            "JP-13"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0dd2aa5558598bf052156f18f9f6903acc48d2b415cd93107fba6310a187816b",
+              "effective_from": "2019-10-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:f9f8f8b0928b1b0f448a2827332da5630bdd2336c2701760286e97f12c259018"
+              }
+            }
+          }
+        },
+        "household-25mm": {
+          "name": "Water and sewerage, 23 wards, 25 mm pipe",
+          "regions": [
+            "JP-13"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a0fbe93e47e3effb1af105b37c1ad3fb322fe9234a9d562a6099c2c845d4b0d4",
+              "effective_from": "2019-10-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:eee277b354ab239a1fe7df93bdb7067b9fa8ec7d16423f208c90b6edc5dff485"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

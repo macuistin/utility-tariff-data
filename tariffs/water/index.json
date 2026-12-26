@@ -33,6 +33,18 @@
       "reason": "The metered non-domestic water and wastewater charges of Uisce Éireann. Households pay no metered charge. Unmetered charges and trade effluent charges are not held.",
       "tariffs": 2
     },
+    "JP": {
+      "availability": "partial",
+      "checksum": "sha256:40d8753d535555afc96f36e3faa77bb05b4d65f87a3e7d214d892eca07a41120",
+      "path": "jp/index.json",
+      "providers": 1,
+      "reason": "Water and sewerage for households in the 23 wards of Tokyo with a 13, 20 or 25 mm pipe, from the Tokyo Waterworks page. Other areas and larger pipes are not held.",
+      "reason_local": {
+        "language": "ja",
+        "text": "東京23区の一般家庭（呼び径13・20・25ミリ）の水道料金と下水道料金を東京都水道局のページから読み取っています。他の地域と30ミリ以上は対象外です。"
+      },
+      "tariffs": 3
+    },
     "NO": {
       "availability": "partial",
       "checksum": "sha256:e35f01740d96a11d6d10a35ce92c8720e209d971abfa70bc07628032934022af",

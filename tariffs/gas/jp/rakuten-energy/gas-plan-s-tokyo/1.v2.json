@@ -1,0 +1,172 @@
+{
+  "schema": 2,
+  "name": "Gas Plan S, Tokyo area (東京地区等)",
+  "provider": "Rakuten Energy (楽天エナジー)",
+  "service": "gas",
+  "regions": [
+    "JP-08",
+    "JP-09",
+    "JP-11",
+    "JP-12",
+    "JP-13",
+    "JP-14"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s240821e443",
+    "url": "https://powercompare.org/country/jp/gas/"
+  },
+  "bill": {
+    "total": {
+      "drop_fraction": true,
+      "kind": "tax",
+      "mode": "included",
+      "name": "消費税",
+      "of": {
+        "cases": {
+          "band_1": {
+            "of": {
+              "kind": "sum",
+              "of": {
+                "basic": {
+                  "amount": "909",
+                  "kind": "per_period",
+                  "per": "month",
+                  "round": "none",
+                  "share": "days_in_period"
+                },
+                "energy": {
+                  "amount": "15.888",
+                  "kind": "per_kwh",
+                  "round": "none"
+                }
+              },
+              "round": "none"
+            },
+            "upto_kwh": "250"
+          },
+          "band_2": {
+            "of": {
+              "kind": "sum",
+              "of": {
+                "basic": {
+                  "amount": "1206",
+                  "kind": "per_period",
+                  "per": "month",
+                  "round": "none",
+                  "share": "days_in_period"
+                },
+                "energy": {
+                  "amount": "14.7",
+                  "kind": "per_kwh",
+                  "round": "none"
+                }
+              },
+              "round": "none"
+            },
+            "upto_kwh": "1000"
+          },
+          "band_3": {
+            "of": {
+              "kind": "sum",
+              "of": {
+                "basic": {
+                  "amount": "1382",
+                  "kind": "per_period",
+                  "per": "month",
+                  "round": "none",
+                  "share": "days_in_period"
+                },
+                "energy": {
+                  "amount": "14.524",
+                  "kind": "per_kwh",
+                  "round": "none"
+                }
+              },
+              "round": "none"
+            },
+            "upto_kwh": "2500"
+          },
+          "band_4": {
+            "of": {
+              "kind": "sum",
+              "of": {
+                "basic": {
+                  "amount": "2042",
+                  "kind": "per_period",
+                  "per": "month",
+                  "round": "none",
+                  "share": "days_in_period"
+                },
+                "energy": {
+                  "amount": "14.26",
+                  "kind": "per_kwh",
+                  "round": "none"
+                }
+              },
+              "round": "none"
+            },
+            "upto_kwh": "6250"
+          },
+          "band_5": {
+            "of": {
+              "kind": "sum",
+              "of": {
+                "basic": {
+                  "amount": "6442",
+                  "kind": "per_period",
+                  "per": "month",
+                  "round": "none",
+                  "share": "days_in_period"
+                },
+                "energy": {
+                  "amount": "13.556",
+                  "kind": "per_kwh",
+                  "round": "none"
+                }
+              },
+              "round": "none"
+            },
+            "upto_kwh": "10000"
+          },
+          "band_6": {
+            "of": {
+              "kind": "sum",
+              "of": {
+                "basic": {
+                  "amount": "12602",
+                  "kind": "per_period",
+                  "per": "month",
+                  "round": "none",
+                  "share": "days_in_period"
+                },
+                "energy": {
+                  "amount": "12.94",
+                  "kind": "per_kwh",
+                  "round": "none"
+                }
+              },
+              "round": "none"
+            }
+          }
+        },
+        "kind": "by_total",
+        "limits": "month"
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "14.7"
+      },
+      "standing": "0"
+    }
+  }
+}

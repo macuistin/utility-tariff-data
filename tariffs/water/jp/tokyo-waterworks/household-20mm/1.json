@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "name": "Water and sewerage, 23 wards, 20 mm pipe",
+  "provider": "Tokyo Waterworks (東京都水道局)",
+  "service": "water",
+  "regions": [
+    "JP-13"
+  ],
+  "effective_from": "2019-10-01",
+  "source": {
+    "id": "sbcbea52264",
+    "url": "https://powercompare.org/country/jp/water/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "period": {
+      "months": 2,
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day",
+      "start_month": "$input.bill_start_month"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "sewerage": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "消費税",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "sewer": {
+                "blocks": {
+                  "block_1": {
+                    "from_kwh": "0",
+                    "price": "0",
+                    "upto_kwh": "8"
+                  },
+                  "block_2": {
+                    "from_kwh": "8",
+                    "price": "110",
+                    "upto_kwh": "20"
+                  },
+                  "block_3": {
+                    "from_kwh": "20",
+                    "price": "140",
+                    "upto_kwh": "30"
+                  },
+                  "block_4": {
+                    "from_kwh": "30",
+                    "price": "170",
+                    "upto_kwh": "50"
+                  },
+                  "block_5": {
+                    "from_kwh": "50",
+                    "price": "200",
+                    "upto_kwh": "100"
+                  },
+                  "block_6": {
+                    "from_kwh": "100",
+                    "price": "230",
+                    "upto_kwh": "200"
+                  },
+                  "block_7": {
+                    "from_kwh": "200",
+                    "price": "270",
+                    "upto_kwh": "500"
+                  },
+                  "block_8": {
+                    "from_kwh": "500",
+                    "price": "310",
+                    "upto_kwh": "1000"
+                  },
+                  "block_9": {
+                    "from_kwh": "1000",
+                    "price": "345"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month",
+                "round": "none"
+              },
+              "sewer_minimum": {
+                "amount": "560",
+                "kind": "per_period",
+                "per": "month",
+                "round": "none",
+                "share": "days_in_period"
+              }
+            },
+            "round": "none"
+          },
+          "percent": "$country.vat_percent"
+        },
+        "water_supply": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "消費税",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "water": {
+                "blocks": {
+                  "block_1": {
+                    "from_kwh": "0",
+                    "price": "0",
+                    "upto_kwh": "5"
+                  },
+                  "block_2": {
+                    "from_kwh": "5",
+                    "price": "22",
+                    "upto_kwh": "10"
+                  },
+                  "block_3": {
+                    "from_kwh": "10",
+                    "price": "128",
+                    "upto_kwh": "20"
+                  },
+                  "block_4": {
+                    "from_kwh": "20",
+                    "price": "163",
+                    "upto_kwh": "30"
+                  },
+                  "block_5": {
+                    "from_kwh": "30",
+                    "price": "202",
+                    "upto_kwh": "50"
+                  },
+                  "block_6": {
+                    "from_kwh": "50",
+                    "price": "213",
+                    "upto_kwh": "100"
+                  },
+                  "block_7": {
+                    "from_kwh": "100",
+                    "price": "298",
+                    "upto_kwh": "200"
+                  },
+                  "block_8": {
+                    "from_kwh": "200",
+                    "price": "372",
+                    "upto_kwh": "1000"
+                  },
+                  "block_9": {
+                    "from_kwh": "1000",
+                    "price": "404"
+                  }
+                },
+                "kind": "tiered_energy",
+                "limits": "month",
+                "round": "none"
+              },
+              "water_basic": {
+                "amount": "1170",
+                "kind": "per_period",
+                "per": "month",
+                "round": "none",
+                "share": "days_in_period"
+              }
+            },
+            "round": "none"
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "inputs": {
+    "bill_start_month": {
+      "default": 1,
+      "max": 2,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "238"
+      },
+      "standing": "0"
+    }
+  }
+}
