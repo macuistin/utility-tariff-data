@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "Plan M, Chubu area (プランM)",
+  "provider": "Rakuten Energy (楽天エナジー)",
+  "regions": [
+    "JP-20",
+    "JP-21",
+    "JP-22",
+    "JP-23",
+    "JP-24"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "s1704cabcb0",
+    "url": "https://powercompare.org/country/jp/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "消費税",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round": "none"
+          },
+          "market_adjustment": {
+            "amount": "13.71",
+            "kind": "per_kwh",
+            "round": "none"
+          },
+          "renewable_levy": {
+            "amount": "4.18",
+            "kind": "per_kwh"
+          }
+        },
+        "round": "none"
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "40.92"
+      },
+      "standing": "0"
+    }
+  }
+}

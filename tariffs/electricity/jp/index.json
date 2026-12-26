@@ -1039,6 +1039,1967 @@
         }
       }
     },
+    "rakuten-energy": {
+      "name": "Rakuten Energy (楽天エナジー)",
+      "tariffs": {
+        "plan-m-chubu": {
+          "name": "Plan M, Chubu area (プランM)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ed4b7f6acd96b4788b657532ab30623f678fd5ea6c0f7fddad3d6bcd567579c6",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:29841d328eb0f13e6fde3ab4774ac7e132207c0761d8ccd8cbf25b8e203990d0"
+              }
+            },
+            "2": {
+              "checksum": "sha256:9e968eaa79cd3fd087231253d7076dcbfdab067ba61f783a12ae34d4581fb5db",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:19a3efd2b7fbb45f3c0b96508704a25cd87c999b7f8e8001a36b2b9af4ff98ed"
+              }
+            },
+            "3": {
+              "checksum": "sha256:b83fee087e7b6fd53d6682fc6a071c37aadad06b92da32939e87fd095e150b06",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:7f9daee794f443c7f386f0f58d64d2e5fc5d799ec7eaa5cc65ac49058ef7adbf"
+              }
+            }
+          }
+        },
+        "plan-m-chubu-renewable": {
+          "name": "Plan M with green option, Chubu area (プランM)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f761869d981326cb32277d5938fc6500540a1037e8ad359a47bbc09f3f00e44f",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:c8cef47da25aeba912aa85cd5f2e4df1f55bec48134b560542c5d9ad6c14b112"
+              }
+            },
+            "2": {
+              "checksum": "sha256:94c55348e222ca33ca47e17c11f8dacf33ce399e43425693709995d3f09b14d2",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:34c80d18c046f7ee5c99dedd864b139911ad7dac73044ad85c1629a06b36ecb5"
+              }
+            },
+            "3": {
+              "checksum": "sha256:78ca02f4a57aa4f33f381108a35763feca220fc7ebb56e6e1c50da80fd268b4a",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:66bdbac6c0a426b0025ad586834740ce65bf7287eae4c1cd24d53547321ab384"
+              }
+            }
+          }
+        },
+        "plan-m-chugoku": {
+          "name": "Plan M, Chugoku area (プランM)",
+          "regions": [
+            "JP-31",
+            "JP-32",
+            "JP-33",
+            "JP-34",
+            "JP-35"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f57f5d4d24cb42aa0bae0af1252ed8049372b445175203db5429e0107697c0b4",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:c20b2c805a0079261d5816da231fbc1c2cc4456985333dd095dc0e59ff3736e3"
+              }
+            },
+            "2": {
+              "checksum": "sha256:2499670d1a27245d9ff05abe17d23a41175cc4db5ca4f7b8dc44b837c2ddfadb",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:192f02e2604ec790fe5d612ca169807cedc4faa5029f12b5359869a5e0504091"
+              }
+            },
+            "3": {
+              "checksum": "sha256:1097ab807ee8914cce16dc165f68d8439f51d0c964884fdf9ce6241709b81f24",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:5f69fad322710cbcac0f8a52a05a81702b7af63dd0598a24bb3c76e581e8eb5a"
+              }
+            }
+          }
+        },
+        "plan-m-chugoku-renewable": {
+          "name": "Plan M with green option, Chugoku area (プランM)",
+          "regions": [
+            "JP-31",
+            "JP-32",
+            "JP-33",
+            "JP-34",
+            "JP-35"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:88d859d84e8010734cb36b90609e4b6310b4a380859a88a01fed4973d3a1036b",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:0de1d99b66347856ec6da634f0ea7fa689afafe305b22d919a68bb6057df89e7"
+              }
+            },
+            "2": {
+              "checksum": "sha256:121eb73e306fb6001499d7fcdf35c0269f4fd8711f0e3718d51253052ae5cd75",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:b96ade5eb4f3055b43ceeb420338a2db29626fc2e853e9bc39c6005225d4824e"
+              }
+            },
+            "3": {
+              "checksum": "sha256:ffaf5ec54fa9359e26ef6c73dfe4f0d748fdef9e8cd281b9981940bba2149346",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:05499f7e5d08f37aaa65955c8c3b876536f0f71819e3593485116e51435b8e22"
+              }
+            }
+          }
+        },
+        "plan-m-hokkaido": {
+          "name": "Plan M, Hokkaido area (プランM)",
+          "regions": [
+            "JP-01"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:043e2a3df1c1d8591664788675676282bccfa048391f6f953a4c485415916a4b",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:b7a36c89be9bbd997df20e9ac1d1238e5c73742157ae34ac76e2b6729535ecd3"
+              }
+            },
+            "2": {
+              "checksum": "sha256:51f4bc373301cf3e47adf5f00680ae4bcc6317b13729a508b484880f1bbb2592",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:13513844e06f25ae3dd36964df2b850489441d233b4b74d9c21d2b08a70aa96c"
+              }
+            },
+            "3": {
+              "checksum": "sha256:b960a81338d62aa249c3b15b06589df32cb82d8d68f82c5a75f11c5e66aec5bc",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:c66a381bc161bdb7c062b490ecc2aded1e93d532c6c5d4e5acdc5e66d4c08273"
+              }
+            }
+          }
+        },
+        "plan-m-hokkaido-renewable": {
+          "name": "Plan M with green option, Hokkaido area (プランM)",
+          "regions": [
+            "JP-01"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1788810252873ad7114b672a0c952f24b9d7fa5a638e8c4c43426eae0af49ab0",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:e149a1854b4c5aad4c73b5239b30b0f6927ab322da50f93df0a61c22958311ce"
+              }
+            },
+            "2": {
+              "checksum": "sha256:cf0debafa92f896d522ed3bbdf94c900c6159250b1f184df09750b1367f64905",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:684fceabb54f3de2eab23fdee9fe9c151bb8822000694974e003f1170f2c48c6"
+              }
+            },
+            "3": {
+              "checksum": "sha256:7ecd88eb9ae26c7ef03b134be15fce51c1ca030547454d9e272d22105226ea4b",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:cc601e3f71b132ce3c066d8b6fb55c81b04bd508baa10a5a828c239308cf1a91"
+              }
+            }
+          }
+        },
+        "plan-m-hokuriku": {
+          "name": "Plan M, Hokuriku area (プランM)",
+          "regions": [
+            "JP-16",
+            "JP-17",
+            "JP-18"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:03330bda5b3405c2a6b6017166f844bc094e01e4de44a10cda9a44a6f0a12965",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:fb79573f42e717211a68ade7d6f5c22d0a4ee1f223ed5ff88e15ead25ad33de7"
+              }
+            },
+            "2": {
+              "checksum": "sha256:19a5190bd8e66b8e3d9740cbc49d806f0399a3da4746aca30fa20e73b9eab222",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:8fa314efa0e8421ed9eaa8a321581b4e5ed7394b9b62986461647095244eab81"
+              }
+            },
+            "3": {
+              "checksum": "sha256:120834cf9ef172eef71d4cec4a5f70090cbd6524790114f2ed9a59c188ebe5c5",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:07262fa293120b26ba3a159fd0d37345dcac327f8c9ade571ad385e78e7cd190"
+              }
+            }
+          }
+        },
+        "plan-m-hokuriku-renewable": {
+          "name": "Plan M with green option, Hokuriku area (プランM)",
+          "regions": [
+            "JP-16",
+            "JP-17",
+            "JP-18"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ef912e97e1888e14d41071e54f5e345dc32e212693a82fd9a71d0b777c9a86ef",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:613717a434e5161919e370d78accd90a19e50aca807db3f281e966915cdd517b"
+              }
+            },
+            "2": {
+              "checksum": "sha256:9f395cd1420afc4db9b3e3152aa2a317e283302204729041c849b56f719c9a5b",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:f3a2e92d45dcb61925853a04328b8d4f783742a1a2a9293e75c14d862c97ff3c"
+              }
+            },
+            "3": {
+              "checksum": "sha256:25203fa566d570c34b1a53b962e993e14688a6798c69e26957263d3fe53dc005",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:6124aa1df23ca8064fc6498635687900c9f8511ceee0fe09419c5ebbdda9b7a4"
+              }
+            }
+          }
+        },
+        "plan-m-kansai": {
+          "name": "Plan M, Kansai area (プランM)",
+          "regions": [
+            "JP-25",
+            "JP-26",
+            "JP-27",
+            "JP-28",
+            "JP-29",
+            "JP-30"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1a47345d4536bf4e7b2502e16a693b270889b56f9c827eb87e8195a1b6b6dc06",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:538abaed725710c27e0c9063ac9fa1faf97ee653633b3efc883f1c9f21b89288"
+              }
+            },
+            "2": {
+              "checksum": "sha256:a90912d16489f435b231ac4363e459501cefeb268908c3001df8d2cd4827eeb6",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:2b00d738d9d9c668a733d69610799e85fa827eace86edf2b6f7dddefa22d99a1"
+              }
+            },
+            "3": {
+              "checksum": "sha256:95054f8cbd0a005e865877dc1f9f2bab79f6bd78d8d52392340d1b059ecf14e5",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:0ea9a9473aa11968ab778c62d2a302e9ec520a19efebd0246f22fce7514ec903"
+              }
+            }
+          }
+        },
+        "plan-m-kansai-renewable": {
+          "name": "Plan M with green option, Kansai area (プランM)",
+          "regions": [
+            "JP-25",
+            "JP-26",
+            "JP-27",
+            "JP-28",
+            "JP-29",
+            "JP-30"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4136d7e227003cb746fc738095350faf8ffd4a2bffab83ed20b09383b68c596f",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:624d0ff05759f843c95bf9719b70c6bb0e75ef5b05fe6000976f62fc9f601342"
+              }
+            },
+            "2": {
+              "checksum": "sha256:49d810e42d2482173795a1a5a2cff9da53a0bd07b3d16ec0bd29d00adeeba901",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:6f3b9e7100725ca560479a9edba8a8b6dfc5c7aee10dd891d4602a80a92234bc"
+              }
+            },
+            "3": {
+              "checksum": "sha256:f240fecb9fa156e19568d92789c9ad9c3f7b3495e9d04540e40b0b17184d1eb2",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:bc7ada0fc6346433bbf9013fbb90899f2eda198d4386fad81877703193e82152"
+              }
+            }
+          }
+        },
+        "plan-m-kyushu": {
+          "name": "Plan M, Kyushu area (プランM)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:896b16fe9e9be1b9361c0734061ab188577afcf639daf0392a2cfa572cd22780",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:edd788f104554d538bcc70982802f98c7ab26e69284678c8d492fb1c204d12dc"
+              }
+            },
+            "2": {
+              "checksum": "sha256:ff45d3062dab0cbcbdc438274976786fa1e65b9eedfcdb16d79382ab5b5906ba",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:ebeb602b0a2d1ab7ae097dfffa305fc4c71064658b46a00439b35a652b9ee0b1"
+              }
+            },
+            "3": {
+              "checksum": "sha256:bec9e53d19d82e33d5bdecafb8d3d1dc47e65c25cd699deea919a919379c1860",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:6a4cc61fe6e330d761b8b0b9cefd74f019e74cf13d7ec4b04b204701dea056aa"
+              }
+            }
+          }
+        },
+        "plan-m-kyushu-renewable": {
+          "name": "Plan M with green option, Kyushu area (プランM)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b59a200829dcc7867637e308038b5c1c949784d57537780113a24f7519305867",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:1e60c5a62a6776015b58f4dfa0e11a9afbe5cb3da681efdd4860dba402aac92e"
+              }
+            },
+            "2": {
+              "checksum": "sha256:8920fff9701375128d4bff33cde0eb104dff1fde7a4e4e331473a1c4e369d9ee",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:a8c602d5ce4be6242a90e84fe3588b5a01c4aad68df0cd0dc4858cdefa4a6c61"
+              }
+            },
+            "3": {
+              "checksum": "sha256:e62e463706beee46f249f72adb2cc03e30baa71c508df1089d6253ecfa3c39f3",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:6a53b58e13794eceb17529c1bfaba33395c7841c92f5d8fa7be156b30cb9a1ce"
+              }
+            }
+          }
+        },
+        "plan-m-shikoku": {
+          "name": "Plan M, Shikoku area (プランM)",
+          "regions": [
+            "JP-36",
+            "JP-37",
+            "JP-38",
+            "JP-39"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:01d490e20fea37a794bc38bbe9cee915441311e76f860d3e5cffb808694d76e9",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:db6e31b6770f9db34898c1d3684e488f197b17d1a5963a7bd4bb40903a378a66"
+              }
+            },
+            "2": {
+              "checksum": "sha256:5d113a1a367b7a9b61288ffd4e8c74cce664c2fbf811ddef800b2a98905e636c",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:e054982f28e93c24028e5d82bed1a861f1db4c2124b03ffff53a2cde06d4b302"
+              }
+            },
+            "3": {
+              "checksum": "sha256:d2946148c084e62b325321da5ff0ae13fce80f50bae9807a8e16725c54627dac",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:4a3fa123b847ba32f693e62d9946e787496621f43cd629a886cc53b19c8c89a6"
+              }
+            }
+          }
+        },
+        "plan-m-shikoku-renewable": {
+          "name": "Plan M with green option, Shikoku area (プランM)",
+          "regions": [
+            "JP-36",
+            "JP-37",
+            "JP-38",
+            "JP-39"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:aee1219e2911ce072faa1e1d8692ce002ad2ef092828c6d1a4e20bea90793bcf",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:b371798231256d4a5e479387cdfa2ca3c7390022543b9ce6b046373fdb633f96"
+              }
+            },
+            "2": {
+              "checksum": "sha256:56ca7e6c52a222a3b7f5be1f5458ad5e09507a0baad1cdcca3aa94ca25911253",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:8370867745eb6374412e711bea95c23b08ac812c68f58b11c560506369696352"
+              }
+            },
+            "3": {
+              "checksum": "sha256:925e150023c3b9dc7603aca758ceadcc9052d2efbe1c23236c945ebf94d3c259",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:7bcefe603ab46126bda4776b729c21f50ca63e8326ff7e318bdf740f6c84d1b5"
+              }
+            }
+          }
+        },
+        "plan-m-tohoku": {
+          "name": "Plan M, Tohoku area (プランM)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:095cc8fe1a9de19033973635103dfc79fa1112cfe3f68d7ff08e3f4238d36f0b",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:171034a69eaf50a19b58b07729bb6879144adad589d3d5a0924abb4e7d941041"
+              }
+            },
+            "2": {
+              "checksum": "sha256:498d0a4eee353084aa01a6b472312e6ea69fc0342ccdca10e9649b18092a7204",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:d48da6fd08f605280558140ae3a55ef7a3d086276de881efe9b1b224d8e2dc07"
+              }
+            },
+            "3": {
+              "checksum": "sha256:cb7c6ea9f9d5f10aeef3bf8f4bc03857a94213dd11c5d0afa44dc6a857d28694",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:a6b437cce3ae8e920aa0c0c977e79afc52a5b452d1938f88af6fa9f36e368d8f"
+              }
+            }
+          }
+        },
+        "plan-m-tohoku-renewable": {
+          "name": "Plan M with green option, Tohoku area (プランM)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:47fb67892b2a84fd7edd863a67585c3e463b0ac891d7e35625efffe310d3172a",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:5c00d49e1ce67e30f707b645d6aadbb87d5cd81d2be2d154a2bd427130f89112"
+              }
+            },
+            "2": {
+              "checksum": "sha256:915b22d949f10a60b24583e38aa261a02f7e0c78da4f8f79de21c13dfe89f0e9",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:20a1cb4f2fcdaee0b076ac7d7de416c11f0dc31c1591c60228c63dc036f524e8"
+              }
+            },
+            "3": {
+              "checksum": "sha256:806c071cd6d5318f816c40385491170e3c1fa8da044a4f04a079616e26444079",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:f866bb6e8d1f10a8f4e0daeebc374325b06f7d78c719978091e6f2f8b0a3e909"
+              }
+            }
+          }
+        },
+        "plan-m-tokyo": {
+          "name": "Plan M, Tokyo area (プランM)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1fea46808a02c41f43e875026ecfc314adc8bb46566ba6e80505369aa2b20d38",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:b86fcdc2b77feb978f36c732f00162f1476da38bf2b6a32a6e4782792472dda0"
+              }
+            },
+            "2": {
+              "checksum": "sha256:b53ea60163b82f2311a30cfc32bc0c9ca71ff24e8fde2abebbf063ffdd650cec",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:8e1f9a991e00ae6e8a769c6d6b6da759c6da72a1efd7113d70e8c8aba74d4a3e"
+              }
+            },
+            "3": {
+              "checksum": "sha256:3f4ec6d6071022c413bf74d942c343402b8111de9b6d9e6f2f6f9785250c09a6",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:115c2741eb64fb1502cc23d513e85ba464449d62858b5f97f5feec78bb69a949"
+              }
+            }
+          }
+        },
+        "plan-m-tokyo-renewable": {
+          "name": "Plan M with green option, Tokyo area (プランM)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:afe012445b2d669729841905b928d5471e74c59e6eae5af506d77d4cb69b1b70",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:24cdcdb37f6daa0ed8a8d40a1ab012eeabee5e7106c465efe929f14f07b79dd6"
+              }
+            },
+            "2": {
+              "checksum": "sha256:8b56f6419f329248c6a86f05b5998f9ae2fa8fce3adba6415b2310681413adb5",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:870321c3d9eff7db8df791268a56dbbc87b4b6dd15cf4779573112431b8f3e36"
+              }
+            },
+            "3": {
+              "checksum": "sha256:7f8aaee513f08acad40bfd8e09a04638b188c008c079e707412797504911714b",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:5cbd3d25ca8de66f40feeeb88206f02675fb5c0deb9218a35f074287553f5f0a"
+              }
+            }
+          }
+        },
+        "plan-power-chubu": {
+          "name": "Power plan, Chubu area (動力プラン)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3ec7a8edff8b1f16d98ca02ee0d2810536c95db7fdcfcc39de43ae68d42cab1b",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:ffcd7462fa56de9727b25dd7e1c56810f7f4f200dbfb62c72018102c46e4a9ec"
+              }
+            },
+            "2": {
+              "checksum": "sha256:c6d6b30a77c4e52afb6950cd43728b48f5fa7ae04bd3fa7055c922eca24f1097",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:c2fbc2326b5dcee6788f02d4107127e06d618c9c5f42b0c6c4d6077902bf659b"
+              }
+            },
+            "3": {
+              "checksum": "sha256:b75e1ebce229be77888ca8f882737419922439bb5543063ac208aeadfd11b823",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:8d49fb01c609c342b25652f65012c58972352aa518fa6d99cb7e3eb2da9d374d"
+              }
+            }
+          }
+        },
+        "plan-power-chubu-renewable": {
+          "name": "Power plan with green option, Chubu area (動力プラン)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c8ec763e70eaa0c594cd97cc884200a845b22f10816cb1e9277bb76003c886d9",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:49eda3033a23fb1abc2c255e694cd8e2e52978070c489554081db180cff33c3e"
+              }
+            },
+            "2": {
+              "checksum": "sha256:692e7c48db0b128ad97aec8e63fe8db2a9c0b7045272605d4270d5319424f0b8",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:0ac30d51f586ba7942f4354de0a941dfe78a5533c6c6c3565c6965e8818e6df8"
+              }
+            },
+            "3": {
+              "checksum": "sha256:b0abc2bfe800a7b9919f1969ad69fd63dd527cc43097e9e027fd86326c93557d",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:9c0a45023dc5131648f39afebe8de42774e6b51639195a965513ff1718a5305d"
+              }
+            }
+          }
+        },
+        "plan-power-chugoku": {
+          "name": "Power plan, Chugoku area (動力プラン)",
+          "regions": [
+            "JP-31",
+            "JP-32",
+            "JP-33",
+            "JP-34",
+            "JP-35"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:41724d3d5af92b527a55f17161f1e91bc87b3177168a33c86b68ae6fdf356c46",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:dbb456ffebbc8b72f99f6dfc89be56f1e4eed9801fd21a265623fd6fb318243f"
+              }
+            },
+            "2": {
+              "checksum": "sha256:7f804ac618ce903bf97ea57d5906778771cc1bdd3c10498e6941cf86077cb18a",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:ad4ca97f098ca24277dc66135ac1bd386c2119450c9cd75075bc08aa05490f17"
+              }
+            },
+            "3": {
+              "checksum": "sha256:29a6f0870c926eb23f689ac24efb73acd2e5947459684d426e2fead9451e4a65",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:dfe699f3ceccc2f397e9bc06a8bca36ca3791f36227a3c89a9125359e988cdfc"
+              }
+            }
+          }
+        },
+        "plan-power-chugoku-renewable": {
+          "name": "Power plan with green option, Chugoku area (動力プラン)",
+          "regions": [
+            "JP-31",
+            "JP-32",
+            "JP-33",
+            "JP-34",
+            "JP-35"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5ecfb876c668ceea2c35cb699d613ef357b1b83afa5eba67a287944685d1ca7f",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:c278cb6f537d37173828101720c00c9e90335280b0d0017763c13b74909e79f6"
+              }
+            },
+            "2": {
+              "checksum": "sha256:dc656a60926e8e945e91f9b661fac79b4380eeb8a5caba2fe858b75efeb0841f",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:0656d3b48f5973986599b6f553b70095ed5319f21bca069d38e40c0c89075d00"
+              }
+            },
+            "3": {
+              "checksum": "sha256:a4399fbd38f2fe8356b27fbfdb56a38f1d5e794764737ae52996d53942208857",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:d9b473e8d890328064612b4735c168fe02dd7077e3a715cc898e0b15de15bd4d"
+              }
+            }
+          }
+        },
+        "plan-power-hokkaido": {
+          "name": "Power plan, Hokkaido area (動力プラン)",
+          "regions": [
+            "JP-01"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c9bc2132d807a12f7b07fb0d7094eeb021cc40984ed583838cd9f657b46165b5",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:fda1608cb578e331494e1c94be58e37ef84fe9f053caf0e2124f5bdf80a07144"
+              }
+            },
+            "2": {
+              "checksum": "sha256:a2859d6f873b290f98b5cca2452d001bf3c3184d42dd61c6699dda073c4834de",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:64c32f75231fc75295991ca7644c5760ed5fbad8d4001f976a1c61c0fa782553"
+              }
+            },
+            "3": {
+              "checksum": "sha256:ac17b615f69863196f1f1cada7c5044836bb41a3a4ed33ab1a0fef0b25ea3778",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:a02d78c381350722f26f2c056541d30af7267ff87076b851a32a6dfdf998856e"
+              }
+            }
+          }
+        },
+        "plan-power-hokkaido-renewable": {
+          "name": "Power plan with green option, Hokkaido area (動力プラン)",
+          "regions": [
+            "JP-01"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:196de1763f3b1843e476252979043579a2434a00a271f5df7acbcad828934305",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:0aedc678494e841660082bee92ef8d664b244dbef8272707d5a109478dd4d2ee"
+              }
+            },
+            "2": {
+              "checksum": "sha256:dd99739f846e30901be02e2bd54feed10d79e705afce8abc1d5a904d5035dc29",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:f90c2b63491f96c7ec031362c4355ab5206582dc4f62821371bbb5c3bb33d3a3"
+              }
+            },
+            "3": {
+              "checksum": "sha256:32e1a41a57c1f34afaa262384c17069b6db44997d305f8525ac50b58ae713d34",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:f8f90aa31ab900ec25d72b376b59bbbb62661d9a46e23dd680cc2375decf0860"
+              }
+            }
+          }
+        },
+        "plan-power-hokuriku": {
+          "name": "Power plan, Hokuriku area (動力プラン)",
+          "regions": [
+            "JP-16",
+            "JP-17",
+            "JP-18"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1a4ffac32e73dc1ad376ff7952876abc20943efb878af6ee328be75ebd0ca4e6",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:1f8a53f76320a60cdcb18f1c7e8f9648adf150b1d79f604cb3c6080a75f4a45a"
+              }
+            },
+            "2": {
+              "checksum": "sha256:d485e482815d1be194282b0c9e7541c3caff0c6d391fd45d84c09e33f49a2f74",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:44edbb6d0c2239030aaf484e8f93d193da440e6cb14e4559c700d48d76fdaaf7"
+              }
+            },
+            "3": {
+              "checksum": "sha256:f694249699716104160cde270f4c07e6ce8135a5cc569ad77abc3363016271f3",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:f32ce5a3b175292b50fb8b6fd595eb30ca23d762f4adbd11ebc48eb66307ec6c"
+              }
+            }
+          }
+        },
+        "plan-power-hokuriku-renewable": {
+          "name": "Power plan with green option, Hokuriku area (動力プラン)",
+          "regions": [
+            "JP-16",
+            "JP-17",
+            "JP-18"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b4093510906ab17726f644878a643d1b38db2a4b7a56022e11f82e458bc95ccd",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:5e182b22e88d94746d897350231d30a63cb2de0a3c4032d5f41eb4e16b49ed59"
+              }
+            },
+            "2": {
+              "checksum": "sha256:f3ee768a506a18311d3e47fe09af6ad4ccd492c65a3bc322204aff3cd44e3d6d",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:0f761394611cf55f85426fd7ad7aa9d0be6713da5a0ea7d85550c767994656ad"
+              }
+            },
+            "3": {
+              "checksum": "sha256:27c49640ebf4f903e2ed80229ad1995d5bba9fcea6086a817d2b6ff2effb4d0b",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:3adb4c7597dffe7539cb1201ed7391cf813cfd1bb860fea37977e02f8ddc8e9d"
+              }
+            }
+          }
+        },
+        "plan-power-kansai": {
+          "name": "Power plan, Kansai area (動力プラン)",
+          "regions": [
+            "JP-25",
+            "JP-26",
+            "JP-27",
+            "JP-28",
+            "JP-29",
+            "JP-30"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:17e090c819e66252cd2600989f345db5414dd19b95ad74d83afc2e2046e2ac7e",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:ad7f002d9d541e15bca2c6683494bd0e0a311e8127cd67b22e8bcf5ebadf5df3"
+              }
+            },
+            "2": {
+              "checksum": "sha256:168768f1e1dd6b97981775cb7ee14decb54f624fcb7d535196d8f489e97b5630",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:a0be4dc407c53c84eba3c867cf7887359ad72a55694ccba09449148e6d5ff532"
+              }
+            },
+            "3": {
+              "checksum": "sha256:f7fa677ab172c2a889029774fc7d69fd73ee82bb4ecf46c111025074ad31c3f5",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:66cb188e9aeedb9fee1a74ae76b49d80d6668bc84d5e69417e86d54683e6a88d"
+              }
+            }
+          }
+        },
+        "plan-power-kansai-renewable": {
+          "name": "Power plan with green option, Kansai area (動力プラン)",
+          "regions": [
+            "JP-25",
+            "JP-26",
+            "JP-27",
+            "JP-28",
+            "JP-29",
+            "JP-30"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:00477f28802cd71ab3b88e0eeefe6de1a36f9694b715f27ebd9494975d2f1a29",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:23c8f05f27f65c724a874d43d0e9790503bf592ca06f4915cc35a8ba48e80740"
+              }
+            },
+            "2": {
+              "checksum": "sha256:a04bd7c02358bba60dbca6afabfc70cee2b2b2ac3581ca5bf5aa636423f94193",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:6ae64fe4d9f15d035c52aedf24ddcae62619ee788e2f9194442a962901d6ce96"
+              }
+            },
+            "3": {
+              "checksum": "sha256:555e8065a1291549c1084cef2cea347fc8bb9845657e363ee049817117f542f3",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:06ad2ae026d1fe3c833fb156810fa6035ea48894d62134997c981f43de41546e"
+              }
+            }
+          }
+        },
+        "plan-power-kyushu": {
+          "name": "Power plan, Kyushu area (動力プラン)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5caa302d09edc15e285e015d9b69a13e8114c329aa9066ad4826b72e079239f8",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:9296224c59a998404c6775e8f28e3212cc37d7296e54b92ea847c0f059688c85"
+              }
+            },
+            "2": {
+              "checksum": "sha256:ccd9b517b9211cda951acf1edd21544bf89981c8f9062b5e7ee78cc3e69d6423",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:90f95d78ac90b62625edb593af90377c64a2992fc94808bf72ea3bf4bbfd9f4a"
+              }
+            },
+            "3": {
+              "checksum": "sha256:2ef93105c71eb2d974fce41a19bb2255faef64aec707481a66d645299d4d980b",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:aa98f6f0a562790ef24a97eef7ecad3107bf250d4bb5f54df70a657391227f06"
+              }
+            }
+          }
+        },
+        "plan-power-kyushu-renewable": {
+          "name": "Power plan with green option, Kyushu area (動力プラン)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a19f8a5fd9824fcc1ee016c898ede41d96553ae1d404e2bd4f606952605c3b01",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:127d30d68134ebf7fcc78f2761cbeceaf973459a6338268ffe4859aaee091f61"
+              }
+            },
+            "2": {
+              "checksum": "sha256:fd6ab50c59a882ee6d1cd8c4592db6a4ffc0fe8aaeb78fe401bbd579aeeaa5cc",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:c4a77871d8cb55439aa5df64bc5210b8772e28faedaac547a1493939ca93c4ad"
+              }
+            },
+            "3": {
+              "checksum": "sha256:7db4ba67973129b3677ac2af997b86cbf1584f69235e8a6d55b1b92414f5445e",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:748143def678a764c89939c864258b2299caa8e528ddc876c7125d7a9cdea517"
+              }
+            }
+          }
+        },
+        "plan-power-shikoku": {
+          "name": "Power plan, Shikoku area (動力プラン)",
+          "regions": [
+            "JP-36",
+            "JP-37",
+            "JP-38",
+            "JP-39"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:35a19cc9cadf88e216d92c7fca2a1e85edc80998e1cb8456627cb592528bf2f4",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:4d70330ed562ad9853d7b7a6bc7dcfee44dbf123515ea96d6ef3bb9c22b7c96f"
+              }
+            },
+            "2": {
+              "checksum": "sha256:e73d7dfa0894238e1c848dc8e796f02ece4e9eda33b967437cb3a39dd8e18944",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:f1c413f3d2ff49596ead301087e6c41d6039eeb0d31e99eacc6b3520e0790982"
+              }
+            },
+            "3": {
+              "checksum": "sha256:46f3ba886f75c4fc842523421ec4547a9c6526aa9167dc46c208013d8bd04bb6",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:44f953c78923dd25c192e1b14176b76bad3fc18c8c13ee281493f789f0efe723"
+              }
+            }
+          }
+        },
+        "plan-power-shikoku-renewable": {
+          "name": "Power plan with green option, Shikoku area (動力プラン)",
+          "regions": [
+            "JP-36",
+            "JP-37",
+            "JP-38",
+            "JP-39"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b2ef7f26270135775e99e26638e8518ee8ab9e48b802c8897f4a59133def2712",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:f3ebdd08f47db9c9c86afdc5a3cee002d871d801fd337013b4e80b354d15106a"
+              }
+            },
+            "2": {
+              "checksum": "sha256:a6337644dc556e6e89a4dc5ab16a7c48ac1636d94d19afd98ec4b9d9c6888a53",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:eca891ad1e4520013a15b8a2e984d76a6dcecdc6ea6e06f2bc4c0334810c1b99"
+              }
+            },
+            "3": {
+              "checksum": "sha256:23af0fd139fb5dd4c8961a73af7594282d9cec924a608874990764f228e771e1",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:045d9b8a792999261085b38cd8aeba1e9edc276c8ba77519cf2fbad1bb015303"
+              }
+            }
+          }
+        },
+        "plan-power-tohoku": {
+          "name": "Power plan, Tohoku area (動力プラン)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:aa1abc4a6aca3207246e062aceeb844169aa33dc89d4edc73618b1df680fa712",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:1384d6658eea1e3d4e090e3df4d192ecc18470c03d105379536fbe7a358610d2"
+              }
+            },
+            "2": {
+              "checksum": "sha256:5467b31222c09cf4eea334a5303931f13d33e44e8ae9c52d1fa716a3531d6635",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:61072e913c6d14c12ada9e14f6decd603e8d618a3f53e0f5955b50754f58e5f7"
+              }
+            },
+            "3": {
+              "checksum": "sha256:13caf72ad2d0a6ca6607adfbd2175b5d5354a5b715dbdc13fbfb2986d95f321c",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:98d56be677f6dab31d09c33ae5f23516b17615959ee85ec36a83de5485761ee0"
+              }
+            }
+          }
+        },
+        "plan-power-tohoku-renewable": {
+          "name": "Power plan with green option, Tohoku area (動力プラン)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:49aa0f7a3ae2423395c10641e5ff694804117e5b306b59f7b2a7f07802620898",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:94016c610f9c1b3b72096dcec1b13aa5330aff99bd3f8a95a5f9ebe0ec9f5fdf"
+              }
+            },
+            "2": {
+              "checksum": "sha256:79faac0bfed9f077b569223d2d70b82a0771b40f71e5119bfff08f5c1f2844da",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:be58cb7fb4ecfa7f82c395cd18680962cdb2faa3b7558c2594c40962c42263bb"
+              }
+            },
+            "3": {
+              "checksum": "sha256:f9bf149fb2a876615e863895733a5a3e68125bde85b014a981b9722241ac97b5",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:239c35cf61b8068dffedb7ea22beb48a351224d9a777d36f4e0f314696aa61dc"
+              }
+            }
+          }
+        },
+        "plan-power-tokyo": {
+          "name": "Power plan, Tokyo area (動力プラン)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0d14ef8e8a86cbbbd47857c16db2704b3fff122c3113f29db729c89ffb3b5762",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:10ffdff06bad089597b8bfdc786c4775dbe1eaaa84d29f3831ea5c5ac2dd5380"
+              }
+            },
+            "2": {
+              "checksum": "sha256:44f1458cad4e5b41f4e0bee9646738d5e9b7aba890de5a4cef7f0538456cc33c",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:f1fceb8ba5cb84dbf029a877778e87c9da36b514dfcfc9da5ddd62ed5758211c"
+              }
+            },
+            "3": {
+              "checksum": "sha256:f6e4f73d76ede57cbbf44e289a1227cab398f586b10a47c51f3d387fc2a47ccb",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:d98d0ad9bf067c449fc6a3c503685912c58dcb9b3e1766134ccdc4719f4b9431"
+              }
+            }
+          }
+        },
+        "plan-power-tokyo-renewable": {
+          "name": "Power plan with green option, Tokyo area (動力プラン)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:30c507a2a86d520f301662c0b8aeee9e893d84b9dfe10f3b91f6dad2b4ffb193",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:6b3415bf7476d389410a4514e182343d9e9ecf8553c8e622e3cc2254ffb34e64"
+              }
+            },
+            "2": {
+              "checksum": "sha256:e3b55951d39cd190ffbb7ee8b1a43fc2f6dcf2fa149083cef9861e9aad6594ff",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:0ceb97de7de21862515e1ba5e50d642007c3ba69e13b0ea2d06b8bce57a0e302"
+              }
+            },
+            "3": {
+              "checksum": "sha256:2c59125550516675ea47171425a3c316fa6a4a6a7e46c1aa696efa219d84c3d8",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:391983a5c5415df474251d633be0cd8a86cbd18929e727476acbeaa76ff4803c"
+              }
+            }
+          }
+        },
+        "plan-s-chubu": {
+          "name": "Plan S, Chubu area (プランS)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d97c2acb347436c75691b7ccaad223cddb0c3bb8f08086c1d6de08227030788a",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:59091c0b93881fcd06918b76d773c680b9ea8c4582c15d5ca5d723964ee0f0ca"
+              }
+            },
+            "2": {
+              "checksum": "sha256:77b3577553319b328a85310aaf23464cc897e1de2eec963d242fe46ba212e8d3",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:77c76aae47cd83aa7686985a381d57de1e0fe38bc40940d450193b31596cd0a0"
+              }
+            },
+            "3": {
+              "checksum": "sha256:759eafede87267c2838934b8507df3859b4a2a4bcbf2e612007719d15aa5e766",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:cb59e61953eb1253ea29347133c347cadfb8b70cfaaceafdde456bd66470e058"
+              }
+            }
+          }
+        },
+        "plan-s-chubu-renewable": {
+          "name": "Plan S with green option, Chubu area (プランS)",
+          "regions": [
+            "JP-20",
+            "JP-21",
+            "JP-22",
+            "JP-23",
+            "JP-24"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4e8b982383066dd2227cc07dab65c31c6b70d62157463af6d522bfec3371f6d2",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:c420dc76e94cd4425c9b2d77e45bdc9474b4f868491552a87d2e29179f54ac42"
+              }
+            },
+            "2": {
+              "checksum": "sha256:d72191caddf896d3919c649efbf4dda2ccd10d48e259b235aec123264b306ceb",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:7c8dce82167709d09147561f10a844fdedfec3a7f50cffc2759874036e857bcd"
+              }
+            },
+            "3": {
+              "checksum": "sha256:08ffc8ab82912cc2fa9f43f3815cebbf9a1177b2eb3a3c6c9eed99e1865c3ab2",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:876e26c6f4d713004e71a14dae2f50228cd313dd62d9243d340e8c41ee6b75c1"
+              }
+            }
+          }
+        },
+        "plan-s-chugoku": {
+          "name": "Plan S, Chugoku area (プランS)",
+          "regions": [
+            "JP-31",
+            "JP-32",
+            "JP-33",
+            "JP-34",
+            "JP-35"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e47708207645b80dde11bffc50f06bdd4ff9192c226e4ba4bcf2640c28bc4612",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:4534c67f4d580aa24ee0b93ed8f3103ec1ec2c7fff3d886f35065521ea3f9c11"
+              }
+            },
+            "2": {
+              "checksum": "sha256:ec79f57066137cb119c4d6ccb823fab567c7878d65bb822266bcfcf4efe410b0",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:bce086c745f1209eb14b2a8feef1bc3826956a889a03d5fa90f633e46f6ffd63"
+              }
+            },
+            "3": {
+              "checksum": "sha256:7a47231d995b8732442fa82b3353158d3e616a59ca2bbefd1e85cffd0617e484",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:f64bdba66494846c8d6c35312a6a7427ecb38ee4b0e89abc58d1732dd61ae521"
+              }
+            }
+          }
+        },
+        "plan-s-chugoku-renewable": {
+          "name": "Plan S with green option, Chugoku area (プランS)",
+          "regions": [
+            "JP-31",
+            "JP-32",
+            "JP-33",
+            "JP-34",
+            "JP-35"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eeb1ead1cfb7a4b3a6dd3b30093f822ee7d4b7abc81442c26559ac68248feb53",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:6b44c43923f43afd249b31bebbf6eca90d526715484738231da614297118cbd3"
+              }
+            },
+            "2": {
+              "checksum": "sha256:058a2a5ed159ba0d3c107d079fd54829d03610c3f90580727aeaa67f9d1ed80c",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:2a8bd955c34aab479933b8ffa6b8e750d5a5872469004dfccd0109ac0db87de1"
+              }
+            },
+            "3": {
+              "checksum": "sha256:b16b2ffde5ae6ce0a34d787185c28b8c560598450f2127440e471af46e56ffd9",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:a76bf8843ba5b19a118a783107529e7cec2103a09b66da77d5026f7c0cc45195"
+              }
+            }
+          }
+        },
+        "plan-s-hokkaido": {
+          "name": "Plan S, Hokkaido area (プランS)",
+          "regions": [
+            "JP-01"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1c2479ffd7760905554d21c6cff41a2579eaa1853848952ffe60d0ce607dd5a7",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:e3ca295e9e2679246bedaa22fff20bb9c18559a4833dd46ae66f84ab8f4b770f"
+              }
+            },
+            "2": {
+              "checksum": "sha256:8cf04d8e5fac78673eed986add5c90c1418263eb5e6d6535efd78690dc635c2c",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:11087fac9187a061221c85ad8c70feca64916cb72c3b50376ea677b14bb031bb"
+              }
+            },
+            "3": {
+              "checksum": "sha256:41a5470f3eb7e790758dc7376cbafa75d943a8e5b8a69a6b7d18ebfea5f0b6c4",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:a8922cb7c1b51384e5f59f633ab4039ccea956a477bc4263a9f09bb97e3da717"
+              }
+            }
+          }
+        },
+        "plan-s-hokkaido-renewable": {
+          "name": "Plan S with green option, Hokkaido area (プランS)",
+          "regions": [
+            "JP-01"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:267a20c1e440ae466e1a498f5e7554a3af25bc99b9a7546e4d05b35e483eaccf",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:03ef7877799696b73d3046edd82c4a4ed4f8295b61c444ea970203ba9782ae37"
+              }
+            },
+            "2": {
+              "checksum": "sha256:c1060ffe5376f1abf80ff268a669d6f0e9a0d3eece4c8477e33f9fe007af270b",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:186707126d6817f7629983dd8643b8b10354c2cabfbf83fa02187e53804e21a4"
+              }
+            },
+            "3": {
+              "checksum": "sha256:8787440e78db29d8d7e92f652dee47a3194af1d4c95a587430fb2e443b834a4c",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:e78ae97633355d12315b6956527cfca55f555123228ad36be840790bf6b9c9b6"
+              }
+            }
+          }
+        },
+        "plan-s-hokuriku": {
+          "name": "Plan S, Hokuriku area (プランS)",
+          "regions": [
+            "JP-16",
+            "JP-17",
+            "JP-18"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cbf31502954c6d7239ba06ca3b102141cc660c3835cf8669cc017714da5d2845",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:0a6996415f56251149ee29aebc02047d24e9a150ff577d1927932f462b7461a4"
+              }
+            },
+            "2": {
+              "checksum": "sha256:42a6b809b8e41ad70b657ac0b0233b8d8d1d3311ed08218696b99e101cbd5a8c",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:c5ee618cbed317b697b9c0a8932cf39952f172fcb8ad86e287fd6436e6b09029"
+              }
+            },
+            "3": {
+              "checksum": "sha256:c9888ba80fca62b1bd19a0db20e2366e86bc994294814e29e1aa350c26604ef5",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:ee45fca4c5924de0c33b7844f97226acb45623ef85a39c1175f467cc5a2c4b69"
+              }
+            }
+          }
+        },
+        "plan-s-hokuriku-renewable": {
+          "name": "Plan S with green option, Hokuriku area (プランS)",
+          "regions": [
+            "JP-16",
+            "JP-17",
+            "JP-18"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c392e3cdbdcc49301eaa63aaf516b29c234b939cb27f87419a4baafdb13d0563",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:fee554bd4056def7cec547d6ee080732b013acd5700865aeb9548d272a4185f8"
+              }
+            },
+            "2": {
+              "checksum": "sha256:5dfa8a04effdd0e121954468e5e34073b2d21e4066846bd3c329d7d1e93a28ec",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:a0c369302497444655ca5f08703400273ee8d908144427d3b4db996cecde01c1"
+              }
+            },
+            "3": {
+              "checksum": "sha256:1c1910b76f27b707181ce436093910a24ab797dbf41575317d8f0800cad24257",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:d3a3d1683b20895b4f463f7703cdab80bd3cf3a6dca57922116fa8167bbc3ea5"
+              }
+            }
+          }
+        },
+        "plan-s-kansai": {
+          "name": "Plan S, Kansai area (プランS)",
+          "regions": [
+            "JP-25",
+            "JP-26",
+            "JP-27",
+            "JP-28",
+            "JP-29",
+            "JP-30"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c37459ad58fbb2f971999c1352667f0e952a9a14b31aa486f83c93676716d4b0",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:a0293e92f2c10424122363994f1dcb228b759eb9f6e1724b1ca644812cfb4ec6"
+              }
+            },
+            "2": {
+              "checksum": "sha256:81da52ec351c0135a3a234072804872766dc7e8f45aac97636448b2f535406ac",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:80c8538f4da3f6e45e8587120702618c29ee862f3fa59c69411cab94e6649a5e"
+              }
+            },
+            "3": {
+              "checksum": "sha256:d4a06211ec90c9d85719ff3d3e63686f8a136ce9c1037786caee1064d624d463",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:7c85c06b498686c501ddaad4a38f2845a6ad0c3f437fcd10070b5dc76e2771c1"
+              }
+            }
+          }
+        },
+        "plan-s-kansai-renewable": {
+          "name": "Plan S with green option, Kansai area (プランS)",
+          "regions": [
+            "JP-25",
+            "JP-26",
+            "JP-27",
+            "JP-28",
+            "JP-29",
+            "JP-30"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0f89ad06c2ab47674d243742bcd4ac447fba0ad76e22a666f3c7f8c9319745e0",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:1743a8bd4f29c9c7adbcc8af69a2b34e3439608c625c64a5432ff32df58b2ee4"
+              }
+            },
+            "2": {
+              "checksum": "sha256:1db14952b4f0062a786525fe1da7dd01bb339f643f4806921f543946810233dc",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:94fffae1e331e758b0128f80551d60da360d71174ae9754b6457b1b97cd868ae"
+              }
+            },
+            "3": {
+              "checksum": "sha256:b2b85c4e35615818af35ded18b8fcae817b0761597cb25bc9813ce909340b01b",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:b49c52365bb897a31879786f10fc6ccd6851d13fb95ae6f6d89189c6fa91d770"
+              }
+            }
+          }
+        },
+        "plan-s-kyushu": {
+          "name": "Plan S, Kyushu area (プランS)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:066e8cd1fa9caf3e8d71460bea2867689e744d0141187e736e0501a953972f34",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:86b741a3a1440c020c061b1b97d0921275202d913eb35acf08a1fb121c284d5d"
+              }
+            },
+            "2": {
+              "checksum": "sha256:1515d970109239eb4199f8eb2e2a600740d8bbb5d5db6f1f2c83f7a351351a20",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:9d8fe6b926e6d68e40641b54ed5486761d12f1bc3c2ca46ae7703ec4fcc6ad4a"
+              }
+            },
+            "3": {
+              "checksum": "sha256:ae7d2a5316712e68a168798da88d4a6db75c74fc895e5abcd44ffa17b0ade3d9",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:a065165847af9e43eb7b761da6c347c5a96e7e0405fa92e7eebd7956ed69c276"
+              }
+            }
+          }
+        },
+        "plan-s-kyushu-renewable": {
+          "name": "Plan S with green option, Kyushu area (プランS)",
+          "regions": [
+            "JP-40",
+            "JP-41",
+            "JP-42",
+            "JP-43",
+            "JP-44",
+            "JP-45",
+            "JP-46"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2f97eaa26a55b84ef54d0a8615fabbc750f86d22078d61810603409a7688af0d",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:d14449b26131fa7fe83d431afa0868447c24e7090a25c0a9da2471ead37a2350"
+              }
+            },
+            "2": {
+              "checksum": "sha256:a3cf7d514cd8740b5716579987c974f23a3349aac68e4af895dc66f120ba6fc9",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:5d36d37de7348084d1aeaa56fc287e8a37327773b77cef8e3487e802267927e6"
+              }
+            },
+            "3": {
+              "checksum": "sha256:97b1b8b1f2d7af7cfd82d48f80c8012185f8c64dff1f28b2694575a309c7e9ad",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:182d7306eb2b7e9dfdf36143bb03e4679fdba68338f4fc5b367a81a3cf1d55d2"
+              }
+            }
+          }
+        },
+        "plan-s-shikoku": {
+          "name": "Plan S, Shikoku area (プランS)",
+          "regions": [
+            "JP-36",
+            "JP-37",
+            "JP-38",
+            "JP-39"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ce2d57ccf2c8c54a6811440387dbe887312c02fe6b02f1f03be7f49ba0bfdaed",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:6251caa7e36ebbdb0bc87a9f9a6b035deec0beff094eae02fca7c0446cc862b2"
+              }
+            },
+            "2": {
+              "checksum": "sha256:c0c3d7404ede2aa3144df37b628281de246a93318f37fde0362dbaab356499d7",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:06ed4cdb761ee6383fa357f5057b415fd43c52fea3662810f51c5b1f613207e3"
+              }
+            },
+            "3": {
+              "checksum": "sha256:8faceca6e606696ea675a62fc378c18d2838f2f53d74ef7c7e92dcdb3273f547",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:dbe92bd6b5b031c5f55ee8aa7a46321ef4545b3ac8f778963948d970500f8316"
+              }
+            }
+          }
+        },
+        "plan-s-shikoku-renewable": {
+          "name": "Plan S with green option, Shikoku area (プランS)",
+          "regions": [
+            "JP-36",
+            "JP-37",
+            "JP-38",
+            "JP-39"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ea74947def184b0de5b7c791c796daea0af2f8e616a143a92d0dcfad4bceaef5",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:16966e142cbe249b6315feeaabcfa64c716647480bc6b015309e15905b6f8cd0"
+              }
+            },
+            "2": {
+              "checksum": "sha256:805ff2847bec8e2dbb983a79f1276bed33340e00f3ad1b94616b77dbfee3b454",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:f883e78d1bd9d74c91c2560e23210028c226edb0d3868dfe4e9f2c978ca7aec0"
+              }
+            },
+            "3": {
+              "checksum": "sha256:ba50b6e290be4001f0b464d1ede91a8b805771d226e89bdbcb42c7853ff24087",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:26fe43283928ab034bfecf9e4d9f119fbb13435133edcb225202ec74c1cd6cf6"
+              }
+            }
+          }
+        },
+        "plan-s-tohoku": {
+          "name": "Plan S, Tohoku area (プランS)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1303387c1c7122440d72d3d52aea38d6d4a77439d6f54c2c867b17943568b201",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:ae27a369e06b4d34c58b9266f3e08f81f5a4fce12d6ced63538c93def7871408"
+              }
+            },
+            "2": {
+              "checksum": "sha256:48e3b95ac9afe2314ee8ec2a71b4b16a4e0ff029a462e0a6c456d14abe557a77",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:22043ee5cbaf85d8b57f0498c3e129d4b112211f9f1b576e2290dfeb8356aa64"
+              }
+            },
+            "3": {
+              "checksum": "sha256:2017ccb4e1edaf2af4a98346e144077bd927129284e78958e69cde46ec9301c8",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:e1a823b9be0bafb4b2cac896fc4b258f60f379898685567db3f0d7e5cb6215ad"
+              }
+            }
+          }
+        },
+        "plan-s-tohoku-renewable": {
+          "name": "Plan S with green option, Tohoku area (プランS)",
+          "regions": [
+            "JP-02",
+            "JP-03",
+            "JP-04",
+            "JP-05",
+            "JP-06",
+            "JP-07",
+            "JP-15"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d0cf6305c2826423c19d6faf567e2a6d8c0aae7211ed659529b1119ed9884749",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:0b431ea4c58a34787dc8c895a2e50c180651a8a9d78732e279cc80675b146386"
+              }
+            },
+            "2": {
+              "checksum": "sha256:bb9168728e9da76be4c22ffd21fc4f005623f755f1ac14cb6c368f9bd2c8b57a",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:e48117a2779598ce7cb98539822451c9eb6fdaafacff28db13c9054d43eab283"
+              }
+            },
+            "3": {
+              "checksum": "sha256:d5d5079161f883424a3de0414a32f4e026686cef5dccf4efb2713214c3e860c8",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:cf5963b6c1d688c50ddc3977216876f398ad7d62c15692f1e1e73413ece3b0f4"
+              }
+            }
+          }
+        },
+        "plan-s-tokyo": {
+          "name": "Plan S, Tokyo area (プランS)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dede6981cb7fa49894a7a3eeda1b827636b80060abbb0af603d9ead0ba69e45d",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:253becacd75058f7bdc46825d804c5d653cc7600c8912683fa4207ef3fba3e42"
+              }
+            },
+            "2": {
+              "checksum": "sha256:7110251d046c657bd2adad20e0126b29e810fe3b0debe000ae260f44b60025e1",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:6f3f90105bb0bc6b2d721eb9b7ad4e2b0ce207c1b2595989343d827ddcef46d6"
+              }
+            },
+            "3": {
+              "checksum": "sha256:1677cdd92b1a1b060438afd03f112c4bccd7bc7c2cb8e168773552ec05f0fd75",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:8e66723ddfa7161afef75f0f7df63f862a221aba23506a2054168dd12923cd9b"
+              }
+            }
+          }
+        },
+        "plan-s-tokyo-renewable": {
+          "name": "Plan S with green option, Tokyo area (プランS)",
+          "regions": [
+            "JP-08",
+            "JP-09",
+            "JP-10",
+            "JP-11",
+            "JP-12",
+            "JP-13",
+            "JP-14",
+            "JP-19",
+            "JP-22"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9bdf93ebc44d8e06d25d8e5f1c84198f5bc4ab4da8e511feb9a56a01f3916dbb",
+              "effective_from": "2026-10-01",
+              "effective_to": "2026-11-01",
+              "forms": {
+                "2": "sha256:8499b067f10ac5ea850a9719f8fe1235286b34e3b4f49e87dd679c720a8d30ca"
+              }
+            },
+            "2": {
+              "checksum": "sha256:1d587dfa1e01c60b2e2359411208d96331a41f0b001475435e27e8f42d74bfd0",
+              "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01",
+              "forms": {
+                "2": "sha256:4808dbcf8eea2bb9fa5039cbfb7edc64b565c1b3792956ad18b00cd66143d35a"
+              }
+            },
+            "3": {
+              "checksum": "sha256:14e13975239098b4b1971b45bfec4b84b1b450b4e5971c1abb0239baa812a2e6",
+              "effective_from": "2026-12-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:31a2f0fc00382c1ec379557935356f010ebc195a58c9f19beb1d4af58d995755"
+              }
+            }
+          }
+        }
+      }
+    },
     "tepco-energy-partner": {
       "name": "TEPCO Energy Partner (東京電力エナジーパートナー)",
       "tariffs": {

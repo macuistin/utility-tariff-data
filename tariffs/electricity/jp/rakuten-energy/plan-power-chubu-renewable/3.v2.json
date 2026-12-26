@@ -1,0 +1,78 @@
+{
+  "schema": 2,
+  "name": "Power plan with green option, Chubu area (動力プラン)",
+  "provider": "Rakuten Energy (楽天エナジー)",
+  "customer_class": "commercial",
+  "regions": [
+    "JP-20",
+    "JP-21",
+    "JP-22",
+    "JP-23",
+    "JP-24"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s1704cabcb0",
+    "url": "https://powercompare.org/country/jp/electricity/"
+  },
+  "bill": {
+    "total": {
+      "drop_fraction": true,
+      "kind": "tax",
+      "mode": "included",
+      "name": "消費税",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "basic": {
+            "bands": {
+              "all": {
+                "price": "695"
+              }
+            },
+            "idle_share": "0.5",
+            "kind": "connected_load",
+            "load": "sanctioned",
+            "round": "none"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round": "none"
+          },
+          "market_adjustment": {
+            "amount": "18.7",
+            "kind": "per_kwh",
+            "months_by": "bill",
+            "round": "none"
+          },
+          "renewable_levy": {
+            "amount": "4.18",
+            "drop_fraction": true,
+            "kind": "per_kwh",
+            "months_by": "bill"
+          },
+          "renewable_option": {
+            "amount": "3",
+            "kind": "per_kwh",
+            "round": "none"
+          }
+        },
+        "round": "none"
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "33.99"
+      },
+      "standing": "0"
+    }
+  }
+}

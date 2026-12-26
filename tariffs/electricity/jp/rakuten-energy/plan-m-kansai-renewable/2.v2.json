@@ -1,0 +1,67 @@
+{
+  "schema": 2,
+  "name": "Plan M with green option, Kansai area (プランM)",
+  "provider": "Rakuten Energy (楽天エナジー)",
+  "regions": [
+    "JP-25",
+    "JP-26",
+    "JP-27",
+    "JP-28",
+    "JP-29",
+    "JP-30"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "s1704cabcb0",
+    "url": "https://powercompare.org/country/jp/electricity/"
+  },
+  "bill": {
+    "total": {
+      "drop_fraction": true,
+      "kind": "tax",
+      "mode": "included",
+      "name": "消費税",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round": "none"
+          },
+          "market_adjustment": {
+            "amount": "7.15",
+            "kind": "per_kwh",
+            "months_by": "bill",
+            "round": "none"
+          },
+          "renewable_levy": {
+            "amount": "4.18",
+            "drop_fraction": true,
+            "kind": "per_kwh",
+            "months_by": "bill"
+          },
+          "renewable_option": {
+            "amount": "3",
+            "kind": "per_kwh",
+            "round": "none"
+          }
+        },
+        "round": "none"
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "35.14"
+      },
+      "standing": "0"
+    }
+  }
+}

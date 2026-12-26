@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "name": "Power plan, Hokkaido area (動力プラン)",
+  "provider": "Rakuten Energy (楽天エナジー)",
+  "customer_class": "commercial",
+  "regions": [
+    "JP-01"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "s1704cabcb0",
+    "url": "https://powercompare.org/country/jp/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "消費税",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "basic": {
+            "bands": {
+              "all": {
+                "price": "695"
+              }
+            },
+            "kind": "connected_load",
+            "load": "sanctioned",
+            "round": "none"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round": "none"
+          },
+          "market_adjustment": {
+            "amount": "8.24",
+            "kind": "per_kwh",
+            "round": "none"
+          },
+          "renewable_levy": {
+            "amount": "4.18",
+            "kind": "per_kwh"
+          }
+        },
+        "round": "none"
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "39.07"
+      },
+      "standing": "0"
+    }
+  }
+}
