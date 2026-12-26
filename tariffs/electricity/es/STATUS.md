@@ -1,11 +1,11 @@
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 
 # Spain: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Plan revisions from late November 2026 hold the energy prices by period, the power term (priced per kW of contracted power per year and billed by the day), the regulated single-phase meter rental, the social bonus financing, the electricity tax and VAT. Earlier revisions, and plans that ended without a newer one, hold the energy prices, the electricity tax and VAT only, so a bill for those is short. Promotions, indexed offers (PVPC), offers with the supplier's own hours, three-phase and owned meters, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.
-- Held: 30 providers and 70 tariffs. 61 current, 0 upcoming, 9 ended, as of the date above.
+- Held: 30 providers and 70 tariffs. 62 current, 0 upcoming, 8 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23,12 +23,12 @@ Last updated: 2026-12-25
 | energiaelcorteingles.es | Benefíciate + | import | Current | 2026-10-01 | open | 3 | 2026-12-15 | sc3b69ae384 |
 | energiaelcorteingles.es | Despreocúpate + | import | Current | 2026-11-18 | open | 1 | 2026-11-18 | sc3b69ae384 |
 | energianufri.com | ENERGIA NUFRI - CALMA | import | Current | 2026-01-01 | open | 2 | 2026-11-29 | l4eaeb399f2 |
-| energianufri.com | ENERGIA NUFRI - CON HORARIOS | import | Current | 2026-01-01 | open | 3 | 2026-12-15 | sc3b69ae384 |
+| energianufri.com | ENERGIA NUFRI - CON HORARIOS | import | Current | 2026-01-01 | open | 4 | 2026-12-26 | sc3b69ae384 |
 | energianufri.com | ENERGIA NUFRI - FLEX | import | Current | 2026-01-01 | open | 2 | 2026-11-29 | l4eaeb399f2 |
-| energianufri.com | ENERGIA NUFRI - SIN HORARIOS | import | Current | 2026-01-01 | open | 3 | 2026-12-15 | sc3b69ae384 |
-| energianufri.com | ENERGIA NUFRI - SOLAR | import | Current | 2026-01-01 | open | 4 | 2026-12-17 | sc3b69ae384 |
-| energianufri.com | ENERGIA NUFRI - UNIVERSAL CON HORARIOS | import | Current | 2026-01-01 | open | 4 | 2026-12-17 | sc3b69ae384 |
-| energianufri.com | ENERGIA NUFRI - UNIVERSAL SIN HORARIOS | import | Current | 2026-01-01 | open | 3 | 2026-12-15 | sc3b69ae384 |
+| energianufri.com | ENERGIA NUFRI - SIN HORARIOS | import | Current | 2026-01-01 | open | 4 | 2026-12-26 | sc3b69ae384 |
+| energianufri.com | ENERGIA NUFRI - SOLAR | import | Current | 2026-01-01 | open | 5 | 2026-12-26 | sc3b69ae384 |
+| energianufri.com | ENERGIA NUFRI - UNIVERSAL CON HORARIOS | import | Current | 2026-01-01 | open | 5 | 2026-12-26 | sc3b69ae384 |
+| energianufri.com | ENERGIA NUFRI - UNIVERSAL SIN HORARIOS | import | Current | 2026-01-01 | open | 4 | 2026-12-26 | sc3b69ae384 |
 | energyasset.es | Tarifa Plana Lanzamiento | import | Ended | 2026-10-11 | 2026-12-15 | 1 | 2026-10-11 | l01094dff40 |
 | energyasset.es | Tarifa Precio por Periodo | import | Ended | 2026-11-10 | 2026-12-15 | 1 | 2026-11-10 | l01094dff40 |
 | energyavm.es | Fórmula fija 3 PERIODOS | import | Current | 2026-10-07 | open | 3 | 2026-12-15 | sc3b69ae384 |
@@ -38,7 +38,7 @@ Last updated: 2026-12-25
 | energyavm.es | TELEFÓNICO. PRECIO ÚNICO | import | Current | 2026-10-07 | open | 3 | 2026-12-17 | sc3b69ae384 |
 | estabanell.com | Tarifa con discriminación horaria | import | Current | 2026-11-01 | open | 3 | 2026-12-01 | sc3b69ae384 |
 | estabanell.com | Tarifa de luz 24 horas | import | Current | 2026-11-01 | open | 3 | 2026-12-01 | sc3b69ae384 |
-| fenieenergia.es | Fijo 3 Periodos 2.0TD | import | Ended | 2026-11-16 | 2026-12-17 | 2 | 2026-12-01 | lb774f290db |
+| fenieenergia.es | Fijo 3 Periodos 2.0TD | import | Current | 2026-11-16 | open | 3 | 2026-12-26 | sc3b69ae384 |
 | fenieenergia.es | Fijo Energético 1P 2.0TD | import | Current | 2026-12-01 | open | 2 | 2026-12-25 | sc3b69ae384 |
 | fenieenergia.es | Fijo Energético 3P 2.0TD | import | Current | 2026-11-16 | open | 3 | 2026-12-25 | sc3b69ae384 |
 | fenieenergia.es | Fijo Uniprecio 2.0TD | import | Current | 2026-12-01 | open | 2 | 2026-12-25 | sc3b69ae384 |
