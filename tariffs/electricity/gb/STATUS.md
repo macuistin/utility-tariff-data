@@ -1,4 +1,4 @@
-Last updated: 2026-12-24
+Last updated: 2026-12-26
 
 # United Kingdom: electricity tariff status
 
@@ -162,9 +162,9 @@ Last updated: 2026-12-24
 | ScottishPower | SmartGen (anyone) | export | Current | 2026-08-26 | open | 1 | 2026-08-26 | s387f4e4c6b |
 | ScottishPower | SmartGen Premium (ScottishPower electricity customers) | export | Current | 2026-08-26 | open | 1 | 2026-08-26 | s387f4e4c6b |
 | ScottishPower | SmartGen Premium Plus (customers who installed solar or battery with ScottishPower) | export | Current | 2026-08-26 | open | 1 | 2026-08-26 | s387f4e4c6b |
-| Utility Warehouse | EV Double Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l6098564816 |
-| Utility Warehouse | EV Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l3647a3896a |
-| Utility Warehouse | EV Value | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | lf6ed523d5b |
+| Utility Warehouse | EV Double Gold | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s1e5db75b17 |
+| Utility Warehouse | EV Gold | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s1e5db75b17 |
+| Utility Warehouse | EV Value | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s1e5db75b17 |
 | Utility Warehouse | Fixed 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | lcef045b220 |
 | Utility Warehouse | Fixed 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | lc37681ab9b |
 | Utility Warehouse | Fixed 106 | import | Ended | 2026-12-02 | 2026-12-16 | 1 | 2026-12-02 | la88de75cf3 |
@@ -187,6 +187,6 @@ Last updated: 2026-12-24
 | Utility Warehouse | Fixed Start 109 | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s1e5db75b17 |
 | Utility Warehouse | Smart Export Guarantee Bundle (UW energy plus two or more services) | export | Current | 2024-10-01 | open | 1 | 2024-10-01 | l788e9fdac2 |
 | Utility Warehouse | Smart Export Guarantee Standard (anyone) | export | Current | 2022-05-01 | open | 1 | 2022-05-01 | l788e9fdac2 |
-| Utility Warehouse | Variable Double Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | lc4f0c9c58d |
-| Utility Warehouse | Variable Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l75866acb74 |
-| Utility Warehouse | Variable Value | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l352587fbad |
+| Utility Warehouse | Variable Double Gold | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s1e5db75b17 |
+| Utility Warehouse | Variable Gold | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s1e5db75b17 |
+| Utility Warehouse | Variable Value | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s1e5db75b17 |
