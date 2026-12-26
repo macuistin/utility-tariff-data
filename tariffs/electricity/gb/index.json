@@ -375,7 +375,14 @@
           "replaced_by": "edf/edf-simply-fixed-2yr-jan2029-v2",
           "revisions": {
             "1": {
-              "checksum": "sha256:e818e43d6ac069e22b4f2bc32417ff7264329acc9c6066aafbc100c6c4078485",
+              "checksum": "sha256:c40e1a682101c1dc38e9a332c8d3b6a44bae364fa0a55a3aa675c0914482597f",
+              "effective_from": "2026-12-02",
+              "effective_to": "2026-12-14",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:76194663dcc7247ea7b5df5c4c10d0387d31fbfca75abbaa7b4020cbd857c3fb",
+              "corrects": 1,
               "effective_from": "2026-12-02",
               "effective_to": "2026-12-14"
             }
@@ -386,14 +393,21 @@
           "replaces": "edf/edf-simply-fixed-2yr-jan2029",
           "revisions": {
             "1": {
-              "checksum": "sha256:5723104c9b0d59e3db74e89c5d55c05a0d318fc4bb133281b178926c9e384fe0",
+              "checksum": "sha256:ea8af18c7b3adc5721d7f98441a2d2fb2f7a8124d764b64de9a94e7976d06b54",
               "effective_from": "2026-12-14",
-              "effective_to": "2026-12-26"
+              "effective_to": "2026-12-26",
+              "superseded_by": 3
             },
             "2": {
               "checksum": "sha256:2a9b8468c644f83505ec6faab2b378eab33e2207f689ab8940670105ca0adb14",
               "effective_from": "2026-12-26",
               "effective_to": null
+            },
+            "3": {
+              "checksum": "sha256:555925928c6ebe662de5b0ddc45d144defd973a5cb242dd55986ed89885b4624",
+              "corrects": 1,
+              "effective_from": "2026-12-14",
+              "effective_to": "2026-12-26"
             }
           }
         },
@@ -402,7 +416,14 @@
           "replaced_by": "edf/edf-simply-fixed-2yr-nov2028-v6",
           "revisions": {
             "1": {
-              "checksum": "sha256:044d2498324e0195fd3a1e48f97fb91d675a4d7e9a5183b8d5daa477eafb366d",
+              "checksum": "sha256:7590f6c376b8fb564476e8da6c0498f70f460302a436c51a785a07ff0befe5fb",
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-11-28",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:e4e7b8bfb875eb110505ee890d126aca062fa70302f4904831d666e8032c11d6",
+              "corrects": 1,
               "effective_from": "2026-11-24",
               "effective_to": "2026-11-28"
             }
@@ -413,7 +434,14 @@
           "replaces": "edf/edf-simply-fixed-2yr-nov2028-v5",
           "revisions": {
             "1": {
-              "checksum": "sha256:412799c5ca56508fcd6690119a61190ee545bf8eb40f63b4b89b74b85de4ff96",
+              "checksum": "sha256:28b8cae26fc1eb414b2c3e41badeae2de50ef93601080cfb5769e2d1d7ae49b8",
+              "effective_from": "2026-11-28",
+              "effective_to": null,
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:0bc52304243401134e0d136f0985b353212516475165e7b09e20a835242a5f46",
+              "corrects": 1,
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -424,7 +452,14 @@
           "replaced_by": "edf/edf-simply-fixed-apr2028-v5",
           "revisions": {
             "1": {
-              "checksum": "sha256:d3a15c2a8424ea9265607752a2ddcdfd0fade34eb733873a43f8ade84f1c8f72",
+              "checksum": "sha256:fd4fcbed2a5962ae810d19ae711ccc59d673fb470285f6b1621ed428330e0d4a",
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-11-25",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:e3359c8a03c2cc7125de3c8d777b4b34eba8876d6c42dd15ce02935f076d6e63",
+              "corrects": 1,
               "effective_from": "2026-11-24",
               "effective_to": "2026-11-25"
             }
@@ -436,7 +471,14 @@
           "replaces": "edf/edf-simply-fixed-apr2028-v4",
           "revisions": {
             "1": {
-              "checksum": "sha256:d94db117281c0b98f4afcdb998b1225ddff86c659a450e4d7853807490d75ac3",
+              "checksum": "sha256:28ce2f143c9aeb0d48d59b92c6d734eeaf5b8d28c2f17625935553fdc60a6f6e",
+              "effective_from": "2026-11-25",
+              "effective_to": "2026-11-26",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:358ffb175d0f56d8751e7b7674303fa4562cbaf9ee6ff672230c533e0a47868b",
+              "corrects": 1,
               "effective_from": "2026-11-25",
               "effective_to": "2026-11-26"
             }
@@ -447,7 +489,14 @@
           "replaces": "edf/edf-simply-fixed-apr2028-v5",
           "revisions": {
             "1": {
-              "checksum": "sha256:2a9db08e5f4b79ddbbc78aa75a7ceba260da2b3dcc206805996d84a8beee9857",
+              "checksum": "sha256:bc3580ee3126055cc13035d47b0c813c365d50a2d16867923486fe128e7b4078",
+              "effective_from": "2026-11-26",
+              "effective_to": null,
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:a4d55a799e45de5e3583a661d939705c397d75aa666b05c10c20b18c2747d133",
+              "corrects": 1,
               "effective_from": "2026-11-26",
               "effective_to": null
             }
@@ -458,7 +507,14 @@
           "replaced_by": "edf/edf-simply-fixed-jan2028-v2",
           "revisions": {
             "1": {
-              "checksum": "sha256:a30980635c9e7da55f839a22cae50d4bec5fd5c9f4f8680ccfe98c553fa71f59",
+              "checksum": "sha256:9a802d2bfb86aa6d81c8e7f05f1b1da4b8a5b555c32e2961046708e8c53cb0e5",
+              "effective_from": "2026-12-02",
+              "effective_to": "2026-12-14",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:e4b0801006be3f6f49514fed44e384ac9d26abf6dcff8d1e04576fb64c87ac12",
+              "corrects": 1,
               "effective_from": "2026-12-02",
               "effective_to": "2026-12-14"
             }
@@ -469,14 +525,21 @@
           "replaces": "edf/edf-simply-fixed-jan2028",
           "revisions": {
             "1": {
-              "checksum": "sha256:4b46caf5e6a361b634719f00e43e2762bde450ed7abf27e68b3dc8096679f833",
+              "checksum": "sha256:c1dcc5b49de58a6781aae1abde2877be3df211ec679b36a2417679461d9007d7",
               "effective_from": "2026-12-14",
-              "effective_to": "2026-12-26"
+              "effective_to": "2026-12-26",
+              "superseded_by": 3
             },
             "2": {
               "checksum": "sha256:7953edf386d1dc9bf2cfb417a62ebbddd34b99d4cdf0d7407548efb731b9fd01",
               "effective_from": "2026-12-26",
               "effective_to": null
+            },
+            "3": {
+              "checksum": "sha256:74f14cf7fbd4ff5597eec9c331c350eb3b1647b7752fdf914838857ca4120cdd",
+              "corrects": 1,
+              "effective_from": "2026-12-14",
+              "effective_to": "2026-12-26"
             }
           }
         },
@@ -485,7 +548,14 @@
           "replaced_by": "edf/edf-simply-fixed-jun2028-v2",
           "revisions": {
             "1": {
-              "checksum": "sha256:65ff419b095424b5f26daf7bff8764b6b4f9e296c1744cd2a5239c2b772081ca",
+              "checksum": "sha256:f1794def9ad26bd5e9ca4b10096786ca6c504c7358e5c35e63f5bc48238c4319",
+              "effective_from": "2026-12-03",
+              "effective_to": "2026-12-14",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:b6664a0d222df31b22c82cd1bed65c08a5fadfd9aa8713bff06ee9ff69dd7f00",
+              "corrects": 1,
               "effective_from": "2026-12-03",
               "effective_to": "2026-12-14"
             }
@@ -496,14 +566,21 @@
           "replaces": "edf/edf-simply-fixed-jun2028",
           "revisions": {
             "1": {
-              "checksum": "sha256:181e41a9a5d4bd242adf71c7ec9709a4ee68497fcd9f91b214ad4c4571c7ac61",
+              "checksum": "sha256:9480ea67032e0cf66822181d319d02a67835c796a9a8c2077cfd2de8771dd79f",
               "effective_from": "2026-12-14",
-              "effective_to": "2026-12-26"
+              "effective_to": "2026-12-26",
+              "superseded_by": 3
             },
             "2": {
               "checksum": "sha256:c0a0b3e9b8cd74cdef1381397177694898c13c3365b16cbb039fe9feafd58e75",
               "effective_from": "2026-12-26",
               "effective_to": null
+            },
+            "3": {
+              "checksum": "sha256:33b7b6acb9809739f448b4d1bb3e557e8afd8754041e021903379381f6bdb7f5",
+              "corrects": 1,
+              "effective_from": "2026-12-14",
+              "effective_to": "2026-12-26"
             }
           }
         },
@@ -511,7 +588,14 @@
           "name": "Simply Fixed May28",
           "revisions": {
             "1": {
-              "checksum": "sha256:629f986ae29599d434507a4f365627faf9e4a5f04f181ea29cc2cf72ae5b3c1a",
+              "checksum": "sha256:23c7f19c7fe893015b819b3b58c2a60491eb3713ef484c1838a4ac9afcc39eac",
+              "effective_from": "2026-11-28",
+              "effective_to": null,
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:f10bfbf82d1950fdd85a9376d27f02364c97fd7d2e3979919a97dcf4dadae03b",
+              "corrects": 1,
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -522,7 +606,14 @@
           "replaced_by": "edf/edf-simply-fixed-nov2027-v6",
           "revisions": {
             "1": {
-              "checksum": "sha256:427e85de24e2555f273c7a419c95769852887a8e6e86fe376c811809246f34e5",
+              "checksum": "sha256:23338e1670c0e28fef26dbbd697fef9cc2758e05173accc5950757652a5032ab",
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-11-25",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:fe774d644bd0813316926f7e0845962df1e36b972bb277ffbfe8f896f316dff8",
+              "corrects": 1,
               "effective_from": "2026-11-24",
               "effective_to": "2026-11-25"
             }
@@ -534,7 +625,14 @@
           "replaces": "edf/edf-simply-fixed-nov2027-v5",
           "revisions": {
             "1": {
-              "checksum": "sha256:a5742769e4517612c61cb44dc8e34d9f654abcc356bd04b7ac3ec99d4f9e1a36",
+              "checksum": "sha256:b2ca77f2ec1024dc418e9be5372f5ad41a7fee4255655191fa868bf51a29ba89",
+              "effective_from": "2026-11-25",
+              "effective_to": "2026-11-28",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:5e28e1ed59a9404098176590273197c5c2beb8285451a56eb3e6e339da85c57f",
+              "corrects": 1,
               "effective_from": "2026-11-25",
               "effective_to": "2026-11-28"
             }
@@ -545,7 +643,14 @@
           "replaces": "edf/edf-simply-fixed-nov2027-v6",
           "revisions": {
             "1": {
-              "checksum": "sha256:7aae5e7a6fe90be5519087afb7bf79df7a54a817fb4cb6342093b1d4b1856377",
+              "checksum": "sha256:8fe6c3aa36e550a6601dc8dca17e86590bc06006d429babf4240e48ef6eadda8",
+              "effective_from": "2026-11-28",
+              "effective_to": null,
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:32ab45a864fc85246d30b135a4fb021bd486e0dfb65324931e492e5694d46dc7",
+              "corrects": 1,
               "effective_from": "2026-11-28",
               "effective_to": null
             }
@@ -555,14 +660,16 @@
           "name": "Standard Variable",
           "revisions": {
             "1": {
-              "checksum": "sha256:f622d38d7ca331fa1d1dbbe421ef46d40772cbf887274d7570cf42550c5ae104",
+              "checksum": "sha256:440d07f65022c2474492edd8c13ea86790fd5e827ec51bcd061f61c1c4ecfb8e",
               "effective_from": "2026-11-24",
-              "effective_to": "2026-12-03"
+              "effective_to": "2026-12-03",
+              "superseded_by": 5
             },
             "2": {
-              "checksum": "sha256:01f9eaf773cd096ac9a9c92f31ad6bb512208a017424c688679f8a3721c22d99",
+              "checksum": "sha256:33ac228df67fe16c71d6ee9d4161e07a4d31fd64c62eb846714afc4f17f686ee",
               "effective_from": "2026-12-03",
-              "effective_to": "2026-12-26"
+              "effective_to": "2026-12-26",
+              "superseded_by": 6
             },
             "3": {
               "checksum": "sha256:1f0c73c9368b7458d7e07188dccc97f38b757c4e2646523c65e683266e54fdc8",
@@ -573,6 +680,18 @@
               "checksum": "sha256:6a33160adaaf509f4f395b3c98fb9cc46ba7f86f3b685f9488d682b2fbd7ab85",
               "effective_from": "2027-01-01",
               "effective_to": null
+            },
+            "5": {
+              "checksum": "sha256:0d588d4427f51d279c738f0f84fb2ba7e15514ed31bbeb7e685754f628e5d2c8",
+              "corrects": 1,
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-12-03"
+            },
+            "6": {
+              "checksum": "sha256:9ef89f263a9e958ff5cd061df2eadc63d9ef9f330eb4431ef0bb0259ad8f30f8",
+              "corrects": 2,
+              "effective_from": "2026-12-03",
+              "effective_to": "2026-12-26"
             }
           }
         },
@@ -631,7 +750,14 @@
           "replaced_by": "eon-next/eon-next-next-direct-fixed-18m-v3",
           "revisions": {
             "1": {
-              "checksum": "sha256:513c6b907a924f9f18aca1074b1114842b489a4e36cc68150d5f04592488bcd4",
+              "checksum": "sha256:160edccffbecbfe43645444a5e01a9eb2504c7bbcfd955e95339a08aad28ef4f",
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-11-25",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:d1ee7006c0fd4a2ee392b89d1433b012ec149de6df027f6285069af272196134",
+              "corrects": 1,
               "effective_from": "2026-11-24",
               "effective_to": "2026-11-25"
             }
@@ -642,7 +768,14 @@
           "replaces": "eon-next/eon-next-next-direct-fixed-18m-v2",
           "revisions": {
             "1": {
-              "checksum": "sha256:f6689cf5828d2823ce3a1ee3c8225b81fe50ea4f990553add9a8d76282546a27",
+              "checksum": "sha256:6308d15dd02316c6bcfb5558f9335fa6c0556e0249a449bdfa2f8c9403766e6e",
+              "effective_from": "2026-11-25",
+              "effective_to": null,
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:7e58e659245a8af2ea83bb95f9a6a3e326c911e8aeef761a7f5351430cf1306d",
+              "corrects": 1,
               "effective_from": "2026-11-25",
               "effective_to": null
             }
@@ -675,7 +808,14 @@
           "replaced_by": "eon-next/eon-next-next-fixed-12m-v173",
           "revisions": {
             "1": {
-              "checksum": "sha256:374bdf3b699e693bcc8cdbcd5aac18fd63fb08f7024b3b1fa99da6291e3d0852",
+              "checksum": "sha256:1a58822c909407c71338276fc7e940c9d62676ec933aab2686f2be57c25ca780",
+              "effective_from": "2026-11-23",
+              "effective_to": "2026-11-24",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:7ca9b0d74a8c984358c9e7f7337f70048b132fc428e18095d1c19a122815fe2b",
+              "corrects": 1,
               "effective_from": "2026-11-23",
               "effective_to": "2026-11-24"
             }
@@ -687,7 +827,14 @@
           "replaces": "eon-next/eon-next-next-fixed-12m-v172",
           "revisions": {
             "1": {
-              "checksum": "sha256:9d38602290abc86345e80dfc5a2c0a9f039b9b2d60ac4993ce07d5b764309e2d",
+              "checksum": "sha256:3eea2956fc8dbbf1efbfe6717d35bbb3b12ee7c63e8f0206faa6fc4a2762bd72",
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-12-03",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:72f7a60726379c8d378c14f22d40df6595ee375c56791ecd2fde435fe0f3bd9a",
+              "corrects": 1,
               "effective_from": "2026-11-24",
               "effective_to": "2026-12-03"
             }
@@ -698,14 +845,21 @@
           "replaces": "eon-next/eon-next-next-fixed-12m-v173",
           "revisions": {
             "1": {
-              "checksum": "sha256:8a46a8af89f268eb63841e809ac21b98e7d1494bb78a240b6f894f7100256ab7",
+              "checksum": "sha256:bc6a31b58f862526623318ddb0b88bc23765f8b9d5115143aa413b20c9289887",
               "effective_from": "2026-12-03",
-              "effective_to": "2026-12-25"
+              "effective_to": "2026-12-25",
+              "superseded_by": 3
             },
             "2": {
               "checksum": "sha256:f161137b5b218dd6280f3aa2f3bf7a1433369dcd5eda97802d26bfea63f22720",
               "effective_from": "2026-12-25",
               "effective_to": null
+            },
+            "3": {
+              "checksum": "sha256:9205d6c155428e43e356fc54c3d78234b84499c2abedb987a7f362aa91ca7eab",
+              "corrects": 1,
+              "effective_from": "2026-12-03",
+              "effective_to": "2026-12-25"
             }
           }
         },
@@ -714,7 +868,14 @@
           "replaced_by": "eon-next/eon-next-next-fixed-24m-v88",
           "revisions": {
             "1": {
-              "checksum": "sha256:acedcc7130204e2eb9cc079513aade99150fa252a6b5b913ebc49b549ed91e0d",
+              "checksum": "sha256:6b03d6a3fa24d8bd0c888477aa4d12425e9ff2c79c5c5f2032956b0baff9676a",
+              "effective_from": "2026-11-23",
+              "effective_to": "2026-11-24",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:cc127b9e63f42f522096530285433aab925ea07682b0f2bdd829831ab357145a",
+              "corrects": 1,
               "effective_from": "2026-11-23",
               "effective_to": "2026-11-24"
             }
@@ -726,7 +887,14 @@
           "replaces": "eon-next/eon-next-next-fixed-24m-v87",
           "revisions": {
             "1": {
-              "checksum": "sha256:213e6d9416e9af53e9042ee4f4669ed7499cf4addb222ab35801a753476684b5",
+              "checksum": "sha256:1e83f45ae65d6c525dbbf50e6ab02b12bb727b9ea80d170b1644c5d452cb12b6",
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-12-03",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:e942b0b2d0f514727a07ff4fa9b73c35c39b7b01428cea45069e90f82ca5a843",
+              "corrects": 1,
               "effective_from": "2026-11-24",
               "effective_to": "2026-12-03"
             }
@@ -737,14 +905,21 @@
           "replaces": "eon-next/eon-next-next-fixed-24m-v88",
           "revisions": {
             "1": {
-              "checksum": "sha256:cc31476c78f5229db4d247a86a9114ddaf4d8741d44374194103f15c0972c598",
+              "checksum": "sha256:4efc4973361995fa79858c876087d948cb9057160d1aca7cd2f863b7f9efd046",
               "effective_from": "2026-12-03",
-              "effective_to": "2026-12-26"
+              "effective_to": "2026-12-26",
+              "superseded_by": 3
             },
             "2": {
               "checksum": "sha256:eaedf287ba7767e671c65404ddae81eb528fb153e77a887c2ac8f07184548b96",
               "effective_from": "2026-12-26",
               "effective_to": null
+            },
+            "3": {
+              "checksum": "sha256:67bb66d37e6ea405fa847b50b067c4130851b1bb617d7b0bfedbf2afd29d14f1",
+              "corrects": 1,
+              "effective_from": "2026-12-03",
+              "effective_to": "2026-12-26"
             }
           }
         },
@@ -752,9 +927,10 @@
           "name": "Next Flex",
           "revisions": {
             "1": {
-              "checksum": "sha256:2261068ac1ebb449593680f7f2562e11dfa54a5ca52efdca3d2a89f43db22677",
+              "checksum": "sha256:2e5bda7396b7b9e9e0fe0f694c5b5982267588c954f1b45203f0a13b509ac72b",
               "effective_from": "2026-11-24",
-              "effective_to": "2026-12-26"
+              "effective_to": "2026-12-26",
+              "superseded_by": 4
             },
             "2": {
               "checksum": "sha256:4267feb6a54c0dcfc9bfa287920ed2a3e93fe321ecee6a863a25e8109b2eee11",
@@ -765,6 +941,12 @@
               "checksum": "sha256:c89d340566c6ee600039b7fab69c4bc044d81abd7367236102804718e7403c1c",
               "effective_from": "2027-01-01",
               "effective_to": null
+            },
+            "4": {
+              "checksum": "sha256:a66759b0a088a4913a10682e7347b317708b2be8adfa0b47801753d53bea9ebb",
+              "corrects": 1,
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-12-26"
             }
           }
         },
@@ -784,7 +966,14 @@
           "replaced_by": "eon-next/eon-next-next-lower-daily-fixed-24m-v88",
           "revisions": {
             "1": {
-              "checksum": "sha256:deb0f29926cfef5b6c527d2df3f13618e1056cc8d98d8cb6fba21b749f13b101",
+              "checksum": "sha256:bed51be2d4f72ad9919f24d7cb89fbfb805a7bb8e22ac798d87adce8009d642b",
+              "effective_from": "2026-11-23",
+              "effective_to": "2026-11-24",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:77302e771290c25f457cca619b06859774c6e3827df741ec147d60d6edab3681",
+              "corrects": 1,
               "effective_from": "2026-11-23",
               "effective_to": "2026-11-24"
             }
@@ -796,7 +985,14 @@
           "replaces": "eon-next/eon-next-next-lower-daily-fixed-24m-v87",
           "revisions": {
             "1": {
-              "checksum": "sha256:7d699d9b42b2012807579df7e964619b9b458bacb0eac6a530efa8b6db3588bf",
+              "checksum": "sha256:7a4071b52cbaa150f601266d2bc4be08f48e501fddca81eff18684aa5ef71489",
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-12-03",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:8f5d6aec989f4487bf1f7eae7abdaaac9bb84f8997ebc8b151b550beca89d046",
+              "corrects": 1,
               "effective_from": "2026-11-24",
               "effective_to": "2026-12-03"
             }
@@ -807,14 +1003,21 @@
           "replaces": "eon-next/eon-next-next-lower-daily-fixed-24m-v88",
           "revisions": {
             "1": {
-              "checksum": "sha256:ebde33f0f487696521df8997b84cf9555942abdf04534ac5c2aeb1dbf5d36988",
+              "checksum": "sha256:27d23405866cb74ad4d608febdf5f72710afe83b2ec054f896421498412b7b18",
               "effective_from": "2026-12-03",
-              "effective_to": "2026-12-25"
+              "effective_to": "2026-12-25",
+              "superseded_by": 3
             },
             "2": {
               "checksum": "sha256:9cb46c3b14964659e4ad519b9b54b7d40b9e6b69e706754cca1d472bbe63dd6d",
               "effective_from": "2026-12-25",
               "effective_to": null
+            },
+            "3": {
+              "checksum": "sha256:d25c960030bd0798bfb22ec07a237366767173bd054d95ded70ba490cde4f31f",
+              "corrects": 1,
+              "effective_from": "2026-12-03",
+              "effective_to": "2026-12-25"
             }
           }
         },
@@ -823,7 +1026,14 @@
           "replaced_by": "eon-next/eon-next-next-secure-fixed-12m-v107",
           "revisions": {
             "1": {
-              "checksum": "sha256:3ad7f11c21ab0dd6748c609594356406241f82305378d5edba4139a9d3b3e4dc",
+              "checksum": "sha256:562cdfc4c8c196c7458c02e2023e482ea6ed6373cc8df4a70e2f36e4acfec7fc",
+              "effective_from": "2026-11-23",
+              "effective_to": "2026-11-24",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:b878b5069463ccf9cb40b609a74da77cbc5750c4bc4aba82c8bdc2b1a20087d2",
+              "corrects": 1,
               "effective_from": "2026-11-23",
               "effective_to": "2026-11-24"
             }
@@ -835,7 +1045,14 @@
           "replaces": "eon-next/eon-next-next-secure-fixed-12m-v106",
           "revisions": {
             "1": {
-              "checksum": "sha256:f8e5b7f98e8177341022226c1be7f818943f17c2f94d428f7417f3123cbec684",
+              "checksum": "sha256:19dac09b49ee29cf248c8a250b18d9c3d9092416cedeead305eeb88ad63bdb67",
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-11-25",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:350a819be474b66562e1afd7bfe3792056da3b96f900f1d8ebe611c7ab35c740",
+              "corrects": 1,
               "effective_from": "2026-11-24",
               "effective_to": "2026-11-25"
             }
@@ -847,7 +1064,14 @@
           "replaces": "eon-next/eon-next-next-secure-fixed-12m-v107",
           "revisions": {
             "1": {
-              "checksum": "sha256:de08b907400ff1487f800cf7b17b385929a7681565a407dcae7c3f67fefe4a28",
+              "checksum": "sha256:d84340d8b12ad3b4022e81e68f26a2fde90835cb56b97eff6c92033491867c99",
+              "effective_from": "2026-11-25",
+              "effective_to": "2026-12-03",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:0cf05224c4d94c571aa99b57175264538aee1fcb2233681a0ed1fd1ecaee5582",
+              "corrects": 1,
               "effective_from": "2026-11-25",
               "effective_to": "2026-12-03"
             }
@@ -859,7 +1083,14 @@
           "replaces": "eon-next/eon-next-next-secure-fixed-12m-v108",
           "revisions": {
             "1": {
-              "checksum": "sha256:892d2e2b128b2f453e2064764adadc77b786c8f5ab52ac4c31ee1fa84cc4f7ea",
+              "checksum": "sha256:5ba6a9e9ba416a78fcba56c8d53d03171e494aba3b44622c9b935c398bcd3e94",
+              "effective_from": "2026-12-03",
+              "effective_to": "2026-12-16",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:71a539493bcf0d0097ad99f8e85814772c0d36b50f7ae56f9b6f99c4ab49863d",
+              "corrects": 1,
               "effective_from": "2026-12-03",
               "effective_to": "2026-12-16"
             }
@@ -870,14 +1101,21 @@
           "replaces": "eon-next/eon-next-next-secure-fixed-12m-v109",
           "revisions": {
             "1": {
-              "checksum": "sha256:c743192d5cd6ca5886c0fe3233071c2e56226f3c744b23f32ad791eda0d9857c",
+              "checksum": "sha256:01bfccab736ca2cf51fd49b94dbff9fd85eb6fb9acdc76bd9cf6cb8febcdc706",
               "effective_from": "2026-12-16",
-              "effective_to": "2026-12-26"
+              "effective_to": "2026-12-26",
+              "superseded_by": 3
             },
             "2": {
               "checksum": "sha256:18426efafc04b7d6b93e93b88e0a15f32a2dc923eed62b1d894866d9387c0ee2",
               "effective_from": "2026-12-26",
               "effective_to": null
+            },
+            "3": {
+              "checksum": "sha256:e2d89e653819586ed7d355cc0a2368c7fbc3e77375c0e1aec9055d2fceb9a35e",
+              "corrects": 1,
+              "effective_from": "2026-12-16",
+              "effective_to": "2026-12-26"
             }
           }
         },
@@ -886,7 +1124,14 @@
           "replaced_by": "eon-next/eon-next-next-secure-fixed-24m-v62",
           "revisions": {
             "1": {
-              "checksum": "sha256:ed2a1df2d13dd3c8cb5bcf528a7a2e7dcabbc0435468ea187b6f81085e958ca0",
+              "checksum": "sha256:c1f21eb79e150e217aab71809358261c547d0a9970b3b0f5e66d4b7ff2ef3a6e",
+              "effective_from": "2026-11-23",
+              "effective_to": "2026-11-24",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:64b1158bb7c548d43a7fd64f52a298fdf9c447098c3f93462d7e7764044580de",
+              "corrects": 1,
               "effective_from": "2026-11-23",
               "effective_to": "2026-11-24"
             }
@@ -898,7 +1143,14 @@
           "replaces": "eon-next/eon-next-next-secure-fixed-24m-v61",
           "revisions": {
             "1": {
-              "checksum": "sha256:ce0fa0c3be55d5eaae54bc248dad39675d878652760bb23104b92591ac8e4760",
+              "checksum": "sha256:15a19724a7e7f415782fcc4537fc1c46bbbaaf77949bc964868258b24b2de997",
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-12-03",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:0b31959680375a4b3fb3d827d62a43c01d3a961d33e8b26b74fad550fa5acaf3",
+              "corrects": 1,
               "effective_from": "2026-11-24",
               "effective_to": "2026-12-03"
             }
@@ -909,14 +1161,21 @@
           "replaces": "eon-next/eon-next-next-secure-fixed-24m-v62",
           "revisions": {
             "1": {
-              "checksum": "sha256:8e42d6640b3820f082e978d6a069c78d659f556d207678ef06e7d01309f60cfc",
+              "checksum": "sha256:e67f486312db6b9c7ffe98f426de9fc97f9f05c9fe11fad0de48bab3e2189e99",
               "effective_from": "2026-12-03",
-              "effective_to": "2026-12-25"
+              "effective_to": "2026-12-25",
+              "superseded_by": 3
             },
             "2": {
               "checksum": "sha256:e5736104f9b4827cc2e4a83d960dfbcef6cc080cfcb2699069c6955d0279aadd",
               "effective_from": "2026-12-25",
               "effective_to": null
+            },
+            "3": {
+              "checksum": "sha256:f456f5c352bc5c22fdfabc6078cb2a81f3dc0826396c0ce421aa7ad3f4c44e24",
+              "corrects": 1,
+              "effective_from": "2026-12-03",
+              "effective_to": "2026-12-25"
             }
           }
         }
@@ -2026,7 +2285,14 @@
           "replaced_by": "sainsburys-energy/sainsburys-energy-fix-and-save-12m-v45",
           "revisions": {
             "1": {
-              "checksum": "sha256:4444db6a2f54257d91530417fe2793da9bdf13817a436533e18f5609e7289aba",
+              "checksum": "sha256:02595a02628ef0ab6b618d362c1c4ca6b609185995c22be5394ec935703e8106",
+              "effective_from": "2026-11-23",
+              "effective_to": "2026-11-24",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:d7e71e999471eb461ba4bd7ea7a47369fd62d8540c9d8a78e7861d8c52e0078a",
+              "corrects": 1,
               "effective_from": "2026-11-23",
               "effective_to": "2026-11-24"
             }
@@ -2038,7 +2304,14 @@
           "replaces": "sainsburys-energy/sainsburys-energy-fix-and-save-12m-v44",
           "revisions": {
             "1": {
-              "checksum": "sha256:a0a1364f44613d3d9c1a189bb0b0c217ec3c3779c2b91835ef8a245218e8a4a4",
+              "checksum": "sha256:b8805f6ba776d16884733b9df4b39ac49c619eb64310918f2024f584a7175196",
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-12-03",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:802e1caef6c719dc1bee6ea570474f36476ac14e8c06b63ead28d3280555cb91",
+              "corrects": 1,
               "effective_from": "2026-11-24",
               "effective_to": "2026-12-03"
             }
@@ -2049,7 +2322,14 @@
           "replaces": "sainsburys-energy/sainsburys-energy-fix-and-save-12m-v45",
           "revisions": {
             "1": {
-              "checksum": "sha256:0c6e1a4ba89dd7dd76a6eb4c0ed38f48d5d047055f19108783e8dbcb070a30de",
+              "checksum": "sha256:521c111b351064fc363fc2b7f6a1a72a767a5194e505c9c9a68a4dbeb1b558ab",
+              "effective_from": "2026-12-03",
+              "effective_to": null,
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:eb6e8e9d116f3f8a8da33d59eacccd55547ee54afd306cdbe5b9102bb57a2011",
+              "corrects": 1,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -2060,7 +2340,14 @@
           "replaced_by": "sainsburys-energy/sainsburys-fix-and-reward-fixed-24m-v64",
           "revisions": {
             "1": {
-              "checksum": "sha256:4f3f69aed2ba3d433388d67a9dc12dbb64635db5b9b8c11634b12c3524606dd5",
+              "checksum": "sha256:793b00d55d465c924e1aaebed1a82c812f37595adb519c92b5d7a20e0a70f45b",
+              "effective_from": "2026-11-23",
+              "effective_to": "2026-11-24",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:3284dfb647789f1fbaaf3af2248a0d69382a23e4c81bb4eae0c62f4c24c0b7f0",
+              "corrects": 1,
               "effective_from": "2026-11-23",
               "effective_to": "2026-11-24"
             }
@@ -2072,7 +2359,14 @@
           "replaces": "sainsburys-energy/sainsburys-fix-and-reward-fixed-24m-v63",
           "revisions": {
             "1": {
-              "checksum": "sha256:86ac0c6c0f375a1b58f79d9a7266e5dd709b2021da01ff32556bff9c3026e6d2",
+              "checksum": "sha256:17b831ff195c942b11478b1d9761bb7faccec32f7a4d0a805478acb89e338368",
+              "effective_from": "2026-11-24",
+              "effective_to": "2026-12-03",
+              "superseded_by": 2
+            },
+            "2": {
+              "checksum": "sha256:0e3557389b79916520507562e4129f4d55afde88494cee548317b79e3b7bca1b",
+              "corrects": 1,
               "effective_from": "2026-11-24",
               "effective_to": "2026-12-03"
             }
@@ -2083,14 +2377,21 @@
           "replaces": "sainsburys-energy/sainsburys-fix-and-reward-fixed-24m-v64",
           "revisions": {
             "1": {
-              "checksum": "sha256:e260cbc58438664588c554b510d52dbe790d69d1ea8731bf48d2bcc8726012eb",
+              "checksum": "sha256:1df3e56d7706e436cf7f7d47165889f4188a3bfbee33f8892029d1871648f42c",
               "effective_from": "2026-12-03",
-              "effective_to": "2026-12-25"
+              "effective_to": "2026-12-25",
+              "superseded_by": 3
             },
             "2": {
               "checksum": "sha256:8b81f89e614104ee648db802164ad269b0ebb876579ec364df5606cb1e31a143",
               "effective_from": "2026-12-25",
               "effective_to": null
+            },
+            "3": {
+              "checksum": "sha256:ff709fdcb0008aa68990f1fdddd6070e376592bdd044850bd3247b633d6da41b",
+              "corrects": 1,
+              "effective_from": "2026-12-03",
+              "effective_to": "2026-12-25"
             }
           }
         },
@@ -2098,9 +2399,10 @@
           "name": "Sainsbury's Standard Variable",
           "revisions": {
             "1": {
-              "checksum": "sha256:8d71e7bf27d3f4180574f330243c1ac45efb755a2755395cac236ad6ecd2e291",
+              "checksum": "sha256:f2758511ccabf1c975ec7d2be3aed73f0744b57bfdb4c8e164d7fcd3423cdee8",
               "effective_from": "2026-11-23",
-              "effective_to": "2026-12-26"
+              "effective_to": "2026-12-26",
+              "superseded_by": 4
             },
             "2": {
               "checksum": "sha256:3440e251e5514effa02d4fc7bab8ccc3015efbcc55773f2252cdd290378567c1",
@@ -2111,6 +2413,12 @@
               "checksum": "sha256:605bfe33ab697435f5247d7a58efa9292f7d596564f9f46ba62b9779662630fe",
               "effective_from": "2027-01-01",
               "effective_to": null
+            },
+            "4": {
+              "checksum": "sha256:071006c13372f2e6120b675966667272bdae2aef7371dafe0994b3b4023596f7",
+              "corrects": 1,
+              "effective_from": "2026-11-23",
+              "effective_to": "2026-12-26"
             }
           }
         }

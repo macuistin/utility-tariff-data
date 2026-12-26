@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "name": "Sainsburys Fix and Reward Fixed 24m v64",
+  "provider": "Sainsbury's Energy",
+  "service": "gas",
+  "effective_from": "2026-11-24",
+  "effective_to": "2026-12-04",
+  "source": {
+    "id": "lfc4d2c893f",
+    "url": "https://powercompare.org/country/gb/gas/"
+  },
+  "replaces": "sainsburys-energy/sainsburys-fix-and-reward-fixed-24m-v63",
+  "replaced_by": "sainsburys-energy/sainsburys-fix-and-reward-fixed-24m-v65",
+  "corrects": 1,
+  "correction_reason": "Held the price of another payment method. This is the monthly direct debit price.",
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "a": {
+      "label": "Eastern England (A)",
+      "rates": {
+        "Single rate": "0.098312"
+      },
+      "region": "GSP-A",
+      "standing": "0.287028"
+    },
+    "b": {
+      "label": "East Midlands (B)",
+      "rates": {
+        "Single rate": "0.097283"
+      },
+      "region": "GSP-B",
+      "standing": "0.287784"
+    },
+    "c": {
+      "label": "London (C)",
+      "rates": {
+        "Single rate": "0.100884"
+      },
+      "region": "GSP-C",
+      "standing": "0.295208"
+    },
+    "d": {
+      "label": "Merseyside and North Wales (D)",
+      "rates": {
+        "Single rate": "0.098511"
+      },
+      "region": "GSP-D",
+      "standing": "0.294168"
+    },
+    "e": {
+      "label": "West Midlands (E)",
+      "rates": {
+        "Single rate": "0.098564"
+      },
+      "region": "GSP-E",
+      "standing": "0.290598"
+    },
+    "f": {
+      "label": "North East England (F)",
+      "rates": {
+        "Single rate": "0.097419"
+      },
+      "region": "GSP-F",
+      "standing": "0.291491"
+    },
+    "g": {
+      "label": "North West England (G)",
+      "rates": {
+        "Single rate": "0.097976"
+      },
+      "region": "GSP-G",
+      "standing": "0.291669"
+    },
+    "h": {
+      "label": "Southern England (H)",
+      "rates": {
+        "Single rate": "0.101546"
+      },
+      "region": "GSP-H",
+      "standing": "0.285254"
+    },
+    "j": {
+      "label": "South East England (J)",
+      "rates": {
+        "Single rate": "0.100464"
+      },
+      "region": "GSP-J",
+      "standing": "0.286314"
+    },
+    "k": {
+      "label": "South Wales (K)",
+      "rates": {
+        "Single rate": "0.100706"
+      },
+      "region": "GSP-K",
+      "standing": "0.293013"
+    },
+    "l": {
+      "label": "South Western England (L)",
+      "rates": {
+        "Single rate": "0.100968"
+      },
+      "region": "GSP-L",
+      "standing": "0.286745"
+    },
+    "m": {
+      "label": "Yorkshire (M)",
+      "rates": {
+        "Single rate": "0.097472"
+      },
+      "region": "GSP-M",
+      "standing": "0.291207"
+    },
+    "n": {
+      "label": "Southern Scotland (N)",
+      "rates": {
+        "Single rate": "0.098931"
+      },
+      "region": "GSP-N",
+      "standing": "0.292383"
+    },
+    "p": {
+      "label": "Northern Scotland (P)",
+      "rates": {
+        "Single rate": "0.098921"
+      },
+      "region": "GSP-P",
+      "standing": "0.292215"
+    }
+  }
+}
