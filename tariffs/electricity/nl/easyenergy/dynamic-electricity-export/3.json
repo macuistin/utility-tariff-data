@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "name": "Dynamic electricity contract (supply, energy tax and VAT) Export",
+  "provider": "easyEnergy",
+  "direction": "export",
+  "effective_from": "2026-12-31",
+  "effective_to": "2027-01-01",
+  "source": {
+    "id": "ldc17bed5d3",
+    "url": "https://powercompare.org/country/nl/electricity/"
+  },
+  "export_series": {
+    "adder": "0",
+    "factor": "1",
+    "series": "energyzero"
+  },
+  "bands": [
+    {
+      "name": "Dynamic"
+    }
+  ],
+  "areas": {
+    "nl": {
+      "label": "Netherlands",
+      "rates": {
+        "Dynamic": "0"
+      }
+    }
+  }
+}

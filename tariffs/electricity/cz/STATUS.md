@@ -1,4 +1,4 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-26
 
 # Czechia: electricity tariff status
 
@@ -9,9 +9,9 @@ Last updated: 2026-12-08
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ČEZ Distribuce (distributor) | Regulated charges, D01d, single tariff, small use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lab9365eeba |
-| ČEZ Distribuce (distributor) | Regulated charges, D02d, single tariff, medium use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lab9365eeba |
-| EG.D (distributor) | Regulated charges, D01d, single tariff, small use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lab9365eeba |
-| EG.D (distributor) | Regulated charges, D02d, single tariff, medium use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lab9365eeba |
-| PREdistribuce (distributor) | Regulated charges, D01d, single tariff, small use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lab9365eeba |
-| PREdistribuce (distributor) | Regulated charges, D02d, single tariff, medium use | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lab9365eeba |
+| ČEZ Distribuce (distributor) | Regulated charges, D01d, single tariff, small use | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | s308634d13b |
+| ČEZ Distribuce (distributor) | Regulated charges, D02d, single tariff, medium use | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | s308634d13b |
+| EG.D (distributor) | Regulated charges, D01d, single tariff, small use | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | s308634d13b |
+| EG.D (distributor) | Regulated charges, D02d, single tariff, medium use | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | s308634d13b |
+| PREdistribuce (distributor) | Regulated charges, D01d, single tariff, small use | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | s308634d13b |
+| PREdistribuce (distributor) | Regulated charges, D02d, single tariff, medium use | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | s308634d13b |

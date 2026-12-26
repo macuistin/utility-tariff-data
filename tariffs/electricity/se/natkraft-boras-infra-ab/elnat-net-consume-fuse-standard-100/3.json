@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "Säkringsabonnemang 100 ampere – utan effektavgift, grid charge",
+  "provider": "Nätkraft Borås Infra AB (grid company)",
+  "component": "network",
+  "effective_from": "2027-01-01",
+  "effective_to": "2028-01-01",
+  "source": {
+    "id": "le56258cf57",
+    "url": "https://powercompare.org/country/se/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "electricity_tax": {
+            "amount": "0.362",
+            "kind": "per_kwh"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.136"
+      },
+      "standing": "79.167123"
+    }
+  }
+}

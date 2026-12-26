@@ -85,7 +85,7 @@
     },
     "BE": {
       "availability": "partial",
-      "checksum": "sha256:6e34936a95cd163d025927de96938d81665524249b414f431304e3d5cfe7bd15",
+      "checksum": "sha256:49d2542aea3c3dca5805d9d5c6dd4905393995da77c8a0d6f7319fd6d15af0c1",
       "path": "be/index.json",
       "providers": 12,
       "reason": "Only the fixed-price single-rate plans of Mega, TotalEnergies, Eneco and Elegant are held, from their monthly tariff cards. A bill also has network costs, levies and the green-power contribution, and a product may carry a sign-up discount, none of which are in these plans, so a bill priced from them is below a real bill. The one exception is TotalEnergies, whose card price already includes the green-power contribution. Indexed and dynamic products are not held. Flanders' network operators are held as their own plans (a capacity tariff on the monthly peak for a digital meter, a fixed term for an analogue meter), not added to the supplier plans.",
@@ -221,7 +221,7 @@
     },
     "CZ": {
       "availability": "partial",
-      "checksum": "sha256:6da73ccb8dbf29718679ff9448a9f14aea2a95be63919170cd3b5631955cf653",
+      "checksum": "sha256:2b18412f8ab28908ece6de2e409d50b2348769d94a333a43b1c73ee9cf8a4e03",
       "path": "cz/index.json",
       "providers": 3,
       "reason": "Only the regulated charges of the three regional distributors (ČEZ Distribuce, EG.D and PREdistribuce) for the household single-tariff rates D01d and D02d, from ERÚ's price decisions for 2026: the distribution price per kWh plus the system services price, and a standing charge of the main circuit breaker price (eight sizes up to 3x63 A, an area for each) and the monthly supply point prices. The renewable support charge is zero for 2026. The supplier's energy price, the electricity tax and the ERÚ fee are not in the decisions and are not held, so a plan is a bill without the energy price and is for comparing distributors, not a bill. The two-tariff rates are not held.",
@@ -630,7 +630,7 @@
     },
     "NL": {
       "availability": "partial",
-      "checksum": "sha256:5f0954f1179223b916360b2b972b88e07829658e6102c6016a392a25e3934c5b",
+      "checksum": "sha256:e8ac89bf104fa96080e527dea92f824cb2bc1b3d33f2fea038866bf165dbaf8a",
       "path": "nl/index.json",
       "providers": 8,
       "reason": "Network charges of the three largest grid operators, Liander, Stedin and Enexis, for a metered connection of up to 1 x 10 A, up to 3 x 25 A, 3 x 35 or 3 x 40 A, 3 x 50 A, 3 x 63 A and 3 x 80 A, from each operator's 2026 tariff sheet, plus supply plans on their own: the Greenchoice variable model contract, and the dynamic contracts of Tibber, ANWB Energie, easyEnergy and SamSam, which add the supplier's purchasing fee to the day-ahead market price. A supply plan carries the energy tax and the yearly tax reduction. A network plan alone is a bill without the energy and must not be shown as a full bill; pair a supply plan with a network plan. Prices are before 21% VAT, which the country bill adds. Other suppliers, other operators, unmetered connections and connections above 3 x 80 A are not held.",
@@ -745,7 +745,7 @@
     },
     "SE": {
       "availability": "partial",
-      "checksum": "sha256:19541501409d263e09a4810c0ce36a84c4a193b4163bb80a80bd9ad482f84746",
+      "checksum": "sha256:f0713fe48113c118408340097e83af2be6108478acad8b71a3f35775360d0168",
       "path": "se/index.json",
       "providers": 7,
       "reason": "Only the grid charge of eight grid companies (Göteborg Energi Nät, Tekniska verken, Kraftringen, Skånska Energi, Falu Elnät, Nätkraft Borås, Norrtälje Energi, Halmstads Energi och Miljö), read from their Eltariff APIs (RISE's common format): fixed fees, a transfer fee per kWh, the electricity tax and, where there is one, a monthly power charge. Tariffs with a power price by hour or season, a day and night price or a spot price are not held, and no supplier price: many Swedish contracts are spot price plus a markup, which the format cannot express. A plan is a bill without the energy price. More grid companies are added as they publish.",
@@ -753,7 +753,7 @@
         "language": "sv",
         "text": "Endast elnätsavgiften för åtta nätbolag (Göteborg Energi Nät, Tekniska verken, Kraftringen, Skånska Energi, Falu Elnät, Nätkraft Borås, Norrtälje Energi, Halmstads Energi och Miljö), läst från deras Eltariff-API (RISE:s gemensamma format): fasta avgifter, överföringsavgift per kWh, energiskatt och, där det finns, en månatlig effektavgift. Tariffer med effektpris per timme eller säsong, dag- och nattpris eller spotpris ingår inte, inte heller elhandelspriset: många svenska avtal är spotpris plus påslag, vilket formatet inte kan uttrycka. Fler nätbolag läggs till när de publicerar."
       },
-      "tariffs": 33
+      "tariffs": 36
     },
     "SG": {
       "availability": "available",

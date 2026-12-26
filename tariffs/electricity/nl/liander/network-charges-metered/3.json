@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "Network charges for a metered connection (no energy price)",
+  "provider": "Liander (grid operator)",
+  "component": "network",
+  "effective_from": "2027-01-01",
+  "effective_to": "2028-01-01",
+  "source": {
+    "id": "s42fade1f57",
+    "url": "https://powercompare.org/country/nl/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "10a": {
+      "label": "Connection up to 1 x 10 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "0.4018"
+    },
+    "25a": {
+      "label": "Connection up to 3 x 25 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "1.3188"
+    },
+    "35a": {
+      "label": "Connection 3 x 35 or 3 x 40 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "5.5518"
+    },
+    "50a": {
+      "label": "Connection 3 x 50 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "8.1718"
+    },
+    "63a": {
+      "label": "Connection 3 x 63 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "10.8128"
+    },
+    "80a": {
+      "label": "Connection 3 x 80 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "13.4328"
+    }
+  }
+}

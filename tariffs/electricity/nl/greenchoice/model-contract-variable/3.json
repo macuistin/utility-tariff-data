@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "name": "Variable model contract (supply, energy tax and VAT)",
+  "provider": "Greenchoice",
+  "component": "supply",
+  "effective_from": "2026-12-31",
+  "effective_to": "2027-01-01",
+  "source": {
+    "id": "l5d497c7939",
+    "url": "https://powercompare.org/country/nl/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band"
+          },
+          "standing": {
+            "kind": "per_day"
+          },
+          "state_tax": {
+            "amount": "0",
+            "kind": "minimum",
+            "of": {
+              "kind": "sum",
+              "of": {
+                "energy_tax": {
+                  "amount": "0.09161",
+                  "kind": "per_kwh"
+                },
+                "tax_reduction": {
+                  "amount": "-519.80",
+                  "kind": "per_period",
+                  "per": "year",
+                  "share": "days_in_period"
+                }
+              }
+            },
+            "per": "period"
+          }
+        }
+      },
+      "percent": "21"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.12845"
+      },
+      "standing": "0.28767"
+    }
+  }
+}

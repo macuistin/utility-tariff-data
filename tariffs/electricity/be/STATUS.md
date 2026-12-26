@@ -1,4 +1,4 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-26
 
 # Belgium: electricity tariff status
 
@@ -11,22 +11,22 @@ Last updated: 2026-12-08
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Elegant | Zeker & Vast | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | l415874812e |
 | Eneco | Zon & Wind Fix One | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | l91264f2b33 |
-| Fluvius Antwerpen (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Antwerpen (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Halle-Vilvoorde (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Halle-Vilvoorde (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Imewo (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Imewo (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Kempen (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Kempen (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Limburg (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Limburg (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Midden-Vlaanderen (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Midden-Vlaanderen (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius West (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius West (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Zenne-Dijle (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
-| Fluvius Zenne-Dijle (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l76fab54ff7 |
+| Fluvius Antwerpen (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Antwerpen (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Halle-Vilvoorde (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Halle-Vilvoorde (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Imewo (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Imewo (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Kempen (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Kempen (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Limburg (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Limburg (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Midden-Vlaanderen (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Midden-Vlaanderen (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius West (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius West (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Zenne-Dijle (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
+| Fluvius Zenne-Dijle (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | sd086dac118 |
 | Mega | Cosy Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lbbbe981651 |
 | Mega | Online Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lbbbe981651 |
 | Mega | Smart Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lbbbe981651 |

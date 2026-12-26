@@ -9,12 +9,12 @@ Last updated: 2026-12-26
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ANWB Energie | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2027-12-31 | 5 | 2026-12-03 | l8e881ee3d6 |
-| easyEnergy | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2026-12-31 | 2 | 2026-12-03 | l90d32c2c83 |
-| easyEnergy | Dynamic electricity contract (supply, energy tax and VAT) Export | export | Current | 2026-12-02 | 2026-12-31 | 2 | 2026-12-03 | ldc17bed5d3 |
-| Enexis (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lec04011d40 |
-| Greenchoice | Variable model contract (supply, energy tax and VAT) | import | Current | 2026-05-18 | 2026-12-31 | 2 | 2026-05-18 | l5d497c7939 |
-| Liander (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l868c7c62e6 |
-| SamSam | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2026-12-31 | 2 | 2026-12-03 | l583e0a827f |
-| Stedin (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | l4d5d6ad690 |
-| Tibber | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-09-01 | 2026-12-31 | 2 | 2026-12-03 | l75630b601d |
+| ANWB Energie | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2028-01-01 | 6 | 2026-12-03 | l8e881ee3d6 |
+| easyEnergy | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2027-01-01 | 3 | 2026-12-03 | l90d32c2c83 |
+| easyEnergy | Dynamic electricity contract (supply, energy tax and VAT) Export | export | Current | 2026-12-02 | 2027-01-01 | 3 | 2026-12-03 | ldc17bed5d3 |
+| Enexis (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | s42fade1f57 |
+| Greenchoice | Variable model contract (supply, energy tax and VAT) | import | Current | 2026-05-18 | 2027-01-01 | 3 | 2026-05-18 | l5d497c7939 |
+| Liander (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | s42fade1f57 |
+| SamSam | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2027-01-01 | 3 | 2026-12-03 | l583e0a827f |
+| Stedin (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | s42fade1f57 |
+| Tibber | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-09-01 | 2027-01-01 | 3 | 2026-12-03 | l75630b601d |

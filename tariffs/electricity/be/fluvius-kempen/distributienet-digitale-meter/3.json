@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "Distributienettarief, digitale meter",
+  "provider": "Fluvius Kempen (network operator)",
+  "effective_from": "2027-01-01",
+  "effective_to": "2028-01-01",
+  "source": {
+    "id": "sd086dac118",
+    "url": "https://powercompare.org/country/be/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "capacity": {
+            "amount": "12.759275",
+            "kind": "minimum",
+            "of": {
+              "kind": "demand",
+              "per": "month",
+              "price": "5.10371",
+              "window": "peak"
+            },
+            "per": "month"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0646374"
+      },
+      "standing": "0.050631"
+    }
+  }
+}

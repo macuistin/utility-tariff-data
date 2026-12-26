@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "Network charges for a metered connection (no energy price)",
+  "provider": "Enexis (grid operator)",
+  "component": "network",
+  "effective_from": "2026-12-31",
+  "effective_to": "2027-01-01",
+  "source": {
+    "id": "lec04011d40",
+    "url": "https://powercompare.org/country/nl/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "10a": {
+      "label": "Connection up to 1 x 10 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "0.34543"
+    },
+    "25a": {
+      "label": "Connection up to 3 x 25 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "1.07746"
+    },
+    "35a": {
+      "label": "Connection 3 x 35 or 3 x 40 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "4.46299"
+    },
+    "50a": {
+      "label": "Connection 3 x 50 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "6.5545"
+    },
+    "63a": {
+      "label": "Connection 3 x 63 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "8.646"
+    },
+    "80a": {
+      "label": "Connection 3 x 80 A",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "10.73751"
+    }
+  }
+}
