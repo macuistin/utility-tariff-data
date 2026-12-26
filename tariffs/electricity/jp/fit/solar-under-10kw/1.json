@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Solar under 10 kW, certified from October 2025 (24 yen for 4 years, then 8.3 to year 10)",
+  "provider": "Feed-in tariff (FIT)",
+  "direction": "export",
+  "effective_from": "2025-10-01",
+  "source": {
+    "id": "s9eb0acc29f",
+    "url": "https://powercompare.org/country/jp/electricity/"
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "24"
+      }
+    }
+  }
+}

@@ -317,6 +317,37 @@
         }
       }
     },
+    "fit": {
+      "name": "Feed-in tariff (FIT)",
+      "tariffs": {
+        "solar-under-10kw": {
+          "direction": "export",
+          "name": "Solar under 10 kW, certified from October 2025 (24 yen for 4 years, then 8.3 to year 10)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1e0a9072100d5582749607d0f1742366392958251a6d8656d44720d1f3efee50",
+              "effective_from": "2025-10-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:625a8f47d45fb356397b88b8b24896171b11f1fdc4dd5471350fc9a8fcaf34f6"
+              }
+            }
+          }
+        },
+        "solar-under-10kw-2025-april": {
+          "direction": "export",
+          "name": "Solar under 10 kW, certified April to September 2025 (15 yen for 10 years)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0a5a7efec4c5e54b368dc7a85d8d110fc2c85cdef46d215f75efbc39eda7c69d",
+              "closed_to_new": true,
+              "effective_from": "2025-04-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "hokuriku-electric": {
       "name": "Hokuriku Electric Power (北陸電力)",
       "supplier_page": "https://www.rikuden.co.jp/electricity_service/kojin_ryokin.html",
