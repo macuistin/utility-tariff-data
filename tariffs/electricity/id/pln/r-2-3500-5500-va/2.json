@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "name": "Residential R-2/TR 3,500 VA s,d, 5,500 VA, regular (postpaid)",
+  "provider": "PLN (Perusahaan Listrik Negara)",
+  "effective_from": "2026-12-31",
+  "effective_to": "2027-01-01",
+  "source": {
+    "id": "lcb327530ce",
+    "url": "https://powercompare.org/country/id/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "energy_by_band",
+      "round_bands": false
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1699.53"
+      },
+      "standing": "0"
+    }
+  }
+}
