@@ -17,7 +17,7 @@ Last updated: 2026-12-26
 | Co-op Energy | Co-op 18M Fixed December 2026 v4 | import | Ended | 2026-12-06 | 2026-12-14 | 1 | 2026-12-06 | l3725e997dc |
 | Co-op Energy | Co-op 18M Fixed December 2026 v5 | import | Ended | 2026-12-14 | 2026-12-16 | 1 | 2026-12-14 | se0b08bf7d0 |
 | Co-op Energy | Co-op 18M Fixed December 2026 v6 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | se0b08bf7d0 |
-| Co-op Energy | Co-op Flexible | import | Current | 2026-11-24 | open | 2 | 2026-12-14 | se0b08bf7d0 |
+| Co-op Energy | Co-op Flexible | import | Current | 2026-11-24 | open | 3 | 2026-12-14 | se0b08bf7d0 |
 | Co-op Energy | Co-op Community Power November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | ld3e10a81c4 |
 | Co-op Energy | Co-op Community Power December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | la25cc9d4f7 |
 | Co-op Energy | Co-op Community Power December 2026 v4 | import | Ended | 2026-12-06 | 2026-12-14 | 1 | 2026-12-06 | l428afc6836 |
@@ -67,7 +67,7 @@ Last updated: 2026-12-26
 | Good Energy | Good Energy 18m Fix Jan27 | import | Current | 2026-12-22 | open | 1 | 2026-12-22 | s48588b03b6 |
 | Good Energy | Good Energy 18m Fix Nov26 | import | Ended | 2026-10-29 | 2026-11-25 | 1 | 2026-10-29 | l20f76e6c25 |
 | Good Energy | Good Energy Standard | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s48588b03b6 |
-| my london | my london flexible plan | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l1ebedd6641 |
+| my london | my london flexible plan | import | Current | 2026-11-24 | open | 2 | 2026-11-24 | se0b08bf7d0 |
 | Octopus Energy | Octopus 12M Fixed November 2026 v2 | import | Current | 2026-11-21 | open | 1 | 2026-11-21 | l82dd3d6374 |
 | Octopus Energy | Octopus 12M Fixed November 2026 v4 | import | Ended | 2026-11-27 | 2026-12-02 | 1 | 2026-11-27 | l20b35254cc |
 | Octopus Energy | Octopus 12M Fixed December 2026 v2 | import | Ended | 2026-12-02 | 2026-12-06 | 1 | 2026-12-02 | l1ea717da70 |
@@ -80,7 +80,7 @@ Last updated: 2026-12-26
 | Octopus Energy | Octopus 18M Fixed December 2026 v4 | import | Ended | 2026-12-06 | 2026-12-14 | 1 | 2026-12-06 | ld781b9cee7 |
 | Octopus Energy | Octopus 18M Fixed December 2026 v5 | import | Ended | 2026-12-14 | 2026-12-16 | 1 | 2026-12-14 | se0b08bf7d0 |
 | Octopus Energy | Octopus 18M Fixed December 2026 v6 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | se0b08bf7d0 |
-| Octopus Energy | Flexible Octopus | import | Current | 2026-11-22 | open | 1 | 2026-11-22 | l6e941ba358 |
+| Octopus Energy | Flexible Octopus | import | Current | 2026-11-22 | open | 2 | 2026-11-22 | se0b08bf7d0 |
 | Ofgem price cap | Gas price cap, direct debit and other | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | lc328498969 |
 | Ofgem price cap | Gas price cap, prepayment | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | lc328498969 |
 | Ofgem price cap | Gas price cap, standard credit | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | lc328498969 |
