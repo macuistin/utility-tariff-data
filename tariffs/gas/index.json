@@ -47,7 +47,7 @@
     },
     "GB": {
       "availability": "available",
-      "checksum": "sha256:04d7715e9e108decd5ba0c563cd0e3795e315259a211ea45e31a4d1ce768e10f",
+      "checksum": "sha256:9f88f6e5ab39899ff69e1ed2772db286ee8746983c0b013ccb76ef09052297e1",
       "path": "gb/index.json",
       "providers": 9,
       "tariffs": 107
@@ -82,6 +82,18 @@
       "path": "ie/index.json",
       "providers": 3,
       "tariffs": 9
+    },
+    "JP": {
+      "availability": "partial",
+      "checksum": "sha256:6a014fab65dee0f71f8f17b89b9d572a3356eb62ad1d6947f1fe8dbb5c76b441",
+      "path": "jp/index.json",
+      "providers": 0,
+      "reason": "Rakuten Gas plan S in the Tokyo, Gunma, Toho Gas and Kansai areas, from its price page. A month's total use picks the band. Other suppliers are not held.",
+      "reason_local": {
+        "language": "ja",
+        "text": "楽天ガス（プランS）の東京地区・群馬地区・東邦ガスエリア・関電ガスエリアの料金を同社の料金ページから読み取っています。他の事業者はまだ対象外です。"
+      },
+      "tariffs": 0
     },
     "MX": {
       "availability": "partial",

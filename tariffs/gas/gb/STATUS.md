@@ -1,4 +1,4 @@
-Last updated: 2026-12-24
+Last updated: 2026-12-26
 
 # United Kingdom: gas tariff status
 
@@ -111,6 +111,6 @@ Last updated: 2026-12-24
 | Utility Warehouse | Fixed Start 106 | import | Ended | 2026-12-02 | 2026-12-16 | 1 | 2026-12-02 | la920fabd3e |
 | Utility Warehouse | Fixed Start 108 | import | Ended | 2026-12-16 | 2026-12-23 | 1 | 2026-12-16 | s16901886a5 |
 | Utility Warehouse | Fixed Start 109 | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s16901886a5 |
-| Utility Warehouse | Variable Double Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | lc136195eea |
-| Utility Warehouse | Variable Gold | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | la0e4f40eac |
-| Utility Warehouse | Variable Value | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l087c6b91d3 |
+| Utility Warehouse | Variable Double Gold | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s16901886a5 |
+| Utility Warehouse | Variable Gold | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s16901886a5 |
+| Utility Warehouse | Variable Value | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s16901886a5 |

@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "country": "JP",
+  "currency": "JPY",
+  "timezone": "Asia/Tokyo",
+  "vat_percent": "10",
+  "availability": "partial",
+  "reason": "Rakuten Gas plan S in the Tokyo, Gunma, Toho Gas and Kansai areas, from its price page. A month's total use picks the band. Other suppliers are not held.",
+  "reason_local": {
+    "language": "ja",
+    "text": "楽天ガス（プランS）の東京地区・群馬地区・東邦ガスエリア・関電ガスエリアの料金を同社の料金ページから読み取っています。他の事業者はまだ対象外です。"
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "消費税",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "regions": {
+    "JP-01": {
+      "name": "Hokkaido"
+    },
+    "JP-02": {
+      "name": "Aomori"
+    },
+    "JP-03": {
+      "name": "Iwate"
+    },
+    "JP-04": {
+      "name": "Miyagi"
+    },
+    "JP-05": {
+      "name": "Akita"
+    },
+    "JP-06": {
+      "name": "Yamagata"
+    },
+    "JP-07": {
+      "name": "Fukushima"
+    },
+    "JP-08": {
+      "name": "Ibaraki"
+    },
+    "JP-09": {
+      "name": "Tochigi"
+    },
+    "JP-10": {
+      "name": "Gunma"
+    },
+    "JP-11": {
+      "name": "Saitama"
+    },
+    "JP-12": {
+      "name": "Chiba"
+    },
+    "JP-13": {
+      "name": "Tokyo"
+    },
+    "JP-14": {
+      "name": "Kanagawa"
+    },
+    "JP-15": {
+      "name": "Niigata"
+    },
+    "JP-16": {
+      "name": "Toyama"
+    },
+    "JP-17": {
+      "name": "Ishikawa"
+    },
+    "JP-18": {
+      "name": "Fukui"
+    },
+    "JP-19": {
+      "name": "Yamanashi"
+    },
+    "JP-20": {
+      "name": "Nagano"
+    },
+    "JP-21": {
+      "name": "Gifu"
+    },
+    "JP-22": {
+      "name": "Shizuoka"
+    },
+    "JP-23": {
+      "name": "Aichi"
+    },
+    "JP-24": {
+      "name": "Mie"
+    },
+    "JP-25": {
+      "name": "Shiga"
+    },
+    "JP-26": {
+      "name": "Kyoto"
+    },
+    "JP-27": {
+      "name": "Osaka"
+    },
+    "JP-28": {
+      "name": "Hyogo"
+    },
+    "JP-29": {
+      "name": "Nara"
+    },
+    "JP-30": {
+      "name": "Wakayama"
+    },
+    "JP-31": {
+      "name": "Tottori"
+    },
+    "JP-32": {
+      "name": "Shimane"
+    },
+    "JP-33": {
+      "name": "Okayama"
+    },
+    "JP-34": {
+      "name": "Hiroshima"
+    },
+    "JP-35": {
+      "name": "Yamaguchi"
+    },
+    "JP-36": {
+      "name": "Tokushima"
+    },
+    "JP-37": {
+      "name": "Kagawa"
+    },
+    "JP-38": {
+      "name": "Ehime"
+    },
+    "JP-39": {
+      "name": "Kochi"
+    },
+    "JP-40": {
+      "name": "Fukuoka"
+    },
+    "JP-41": {
+      "name": "Saga"
+    },
+    "JP-42": {
+      "name": "Nagasaki"
+    },
+    "JP-43": {
+      "name": "Kumamoto"
+    },
+    "JP-44": {
+      "name": "Oita"
+    },
+    "JP-45": {
+      "name": "Miyazaki"
+    },
+    "JP-46": {
+      "name": "Kagoshima"
+    },
+    "JP-47": {
+      "name": "Okinawa"
+    }
+  },
+  "units": {
+    "gas": {
+      "as_of": "2026-12-26",
+      "display": "m3",
+      "kwh_per_m3": "12.5",
+      "source": "https://energy.rakuten.co.jp/gas/terms/agreement-kanto.html"
+    }
+  },
+  "providers": {}
+}
