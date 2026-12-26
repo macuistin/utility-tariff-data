@@ -29,38 +29,38 @@ Last updated: 2026-12-26
 | Co-op Energy | Co-op Community Power 18M Fixed December 2026 v5 | import | Ended | 2026-12-14 | 2026-12-16 | 1 | 2026-12-14 | se0b08bf7d0 |
 | Co-op Energy | Co-op Community Power 18M Fixed December 2026 v6 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | se0b08bf7d0 |
 | EDF | Simply Fixed 2Yr Jan29 | import | Ended | 2026-12-05 | 2026-12-14 | 1 | 2026-12-05 | l2650f9cfcc |
-| EDF | Simply Fixed 2Yr Jan29v2 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | s1ba0e3a8e8 |
+| EDF | Simply Fixed 2Yr Jan29v2 | import | Current | 2026-12-14 | open | 2 | 2026-12-26 | s1ba0e3a8e8 |
 | EDF | Simply Fixed 2Yr Nov28v5 | import | Ended | 2026-11-24 | 2026-11-27 | 1 | 2026-11-24 | l43e70f9903 |
 | EDF | Simply Fixed 2Yr Nov28v6 | import | Current | 2026-11-27 | open | 1 | 2026-11-27 | lb5ad1b97e7 |
 | EDF | Simply Fixed Apr28v4 | import | Ended | 2026-11-24 | 2026-11-25 | 1 | 2026-11-24 | l0e92f5d1c6 |
 | EDF | Simply Fixed Apr28v5 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | l9c05c0c090 |
 | EDF | Simply Fixed Jan28 | import | Ended | 2026-12-05 | 2026-12-14 | 1 | 2026-12-05 | laa51448f98 |
-| EDF | Simply Fixed Jan28v2 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | s1ba0e3a8e8 |
+| EDF | Simply Fixed Jan28v2 | import | Current | 2026-12-14 | open | 2 | 2026-12-26 | s1ba0e3a8e8 |
 | EDF | Simply Fixed Jun28 | import | Ended | 2026-12-05 | 2026-12-14 | 1 | 2026-12-05 | l95858ccd13 |
-| EDF | Simply Fixed Jun28v2 | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | s1ba0e3a8e8 |
+| EDF | Simply Fixed Jun28v2 | import | Current | 2026-12-14 | open | 2 | 2026-12-26 | s1ba0e3a8e8 |
 | EDF | Simply Fixed May28 | import | Current | 2026-11-27 | open | 1 | 2026-11-27 | lcd204c6df5 |
 | EDF | Simply Fixed Nov27v5 | import | Ended | 2026-11-24 | 2026-11-25 | 1 | 2026-11-24 | ld80994940b |
 | EDF | Simply Fixed Nov27v6 | import | Ended | 2026-11-25 | 2026-11-27 | 1 | 2026-11-25 | la796b6899d |
 | EDF | Simply Fixed Nov27v7 | import | Current | 2026-11-27 | open | 1 | 2026-11-27 | l98c1c76606 |
-| EDF | Standard Variable | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l7e8adf6b8f |
+| EDF | Standard Variable | import | Current | 2026-11-24 | open | 3 | 2026-12-26 | l7e8adf6b8f |
 | E.ON Next | Next Direct Fixed 18m v2 | import | Ended | 2026-11-24 | 2026-11-25 | 1 | 2026-11-24 | lb9a4cc1094 |
 | E.ON Next | Next Direct Fixed 18m v3 | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | l8ac3038957 |
 | E.ON Next | Next Fixed 12m v172 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | l41640e8340 |
 | E.ON Next | Next Fixed 12m v173 | import | Ended | 2026-11-24 | 2026-12-04 | 1 | 2026-11-24 | lf2db52e712 |
-| E.ON Next | Next Fixed 12m v174 | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | l1532812a2a |
+| E.ON Next | Next Fixed 12m v174 | import | Current | 2026-12-04 | open | 2 | 2026-12-25 | l1532812a2a |
 | E.ON Next | Next Fixed 24m v87 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | l86cedda4e7 |
 | E.ON Next | Next Fixed 24m v88 | import | Ended | 2026-11-24 | 2026-12-04 | 1 | 2026-11-24 | laa437b1d46 |
-| E.ON Next | Next Fixed 24m v89 | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | la7cffee60d |
-| E.ON Next | Next Flex | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | lf4879f1279 |
+| E.ON Next | Next Fixed 24m v89 | import | Current | 2026-12-04 | open | 2 | 2026-12-26 | la7cffee60d |
+| E.ON Next | Next Flex | import | Current | 2026-11-24 | open | 3 | 2026-12-26 | lf4879f1279 |
 | E.ON Next | Next Lower Daily Fixed 24m v87 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | l38d060c188 |
 | E.ON Next | Next Lower Daily Fixed 24m v88 | import | Ended | 2026-11-24 | 2026-12-04 | 1 | 2026-11-24 | l2d84b5dc4f |
-| E.ON Next | Next Lower Daily Fixed 24m v89 | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | l766441403c |
+| E.ON Next | Next Lower Daily Fixed 24m v89 | import | Current | 2026-12-04 | open | 2 | 2026-12-25 | l766441403c |
 | E.ON Next | Next Secure Fixed 12m v107 | import | Ended | 2026-11-24 | 2026-11-27 | 1 | 2026-11-24 | l1dfdd7f6e8 |
 | E.ON Next | Next Secure Fixed 12m v108 | import | Ended | 2026-11-27 | 2026-12-04 | 1 | 2026-11-27 | l3ad86d923a |
 | E.ON Next | Next Secure Fixed 12m v109 | import | Ended | 2026-12-04 | 2026-12-16 | 1 | 2026-12-04 | lbc31b4af44 |
-| E.ON Next | Next Secure Fixed 12m v110 | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s1ba0e3a8e8 |
+| E.ON Next | Next Secure Fixed 12m v110 | import | Current | 2026-12-16 | open | 2 | 2026-12-26 | s1ba0e3a8e8 |
 | E.ON Next | Next Secure Fixed 24m v62 | import | Ended | 2026-11-24 | 2026-12-04 | 1 | 2026-11-24 | ld7f1439945 |
-| E.ON Next | Next Secure Fixed 24m v63 | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | ld6fb9dae42 |
+| E.ON Next | Next Secure Fixed 24m v63 | import | Current | 2026-12-04 | open | 2 | 2026-12-25 | ld6fb9dae42 |
 | Good Energy | Good Energy 18m Exclusive Renewal Fix Jan27 | import | Current | 2026-12-22 | open | 1 | 2026-12-22 | s48588b03b6 |
 | Good Energy | Good Energy 18m Exclusive Renewal Fix Nov26 | import | Ended | 2026-11-05 | 2026-12-22 | 1 | 2026-11-05 | l1db07ad324 |
 | Good Energy | Good Energy 18m Fix Dec26 | import | Ended | 2026-11-25 | 2026-12-22 | 1 | 2026-11-25 | lfb6e97db85 |
@@ -89,8 +89,8 @@ Last updated: 2026-12-26
 | Sainsbury's Energy | Sainsburys Energy Fix and Save 12m v46 | import | Current | 2026-12-05 | open | 1 | 2026-12-05 | ldc27112379 |
 | Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v63 | import | Ended | 2026-11-23 | 2026-11-24 | 1 | 2026-11-23 | l7c38a3c065 |
 | Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v64 | import | Ended | 2026-11-24 | 2026-12-04 | 1 | 2026-11-24 | lfc4d2c893f |
-| Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v65 | import | Current | 2026-12-04 | open | 1 | 2026-12-04 | l0044e05d1a |
-| Sainsbury's Energy | Sainsbury's Standard Variable | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | l56d41a92f4 |
+| Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v65 | import | Current | 2026-12-04 | open | 2 | 2026-12-25 | l0044e05d1a |
+| Sainsbury's Energy | Sainsbury's Standard Variable | import | Current | 2026-11-23 | open | 3 | 2026-12-26 | l56d41a92f4 |
 | Utility Warehouse | Fixed 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | l73372c798f |
 | Utility Warehouse | Fixed 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | l4aa69c78a7 |
 | Utility Warehouse | Fixed 106 | import | Ended | 2026-12-02 | 2026-12-16 | 1 | 2026-12-02 | le16a93a027 |
