@@ -146,7 +146,7 @@ Last updated: 2026-12-26
 | Octopus Energy | Octopus Outgoing Smart Export Guarantee July 2020 v1 | export | Current | 2026-11-09 | open | 1 | 2026-11-09 | l7ea0153f60 |
 | Octopus Energy | Octopus Outgoing Smart Export Guarantee October 2026 v1 | export | Current | 2026-10-21 | open | 1 | 2026-10-21 | l44df5be99e |
 | Octopus Energy | Outgoing Octopus | export | Current | 2024-10-26 | open | 2 | 2026-03-01 | l23244a59f7 |
-| Octopus Energy | Flexible Octopus | import | Current | 2026-11-09 | open | 2 | 2026-11-21 | l268da11e88 |
+| Octopus Energy | Flexible Octopus | import | Current | 2026-11-09 | open | 3 | 2026-11-21 | s3c54eaf39e |
 | Ofgem price cap | Price cap, direct debit and other, single rate | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | lbf79cec0b1 |
 | Ofgem price cap | Price cap, prepayment, single rate | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | lbf79cec0b1 |
 | Ofgem price cap | Price cap, standard credit, single rate | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | lbf79cec0b1 |
