@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "Energie Utilisation Modérée Simple Tarif + Réseau Utilisation Modérée Simple Tarif",
+  "provider": "Services Industriels de Nyon",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s2cabe343e2",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All year"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All year": "0.234"
+      },
+      "standing": "0.065753"
+    }
+  }
+}

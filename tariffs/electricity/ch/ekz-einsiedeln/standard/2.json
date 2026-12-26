@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+  "provider": "EKZ Einsiedeln AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s2cabe343e2",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Oct-Mar"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "name": "Apr-Sep"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Apr-Sep": "0.216",
+        "Oct-Mar": "0.258"
+      },
+      "standing": "0.09863"
+    }
+  }
+}
