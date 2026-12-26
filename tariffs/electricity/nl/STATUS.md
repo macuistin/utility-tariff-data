@@ -1,4 +1,4 @@
-Last updated: 2026-12-18
+Last updated: 2026-12-26
 
 # Netherlands: electricity tariff status
 
@@ -9,7 +9,7 @@ Last updated: 2026-12-18
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ANWB Energie | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2027-12-31 | 3 | 2026-12-03 | l8e881ee3d6 |
+| ANWB Energie | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2027-12-31 | 5 | 2026-12-03 | l8e881ee3d6 |
 | easyEnergy | Dynamic electricity contract (supply, energy tax and VAT) | import | Current | 2026-12-02 | 2026-12-31 | 2 | 2026-12-03 | l90d32c2c83 |
 | easyEnergy | Dynamic electricity contract (supply, energy tax and VAT) Export | export | Current | 2026-12-02 | 2026-12-31 | 2 | 2026-12-03 | ldc17bed5d3 |
 | Enexis (grid operator) | Network charges for a metered connection (no energy price) | import | Current | 2026-01-01 | 2026-12-31 | 1 | 2026-01-01 | lec04011d40 |

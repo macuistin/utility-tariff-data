@@ -96,7 +96,19 @@
               "effective_to": "2026-12-31"
             },
             "2": {
-              "checksum": "sha256:c612395ebc4a84ac40855aed7f6941c08414f67fdc3cee3212b5b224e955c199",
+              "checksum": "sha256:3c54c49ad0bb86d1371bc57dcf2b46c3b7a5a31d0a058a3346d52830bf1b4a76",
+              "effective_from": "2027-01-01",
+              "effective_to": "2027-12-31",
+              "superseded_by": 4
+            },
+            "3": {
+              "checksum": "sha256:7f4f1f4da59f4951462cbc50edf42041b85734f7bd941019e402fc75ace6786f",
+              "effective_from": "2026-12-31",
+              "effective_to": "2027-01-01"
+            },
+            "4": {
+              "checksum": "sha256:f2aa3cd966c503bf3a7ea5bb0757a5c300f94010cbbc8eb01e3b4b0dee32a142",
+              "corrects": 2,
               "effective_from": "2027-01-01",
               "effective_to": "2027-12-31"
             }

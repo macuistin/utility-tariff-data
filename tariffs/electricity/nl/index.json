@@ -72,7 +72,19 @@
               "reprices": 1
             },
             "3": {
-              "checksum": "sha256:d612bee4a4f590e5afefd39899be90f571bcb5a184e77d02264361c0c1bd205e",
+              "checksum": "sha256:6ab1cbc1d6ace531b72041dcf82917c2b077117df950ff9b9317b2dd3a0eb1eb",
+              "effective_from": "2027-01-01",
+              "effective_to": "2027-12-31",
+              "superseded_by": 5
+            },
+            "4": {
+              "checksum": "sha256:42b3519a0e0f7127a12b5f2d83cdb1fabcc0604f5d194d4bb1b125108dfef2c3",
+              "effective_from": "2026-12-31",
+              "effective_to": "2027-01-01"
+            },
+            "5": {
+              "checksum": "sha256:5f36ecb82fa00a89e0b533ee479b029632c95c47ccdf311dc68fe4c018057a35",
+              "corrects": 3,
               "effective_from": "2027-01-01",
               "effective_to": "2027-12-31"
             }

@@ -470,13 +470,13 @@
     },
     "JP": {
       "availability": "partial",
-      "checksum": "sha256:c89cec238ea4ae7ff4267ee1ce240934af78d2c6d6b773ac4df014d1548dc19e",
+      "checksum": "sha256:92b54437a7fe269545149ef3c51b91eddb2349679906ccf95bd8085db76b82a2",
       "path": "jp/index.json",
       "providers": 5,
-      "reason": "The standard household tariffs (10 to 60 amperes) of Hokuriku Electric Power, which supplies Toyama and Ishikawa, from its price page. Prices include consumption tax. The newest monthly fuel cost adjustment and the renewable energy levy are added from the company's own table and notice, so each month's change is a new revision. A government subsidy in some months is not held. Other regions and suppliers are not held yet: several large utilities refuse automated requests.",
+      "reason": "The standard household tariffs (10 to 60 amperes) of Hokuriku Electric Power, which supplies Toyama and Ishikawa, from its price page. Also Rakuten Energy's plans S, M and power, with and without the green option, in the nine supply areas. Prices include consumption tax. The newest monthly fuel cost adjustment and the renewable energy levy are added from the company's own table and notice, so each month's change is a new revision. Also what a home with solar under 10 kW is paid under the feed-in tariff, from the solar industry association's guidebook. What a buyer pays after year ten is not held. A government subsidy in some months is not held. Other regions and suppliers are not held yet: several large utilities refuse automated requests.",
       "reason_local": {
         "language": "ja",
-        "text": "北陸電力（富山県・石川県）の標準的な家庭向け料金（10〜60アンペア）を、同社の料金ページから読み取っています。料金には消費税を含みます。最新月の燃料費調整額と再生可能エネルギー発電促進賦課金は同社の公表値から加算しています（毎月の変更は新しい改定になります）。国の電気・ガス料金支援は含みません。他の地域・事業者はまだ対象外で、大手電力の一部は自動アクセスを拒否します。"
+        "text": "北陸電力（富山県・石川県）の標準的な家庭向け料金（10〜60アンペア）を、同社の料金ページから読み取っています。楽天でんきのプランS・M・動力プラン（再エネプラスの有無）も対象です。料金には消費税を含みます。最新月の燃料費調整額と再生可能エネルギー発電促進賦課金は同社の公表値から加算しています（毎月の変更は新しい改定になります）。10kW未満の住宅用太陽光の固定価格買取（FIT）の価格も対象です（11年目以降の価格は含みません）。国の電気・ガス料金支援は含みません。他の地域・事業者はまだ対象外で、大手電力の一部は自動アクセスを拒否します。"
       },
       "tariffs": 42
     },
@@ -630,7 +630,7 @@
     },
     "NL": {
       "availability": "partial",
-      "checksum": "sha256:29f99749a8d830cb48966daa3e1d9bfcf20a4e2da5d88fe0726bcc2afa54fb9d",
+      "checksum": "sha256:5f0954f1179223b916360b2b972b88e07829658e6102c6016a392a25e3934c5b",
       "path": "nl/index.json",
       "providers": 8,
       "reason": "Network charges of the three largest grid operators, Liander, Stedin and Enexis, for a metered connection of up to 1 x 10 A, up to 3 x 25 A, 3 x 35 or 3 x 40 A, 3 x 50 A, 3 x 63 A and 3 x 80 A, from each operator's 2026 tariff sheet, plus supply plans on their own: the Greenchoice variable model contract, and the dynamic contracts of Tibber, ANWB Energie, easyEnergy and SamSam, which add the supplier's purchasing fee to the day-ahead market price. A supply plan carries the energy tax and the yearly tax reduction. A network plan alone is a bill without the energy and must not be shown as a full bill; pair a supply plan with a network plan. Prices are before 21% VAT, which the country bill adds. Other suppliers, other operators, unmetered connections and connections above 3 x 80 A are not held.",
@@ -691,7 +691,7 @@
     },
     "PL": {
       "availability": "partial",
-      "checksum": "sha256:359c57eac869dc6e928843f272336f999635be4c9c9654e911c6b68c67b4e297",
+      "checksum": "sha256:a6d10a1be28a44679a52f042f0f2b48565f5f22a4ae786628946c35d4125e711",
       "path": "pl/index.json",
       "providers": 4,
       "reason": "The household electricity tariff for the single-rate group G11 of three suppliers (Enea, Energa-Obrót and PGE Obrót), each with the charges of its own network operator (Enea Operator, Energa-Operator and PGE Dystrybucja), as net prices before 23% VAT: energy, excise, network, quality, renewable and cogeneration charges per kWh, and the fixed network charge, subscription and capacity charge as a daily standing charge, in an area for each supply (single or three phase) and yearly use step. A plan is valid only in its operator's network area. The two-zone groups (G12, G12w), the other suppliers (Tauron, Stoen) and prepayment meters are not held. The PGE Dystrybucja charges are a transcription of the tariff the regulator approved, which is published as page images.",
