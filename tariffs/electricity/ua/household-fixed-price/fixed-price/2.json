@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Fixed household price",
+  "provider": "Fixed price for households",
+  "effective_from": "2027-04-30",
+  "effective_to": "2027-05-01",
+  "source": {
+    "id": "l0997399bc2",
+    "url": "https://powercompare.org/country/ua/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "3.6"
+      },
+      "standing": "0"
+    }
+  }
+}

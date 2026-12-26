@@ -1,4 +1,4 @@
-Last updated: 2026-12-08
+Last updated: 2026-12-26
 
 # Ukraine: electricity tariff status
 
@@ -9,5 +9,5 @@ Last updated: 2026-12-08
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fixed price for households | Homes heated by electricity | import | Current | 2024-06-01 | 2027-04-30 | 1 | 2024-06-01 | l0997399bc2 |
-| Fixed price for households | Fixed household price | import | Current | 2024-06-01 | 2027-04-30 | 1 | 2024-06-01 | l0997399bc2 |
+| Fixed price for households | Homes heated by electricity | import | Current | 2024-06-01 | 2027-05-01 | 2 | 2024-06-01 | l0997399bc2 |
+| Fixed price for households | Fixed household price | import | Current | 2024-06-01 | 2027-05-01 | 2 | 2024-06-01 | l0997399bc2 |
