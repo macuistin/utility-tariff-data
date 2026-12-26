@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Grøn Fast",
+  "provider": "ENLY",
+  "component": "supply",
+  "effective_from": "2039-08-01",
+  "effective_to": "2039-08-02",
+  "source": {
+    "id": "l7fe47150fc",
+    "url": "https://powercompare.org/country/dk/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.856"
+      },
+      "standing": "0"
+    }
+  }
+}

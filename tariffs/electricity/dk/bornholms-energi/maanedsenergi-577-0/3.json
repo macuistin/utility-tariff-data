@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "MånedsEnergi",
+  "provider": "Bornholms Energi",
+  "component": "supply",
+  "effective_from": "2026-12-31",
+  "effective_to": "2027-01-01",
+  "source": {
+    "id": "l7fe47150fc",
+    "url": "https://powercompare.org/country/dk/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.99"
+      },
+      "standing": "0.526027"
+    }
+  }
+}

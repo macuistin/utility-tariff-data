@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "name": "Nettarif C (C), with Energinet charges, tax and subscriptions",
+  "provider": "TREFOR El-net A/S",
+  "component": "network",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l06c3f40920",
+    "url": "https://powercompare.org/country/dk/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "hours": "17:00-21:00",
+      "name": "17:00-21:00"
+    },
+    {
+      "hours": "03:00-06:00",
+      "name": "03:00-06:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "03:00-06:00": "0.1796",
+        "17:00-21:00": "0.7124",
+        "Base": "0.3128"
+      },
+      "standing": "2"
+    }
+  }
+}

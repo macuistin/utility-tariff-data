@@ -233,7 +233,7 @@
     },
     "DE": {
       "availability": "partial",
-      "checksum": "sha256:9dcdd8aac8cdf14dba341e4a298caa71d87d6ab91da0f4c3c6e9cfe72927b8f5",
+      "checksum": "sha256:b26c30da141d40d8fdcbe7350fe83a1275f9bf7b96c0d81f5050e773ed6b51bb",
       "complete_bill": true,
       "path": "de/index.json",
       "providers": 40,
@@ -246,7 +246,7 @@
     },
     "DK": {
       "availability": "partial",
-      "checksum": "sha256:d9b332468b59b591254ce56aca70f23922461d5e32bfef106d93223325debc8f",
+      "checksum": "sha256:72b8e61bdb6c56634c53852094625650bcadda1e1ca50791dc0d35789f51f2ed",
       "path": "dk/index.json",
       "providers": 45,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.",
@@ -691,7 +691,7 @@
     },
     "PL": {
       "availability": "partial",
-      "checksum": "sha256:a6d10a1be28a44679a52f042f0f2b48565f5f22a4ae786628946c35d4125e711",
+      "checksum": "sha256:0090ca132a64023586acd25d85a1ed2da09d489e65b823f70bd7f6c5390ca792",
       "path": "pl/index.json",
       "providers": 4,
       "reason": "The household electricity tariff for the single-rate group G11 of three suppliers (Enea, Energa-Obrót and PGE Obrót), each with the charges of its own network operator (Enea Operator, Energa-Operator and PGE Dystrybucja), as net prices before 23% VAT: energy, excise, network, quality, renewable and cogeneration charges per kWh, and the fixed network charge, subscription and capacity charge as a daily standing charge, in an area for each supply (single or three phase) and yearly use step. A plan is valid only in its operator's network area. The two-zone groups (G12, G12w), the other suppliers (Tauron, Stoen) and prepayment meters are not held. The PGE Dystrybucja charges are a transcription of the tariff the regulator approved, which is published as page images.",
@@ -764,7 +764,7 @@
     },
     "SI": {
       "availability": "partial",
-      "checksum": "sha256:20be3928695ebe4b8a5dc93b9f836403c37f1505789e0bd431cd5fc07812d219",
+      "checksum": "sha256:de0b2cbc0845c2059b4e56e2c555718469f88cbcc226e5f951a0be486d9d3a5e",
       "path": "si/index.json",
       "providers": 2,
       "reason": "Two plans are held. GEN-I's single-tariff energy price and monthly fee, and the regulator's network charge per kWh for a low-voltage connection (households) by time block, from 1 January 2027. The network charge per kW of billing power, the levies and other suppliers are not held, so a bill priced from these plans is below a real bill.",

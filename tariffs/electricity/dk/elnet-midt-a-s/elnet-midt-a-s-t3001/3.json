@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "name": "Nettarif C (T3001), with Energinet charges, tax and subscriptions",
+  "provider": "Elnet Midt A/S",
+  "component": "network",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l06c3f40920",
+    "url": "https://powercompare.org/country/dk/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Base"
+    },
+    {
+      "hours": "17:00-21:00",
+      "name": "17:00-21:00"
+    },
+    {
+      "hours": "00:00-06:00",
+      "name": "00:00-06:00"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "00:00-06:00": "0.1866",
+        "17:00-21:00": "0.7756",
+        "Base": "0.3339"
+      },
+      "standing": "1.876712"
+    }
+  }
+}

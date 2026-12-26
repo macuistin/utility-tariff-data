@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "HelårsEl Fastpris 12 mdr",
+  "provider": "SEFEnergi",
+  "component": "supply",
+  "effective_from": "2026-12-31",
+  "effective_to": "2027-01-01",
+  "source": {
+    "id": "l7fe47150fc",
+    "url": "https://powercompare.org/country/dk/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.56"
+      },
+      "standing": "0.499726"
+    }
+  }
+}

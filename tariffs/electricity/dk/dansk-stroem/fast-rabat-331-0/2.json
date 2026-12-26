@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Fast + Rabat",
+  "provider": "Dansk Strøm",
+  "component": "supply",
+  "effective_from": "2029-11-01",
+  "effective_to": "2029-11-02",
+  "source": {
+    "id": "l7fe47150fc",
+    "url": "https://powercompare.org/country/dk/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.28"
+      },
+      "standing": "0.953425"
+    }
+  }
+}

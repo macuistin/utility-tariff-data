@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "NRGi Fast",
+  "provider": "NRGi Elhandel",
+  "component": "supply",
+  "effective_from": "2027-07-31",
+  "effective_to": "2027-08-01",
+  "source": {
+    "id": "l7fe47150fc",
+    "url": "https://powercompare.org/country/dk/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "2.46"
+      },
+      "standing": "0.76274"
+    }
+  }
+}

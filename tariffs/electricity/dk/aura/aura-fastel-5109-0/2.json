@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "AURA FastEl",
+  "provider": "AURA",
+  "component": "supply",
+  "effective_from": "2026-12-31",
+  "effective_to": "2027-01-01",
+  "source": {
+    "id": "l7fe47150fc",
+    "url": "https://powercompare.org/country/dk/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.3032"
+      },
+      "standing": "0.548055"
+    }
+  }
+}

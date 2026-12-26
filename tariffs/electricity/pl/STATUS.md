@@ -10,6 +10,6 @@ Last updated: 2026-12-26
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enea | G11, Enea Operator network | import | Current | 2026-02-01 | open | 1 | 2026-02-01 | ld6dd70bd4e |
-| Energa-Obrót | G11, Energa-Operator network | import | Current | 2026-01-01 | 2027-12-31 | 2 | 2026-01-01 | s8947d87971 |
-| PGE Obrót | G11, PGE Dystrybucja network | import | Current | 2026-01-01 | 2027-12-31 | 4 | 2026-01-01 | s0842dcfc06 |
+| Energa-Obrót | G11, Energa-Operator network | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-01-01 | s8947d87971 |
+| PGE Obrót | G11, PGE Dystrybucja network | import | Current | 2026-01-01 | 2028-01-01 | 5 | 2026-01-01 | s0842dcfc06 |
 | PSE | Monthly market price of electricity (RCEm), net billing | export | Current | 2026-01-01 | open | 11 | 2026-11-01 | l5637e80691 |
