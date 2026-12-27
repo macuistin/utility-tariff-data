@@ -2,6 +2,9 @@
   "schema": 1,
   "name": "24 Hour Smart",
   "provider": "Ecopower",
+  "requires": [
+    "smart_meter"
+  ],
   "effective_from": "2026-12-03",
   "source": {
     "id": "la22dde5353",

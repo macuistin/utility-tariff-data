@@ -2,6 +2,9 @@
   "schema": 1,
   "name": "1 Year Smart EV Max",
   "provider": "SSE Airtricity",
+  "requires": [
+    "smart_meter"
+  ],
   "effective_from": "2026-10-05",
   "source": {
     "id": "lfbd7cb0293",
