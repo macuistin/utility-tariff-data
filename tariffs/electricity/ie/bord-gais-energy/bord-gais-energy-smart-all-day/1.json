@@ -2,6 +2,9 @@
   "schema": 1,
   "name": "Smart All Day",
   "provider": "Bord Gais Energy",
+  "requires": [
+    "smart_meter"
+  ],
   "effective_from": "2026-11-01",
   "source": {
     "id": "le453b695a6",
