@@ -3,6 +3,9 @@
   "name": "Network, smart meter, standard client (no overshoot supplement)",
   "provider": "Creos, Diekirch, Ettelbruck and Sudstroum",
   "component": "network",
+  "requires": [
+    "smart_meter"
+  ],
   "effective_from": "2026-01-01",
   "source": {
     "id": "l9e5952d0db",
