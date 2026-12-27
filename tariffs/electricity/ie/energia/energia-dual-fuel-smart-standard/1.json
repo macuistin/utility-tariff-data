@@ -2,6 +2,9 @@
   "schema": 1,
   "name": "Dual Fuel Standard Smart (electricity)",
   "provider": "Energia",
+  "requires": [
+    "smart_meter"
+  ],
   "effective_from": "2026-10-12",
   "source": {
     "id": "l07f112726a",

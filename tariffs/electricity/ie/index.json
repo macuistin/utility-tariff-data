@@ -751,9 +751,12 @@
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:3c209d9fc08b21c846a6d31881cf89bf891160b2c043820acf5e59e532f33962",
+              "checksum": "sha256:b5d5aac3a6be0ba3d4c25684b64c674176d1a6c5eae9e9dd0b98653729115a20",
               "effective_from": "2026-12-01",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -761,9 +764,12 @@
           "name": "Dual Fuel Standard Smart (electricity)",
           "revisions": {
             "1": {
-              "checksum": "sha256:30683d9592367afa2f4fed273f8300edb40f4151779290144222940afbc720f3",
+              "checksum": "sha256:a931f6674747e5b179db045967d83461bea4fe04b75005cca5829bf87ee7305c",
               "effective_from": "2026-10-12",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -771,9 +777,12 @@
           "name": "EV Smart Drive",
           "revisions": {
             "1": {
-              "checksum": "sha256:76e23291d3aed2831837bd4c779e9f39a749b9f4ccfd9c3af605be0e70f55c42",
+              "checksum": "sha256:7edabd3ae1f499e9019ca1e771d291a4377b892d9348d3f1950df9f4d4fb3d06",
               "effective_from": "2026-10-12",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -781,9 +790,12 @@
           "name": "EV Smart Drive Plus",
           "revisions": {
             "1": {
-              "checksum": "sha256:38308c362cda2e10b7c8f33b7d8bd2e0ee9c2d0f8033f1b2c2ff10e93fd3a0db",
+              "checksum": "sha256:2f873ce359603c08e7958ee643fd9b0fec9d4d25a997c2f0e945aaccdae09e2f",
               "effective_from": "2026-10-12",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -863,9 +875,12 @@
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:c984c32ae8d3d5970a4582a87e82793492fb6ffc1cf1aa8e594487e18cf00b4f",
+              "checksum": "sha256:bc25bcb107564558f38b7d28600bc94a9fe458c3e9c3ebb226abab7a6373624b",
               "effective_from": "2026-12-01",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -903,9 +918,12 @@
           "name": "Standard Smart",
           "revisions": {
             "1": {
-              "checksum": "sha256:add8191f9837a8908d7281290500dceefbd8e95a2e1588477b3c95d7a908f951",
+              "checksum": "sha256:0d7a4d30e093d210b32129435cb2ced8fbef1c4d7b9a6b6c864a42814fe39613",
               "effective_from": "2026-10-12",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -913,9 +931,12 @@
           "name": "Smart Track Dynamic",
           "revisions": {
             "1": {
-              "checksum": "sha256:9ce876a7144982b8f139b7560f026afe256d251871fa2a2d639a0891967208ba",
+              "checksum": "sha256:b1fd220163a4d1c9323ed01ad10e0a657646577f9c87f5bee7aee6be4572bea6",
               "effective_from": "2026-10-12",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
