@@ -1070,9 +1070,12 @@
               "effective_to": "2026-11-30"
             },
             "3": {
-              "checksum": "sha256:529ecf7fd29ef7d2006136f3d2e490a93b52354dd0de1fbf23af9e839a1bf55f",
+              "checksum": "sha256:5bd919427a1e1187043653e0790c614071084dd41f43663e19480472ee8346ac",
               "effective_from": "2026-11-30",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -1262,9 +1265,12 @@
               "effective_to": "2026-11-30"
             },
             "2": {
-              "checksum": "sha256:7bc6c9ed5e586a22085dfcd00c74b5384f763d9b70a9aef138f311dad7ffdff9",
+              "checksum": "sha256:78c67c4a30934e89e3a573db53a527c1f2e4ef87b2726fa3ee291fbcec18b114",
               "effective_from": "2026-11-30",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },

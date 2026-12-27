@@ -2,6 +2,9 @@
   "schema": 1,
   "name": "Standard, 4 time zones",
   "provider": "Ignitis (public supply)",
+  "requires": [
+    "smart_meter"
+  ],
   "effective_from": "2027-01-01",
   "effective_to": "2027-07-01",
   "source": {

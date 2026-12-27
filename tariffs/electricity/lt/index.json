@@ -128,9 +128,12 @@
               "effective_to": "2027-01-01"
             },
             "2": {
-              "checksum": "sha256:4020ecd7f01ecc04bde9ba97130e1fbf4989747a33a550f162264c83db1d4749",
+              "checksum": "sha256:a80a7ddb0f152f2dc24c703c76e609cdfa051eb45307001fe66b509d99711f37",
               "effective_from": "2027-01-01",
-              "effective_to": "2027-07-01"
+              "effective_to": "2027-07-01",
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -173,9 +176,12 @@
               "effective_to": "2027-01-01"
             },
             "2": {
-              "checksum": "sha256:eaa637e5bad19e75fbc245cb0b585dfb0c525c22e498f2916a0ce9b61700875d",
+              "checksum": "sha256:c74ae052bac42d8b821ea1982c7747116448f23c725f1060c33ebcc02962e63e",
               "effective_from": "2027-01-01",
-              "effective_to": "2027-07-01"
+              "effective_to": "2027-07-01",
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         }
