@@ -2,6 +2,9 @@
   "schema": 1,
   "name": "Dynamic",
   "provider": "Electric Ireland",
+  "requires": [
+    "smart_meter"
+  ],
   "effective_from": "2026-05-19",
   "source": {
     "id": "l2a984983d4",

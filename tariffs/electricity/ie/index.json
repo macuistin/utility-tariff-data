@@ -473,9 +473,12 @@
           "name": "Dynamic",
           "revisions": {
             "1": {
-              "checksum": "sha256:5b6071d781a8c3872f92ed40bb24e78afcec8d9c31a250cd7518281a2b794ec5",
+              "checksum": "sha256:4aabcffde18aed1af9dcbc7f0f3b41dc63851b7f43434439c28ce177aaf0889c",
               "effective_from": "2026-05-19",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -488,7 +491,8 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:49d4c0522107c99b422994a429d46fa3ce7115c5f29e4b8e6eb8c0335c0a3131",
+              "checksum": "sha256:685e5538f901728a3c21377a5d187197fe218072903d4956087e3994f3098f18",
+              "closed_to_new": true,
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -503,7 +507,8 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:44b3761b01337ff31efe16d3f3e1d864f878ddfc70602ffefc94c53899c06e55",
+              "checksum": "sha256:df4ba5d45393d05c5e5b2f7595184802e6314e37217afb0faf48b89e41ced6e5",
+              "closed_to_new": true,
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -568,9 +573,12 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:e742b2c7388bb31fdf48a131e7a3defa4eadc0444b2021314504c355afb3dc71",
+              "checksum": "sha256:f941664e6bffb47eab29f916a3f98a2b365918890e9ed9587c908bd09a2481a7",
               "effective_from": "2026-11-13",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -578,9 +586,12 @@
           "name": "Home Electric+ Saver 10",
           "revisions": {
             "1": {
-              "checksum": "sha256:e3be329bb90e08962beb76c632c558e7073522550f65cee8c4c987d4adba3b66",
+              "checksum": "sha256:c59ccf0a56c9768d6b48ee00a1d6f1e9bad5f892ca97bbbfc15b166422526832",
               "effective_from": "2026-11-13",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -588,7 +599,8 @@
           "name": "Home Electric + Saver 14%",
           "revisions": {
             "1": {
-              "checksum": "sha256:05258bce9885d1bdccc2cd9f419af1ab44465b2655ee647e9a27a97016daa984",
+              "checksum": "sha256:b9244429d7135fdd6c78f8668b0173bde8843236f99ce5fbe6b639c8be2af730",
+              "closed_to_new": true,
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -603,7 +615,8 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:010ccf1fd828bc9b9d5690cc61d498a9b239548ef1b29afccffa84cf3c28ca26",
+              "checksum": "sha256:704b52e290c4c342e42fcf4d545b281cbd576b843f444778c5b460286e34bf24",
+              "closed_to_new": true,
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -613,9 +626,12 @@
           "name": "Home Electric+ SST",
           "revisions": {
             "1": {
-              "checksum": "sha256:d9395fa6a70db3a300b34505df40b036981f9455420013c3911019b0b109b388",
+              "checksum": "sha256:5d67196735402bc400f05a50594f3c30a1d328915bbb210a9be41ed02e7bd94a",
               "effective_from": "2026-11-13",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -623,7 +639,8 @@
           "name": "Home Electric + SST Saver 14%",
           "revisions": {
             "1": {
-              "checksum": "sha256:d598ef6f642f931e8c1b7406bd6b3cdefece7c5cc11ec740409a2d608350a059",
+              "checksum": "sha256:686ec3a3ac53ac8bf44288e0f47d5dd60c1d0c6d57a841f5da46c8dddc899dfe",
+              "closed_to_new": true,
               "effective_from": "2026-11-13",
               "effective_to": null
             }
@@ -638,7 +655,8 @@
               "effective_to": "2026-11-13"
             },
             "2": {
-              "checksum": "sha256:d435866f7149d4954c9447ac1bb5abd2ea185f2449e61e34dfdb84db4d5633be",
+              "checksum": "sha256:de4ab0ec86ead394acc89377d4d067c2534463db94af1920a10ed89e5437759c",
+              "closed_to_new": true,
               "effective_from": "2026-11-13",
               "effective_to": null
             }
