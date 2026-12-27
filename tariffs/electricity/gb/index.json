@@ -1398,9 +1398,12 @@
               "effective_to": "2026-11-21"
             },
             "2": {
-              "checksum": "sha256:ab4f7f2564b84b5edd52d97b2e585b96aac3795ed237299a8b217ec84031df2d",
+              "checksum": "sha256:d58ca8846974c478f64445b5a1a55bbada06fd12d400b9095525afb35c240b8d",
               "effective_from": "2026-11-21",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
