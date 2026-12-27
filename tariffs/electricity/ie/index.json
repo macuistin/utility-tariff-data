@@ -103,9 +103,12 @@
           "name": "Smart All Day Dual Fuel",
           "revisions": {
             "1": {
-              "checksum": "sha256:299474fdb4e57286c953cfbc200a5fb4f8924b78e7917007a9c3c289ccdcbfb2",
+              "checksum": "sha256:c280a90a57e2a674be7a5d50b99f601f9541d79d0e931b913450e7f0a6f64510",
               "effective_from": "2026-11-01",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -153,9 +156,12 @@
           "name": "Smart EV Plus Dual Fuel",
           "revisions": {
             "1": {
-              "checksum": "sha256:98b2803fa19df0fdc55d559122488f79b6acb4632e6c56236102058d887732a1",
+              "checksum": "sha256:a15494bce7f83e42d2e89b1881770421bc849516272b84f5895a8d8390512c0f",
               "effective_from": "2026-11-01",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -173,9 +179,12 @@
           "name": "Smart Standard Dual Fuel",
           "revisions": {
             "1": {
-              "checksum": "sha256:a17a280b8618e42cb42edf6b40851a049e418efe125ea33f72e797c1d5946152",
+              "checksum": "sha256:507339667a08b159c817fa53f0598f624bbbf35edf96a6c6a987632d54020742",
               "effective_from": "2026-11-01",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -193,9 +202,12 @@
           "name": "Smart Standard Plus Dual Fuel",
           "revisions": {
             "1": {
-              "checksum": "sha256:f4955e14f7e249ead3195c030b0363cb9cdbf4d8a55c97bbd2f7c8a84a9d19cb",
+              "checksum": "sha256:03e0fe4fae3401a5704b14fe0b811bec79759e5b748b07edb9de7fced460571c",
               "effective_from": "2026-11-01",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
@@ -213,9 +225,12 @@
           "name": "Smart Weekend Dual Fuel",
           "revisions": {
             "1": {
-              "checksum": "sha256:c05e3dee3527a032a143c4d54ca71a5c57852cf8a5b4cac690c2e11c7c06c626",
+              "checksum": "sha256:1459657b7520b7b2da61023159c68c6ac7f211e5ab2190bf631e64db19156d3f",
               "effective_from": "2026-11-01",
-              "effective_to": null
+              "effective_to": null,
+              "requires": [
+                "smart_meter"
+              ]
             }
           }
         },
