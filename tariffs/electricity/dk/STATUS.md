@@ -1,4 +1,4 @@
-Last updated: 2026-12-26
+Last updated: 2026-12-28
 
 # Denmark: electricity tariff status
 
@@ -58,7 +58,7 @@ Last updated: 2026-12-26
 | NRGi Elhandel | NRGi Kvartal med klima | import | Current | 2025-11-07 | 2027-04-10 | 4 | 2026-12-11 | l7fe47150fc |
 | Ørsted Erhverv | Fast MånedsEl +Vind | import | Current | 2026-11-01 | 2027-01-01 | 3 | 2026-12-01 | l7fe47150fc |
 | Ørsted Erhverv | Flexpris | import | Current | 2026-11-01 | 2027-01-01 | 3 | 2026-12-01 | l7fe47150fc |
-| OK | OK El Fastpris | import | Current | 2026-11-23 | 2026-12-29 | 5 | 2026-12-21 | l7fe47150fc |
+| OK | OK El Fastpris | import | Current | 2026-11-23 | 2026-12-29 | 5 | 2026-12-28 | l7fe47150fc |
 | Radius Elnet A/S | Nettarif C (DT_C_01), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2026-11-28 | l06c3f40920 |
 | RAH Net A/S | Nettarif C (RAH-C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2026-11-28 | l06c3f40920 |
 | Ravdex A/S | Nettarif C (NT-C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2026-12-02 | l06c3f40920 |
