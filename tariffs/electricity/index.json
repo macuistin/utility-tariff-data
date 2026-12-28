@@ -354,6 +354,14 @@
       "reason": "Only the household price in Tbilisi (Tbilisi Electricity Supply and Telasi), from the regulator's resolution on electricity tariffs: supply plus distribution plus transmission, in three steps by the use of 30 days (up to 101 kWh, 101 to 301 kWh, above 301 kWh, the whole use at the step reached). The resolution's prices exclude VAT and the block adds it at 18 per cent, which is not confirmed from a bill. The steps are applied to the calendar month. Households outside Tbilisi (EP Georgia Supply and Energo-Pro Georgia), other voltages, enterprises and other suppliers are not held.",
       "tariffs": 1
     },
+    "GG": {
+      "availability": "partial",
+      "checksum": "sha256:b7d9bdcfa8aa34e209d59c6dbac4db24cf0a1f8a79d156e7fce93675318a509e",
+      "path": "gg/index.json",
+      "providers": 1,
+      "reason": "Guernsey Electricity's domestic Standard rate with its quarterly standing charge (held per day), and the Buy-back export rate. Guernsey charges no VAT. Super Economy 12 (cheap hours differ from home to home) and the separately metered heating tariffs are not held.",
+      "tariffs": 2
+    },
     "GH": {
       "availability": "partial",
       "checksum": "sha256:12436d7b24b6ab6bacf212889a19cc49e4fde6ebdee0455a9e47e4e1a8337a5c",

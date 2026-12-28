@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "country": "GG",
+  "currency": "GBP",
+  "timezone": "Europe/Guernsey",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "Guernsey Electricity's domestic Standard rate with its quarterly standing charge (held per day), and the Buy-back export rate. Guernsey charges no VAT. Super Economy 12 (cheap hours differ from home to home) and the separately metered heating tariffs are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {
+    "guernsey-electricity": {
+      "name": "Guernsey Electricity",
+      "tariffs": {
+        "buy-back": {
+          "direction": "export",
+          "name": "Buy-back",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7d7ec026e96135e2e85aaa554b9b92629e0276d4cbd47e962f88f9179f7a9a66",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "standard": {
+          "name": "Standard",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d516bbfbf460d897348f7dcdcc36cb33d01afdf174d738ed3b0fd3d6e9d8b018",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

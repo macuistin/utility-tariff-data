@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Buy-back",
+  "provider": "Guernsey Electricity",
+  "direction": "export",
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "s26f61e9b91",
+    "url": "https://powercompare.org/country/gg/electricity/"
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.099"
+      }
+    }
+  }
+}

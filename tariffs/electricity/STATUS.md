@@ -39,6 +39,7 @@ Last updated: 2026-12-25
 | Germany | DE | partial | 2026-11-24 | [DE](de/STATUS.md) |
 | Ghana | GH | partial | 2026-11-27 | [GH](gh/STATUS.md) |
 | Greece | GR | partial | 2026-11-27 | [GR](gr/STATUS.md) |
+| Guernsey | GG | partial | 2026-12-28 | [GG](gg/STATUS.md) |
 | Guyana | GY | partial | 2026-12-23 | [GY](gy/STATUS.md) |
 | Honduras | HN | partial | 2026-12-25 | [HN](hn/STATUS.md) |
 | Iceland | IS | partial | 2026-11-18 | [IS](is/STATUS.md) |
