@@ -5,7 +5,7 @@ Last updated: 2026-12-29
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.
-- Held: 175 providers and 661 tariffs. 660 current, 0 upcoming, 1 ended, as of the date above.
+- Held: 176 providers and 667 tariffs. 666 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -318,6 +318,12 @@ Last updated: 2026-12-29
 | Evergy Kansas Central | Schedule RS Residential Standard Service | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | l28f5b0efc0 |
 | Evergy Kansas Metro | Schedule R Residential Service, general use one meter (2RS1A) | import | Current | 2023-12-21 | open | 1 | 2023-12-21 | l335fe62954 |
 | Evergy Missouri West | Residential Standard Tier Service | import | Current | 2026-02-04 | open | 1 | 2026-02-04 | l5522a3aea4 |
+| Eversource | Residential Heat Pump R1HP (Eastern Massachusetts) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | sc949393adf |
+| Eversource | Residential Heat Pump R1HP (Western Massachusetts) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | sc949393adf |
+| Eversource | Residential R1 (Eastern Massachusetts) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | sc949393adf |
+| Eversource | Residential R1 (Western Massachusetts) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | sc949393adf |
+| Eversource | Residential Rate 1 (Connecticut) | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | sc949393adf |
+| Eversource | Residential Rate R (New Hampshire) | import | Current | 2026-12-29 | open | 1 | 2026-12-29 | sc949393adf |
 | Fayetteville Public Works Commission | Electric Rate Schedule RL Residential Service | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | l3d0a025121 |
 | Florida Keys El Coop Assn, Inc | Rate Code 1 - Residential Service | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | l9dd1a4169b |
 | Florida Power & Light | Residential Service RS-1 | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | ldf8c7fdd18 |

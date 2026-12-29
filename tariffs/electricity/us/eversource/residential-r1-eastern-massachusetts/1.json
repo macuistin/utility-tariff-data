@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "name": "Residential R1 (Eastern Massachusetts)",
+  "provider": "Eversource",
+  "timezone": "America/New_York",
+  "regions": [
+    "US-MA"
+  ],
+  "effective_from": "2026-09-01",
+  "source": {
+    "id": "sc949393adf",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "service_charge": {
+          "amount": "10",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "cape-cod": {
+      "label": "Cape Cod and Martha's Vineyard",
+      "rates": {
+        "All day": "0.37404"
+      },
+      "standing": "0"
+    },
+    "greater-boston": {
+      "label": "Greater Boston, Cambridge and South Shore",
+      "rates": {
+        "All day": "0.35958"
+      },
+      "standing": "0"
+    }
+  }
+}

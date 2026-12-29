@@ -6234,6 +6234,95 @@
         }
       }
     },
+    "eversource": {
+      "name": "Eversource",
+      "tariffs": {
+        "residential-heat-pump-r1hp-eastern-massachusetts": {
+          "name": "Residential Heat Pump R1HP (Eastern Massachusetts)",
+          "regions": [
+            "US-MA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:929c1ccfeba0414c45f39d7933938f933b56f01080488a3e6e6e2f8a1d022a9d",
+              "effective_from": "2026-09-01",
+              "effective_to": null,
+              "requires": [
+                "heat_pump"
+              ]
+            }
+          }
+        },
+        "residential-heat-pump-r1hp-western-massachusetts": {
+          "name": "Residential Heat Pump R1HP (Western Massachusetts)",
+          "regions": [
+            "US-MA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6738dd46f3e2e6bc575b9d3809271c40cfb1f7b4ade30d9e8bb1ad40b0d60f21",
+              "effective_from": "2026-09-01",
+              "effective_to": null,
+              "requires": [
+                "heat_pump"
+              ]
+            }
+          }
+        },
+        "residential-r1-eastern-massachusetts": {
+          "name": "Residential R1 (Eastern Massachusetts)",
+          "regions": [
+            "US-MA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f54e0e92c578203e7b774725481ff2f815ec8c2e07b41296772572e48c06d440",
+              "effective_from": "2026-09-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residential-r1-western-massachusetts": {
+          "name": "Residential R1 (Western Massachusetts)",
+          "regions": [
+            "US-MA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ab55a75340b10046a9cec59b489dba48a5375d6f864c166d63a4ac068b75cc04",
+              "effective_from": "2026-09-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residential-rate-1-connecticut": {
+          "name": "Residential Rate 1 (Connecticut)",
+          "regions": [
+            "US-CT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a76a3419e86c18b0b22e37e50bdbedbd19c1b653e00493b36eda2b30928de338",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "residential-rate-r-new-hampshire": {
+          "name": "Residential Rate R (New Hampshire)",
+          "regions": [
+            "US-NH"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6b4e2f1ae01b35f1203a83de4e70a177dad93ffa862016091cc44f8ef6fcdd9c",
+              "effective_from": "2026-12-29",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "fayetteville-public-works-commission": {
       "name": "Fayetteville Public Works Commission",
       "tariffs": {

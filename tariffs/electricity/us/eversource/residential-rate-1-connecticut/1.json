@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Residential Rate 1 (Connecticut)",
+  "provider": "Eversource",
+  "timezone": "America/New_York",
+  "regions": [
+    "US-CT"
+  ],
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "sc949393adf",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "service_charge": {
+          "amount": "9.62",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.23602"
+      },
+      "standing": "0"
+    }
+  }
+}

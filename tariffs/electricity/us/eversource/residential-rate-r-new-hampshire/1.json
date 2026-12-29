@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Residential Rate R (New Hampshire)",
+  "provider": "Eversource",
+  "timezone": "America/New_York",
+  "regions": [
+    "US-NH"
+  ],
+  "effective_from": "2026-12-29",
+  "source": {
+    "id": "sc949393adf",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "service_charge": {
+          "amount": "19.81",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.25885"
+      },
+      "standing": "0"
+    }
+  }
+}
