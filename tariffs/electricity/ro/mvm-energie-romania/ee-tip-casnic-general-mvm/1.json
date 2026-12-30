@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "name": "EE tip casnic general MVM",
+  "provider": "MVM Energie România",
+  "effective_from": "2026-12-02",
+  "source": {
+    "id": "s21e1302c9e",
+    "url": "https://powercompare.org/country/ro/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "deer": {
+      "label": "Distribuție Energie Electrică România",
+      "rates": {
+        "All day": "1.24191"
+      },
+      "standing": "0"
+    },
+    "delgaz": {
+      "label": "Delgaz Grid",
+      "rates": {
+        "All day": "1.27448"
+      },
+      "standing": "0"
+    },
+    "deo": {
+      "label": "Distribuție Energie Oltenia",
+      "rates": {
+        "All day": "1.21982"
+      },
+      "standing": "0"
+    },
+    "rer": {
+      "label": "Rețele Electrice România",
+      "rates": {
+        "All day": "1.20396"
+      },
+      "standing": "0"
+    }
+  }
+}

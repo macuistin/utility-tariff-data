@@ -37,16 +37,1162 @@
     "electrica-furnizare": "https://www.electricafurnizare.ro/preturi-si-tarife/oferte-piata-concurentiala/"
   },
   "providers": {
+    "alro": {
+      "name": "Alro",
+      "tariffs": {
+        "alro-household-offer": {
+          "name": "Alro household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:53dc974ab5e5027f5e089a62b9744d48c1609f3abfd59e1878f7b2313638d6ba",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "amv-solar": {
+      "name": "AMV Solar",
+      "tariffs": {
+        "amv-solar-household-offer": {
+          "name": "AMV Solar household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6953a56b3d2dec77da690cd6bca84679777a27001963d53907b4daa949df9592",
+              "effective_from": "2026-12-08",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:98ad658d2a4887906d82ebdfb702e8518f8fb4d6c39e831f2d90e9e2d49a9271",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "axpo-energy-romania": {
+      "name": "Axpo Energy Romania",
+      "tariffs": {
+        "axpo-energy-romania-household-offer": {
+          "name": "Axpo Energy Romania household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e1ffe159122828bf52fd2996d9cbf9904ba7960ae66d828da3c589e3a951f074",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "best-energy": {
+      "name": "Best Energy",
+      "tariffs": {
+        "best-energy-household-offer": {
+          "name": "Best Energy household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a35d1eb1f52e27fced91f37d14bec0cc1ada3a825d2522911429008907e1175c",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:df44ccb376b76e63fa97bfd6e5c367e48bf3b412eee69186f9a2778f0496812a",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "cooperativadeenergie-furnizare": {
+      "name": "Cooperativadeenergie Furnizare",
+      "tariffs": {
+        "flexi-consumator-casnic-universal-service": {
+          "name": "Flexi consumator casnic, universal service",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b56c87e959800b8ef7617a80e697429b725ce6fb1c9855014a26ac9e3361b962",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "dacia-energy-solutions": {
+      "name": "Dacia Energy Solutions",
+      "tariffs": {
+        "dacia-energy-solutions-household-offer": {
+          "name": "Dacia Energy Solutions household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:62fc7d221968b9d247a7dc1cb74e808402f8b82d26442ca415d2501084145ad4",
+              "effective_from": "2026-12-11",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:61f5342b401dcbc9bdee7c41f1f10a0298a17e627e965f5a1e4ca09797fccc3b",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "digi-romania": {
+      "name": "Digi Romania",
+      "tariffs": {
+        "casnic01": {
+          "name": "CASNIC01",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:191e191358be090a220acd46caca04b2e62f6b1807da03d9ff70c4ea3866bcb3",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "e-on-energie-romania": {
+      "name": "E.ON Energie România",
+      "tariffs": {
+        "e-on-assist-electric-plus": {
+          "name": "E.ON Assist Electric Plus",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0c0cddb303cb19e9c845bd0734e6c4ff3da4d053824e68d2b30609e166a89912",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "e-on-duo-assist-pro-with-gas-supply": {
+          "name": "E.ON Duo Assist PRO (with gas supply)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8ad54ebe937e454ca5769dc056d4570afe164fe1312a99c58441fdd7ff0f3ee3",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "e-on-duo-assist-start-with-gas-supply": {
+          "name": "E.ON Duo Assist Start (with gas supply)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5c9dea78ff85e7e3a2a35d0b48dd3ba69acbba77a5c6150f8c150ca7e2589688",
+              "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        },
+        "e-on-duo-assist-with-gas-supply": {
+          "name": "E.ON Duo Assist (with gas supply)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:13863b986d9cea6dabdfbc71509e4cc30c47bcd7a7b73719f4aa4239c23307b7",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "e-on-duo-with-gas-supply": {
+          "name": "E.ON Duo (with gas supply)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:90d2b1e2ec9771adab2cabb71bb595766082a64dcb5542655e7da18a907844cb",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "e-on-energie-romania-universal-service-offer": {
+          "name": "E.ON Energie România universal service offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:af73a93cc8703e3983c059ae5c3e38f3e3385aa50338a41cd095abbcadef4530",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "e-on-green-home": {
+          "name": "E.ON Green Home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:295b772e53bbd9b9a83173e1564bd0e7cea6752250c753a8d8c4d0bf08a3d085",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "e-on-home-electric": {
+          "name": "E.ON Home Electric",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1ed8ea9af20e12f4a9baa0e107bee090439d2376c4a4ac60ee2b05101e58cf86",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "e-on-start-electric": {
+          "name": "E.ON Start Electric",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f46a7c06858ad26e83c174c7216a9396507c86405f69e72136da1456cba7be5e",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "eft-power": {
+      "name": "EFT Power",
+      "tariffs": {
+        "eft-power-household-offer": {
+          "name": "EFT Power household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9ce622e44cca091feab7d8230a21fe4582aa91b776154e9c49c87470e047857c",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:d5965b15b2eebe938bc17526987392497b57a385def31a9391576ef4e4cf4f62",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "electrica-furnizare": {
       "name": "Electrica Furnizare",
       "supplier_page": "https://www.electricafurnizare.ro/preturi-si-tarife/oferte-piata-concurentiala/",
       "tariffs": {
+        "mobil-30": {
+          "name": "Mobil 30",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:460ec61709cc556398e32237430a9be1f7ac43374184224692922d18cba62f5e",
+              "effective_from": "2026-12-22",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:03096bab02205ee8c64595d55dbf729b146046ed82059da713aa7772d8272a38",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "stabil-30": {
+          "name": "Stabil 30",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8a18a6dd7143c7ab00111c385423589094e76736505a72cace79c4039327031b",
+              "effective_from": "2026-12-22",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a6a2267686647ac268c76b903879baaa52fb9f2a9c26a40afa3a3ebf2eaa810f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "universal-service": {
           "name": "Universal service, households",
           "revisions": {
             "1": {
               "checksum": "sha256:e289e816d4eeaef24238396c0bad211c1bd57a188146e8b6b9506fe51ec4fe61",
               "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "energy-distribution-services": {
+      "name": "Energy Distribution Services",
+      "tariffs": {
+        "energy-distribution-services-household-offer": {
+          "name": "Energy Distribution Services household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:14475abbe728b20d232834bd2b53cbe01242385255ff5750d36a896e088002f8",
+              "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:525cee02955d87ea8d746a1ea947d42fbd42b3c1cb7a6471e88a7d6572c7b517",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "energy-tech-entera": {
+      "name": "Energy Tech Entera",
+      "tariffs": {
+        "entera-switch-client-casnic": {
+          "name": "entera SWITCH Client Casnic",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:def7d0e3b6df6b2b9cb270fee2699d4f6bd8fac5debc9f8b077a0a1fdeb27e4c",
+              "effective_from": "2026-12-07",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:f2cc98d6f4371a98fd2bfb3a07373a4d6b3833ed7a139715f1d5610e2a54c4de",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "engie-romania": {
+      "name": "Engie Romania",
+      "tariffs": {
+        "ampero-verde": {
+          "name": "Ampero Verde",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:55e055767b3481cdca778d09cf29b805bff084a6d427c7bc2e9c81bf57267e99",
+              "effective_from": "2026-12-17",
+              "effective_to": null
+            }
+          }
+        },
+        "ampero-verde-online": {
+          "name": "Ampero Verde Online",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:65b70be990be266786df05afa07d363afd18233ea6f7686fe10e9461df9a0ef8",
+              "effective_from": "2026-12-17",
+              "effective_to": null
+            }
+          }
+        },
+        "electrigaz-with-gas-supply": {
+          "name": "ElectriGaz (with gas supply)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:994c82577fc49a8ca4118759b4515f7f80e19d84baa47ecccdcaee99df04385f",
+              "effective_from": "2026-12-18",
+              "effective_to": null
+            }
+          }
+        },
+        "engie-romania-universal-service-offer": {
+          "name": "Engie Romania universal service offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b799abcd4fe9bdec0dbaa50ebcfe44c91945cc6cf7b8781065cfec6cbb035618",
+              "effective_from": "2026-12-17",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "entrex-services": {
+      "name": "Entrex Services",
+      "tariffs": {
+        "entrex-services-household-offer": {
+          "name": "Entrex Services household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:376d7951ae5b5e0c050280d67fd47d07c0dc3368992493d3c130784855decdec",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "entrex-services-universal-service-offer": {
+          "name": "Entrex Services universal service offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8f049e645a2bdd8ac8019791c545b229a1f4f571ab310d705ae4389ddcaa938b",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "eye-mall": {
+      "name": "EYE Mall",
+      "tariffs": {
+        "eye-mall-household-offer": {
+          "name": "EYE Mall household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:55ab6f5012cb8c59471461ec2a1896875b705fe0eb23ab23b2318a426a009f04",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:cfe21024252f93ee13d1fc159615f8534d124c22fb71158cf05e0cd8463a6933",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "fundpole-capital": {
+      "name": "Fundpole Capital",
+      "tariffs": {
+        "fundpole-capital-household-offer": {
+          "name": "Fundpole Capital household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7d9bba01d198e55eb6e1a64297404713571a1a303422aa57cff021254c440190",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:2e1df05174caca3ba1587e596c64919bf9e8a1754eecd974a9c8401b671b955f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ges-furnizare": {
+      "name": "Ges Furnizare",
+      "tariffs": {
+        "ges-furnizare-household-offer": {
+          "name": "Ges Furnizare household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b58ca7721e9b9bc4bc2b80c6ef859ff15c852a4c4b2f28ba9d939d6f3ef4c561",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "getica-95-com": {
+      "name": "Getica 95 COM",
+      "tariffs": {
+        "getica-95-com-household-offer": {
+          "name": "Getica 95 COM household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:099c405cdac90f53b1fcac9079b8b15fc9a427588264a5aec6f456a4213334a2",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "getica-95-com-universal-service-offer": {
+          "name": "Getica 95 COM universal service offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:77084674b52577a874dd50e85fcb95ae910ca0a23772c9f3a41265a021368282",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "hidroelectrica": {
+      "name": "Hidroelectrica",
+      "tariffs": {
+        "hidroelectrica-universal-service-offer": {
+          "name": "Hidroelectrica universal service offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7e87c11d047da4dd8df84a2cb1768808c13841c2d547b6fcb6ce5bffcf230489",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:fd7c3302dec3bf139ec3ff4e0b6e651d2826215745835f4035c1f1ce356e93f9",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "hidrofix": {
+          "name": "HIDROFIX",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4685b5d93c5e903a2e956c1f424d30ad6268936ba8ae06069900d509f3d62163",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a998c62ff6762cb388f8b472776715bb7c2f87b04fa53d4b99b2a94a1195ba41",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "viitor-hidro": {
+          "name": "Viitor Hidro",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:28790c003ca2491f3f75cf832d7767c7db14080bda4fdd0dfc3f58018c6932a2",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ingka-investments-renewable-energy-romania": {
+      "name": "Ingka Investments Renewable Energy Romania",
+      "tariffs": {
+        "ingka-investments-renewable-energy-romania-household-offer": {
+          "name": "Ingka Investments Renewable Energy Romania household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:62c12c6fc498b5ebd45c11db662bf606b429a4d380fc3e356e7d7e8c6237f040",
+              "effective_from": "2026-12-29",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "institutul-de-studii-si-proiectari-hidroenergetice-isph": {
+      "name": "Institutul DE Studii ŞI Proiectări Hidroenergetice – Isph",
+      "tariffs": {
+        "institutul-de-studii-si-proiectari-hidroenergetice-isph-household-offer": {
+          "name": "Institutul DE Studii ŞI Proiectări Hidroenergetice – Isph household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a5d5936aa22ba3683cdc022d10be3b0f4642360fe70ca09014625e842e6ea122",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:b7b77853eec04ebb96b69945e7f65e46112cc25778746a7d7222da31d91b71ae",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "local-gaz": {
+      "name": "Local Gaz",
+      "tariffs": {
+        "fix-12": {
+          "name": "Fix 12",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ee694315da0048fb3e2ad6c5835ae2a499b5715fc310ad5de722ff83b06a8c44",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "fix-plus": {
+          "name": "Fix Plus",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:56a6728d12a8426c41147f9a39041d226e356512dc8f64749ffb40a56b45d422",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lord-energy": {
+      "name": "Lord Energy",
+      "tariffs": {
+        "lord-energy-household-offer": {
+          "name": "Lord Energy household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7c4a12996db1414a6b9ef14eab3c05409f19fdde5a0cfe1192bfdd11cb54b118",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "m-d-a-energy": {
+      "name": "M.d.a. Energy",
+      "tariffs": {
+        "m-d-a-energy-household-offer": {
+          "name": "M.d.a. Energy household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:52d73f8dd8ccaee7665a7643dc8749d4049b382e67fc8db0ff32e382f54333c4",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:ded23f00e872401b27fc4d33edd60e5fabf5e87260141c08bfb7df48a1d948a4",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "mar-tin-solar-energy": {
+      "name": "Mar-tin Solar Energy",
+      "tariffs": {
+        "mar-tin-solar-energy-household-offer": {
+          "name": "Mar-tin Solar Energy household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:aafbf580319aa05ce766c3e4a60452fb637034e10254c4fc5b0af17f8b309976",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:8185530ee4b36c1c7fde7d5fc5d4fdf89e9e0b5cbce6b79306a7180a2f0adcdf",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "met-romania-energy": {
+      "name": "MET Romania Energy",
+      "tariffs": {
+        "met-casnici": {
+          "name": "Met Casnici",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4c88011a21477b4bb0987e409385337a46d76edbc931621152382f267f90e092",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "met-casnici-universal-service": {
+          "name": "Met Casnici, universal service",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f32d3028979160ee8b05d89e4ab7bde7f384a180c8f8d060d61fb2428bb43cc6",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "monsson-trading": {
+      "name": "Monsson Trading",
+      "tariffs": {
+        "monsson-trading-household-offer": {
+          "name": "Monsson Trading household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c811d13e6aea95ca0aed9a11a2b1f1c73674c6bea558d19f59acd4f9d5a91977",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:4692690a1f5338b7f4c929a81109a667d138ec16fb4b2fc96c152a34631abcfe",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "mvm-energie-romania": {
+      "name": "MVM Energie România",
+      "tariffs": {
+        "ee-tip-casnic-general-mvm": {
+          "name": "EE tip casnic general MVM",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c85a3febf26f891642d55b7676bf4ec4096fd33e7fd29265170b9a10f536082f",
+              "effective_from": "2026-12-02",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:57a2226d601789a2bc6df432933f4fc263485fe61381f80ed1fbb4212aaea766",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "next-asset-management": {
+      "name": "Next Asset Management",
+      "tariffs": {
+        "next-asset-management-household-offer": {
+          "name": "Next Asset Management household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a5837890c76203f11285f3a69ff567dce6fc6321c018dc84fcbe8d4650f997db",
+              "effective_from": "2026-12-28",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:21155cde7737ee2f77c5d259eea093a0f23bec2aa771271f6704cc90681d02d7",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "next-energy-partners": {
+      "name": "Next Energy Partners",
+      "tariffs": {
+        "next-energy-partners-household-offer": {
+          "name": "Next Energy Partners household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e5d24a3a6af57e21df4cf5c9cb321e369853b2ba4e7eb19d9787eae3184ee8f4",
+              "effective_from": "2026-12-16",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:44fadd51a72986a9cf6f78e3796397aef31f52c1107c6fdc10cecef2e21f9302",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "nova-power-gas": {
+      "name": "Nova Power & Gas",
+      "tariffs": {
+        "nova-casnic-pret-fix-24-luni": {
+          "name": "Nova Casnic pret fix 24 luni",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:51671c9a2b73969ae0178d44593ecf067879f2b8968d5d0c3f778f4b0a200ba3",
+              "effective_from": "2026-12-23",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:c1e58d5f60f384cc32de5fb2723bc77e11f59e9e51c8e6707e3d0a940b37c69d",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "nova-casnic-pret-fix-36-luni": {
+          "name": "Nova Casnic pret fix 36 luni",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d522d9991fb3c3cd215fa30df27bb07b0d11b5bc48bf34241d7a94fae6992668",
+              "effective_from": "2026-12-23",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:39434c26a8ab33d6d5cf09339f7117425eae812a8346c46e73b4dc495b459305",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "nova-ee-c-universal-service": {
+          "name": "NOVA EE C, universal service",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0f0e43a0e840da06b288cd0ad623c1829e2680e2c19836ff01baba1631a3500b",
+              "effective_from": "2026-12-27",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "omv-petrom": {
+      "name": "OMV Petrom",
+      "tariffs": {
+        "omv-petrom-household-offer": {
+          "name": "OMV Petrom household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:161703cb462fc56d70fd98b0d8c5522512d91e8654922d7dfc4c6d33986fb861",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "omv-petrom-universal-service-offer": {
+          "name": "OMV Petrom universal service offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a99ce24bb498cd0bce83bb4a8e8114488831b05271b7da11ab1ae946f0b89df8",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "photovoltaic-green-project": {
+      "name": "Photovoltaic Green Project",
+      "tariffs": {
+        "photovoltaic-green-project-household-offer": {
+          "name": "Photovoltaic Green Project household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c41f4063da4439e4bc987c6cf14ff2c471f47c9a77dff3906f49497450e242b2",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a9b792322de55d9c2e6bd4676183045b48c8b25e66e45255180567c2cea90081",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "power-peak-trading": {
+      "name": "Power Peak Trading",
+      "tariffs": {
+        "power-peak-trading-household-offer": {
+          "name": "Power Peak Trading household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b3611660d785081fb30e945755a0a9d0103a4fcab0df64c5976638b9205d4879",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:0af08ddcf0cbad6cc76b361966f246fba7d1c9bb324d82fc940f689e28c0f1c9",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ppc-energie": {
+      "name": "PPC Energie",
+      "tariffs": {
+        "ppc-fix": {
+          "name": "PPC Fix",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a7abf3ba6b0b75a608acf4e1bd6b98d622b3c6ddabb4d182d6d7cc6433079b97",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:20c337a3916d278ecb298d08ac0eb42b6bc74a882ad82b7553dda2611a2d17ce",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ppc-fix-anual": {
+          "name": "PPC Fix Anual",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ac063768ff39f5792a01e10a888408ca24ae800b461f92420250fcb70cf80997",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:32863582e3239377b6f953573b05fb6d3f0067ddcbca673b4c0872c8882dfcff",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ppc-fix-verde": {
+          "name": "PPC Fix Verde",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:68774d71911f0620ddd3345a16278d4028b50e3207ac46e4dc271f269c7e8c4d",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:992f06c1525235991539e86470599b4f10ccd26e5581311588e4f4841149a3d5",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ppc-relaxat": {
+          "name": "PPC Relaxat",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:860a0dea22c8005a2d07907f4a2b4fdf041c8fc8e220b31f0eaa7c76e5c3acd8",
+              "effective_from": "2026-12-02",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:084b0afff1b1265158db0bc85df7095654326c6a3ee1c9cc1d719f37629c2f53",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ppc-universal-service": {
+          "name": "PPC, universal service",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:98083cf2e5a563a1ced2db74545a6b0ece2121e0b441b966e530095a720a1a87",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "premier-energy-furnizare": {
+      "name": "Premier Energy Furnizare",
+      "tariffs": {
+        "pe-home-plus": {
+          "name": "PE HOME PLUS",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:abc9cdccdf7c4410f6d690c8a9ce072a3e0d9070caa09fd3dfd6d0e136074d7c",
+              "effective_from": "2026-12-02",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:aefb1d100d1395c79ace75c2d75b93e4600aefab180bc71acd0305ee9d50fd79",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "pe-home-premium": {
+          "name": "PE HOME PREMIUM",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3fadf90bae2bbff79740a829ff017e3d8493954244ed5895e0f8d842a37e7c50",
+              "effective_from": "2026-12-02",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:8037d99e9296f373e8eb820ab26721873d28294ae2fdc1edebdbd490847334b5",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "pe-home-start": {
+          "name": "PE HOME START",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1b7a6e2822077350aa1d60009d1a3740e7d79ee388055b375f0afa0145f05450",
+              "effective_from": "2026-12-02",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:37ae7dc74e11beea9f915a836931ee263fc1912ade358e20ce8bacbd15fcfe90",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "pe-oferta-universal-service": {
+          "name": "PE Oferta, universal service",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3d68c3a1662d66b3c17e48f89144141e7dc88880bc7535ca87017c37c232be7b",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "pe-rezidential-online": {
+          "name": "PE REZIDENTIAL ONLINE",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cd6f1ba7f4ae432732e3284810b6ded0e9f2ea9c732791d89142ce4784557baf",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "pe-verde": {
+          "name": "PE VERDE",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c2514115e9ac3113ea2faaaace444ec694dc6021f2137c5e6214280e4daeeb64",
+              "effective_from": "2026-12-16",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:cad2c3a729f950f5ae339928f7afe6b499bed882b7b2580618044bae9dd04b86",
+              "closed_to_new": true,
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "renovatio-trading": {
+      "name": "Renovatio Trading",
+      "tariffs": {
+        "renovatio-energyfwd-casnic": {
+          "name": "Renovatio EnergyFwd Casnic",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:861a964085e099505f551b96adb690ead1002f3019caa2425d7c3dabcb2c0513",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "renovatio-energyfwd-universal-service": {
+          "name": "Renovatio EnergyFwd, universal service",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0f9269ea0b3f6ebcf6404bf23079afbfc1628b83ed52db2603091d852bd933bb",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "societatea-complexul-energetic-oltenia": {
+      "name": "Societatea Complexul Energetic Oltenia",
+      "tariffs": {
+        "societatea-complexul-energetic-oltenia-household-offer": {
+          "name": "Societatea Complexul Energetic Oltenia household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b7e23f4d5b59b48f6dbaf12299502cbc448cc9932d2526cce93d7caca6020204",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "societatea-complexul-energetic-oltenia-universal-service-offer": {
+          "name": "Societatea Complexul Energetic Oltenia universal service offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e254711259703607e1a65b4702ccac33af542b9adc22b51ab78916bd4ae25852",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "termo-ploiesti": {
+      "name": "Termo Ploiesti",
+      "tariffs": {
+        "termo-ploiesti-household-offer": {
+          "name": "Termo Ploiesti household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e50adeffddef1318a7b77b92e3710d5a31925fac320fadb62ba1096eb1acdc1a",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tinmar-energy": {
+      "name": "Tinmar Energy",
+      "tariffs": {
+        "tinmar-energy-household-offer": {
+          "name": "Tinmar Energy household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:008d9b22a25a008cd3e5caebcea0d61b4b0b93977c9558dc92fa4b547a3916f2",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:73942f176c52590212a105ff161b20c9276a0c21b213195764fd6844223e0ce0",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tinmar-green-energy": {
+      "name": "Tinmar Green Energy",
+      "tariffs": {
+        "tinmar-green-energy-household-offer": {
+          "name": "Tinmar Green Energy household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:51726582dc5b0f726d79be89ca86d5060f3fd327dc0a659ea7fed67be483d53f",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:1a9440ec5eedbb84e4b9db33bf9c37b69db9ced82690877add9e766fe9d41f49",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "verbund-wind-power-romania": {
+      "name": "Verbund Wind Power Romania",
+      "tariffs": {
+        "standard-casnic-vwpr": {
+          "name": "standard casnic VWPR",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:77fc1c09366bb7c271a0ef9ee366595318a32503528f4330f83982f7a7476d25",
+              "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:67042436f73932d57981f0da75d5fe9d8569c6f0cf7ad24ab221dbe4f870ce59",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vimetco-management-romania": {
+      "name": "Vimetco Management Romania",
+      "tariffs": {
+        "vimetco-management-romania-household-offer": {
+          "name": "Vimetco Management Romania household offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7ac69605602c3f3bc55a126fda068fcc482a2cedb46f2c5eb432e667de1d4e92",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "name": "Monsson Trading household offer",
+  "provider": "Monsson Trading",
+  "closed_to_new": true,
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s21e1302c9e",
+    "url": "https://powercompare.org/country/ro/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "deer": {
+      "label": "Distribuție Energie Electrică România",
+      "rates": {
+        "All day": "1.82809"
+      },
+      "standing": "0"
+    },
+    "delgaz": {
+      "label": "Delgaz Grid",
+      "rates": {
+        "All day": "1.86595"
+      },
+      "standing": "0"
+    },
+    "deo": {
+      "label": "Distribuție Energie Oltenia",
+      "rates": {
+        "All day": "1.81177"
+      },
+      "standing": "0"
+    },
+    "rer": {
+      "label": "Rețele Electrice România",
+      "rates": {
+        "All day": "1.80413"
+      },
+      "standing": "0"
+    }
+  }
+}
