@@ -1,11 +1,11 @@
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 # United States: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.
-- Held: 176 providers and 667 tariffs. 666 current, 0 upcoming, 1 ended, as of the date above.
+- Held: 177 providers and 668 tariffs. 667 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -150,6 +150,7 @@ Last updated: 2026-12-29
 | Budget Power | No Gimmicks 6, AEP Texas North | import | Current | 2026-12-22 | open | 1 | 2026-12-22 | s27e907fdee |
 | Burbank Water and Power | Residential Rates | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la8df5782b3 |
 | Burlington Electric Department | Residential Service (RS) | import | Current | 2026-09-01 | open | 1 | 2026-09-01 | l92ec3f1831 |
+| CDE Lightband | Residential (RS) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s02f7444b8b |
 | Cedar Falls Utilities | Residential Service EL-100 | import | Current | 2026-01-01 | open | 2 | 2026-12-02 | l568a439312 |
 | CenterPoint Energy Houston Electric | Residential delivery charges | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | l5fa7302f41 |
 | Central Electric Membership Corporation | Residential All Electric Service Single Phase | import | Current | 2025-04-01 | open | 1 | 2025-04-01 | lde1f53251c |

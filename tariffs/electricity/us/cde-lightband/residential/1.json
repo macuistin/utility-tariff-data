@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "name": "Residential (RS)",
+  "provider": "CDE Lightband",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-TN"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s02f7444b8b",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "customer": {
+          "amount": "30.50",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        },
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "grid_access": {
+          "blocks": {
+            "block1": {
+              "fixed": "2.00",
+              "from_kwh": "0",
+              "price": "0",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "fixed": "4.00",
+              "from_kwh": "1000",
+              "price": "0",
+              "upto_kwh": "2000"
+            },
+            "block3": {
+              "fixed": "7.00",
+              "from_kwh": "2000",
+              "price": "0"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.10968"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -3109,6 +3109,24 @@
         }
       }
     },
+    "cde-lightband": {
+      "name": "CDE Lightband",
+      "tariffs": {
+        "residential": {
+          "name": "Residential (RS)",
+          "regions": [
+            "US-TN"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2c980fb2bf779d9d943e0d7049a724240946d97c9ecf518be020584f500ada93",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "cedar-falls-utilities": {
       "name": "Cedar Falls Utilities",
       "supplier_page": "https://www.cfu.net/",
