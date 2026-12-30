@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "niba Zen (excedentes)",
+  "provider": "niba.es",
+  "direction": "export",
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "sc3b69ae384",
+    "url": "https://powercompare.org/country/es/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Flat"
+    }
+  ],
+  "areas": {
+    "mainland": {
+      "label": "Mainland Spain",
+      "rates": {
+        "Flat": "0.06"
+      }
+    }
+  }
+}

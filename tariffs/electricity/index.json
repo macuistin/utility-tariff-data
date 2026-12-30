@@ -294,7 +294,7 @@
     },
     "ES": {
       "availability": "partial",
-      "checksum": "sha256:1c49d39cbebde1fb51f8083ef479dc41220222fb24c15602c1a8d8a4a69ea95d",
+      "checksum": "sha256:e394745ce50c0116d5383dd2d978779634a61ca7746cda450813e2b2b72303dd",
       "path": "es/index.json",
       "providers": 30,
       "reason": "Fixed-price household offers (2.0TD) from the CNMC comparator, for the mainland and the Balearic Islands. Plan revisions from late November 2026 hold the energy prices by period, the power term (priced per kW of contracted power per year and billed by the day), the regulated single-phase meter rental, the social bonus financing, the electricity tax and VAT. Earlier revisions, and plans that ended without a newer one, hold the energy prices, the electricity tax and VAT only, so a bill for those is short. Promotions, indexed offers (PVPC), offers with the supplier's own hours, three-phase and owned meters, the Canary Islands, Ceuta and Melilla are not held. Prices are as the comparator lists them, which can lag a supplier's own page.",
@@ -302,7 +302,7 @@
         "language": "es",
         "text": "Se incluyen las ofertas de precio fijo para hogares (2.0TD) del comparador de la CNMC, para la Península y las Illes Balears. Las revisiones de los planes desde finales de noviembre de 2026 incluyen los precios de la energía por periodo, el término de potencia (por kW contratado y año, facturado por días), el alquiler regulado del contador monofásico, la financiación del bono social, el impuesto sobre la electricidad y el IVA. Las revisiones anteriores, y los planes que terminaron sin una más reciente, solo incluyen los precios de la energía, el impuesto sobre la electricidad y el IVA, así que su factura queda por debajo de la real. No se incluyen las promociones, las ofertas indexadas (PVPC), las de horarios propios del comercializador, los contadores trifásicos o en propiedad, ni Canarias, Ceuta y Melilla. Los precios son los que figuran en el comparador, que pueden ir por detrás de la web del comercializador."
       },
-      "tariffs": 70
+      "tariffs": 85
     },
     "ET": {
       "availability": "partial",
@@ -723,11 +723,11 @@
     },
     "RO": {
       "availability": "partial",
-      "checksum": "sha256:5241d9d94bf92f2906889cf653bd2827297aff9ae0cb2645ceecbf4479ea53c1",
+      "checksum": "sha256:0e82560527cc1dd70e0577c8c80377cb9c9cf001012c5b00abebed8c83b97e00",
       "complete_bill": true,
       "path": "ro/index.json",
       "providers": 1,
-      "reason": "Only the universal service offer of Electrica Furnizare, the last resort supplier, for households that are not prosumers: a fixed active energy price for the quarter plus the transport, system services and low voltage distribution tariffs of each of the four distribution areas, the contract for difference, green certificate, cogeneration and excise per kWh, and VAT, summed and checked against the final price the offer prints. The 21% VAT rate is read from the offer and not from the tax authority. The market offers of Electrica and of other suppliers (Hidroelectrica, PPC, E.ON), prosumer offers and time-of-use offers are not held. A county is not mapped to its area, so the area is picked by its distribution operator.",
+      "reason": "The household offers that suppliers file with the regulator's comparison site, at one price all day, and the universal service offer of Electrica Furnizare from its own document. Each holds a whole bill for the four distribution areas: the energy price, the transport, system services and low voltage distribution tariffs, green certificates, cogeneration, excise, the supplier's fixed charge a day, a service charge the offer comes with, and VAT. The comparison site leaves out the contract for difference contribution, about 0.0001 lei per kWh. A county is not mapped to its area, so the area is picked by its distribution operator. Not held: time-of-use offers (the site lists none for homes), offers for homes that sell their own solar, offers for a part of a distribution area, offers paid a year ahead, and a gift of kWh on the first bill.",
       "tariffs": 1
     },
     "RS": {

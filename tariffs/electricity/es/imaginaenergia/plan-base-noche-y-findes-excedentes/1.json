@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "PLAN BASE NOCHE Y FINDES (excedentes)",
+  "provider": "imaginaenergia.com",
+  "direction": "export",
+  "effective_from": "2026-12-10",
+  "source": {
+    "id": "sc3b69ae384",
+    "url": "https://powercompare.org/country/es/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Flat"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Flat": "0.03"
+      }
+    }
+  }
+}
