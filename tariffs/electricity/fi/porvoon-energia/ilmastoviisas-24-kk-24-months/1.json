@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "ILMASTOVIISAS 24 kk (24 months)",
+  "provider": "Porvoon Energia",
+  "component": "supply",
+  "effective_from": "2026-12-30",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.08247012"
+      },
+      "standing": "0.102167"
+    }
+  }
+}

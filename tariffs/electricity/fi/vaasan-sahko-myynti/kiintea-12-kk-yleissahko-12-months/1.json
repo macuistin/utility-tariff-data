@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "Kiinteä 12 kk (yleissähkö) (12 months)",
+  "provider": "Vaasan Sähkö Myynti",
+  "component": "supply",
+  "effective_from": "2026-12-10",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "new_customer_fee_discount": {
+            "amount": "-0.15456",
+            "kind": "per_day",
+            "term_months": 2
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.08454183"
+      },
+      "standing": "0.15456"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Ankkuri Kiinteä 6kk (ensimmäinen kk ilman kuukausimaksua!) (6 months)",
+  "provider": "Aalto energia",
+  "component": "supply",
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.09155378"
+      },
+      "standing": "0.15587"
+    }
+  }
+}

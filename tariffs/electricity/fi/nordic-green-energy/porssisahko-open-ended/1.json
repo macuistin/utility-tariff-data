@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "Pörssisähkö (open-ended)",
+  "provider": "Nordic Green Energy",
+  "component": "supply",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "adder": "0.00541833",
+            "kind": "series_energy",
+            "series": "entsoe_day_ahead"
+          },
+          "new_customer_energy_discount": {
+            "amount": "-0.00270916",
+            "kind": "per_kwh",
+            "term_months": 6
+          },
+          "new_customer_fee_discount": {
+            "amount": "-0.156656",
+            "kind": "per_day",
+            "term_months": 6
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "fi": {
+      "label": "Finland",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "0.156656"
+    }
+  }
+}

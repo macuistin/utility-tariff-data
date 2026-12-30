@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Hintavarma 24 kk - Perusmaksu nyt -50% (24 months)",
+  "provider": "Vattenfall",
+  "component": "supply",
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0859761"
+      },
+      "standing": "0.078066"
+    }
+  }
+}

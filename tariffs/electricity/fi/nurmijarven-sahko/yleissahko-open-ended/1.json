@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Yleissähkö (open-ended)",
+  "provider": "Nurmijärven Sähkö",
+  "component": "supply",
+  "effective_from": "2024-09-03",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.16119522"
+      },
+      "standing": "0.078328"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Korpela Kesto Kiinteä 12 kk (12 months)",
+  "provider": "Korpelan Energia",
+  "component": "supply",
+  "effective_from": "2026-09-10",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.09203187"
+      },
+      "standing": "0.117885"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "Pörssisähkö Tuuli (open-ended)",
+  "provider": "Nurmijärven Sähkö",
+  "component": "supply",
+  "effective_from": "2025-03-21",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "adder": "0.012749",
+            "kind": "series_energy",
+            "series": "entsoe_day_ahead"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "fi": {
+      "label": "Finland",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "0.106096"
+    }
+  }
+}

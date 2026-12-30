@@ -5,7 +5,7 @@
   "timezone": "Europe/Helsinki",
   "vat_percent": "25.5",
   "availability": "partial",
-  "reason": "Two kinds of plan are held, and a bill needs one of each. Elenia's plans (a network company, one of many in Finland) hold the network transfer price, the fee by main fuse size and the electricity tax, but no energy price. Helen's plans (a supplier) hold only the energy price and the basic fee of its fixed-price contracts, with no network charge and no tax other than VAT. Pair one of each for a whole bill, and only for a customer on Elenia's network. Other network companies (Caruna, Helen Sähköverkko and the rest), other suppliers, spot-price, package and consumption-effect contracts, and large customers are not held.",
+  "reason": "Two kinds of plan are held, and a bill needs one of each. Elenia's plans (a network company, one of many in Finland) hold the network transfer price, the fee by main fuse size and the electricity tax, but no energy price. Suppliers' plans hold only the energy price and the monthly fee, with no network charge and no tax other than VAT: the fixed-price and spot contracts sold in the whole country. Pair one of each for a whole bill, and only for a customer on Elenia's network. Other network companies (Caruna, Helen Sähköverkko and the rest), package and consumption-effect contracts, contracts sold in one region, and large customers are not held.",
   "complete_bill": "paired",
   "inputs": {
     "bill_start_day": {
@@ -44,6 +44,131 @@
     "helen": "https://www.helen.fi/sahko/sahkosopimus"
   },
   "providers": {
+    "aalto-energia": {
+      "name": "Aalto energia",
+      "tariffs": {
+        "ankkuri-kiintea-6kk-ensimmainen-kk-ilman-kuukausimaksua-6-months": {
+          "component": "supply",
+          "name": "Ankkuri Kiinteä 6kk (ensimmäinen kk ilman kuukausimaksua!) (6 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f1af8849add1c81eb92af3c8fef080d0ce6ec3557499c0cfd2eaa86bf2e6c153",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        },
+        "ankkuri-kiintea-9kk-7-to-11-months": {
+          "component": "supply",
+          "name": "Ankkuri Kiinteä 9kk (7 to 11 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:badbe18978515006d88ecb286154684ebd01c63e49d3c9afec4f9bee426722ba",
+              "effective_from": "2026-12-14",
+              "effective_to": null
+            }
+          }
+        },
+        "huoleton-open-ended": {
+          "component": "supply",
+          "name": "Huoleton (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fc9532dc45ca0ceece0dced5fd2c66274103deb4cc54611739fee521c592795f",
+              "effective_from": "2026-10-19",
+              "effective_to": null
+            }
+          }
+        },
+        "luotsi-porssisahko-open-ended": {
+          "component": "supply",
+          "name": "Luotsi pörssisähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bc6c3e78b241162fd44100e7ad27780a5db9973999891201dae7cf34f6e4807e",
+              "effective_from": "2026-12-14",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "aanekosken-energia": {
+      "name": "Äänekosken Energia",
+      "tariffs": {
+        "yleissahko-open-ended": {
+          "component": "supply",
+          "name": "Yleissähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8ae41092d7c1de8213649a89c9a2a78cc9cd34303a23db3524a5b6cb8c523f20",
+              "effective_from": "2025-11-19",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "cheap-energy-finland": {
+      "name": "Cheap Energy Finland",
+      "tariffs": {
+        "cheap-kvartaalisahko-open-ended": {
+          "component": "supply",
+          "name": "Cheap Kvartaalisähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6d32b1cc90637137c5f264f01c0e89287b30479802ca044a110ae2cea3005989",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "cheap-maaraaikainen-24-kk-0-kuukausimaksu-ensimmaiset-4-kk-24-months": {
+          "component": "supply",
+          "name": "Cheap Määräaikainen 24 kk - 0€ KUUKAUSIMAKSU ENSIMMÄISET 4 KK! (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fd3a85a657ad8d3bc9360d606577ad2a666ade6b5b17ad9a6dbe64515add79b6",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "cheap-maaraaikainen-36-kk-0-kuukausimaksu-ensimmaiset-3-kk-over-24-months": {
+          "component": "supply",
+          "name": "Cheap Määräaikainen 36 kk - 0€ KUUKAUSIMAKSU ENSIMMÄISET 3 KK! (over 24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:86babb6efeac137bb674eafef90dccead82e06145c3330f3becaae7dcb07dfb7",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "cheap-porssisahko-kampanja-ensimmaiset-6-kk-perusmaksu-0-00-kk-open-ended": {
+          "component": "supply",
+          "name": "Cheap Pörssisähkö - KAMPANJA - ensimmäiset 6 kk perusmaksu 0,00 €/kk! (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ee0dc35c2e8114847902a6704928c71d886f884c589767a43c201a6dda38d5e0",
+              "effective_from": "2026-10-22",
+              "effective_to": null
+            }
+          }
+        },
+        "pikku-cheap-12-kk-12-months": {
+          "component": "supply",
+          "name": "Pikku Cheap 12 kk (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:38451f0fa9b334b2e7666ea5c8f5b621e7f102e78510f1c66136cd03b3ba7390",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elenia": {
       "name": "Elenia",
       "supplier_page": "https://www.elenia.fi/asiointi-ja-palvelut/hinnastot/verkkopalvelutuotteet-ja-maksut",
@@ -77,6 +202,224 @@
             "1": {
               "checksum": "sha256:df55f2a155c94978cd2ce289074f98c1aacf711c1feb918588db08535f7bde95",
               "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "eletra-energy": {
+      "name": "Eletra energy",
+      "tariffs": {
+        "eletraspot-open-ended": {
+          "component": "supply",
+          "name": "EletraSPOT (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a50291ad9864f759455bc5b59e60ead6a7db59123d9cf617bdc9ce26b21f88be",
+              "effective_from": "2026-11-03",
+              "effective_to": null
+            }
+          }
+        },
+        "nettispotti-12-kk-hintatakuu-open-ended": {
+          "component": "supply",
+          "name": "NettiSpotti: 12 kk hintatakuu! (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:61cb70ffbe375bccacdd19ebb72af8f7eb1394c7e320bb1d55c620b675b316e7",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "fortum-markets": {
+      "name": "Fortum Markets",
+      "tariffs": {
+        "fortum-kesto-aikasahko-open-ended-day-and-night": {
+          "component": "supply",
+          "name": "Fortum Kesto, aikasähkö (open-ended, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b308f393d4d0cfd1b76af5b53d8a1bf42eb04f11cef2cf0510d607edac0bad4d",
+              "effective_from": "2026-11-06",
+              "effective_to": null
+            }
+          }
+        },
+        "fortum-kesto-kausisahko-open-ended-seasonal": {
+          "component": "supply",
+          "name": "Fortum Kesto, kausisähkö (open-ended, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:771ba3ad5c1b40e07ed063e08b51e7acf534b5088dfa402689a661dbbe287da2",
+              "effective_from": "2026-11-06",
+              "effective_to": null
+            }
+          }
+        },
+        "fortum-kesto-yleissahko-open-ended": {
+          "component": "supply",
+          "name": "Fortum Kesto, yleissähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:378d40171a7c6ed9a02a6d9e7991bd108a79d39c79491b49bdf37bd6a95c7c25",
+              "effective_from": "2026-11-06",
+              "effective_to": null
+            }
+          }
+        },
+        "fortum-takuu-24-kk-24-months": {
+          "component": "supply",
+          "name": "Fortum Takuu 24 kk (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e500f0aa1556a490f678fe73909d79fee08eb769c503162e814cd6b5f15d9952",
+              "effective_from": "2026-12-21",
+              "effective_to": null
+            }
+          }
+        },
+        "fortum-tarkka-open-ended": {
+          "component": "supply",
+          "name": "Fortum Tarkka (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f639979d9af42949cf2517990966eb1470a857dea6a22637a5476880e8af6028",
+              "effective_from": "2025-02-28",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "greenely": {
+      "name": "Greenely",
+      "tariffs": {
+        "greenely-alykas-porssisahkosopimus-open-ended": {
+          "component": "supply",
+          "name": "Greenely älykäs pörssisähkösopimus (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e7ea7ebf3c62604ffaf729682a7f548c85eef9e262259183081e42bf4a0ae712",
+              "effective_from": "2026-11-11",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "hehku-energia": {
+      "name": "Hehku Energia",
+      "tariffs": {
+        "hehku-flex-porssisahko-tarjous-perusmaksu-0-ensimmaiset-12kk-open-ended": {
+          "component": "supply",
+          "name": "Hehku Flex Pörssisähkö - Tarjous! Perusmaksu 0€ ensimmäiset 12KK! (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5886340fc5cdb393398fa01a9b870576322f18fb1240d18c8bba826efdeb501d",
+              "effective_from": "2026-12-08",
+              "effective_to": null
+            }
+          }
+        },
+        "hehku-hiilivapaa-12-kk-0-kuukausimaksu-ensimmaiset-3-kk-12-months": {
+          "component": "supply",
+          "name": "Hehku Hiilivapaa 12 kk - 0€ KUUKAUSIMAKSU ENSIMMÄISET 3 KK! (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2f95309b5029cde7ec7d0d4efaf3ca236773a1621b7d2ecab00853e52444ce3f",
+              "effective_from": "2026-09-14",
+              "effective_to": null
+            }
+          }
+        },
+        "hehku-hiilivapaa-24-kk-0-kuukausimaksu-ensimmaiset-3-kk-24-months": {
+          "component": "supply",
+          "name": "Hehku Hiilivapaa 24 kk - 0€ KUUKAUSIMAKSU ENSIMMÄISET 3 KK! (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:36617416c7afca5925fee333c99573d74bb0cf531e95aae3e52a6a9c3d0989bf",
+              "effective_from": "2026-10-14",
+              "effective_to": null
+            }
+          }
+        },
+        "hehku-hiilivapaa-porssi-0-kuukausimaksu-ensimmaiset-6-kk-open-ended": {
+          "component": "supply",
+          "name": "Hehku Hiilivapaa Pörssi - 0€ KUUKAUSIMAKSU ENSIMMÄISET 6 KK! (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ca35651f59a975402c8a28983bb4dafbb9a9ad3d6b7230baf90ab2a8d9ceb8ac",
+              "effective_from": "2026-06-27",
+              "effective_to": null
+            }
+          }
+        },
+        "hehku-jatkuva-open-ended": {
+          "component": "supply",
+          "name": "Hehku JATKUVA (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b0c3d54e54112de665d81122c0d5af75961564aa09fb0a25de727e4950325457",
+              "effective_from": "2026-09-09",
+              "effective_to": null
+            }
+          }
+        },
+        "hehku-kiintea-12-kk-0-kuukausimaksu-ensimmaiset-4-kk-12-months": {
+          "component": "supply",
+          "name": "Hehku KIINTEÄ 12 kk - 0€ KUUKAUSIMAKSU ENSIMMÄISET 4 KK! (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:877d0fa0365f5fe33e7887ce8db8889b06e383d64b87bdcb79966d7e7875c52b",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "hehku-kiintea-24-kk-0-kuukausimaksu-ensimmaiset-6-kk-24-months": {
+          "component": "supply",
+          "name": "Hehku KIINTEÄ 24 kk - 0€ KUUKAUSIMAKSU ENSIMMÄISET 6 KK! (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4dfc5becabe6f865cd97265daf4ef9b65b804d6da34119b5cf50b0d061d1b45b",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "hehku-kiintea-36-kk-tarjous-perusmaksu-0-ensimmaiset-6kk-over-24-months": {
+          "component": "supply",
+          "name": "Hehku KIINTEÄ 36 kk - Tarjous! Perusmaksu 0€ ensimmäiset 6KK! (over 24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:29f7e99b01e9e8159c29fd27c3dce82c402a5c87b90b06bd6c038fbbc16e3a15",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "hehku-porssi-marginaali-vain-0-26-snt-kwh-ja-perusmaksu-0-ensimmaiset-4-kk-open-ended": {
+          "component": "supply",
+          "name": "Hehku PÖRSSI - MARGINAALI VAIN 0,26 SNT/KWH JA PERUSMAKSU 0€ ENSIMMÄISET 4 KK! (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a6048ed25dfa2aa899dccb6dd8819c2e9a56955e7fb22ec9a4fefa2f1dd40012",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "hehku-spot-open-ended": {
+          "component": "supply",
+          "name": "Hehku Spot (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:25f04ca12e32b2df22cdd2f1b88386856d9cf8f36d349b39ac47b2dff978b413",
+              "effective_from": "2026-03-04",
               "effective_to": null
             }
           }
@@ -152,6 +495,1803 @@
             "2": {
               "checksum": "sha256:15f9afcc082193023b7bbffa986c6e435e20d5d27f3b0d44a2f06adc079a468f",
               "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        },
+        "markkinahintasahko-open-ended": {
+          "component": "supply",
+          "name": "Markkinahintasähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:956b536c41dcfa543189cfa35ccd728032e748361d785ff91eecfd4d424e93c7",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "porssisahko-open-ended": {
+          "component": "supply",
+          "name": "Pörssisähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5ae0d685445c87965a5c77ff65ab61d5ba658244747ad03a7d885018abdedbc7",
+              "effective_from": "2025-10-02",
+              "effective_to": null
+            }
+          }
+        },
+        "porssisahko-open-ended-new-customer-offer": {
+          "component": "supply",
+          "name": "Pörssisähkö (open-ended), new customer offer",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9e3061961d9304ab310cb18f758f191b257208700045ef4b7cac9ed1bc749af6",
+              "effective_from": "2026-11-11",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "herrfors": {
+      "name": "Herrfors",
+      "tariffs": {
+        "spot-open-ended": {
+          "component": "supply",
+          "name": "Spot+ (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:812d3611b8298454f2c65d2fcdd8294909c54a78d0e40ad6ddadb9e15cae226c",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-sahko-100-uusiutuva-sahko-open-ended": {
+          "component": "supply",
+          "name": "Spot-sähkö 100% uusiutuva sähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0d353bca619ee39d2ccd8dd10571d46faaeb764f8baec688ab015f21bc10d020",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "imatran-seudun-sahko": {
+      "name": "Imatran Seudun Sähkö",
+      "tariffs": {
+        "ajantasa-kampanja-4-ensimmaista-kk-ilman-perusmaksua-open-ended": {
+          "component": "supply",
+          "name": "Ajantasa kampanja (4 ensimmäistä kk ilman perusmaksua!) (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7675fc89ffa6e8a2399cf4a867d3e2f42b5799040210eb23dca0d98312f67307",
+              "effective_from": "2026-06-18",
+              "effective_to": null
+            }
+          }
+        },
+        "huoleton-open-ended": {
+          "component": "supply",
+          "name": "Huoleton (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0b576871b4c2c42f8eea89a589e1d238164d0e2d08b9ee73949fe4d29e2a5175",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        },
+        "voima-12-kk-12-months": {
+          "component": "supply",
+          "name": "Voima 12 kk (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f102142e9e84f6256fb5b6fa12f77f8961b94f9ad5f0927b7f51f390918ef195",
+              "effective_from": "2026-12-30",
+              "effective_to": null
+            }
+          }
+        },
+        "voima-24-kk-24-months": {
+          "component": "supply",
+          "name": "Voima 24 kk (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b80f9e438a4e731356137734bd31b71c174657ca5580785703fe0fee6cdecc59",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "keravan-energia": {
+      "name": "Keravan Energia",
+      "tariffs": {
+        "biokvartaalisahko-open-ended": {
+          "component": "supply",
+          "name": "Biokvartaalisähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2670859ed4e53defa55145684c0c53e6f3fe3af5f8f5b8223d65b4d979da27fa",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "fiksusahko-luonnonvoima-open-ended": {
+          "component": "supply",
+          "name": "Fiksusähkö luonnonvoima (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:00da565493911f6b71be5dfae59f23107506a01af786c45ca7e21b99f34e26dc",
+              "effective_from": "2026-07-30",
+              "effective_to": null
+            }
+          }
+        },
+        "fiksusahko-open-ended": {
+          "component": "supply",
+          "name": "Fiksusähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c15bd5d6e8e5c8ec68fb09b28785328ed2e782e14d3303e7426303561d80e929",
+              "effective_from": "2026-06-02",
+              "effective_to": null
+            }
+          }
+        },
+        "kvartaalisahko-aika-open-ended-day-and-night": {
+          "component": "supply",
+          "name": "Kvartaalisähkö (aika) (open-ended, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0a5341d781c0ae3fac5f066e7a63313f15395b024e52ed490bc94b7cf5a15868",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kvartaalisahko-open-ended": {
+          "component": "supply",
+          "name": "Kvartaalisähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:31799ee3fcb6b5c850824f1951e17b2b0b323074f212f432773700198c812c0a",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "perussahko-luonnonvoima-12-kk-12-months": {
+          "component": "supply",
+          "name": "Perussähkö luonnonvoima 12 kk (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:432bd17042b229eaf70364dd2830ec54fd799aaf9869b839687c07194c71620f",
+              "effective_from": "2026-12-11",
+              "effective_to": null
+            }
+          }
+        },
+        "perussahko-luonnonvoima-24-kk-24-months": {
+          "component": "supply",
+          "name": "Perussähkö luonnonvoima 24 kk (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4f8641332f6ea1729d3e0bfcf57b4d012f897accbfb7f626fc60d9ffed35fa72",
+              "effective_from": "2026-12-30",
+              "effective_to": null
+            }
+          }
+        },
+        "perussahko-yleis-6-kk-6-months": {
+          "component": "supply",
+          "name": "Perussähkö Yleis 6 kk (6 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a48d24a8e0460d3bfd3a4949bd85c0b6d207d7c249ad20fc3e790af335a9b129",
+              "effective_from": "2026-12-30",
+              "effective_to": null
+            }
+          }
+        },
+        "perussahko-yleissahko-24-months": {
+          "component": "supply",
+          "name": "Perussähkö (yleissähkö) (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5f2ab95cc775ca8e07f9c13a8fb78c47023d2963012748d171ae071f1f5047c5",
+              "effective_from": "2026-12-30",
+              "effective_to": null
+            }
+          }
+        },
+        "tuulikvartaalisahko-open-ended": {
+          "component": "supply",
+          "name": "Tuulikvartaalisähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:50a2e348b6521f565a0880bd4ad2b3b450096a4d1c7710e28168760063443436",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "keuruun-sahko": {
+      "name": "Keuruun Sähkö",
+      "tariffs": {
+        "kausisahko-open-ended-seasonal": {
+          "component": "supply",
+          "name": "Kausisähkö (open-ended, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fcb0ec4cfe578778660d1dfdb2b44156a30f719c35d082afec3602b6636aee1f",
+              "effective_from": "2024-09-03",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-sahko-open-ended": {
+          "component": "supply",
+          "name": "Spot sähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8c931620d8ac09b8394daa55ed3357b511f5ffd1ea2eb8d1103608c7c63caf88",
+              "effective_from": "2024-09-03",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "koillis-satakunnan-sahko": {
+      "name": "Koillis-Satakunnan Sähkö",
+      "tariffs": {
+        "porssiwirta-open-ended": {
+          "component": "supply",
+          "name": "PörssiWirta (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9d098f5bbbe741a4cf08001d89050e0c90fa33550fdf201e5359db2b4174782d",
+              "effective_from": "2026-12-08",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kokkolan-energia": {
+      "name": "Kokkolan Energia",
+      "tariffs": {
+        "ranta-12-kk-12-months": {
+          "component": "supply",
+          "name": "Ranta 12 kk (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a5210e251f791453066b38412fc1ff0d18c9e358c83d6e64f8a1347ccc78d26f",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "ranta-18-kk-fixed-term": {
+          "component": "supply",
+          "name": "Ranta 18 kk (fixed term)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e385c27f5dddfdde049e42c3f2e8a43a752a7324ad5f6aee9367c4a3793abb6e",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "ranta-24-kk-24-months": {
+          "component": "supply",
+          "name": "Ranta 24 kk (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:277a16e35c94253d894e25e68bb79a557f02afd356df361b78992d35c74e7b15",
+              "effective_from": "2026-12-29",
+              "effective_to": null
+            }
+          }
+        },
+        "surffari-open-ended": {
+          "component": "supply",
+          "name": "Surffari (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c150858ce467ee0eb3ce1507aefc9f9b47ad8353bc4a7f408f0a3d72112339f4",
+              "effective_from": "2026-08-20",
+              "effective_to": null
+            }
+          }
+        },
+        "surffari-uusiutuva-open-ended": {
+          "component": "supply",
+          "name": "Surffari Uusiutuva (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d679282342809adedfbec0afba0ccb0ae2fe90355a72b90f43d213b9e09b758a",
+              "effective_from": "2026-08-05",
+              "effective_to": null
+            }
+          }
+        },
+        "tyyni-open-ended": {
+          "component": "supply",
+          "name": "Tyyni (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c5572b517aea5ed67b8ab12b6abe37cf889cd8fc076e6224c8148b8f61e13378",
+              "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        },
+        "vuodenaika-open-ended": {
+          "component": "supply",
+          "name": "Vuodenaika (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1faf6f02af5eb89bf365df7c6075c927ff668a633cd2e9b08242fceb9daac8ef",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "vuodenaika-uusiutuva-open-ended": {
+          "component": "supply",
+          "name": "Vuodenaika uusiutuva (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:04cff0f8af6be7df8598e9bdb2f842c17e5db841b0df22095ccb94f58ca4ede8",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "korpelan-energia": {
+      "name": "Korpelan Energia",
+      "tariffs": {
+        "korpela-kesto-kiintea-12-kk-12-months": {
+          "component": "supply",
+          "name": "Korpela Kesto Kiinteä 12 kk (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dcead0ca3989b98a4e521cbd45352cce9f1270b31e9b9abdbbde71c38dbe5d8b",
+              "effective_from": "2026-09-10",
+              "effective_to": null
+            }
+          }
+        },
+        "korpela-kesto-kiintea-24-kk-24-months": {
+          "component": "supply",
+          "name": "Korpela Kesto Kiinteä 24 kk (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5beddd58d2354b54b8da4a32f8e46b8f7605a95267b9813396c2dbb1d62d73cf",
+              "effective_from": "2026-12-11",
+              "effective_to": null
+            }
+          }
+        },
+        "korpela-spotti-open-ended": {
+          "component": "supply",
+          "name": "Korpela Spotti (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b96b46d6f4c58704bc465090b901effae5eb93248d17d2c382e5532ae9b46300",
+              "effective_from": "2025-07-25",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "koylion-sakylan-energia": {
+      "name": "Köyliön-Säkylän Energia",
+      "tariffs": {
+        "lallin-maaris-1v-12-months": {
+          "component": "supply",
+          "name": "Lallin Määris 1v (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:359c4fbdb746eea4b0a9761157e2c49c0bc4e027e951bc8085679f479d039347",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "lallin-maaris-1v-aikasahko-12-months-day-and-night": {
+          "component": "supply",
+          "name": "Lallin Määris 1v / aikasähkö (12 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2e157fd52412d689b2c92bfd1a7855851a7718bb8ade9824beacb2163f5091a8",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "lallin-maaris-1v-kausisahko-12-months-seasonal": {
+          "component": "supply",
+          "name": "Lallin Määris 1v / kausisähkö (12 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2b4da92b96781c83ff7c6913f8af12243fd1f5ab10e07fcedac528fa27e9d774",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "lallin-maaris-2v-24-months": {
+          "component": "supply",
+          "name": "Lallin Määris 2v (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8516652889f02b5f5bb09b7be93d2e89d79d0ce2dd5441827e7e274744588ed9",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "lallin-maaris-2v-kausisahko-24-months-seasonal": {
+          "component": "supply",
+          "name": "Lallin Määris 2v (kausisähkö) (24 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:590b66c014da16df23e363e49a6bc3debd4cad5d7bd48def7c1248e3b0646192",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "lallin-maaris-2v-yosahko-24-months-day-and-night": {
+          "component": "supply",
+          "name": "Lallin Määris 2v (yösähkö) (24 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3992c4924670de034ff56701b33404365aaaafbb9cc21c85ea24c9b4387cc6d2",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "lallin-markkinasahko-open-ended": {
+          "component": "supply",
+          "name": "Lallin Markkinasähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bdd2d4a6d45a399198fc69f68e75509446e0baa5ef82a18cce175e6ff0b7eb13",
+              "effective_from": "2026-01-05",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kuoreveden-sahko": {
+      "name": "Kuoreveden Sähkö",
+      "tariffs": {
+        "porssisahko-100-uusiutuva-open-ended": {
+          "component": "supply",
+          "name": "Pörssisähkö 100% uusiutuva (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e8ac80dd33ab30abf8a10fd796c8f7404dc3fc4fb1627a5fc32f616530ebd11d",
+              "effective_from": "2024-09-07",
+              "effective_to": null
+            }
+          }
+        },
+        "porssisahko-ydinvoima-open-ended": {
+          "component": "supply",
+          "name": "Pörssisähkö Ydinvoima (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ed43c82bcedeafed10a7518c3beaedd40aa2a9f4900b0990e88d2600e229e3b3",
+              "effective_from": "2024-09-07",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lammaisten-energia": {
+      "name": "Lammaisten Energia",
+      "tariffs": {
+        "iisi-helpposahko-aikasahko-12-kk-12-months-day-and-night": {
+          "component": "supply",
+          "name": "IISI-HELPPOSÄHKÖ AIKASÄHKÖ 12 kk (12 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:15bc1a70af873dd8a3c383af891eb4456850005857100e2e56666478c7ebcbce",
+              "effective_from": "2026-09-11",
+              "effective_to": null
+            }
+          }
+        },
+        "iisi-helpposahko-aikasahko-24-kk-24-months-day-and-night": {
+          "component": "supply",
+          "name": "IISI-HELPPOSÄHKÖ AIKASÄHKÖ 24 kk (24 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:23b9c4f46de0c573043615def17d1e5bae14c32513c4bf8e7323b8cc5097a592",
+              "effective_from": "2026-10-29",
+              "effective_to": null
+            }
+          }
+        },
+        "iisi-helpposahko-kausisahko-12-kk-12-months-seasonal": {
+          "component": "supply",
+          "name": "IISI-HELPPOSÄHKÖ KAUSISÄHKÖ 12 kk (12 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8e9b79786bc368554b6e4ae693357caea6ae55dc32c3d7ec6e72b581b0d06515",
+              "effective_from": "2026-09-11",
+              "effective_to": null
+            }
+          }
+        },
+        "iisi-helpposahko-kausisahko-24-kk-24-months-seasonal": {
+          "component": "supply",
+          "name": "IISI-HELPPOSÄHKÖ KAUSISÄHKÖ 24 kk (24 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f9d7d8678d3291aa131b0660a845e852f943ddd68d3405a74c34e839a7cb7fc0",
+              "effective_from": "2026-10-29",
+              "effective_to": null
+            }
+          }
+        },
+        "iisi-helpposahko-yleissahko-12-kk-12-months": {
+          "component": "supply",
+          "name": "IISI-HELPPOSÄHKÖ YLEISSÄHKÖ 12 kk (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c4de299395de28857150cab888039c6cb0874ea7f0d434338411fd846b53e797",
+              "effective_from": "2026-09-11",
+              "effective_to": null
+            }
+          }
+        },
+        "iisi-helpposahko-yleissahko-24-kk-24-months": {
+          "component": "supply",
+          "name": "IISI-HELPPOSÄHKÖ YLEISSÄHKÖ 24 kk (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c6ae5a0e50fa4491fd150c80e54c110e9bd75b4f2fcbcd5dccf2bc1a8ee33227",
+              "effective_from": "2026-10-29",
+              "effective_to": null
+            }
+          }
+        },
+        "toimitusvelvollinen-aikasahko-open-ended-day-and-night": {
+          "component": "supply",
+          "name": "Toimitusvelvollinen Aikasähkö (open-ended, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e00ab34e240df9e0d2958ce65f22d05ed709a950239f0926a83908945b0989d6",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "toimitusvelvollinen-kausisahko-open-ended-seasonal": {
+          "component": "supply",
+          "name": "Toimitusvelvollinen Kausisähkö (open-ended, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fde6f6d853a9f4f403dcf37f56fc0b4704ea248ea83afef1b3c296122bc225a7",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "toimitusvelvollinen-yleissahko-open-ended": {
+          "component": "supply",
+          "name": "Toimitusvelvollinen Yleissähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dd65efed7a207efafca8c10de101ea9d8d35ad3887cc40e1144be2efad29d658",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "wiksu-markkinasahko-open-ended": {
+          "component": "supply",
+          "name": "WIKSU-MARKKINASÄHKÖ (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:35121eb86f03bc74509756ff43f2c59b888ab2a7723031467915196a615d1eb2",
+              "effective_from": "2025-06-07",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "nordic-green-energy": {
+      "name": "Nordic Green Energy",
+      "tariffs": {
+        "kiintea-sahko-12-kk-12-months-up-to-20-000-kwh-a-year": {
+          "component": "supply",
+          "name": "Kiinteä Sähkö 12 kk (12 months, up to 20,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8a8f391881e7f4b3742932d91b7419f05d128c69588a767c728e02f1e03c8102",
+              "effective_from": "2026-12-11",
+              "effective_to": null
+            }
+          }
+        },
+        "kiintea-sahko-24-kk-24-months-up-to-20-000-kwh-a-year": {
+          "component": "supply",
+          "name": "Kiinteä Sähkö 24 kk (24 months, up to 20,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:66e7c7d1fad76564bb82b02f042846c215b3331e4d5c378375b0dabc35bab192",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "porssisahko-open-ended": {
+          "component": "supply",
+          "name": "Pörssisähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e59993b362b9d3c8a0bd7477e2fc1b2bccf17825bb863de61ff3e905f4bd165d",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "uusiutuva-porssisahko-open-ended": {
+          "component": "supply",
+          "name": "Uusiutuva pörssisähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:14d7aa566537ba682a92f260618b82d375bda45e7348f5b0e83c719c37f6c0f1",
+              "effective_from": "2026-09-22",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "nurmijarven-sahko": {
+      "name": "Nurmijärven Sähkö",
+      "tariffs": {
+        "aikasahko-1-vuotta-12-months-day-and-night": {
+          "component": "supply",
+          "name": "Aikasähkö 1 vuotta (12 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9ed9bb840ab9e8a326e46823464f4972ca924baf1af781e76a9074d03c87cc00",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "aikasahko-2-vuotta-24-months-day-and-night": {
+          "component": "supply",
+          "name": "Aikasähkö 2 vuotta (24 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:177c72d4aa32e3e52586718150db573921ec7354114302630bc2543fde9fa560",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "aikasahko-open-ended-day-and-night": {
+          "component": "supply",
+          "name": "Aikasähkö (open-ended, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:56929657b5b5b7c4f18a4023c5594dba03ea381bb16dd253e848712615c77ff0",
+              "effective_from": "2024-09-03",
+              "effective_to": null
+            }
+          }
+        },
+        "kausisahko-1-vuotta-12-months-seasonal": {
+          "component": "supply",
+          "name": "Kausisähkö 1 vuotta (12 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c312e3373870963febcd3a9e163e5fed04ce1bd28c31ee3c885416a30226679c",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "kausisahko-2-vuotta-24-months-seasonal": {
+          "component": "supply",
+          "name": "Kausisähkö 2 vuotta (24 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bd4c19e0e93ed94c138506d919307009cce7d6b2e2512c6f483b599c188826c3",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "kausisahko-open-ended-seasonal": {
+          "component": "supply",
+          "name": "Kausisähkö (open-ended, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0c8d2e7cbb2324cd8840158d829ec0322f882d5134dccf404d451d6239148d21",
+              "effective_from": "2024-09-03",
+              "effective_to": null
+            }
+          }
+        },
+        "porssisahko-open-ended": {
+          "component": "supply",
+          "name": "Pörssisähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:276d7b3692aecc67044e3c7d3159f2cf666f4388b0f516ee13a51fa3afd72b03",
+              "effective_from": "2025-03-21",
+              "effective_to": null
+            }
+          }
+        },
+        "porssisahko-plus-open-ended": {
+          "component": "supply",
+          "name": "Pörssisähkö Plus (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1fe9cbc1697a4faa21011b683af245d46125bb554446d409e9bdcf7cac496360",
+              "effective_from": "2025-03-21",
+              "effective_to": null
+            }
+          }
+        },
+        "porssisahko-tuuli-open-ended": {
+          "component": "supply",
+          "name": "Pörssisähkö Tuuli (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:55d65167e8fec06d7751dcee3c567189750aabd460670fb9c51a143a3472b187",
+              "effective_from": "2025-03-21",
+              "effective_to": null
+            }
+          }
+        },
+        "yleissahko-1-vuotta-12-months": {
+          "component": "supply",
+          "name": "Yleissähkö 1 vuotta (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f72eb5781f9cae0bfb33d5148c60cad961bf795ed3cde3add77a91696d5a82a1",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "yleissahko-2-vuotta-24-months": {
+          "component": "supply",
+          "name": "Yleissähkö 2 vuotta (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2dcebe3d2f589d2e3a4072d98c3b5eb999038a4c10f296cd31c1401ccf1603a9",
+              "effective_from": "2026-10-27",
+              "effective_to": null
+            }
+          }
+        },
+        "yleissahko-open-ended": {
+          "component": "supply",
+          "name": "Yleissähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cf5145f911ebdc1be3c874a1700e861730d804588afa46820f6d0ac564e7336d",
+              "effective_from": "2024-09-03",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "omavoima": {
+      "name": "Omavoima",
+      "tariffs": {
+        "oma-12kk-kausi-12-months-seasonal": {
+          "component": "supply",
+          "name": "OMA 12kk kausi (12 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4474ccfd22ffc76d8a685dd860b6f6af64316a835b428cee7495db0d65e80662",
+              "effective_from": "2026-12-08",
+              "effective_to": null
+            }
+          }
+        },
+        "oma-12kk-yleis-12-months": {
+          "component": "supply",
+          "name": "OMA 12kk yleis (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cb1a400345bfa60ddab1f919423544a17df811632fe1ad15430fd16063d7341a",
+              "effective_from": "2026-12-08",
+              "effective_to": null
+            }
+          }
+        },
+        "oma-12kk-yopaiva-12-months-day-and-night": {
+          "component": "supply",
+          "name": "OMA 12kk yöpäivä (12 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0477b7def816e9dbdaea920174e111f211950706d276531e346f042893a2429f",
+              "effective_from": "2026-12-08",
+              "effective_to": null
+            }
+          }
+        },
+        "oma-24kk-kausi-24-months-seasonal": {
+          "component": "supply",
+          "name": "OMA 24kk kausi (24 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7984f93b3abca2f4e5f616e1e2f8984c954123447e0fc00ca91f801c20087c4c",
+              "effective_from": "2026-12-08",
+              "effective_to": null
+            }
+          }
+        },
+        "oma-24kk-yleis-24-months": {
+          "component": "supply",
+          "name": "OMA 24kk yleis (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:591d67351748451c4c6d9ef571e92af4289a22fd37cb88aef74b9c7976dad74d",
+              "effective_from": "2026-12-08",
+              "effective_to": null
+            }
+          }
+        },
+        "oma-24kk-yopaiva-24-months-day-and-night": {
+          "component": "supply",
+          "name": "OMA 24kk yöpäivä (24 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:79a99a36daf5e02c71bfd0aad296a8c62faaa8642929a0ab8d8edd59916cb652",
+              "effective_from": "2026-12-08",
+              "effective_to": null
+            }
+          }
+        },
+        "oma-optio-open-ended": {
+          "component": "supply",
+          "name": "OMA Optio (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:49738460c96679721c3e3fb5de49d4ba75cc1bc2938e1cd1ed79c86d4cb3ef06",
+              "effective_from": "2026-10-21",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "oomi": {
+      "name": "Oomi",
+      "tariffs": {
+        "oomi-aktiivinen-open-ended": {
+          "component": "supply",
+          "name": "Oomi Aktiivinen (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bae4ef9e65e7982595b88bb3c75b6af9a3e5fc47d816d437ca41307a8f1054eb",
+              "effective_from": "2026-12-18",
+              "effective_to": null
+            }
+          }
+        },
+        "oomi-kiintea-12-kk-12-months": {
+          "component": "supply",
+          "name": "Oomi Kiinteä 12 kk (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2df5fe87332216e7441ad953554950ee83912e73854fa6b24316b28ca72870ff",
+              "effective_from": "2026-12-18",
+              "effective_to": null
+            }
+          }
+        },
+        "oomi-kiintea-24-kk-24-months": {
+          "component": "supply",
+          "name": "Oomi Kiinteä 24 kk (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b16d0a02a252844b3a7d54ec516889d6f4300a002060994eaa5eef8c9b6782ff",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "oomi-vakaa-open-ended": {
+          "component": "supply",
+          "name": "Oomi Vakaa (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0b641b0e81c1af78aa40fe9738a6043f7d6520a9dab7f4e808421496a1fbb7b5",
+              "effective_from": "2026-02-28",
+              "effective_to": null
+            }
+          }
+        },
+        "toimitusvelvollinen-sahko-open-ended": {
+          "component": "supply",
+          "name": "Toimitusvelvollinen Sähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c341a802535d5b638b28837efca6e40437963ab97bc73df14d450eba1af138f6",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "toimitusvelvollinen-sahko-open-ended-day-and-night": {
+          "component": "supply",
+          "name": "Toimitusvelvollinen Sähkö (open-ended, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3734a2cc0121249689c952e6f1ee57c8a262f373c842b54c2e9ded4d2fbaf9f7",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "toimitusvelvollinen-sahko-open-ended-seasonal": {
+          "component": "supply",
+          "name": "Toimitusvelvollinen Sähkö (open-ended, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:513972ed4b08e89c47fcbfb0af420cc1ddc8473555b20e9a4a578e23c6727fbb",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "toimitusvelvollinen-spot-open-ended": {
+          "component": "supply",
+          "name": "Toimitusvelvollinen Spot (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6b6585281977f030656cc6183a8e02b43952ca43f81729a3b241ee2b21ad9df2",
+              "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "paneliankosken-voima": {
+      "name": "Paneliankosken Voima",
+      "tariffs": {
+        "kosken-markkinawoima-open-ended": {
+          "component": "supply",
+          "name": "Kosken markkinaWoima (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a2b002a9a9c3619d5b62a1b35f73d43b0e150975a42add3542884302e36f1e76",
+              "effective_from": "2025-08-22",
+              "effective_to": null
+            }
+          }
+        },
+        "kosken-vuosiwoima-12-kk-12-months": {
+          "component": "supply",
+          "name": "Kosken vuosiWoima 12 kk (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:81cdd12661747b22d907d6a01327a337328ccab4ba77225d2c23bcddeecf7921",
+              "effective_from": "2026-09-17",
+              "effective_to": null
+            }
+          }
+        },
+        "kosken-vuosiwoima-12-kk-12-months-seasonal": {
+          "component": "supply",
+          "name": "Kosken vuosiWoima 12 kk (12 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9add5e19b4f2f19a34e4e28f50ab0b0a7baa992f23841aec7bcd5b82b38377bb",
+              "effective_from": "2026-09-17",
+              "effective_to": null
+            }
+          }
+        },
+        "kosken-vuosiwoima-24-kk-24-months": {
+          "component": "supply",
+          "name": "Kosken vuosiWoima 24 kk (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b3381458ec8f447c5a3347da89af2c999abd0618cb5f03f1259f0bf1d5f7964a",
+              "effective_from": "2026-09-17",
+              "effective_to": null
+            }
+          }
+        },
+        "kosken-vuosiwoima-24-kk-24-months-seasonal": {
+          "component": "supply",
+          "name": "Kosken vuosiWoima 24 kk (24 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b5e68f8288c95cac7c384f939a655f4426559ce254f34f26fc65eaeb00de95b6",
+              "effective_from": "2026-09-17",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "parikkalan-valo": {
+      "name": "Parikkalan Valo",
+      "tariffs": {
+        "spot-valo-open-ended": {
+          "component": "supply",
+          "name": "Spot Valo (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:10fedf817a1c4966e5ae247f3deebc7b3e2ee04c3193a32512cd9023e1e01764",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "pohjois-karjalan-sahko": {
+      "name": "Pohjois-Karjalan Sähkö",
+      "tariffs": {
+        "oiva-open-ended-up-to-2-500-kwh-a-year": {
+          "component": "supply",
+          "name": "Oiva (open-ended, up to 2,500 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9483ce8203f3cfc2c23de083a097e64c35075c147d74e311e2653c2389a42edb",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "oiva-plus-open-ended-day-and-night-from-2-500-kwh-a-year": {
+          "component": "supply",
+          "name": "Oiva plus (open-ended, day and night, from 2,500 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:529a1fd71e6347cd9ba4de355e9a09f8eecc3bd0628368c52c4b572dc8962b11",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "oiva-plus-open-ended-from-2-500-kwh-a-year": {
+          "component": "supply",
+          "name": "Oiva plus (open-ended, from 2,500 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:96a2a87cb02c485e37e25244407524ba5ae8dfeb3bdafa17fb9d41e25b94d5bc",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "oiva-plus-open-ended-seasonal-from-2-500-kwh-a-year": {
+          "component": "supply",
+          "name": "Oiva plus (open-ended, seasonal, from 2,500 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:da99190defdee77e93da2650aaedbe7a6fc70bc3c43de861f274b2f4d159d8ae",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-kuukausi-open-ended": {
+          "component": "supply",
+          "name": "Optimi kuukausi (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:681a86b7b0e6d4c98ccbc671ee2f1b02144bf754f73640677750455786fe4377",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-kuukausi-open-ended-day-and-night": {
+          "component": "supply",
+          "name": "Optimi kuukausi (open-ended, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4883102e618d741dbbfda7d35d92356d6f6742877124b4a7d1efbafc938f501c",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-kuukausi-open-ended-seasonal": {
+          "component": "supply",
+          "name": "Optimi kuukausi (open-ended, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1436054111f4920665e4e306249b647e54afc3af7a12e1aea5e61dcb5fd5dfe8",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-takuu-12-kuukautta-12-months": {
+          "component": "supply",
+          "name": "Optimi takuu 12 kuukautta (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:99f58a3d98ffe1657e2a283919d0ab8d7f221704e47fee97e84dc564f6bdb88d",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-takuu-12-kuukautta-12-months-day-and-night": {
+          "component": "supply",
+          "name": "Optimi takuu 12 kuukautta (12 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c7b591f0496262f0e569f98cff2ade3ecb35f7acfe60ff296b587562de2c655d",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-takuu-12-kuukautta-12-months-seasonal": {
+          "component": "supply",
+          "name": "Optimi takuu 12 kuukautta (12 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8d46af889b9ba4e215162335125a0b7a11d55fac77ad8143f92aef5bdb63eff1",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-takuu-24-kuukautta-24-months": {
+          "component": "supply",
+          "name": "Optimi takuu 24 kuukautta (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e9ca8ebafb22a60badbae236ca4c790b85830f3839a8aace332bcf73aec30f58",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-takuu-24-kuukautta-24-months-day-and-night": {
+          "component": "supply",
+          "name": "Optimi takuu 24 kuukautta (24 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8396613596c19fab8cc3257f68751d4487435c95ff3803477c1ddb36864f47f8",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-takuu-24-kuukautta-24-months-seasonal": {
+          "component": "supply",
+          "name": "Optimi takuu 24 kuukautta (24 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:05e6b61a13b3a97c8bb4d6c5195251a209acc4c7f379c07288731ded3b858efb",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-takuu-6-kuukautta-6-months": {
+          "component": "supply",
+          "name": "Optimi takuu 6 kuukautta (6 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0cc0e11e23752f7c295f35e4f9bc358ea58e23988dfae39cc9558a144a646532",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-takuu-6-kuukautta-6-months-day-and-night": {
+          "component": "supply",
+          "name": "Optimi takuu 6 kuukautta (6 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:17a223dd3697207e850d4952a11cb9e803b71f73b867766310b3131bcf3ec175",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-takuu-6-kuukautta-6-months-seasonal": {
+          "component": "supply",
+          "name": "Optimi takuu 6 kuukautta (6 months, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:699cafca807ec644b5c286871a444b4e045c2170d3b4ee3f5858236585b3eb65",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "priima-open-ended": {
+          "component": "supply",
+          "name": "Priima (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a1d0865ce3ebf38f6a8f3b4b6409a982f5dd8d7b471b5f265e024eba398e022f",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "porvoon-energia": {
+      "name": "Porvoon Energia",
+      "tariffs": {
+        "ilmastoviisas-12-kk-12-months": {
+          "component": "supply",
+          "name": "ILMASTOVIISAS 12 kk (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:04e59ef54277bf4c074e80e80b313e8610e81e3a8543c6bd0d24905fa65045fc",
+              "effective_from": "2026-12-30",
+              "effective_to": null
+            }
+          }
+        },
+        "ilmastoviisas-12-kk-12-months-day-and-night": {
+          "component": "supply",
+          "name": "ILMASTOVIISAS 12 kk (12 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b28b9eafeba1f371c912cf98d88c63369966b5f38f71cb73b2eadada47af1b1b",
+              "effective_from": "2026-12-30",
+              "effective_to": null
+            }
+          }
+        },
+        "ilmastoviisas-24-kk-24-months": {
+          "component": "supply",
+          "name": "ILMASTOVIISAS 24 kk (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:10f991182845f1ba400e441fb87c078ed7ddc24d73a3884d59023e9908df6cfb",
+              "effective_from": "2026-12-30",
+              "effective_to": null
+            }
+          }
+        },
+        "ilmastoviisas-24-kk-24-months-day-and-night": {
+          "component": "supply",
+          "name": "ILMASTOVIISAS 24 kk (24 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e159cb5a5b88622236094079bc7c049c04a2935629945df03a920c67ee47875d",
+              "effective_from": "2026-12-30",
+              "effective_to": null
+            }
+          }
+        },
+        "ilmastoviisas-6-kk-6-months": {
+          "component": "supply",
+          "name": "ILMASTOVIISAS 6 kk (6 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dc49bd03b05387885b2e23c607fd4ed4db5f1760422dbc07d4d7cdaedb7dc22e",
+              "effective_from": "2026-12-30",
+              "effective_to": null
+            }
+          }
+        },
+        "spot-porssisahko-open-ended": {
+          "component": "supply",
+          "name": "SPOT pörssisähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8e999bd7743dbe4a35a1a531cfe99de63af431165f90d1513380fa4b65c83435",
+              "effective_from": "2026-02-21",
+              "effective_to": null
+            }
+          }
+        },
+        "wind-12-kk-kotimainen-tuulisahko-12-months": {
+          "component": "supply",
+          "name": "WIND 12 kk, kotimainen tuulisähkö (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:15af1e70d11c5e707cf7dc0a13feccc7e33ab6b182bf902818b0e356fe70bfff",
+              "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        },
+        "wind-24-kk-kotimainen-tuulisahko-24-months": {
+          "component": "supply",
+          "name": "WIND 24 kk, kotimainen tuulisähkö (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e9611d2d26ab4f768f984931e87de244e3bde0f9f2cf873b91641efc208b2d72",
+              "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        },
+        "wind-24-kk-kotimainen-tuulisahko-24-months-day-and-night": {
+          "component": "supply",
+          "name": "WIND 24 kk, kotimainen tuulisähkö (24 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0778fe9767b9a0f809f10d70e1e67346338c135819544d801336096d736b1788",
+              "effective_from": "2026-12-16",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "sahkotytot": {
+      "name": "Sähkötytöt",
+      "tariffs": {
+        "porssisahko-open-ended": {
+          "component": "supply",
+          "name": "Pörssisähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2a3560ae0dd277ca7fda0e9c69bf973ea4275a32c7d47a0aeee0c935e33e5dad",
+              "effective_from": "2026-11-17",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "turku-energia": {
+      "name": "Turku Energia",
+      "tariffs": {
+        "louna-lahi-12kk-12-months": {
+          "component": "supply",
+          "name": "Louna Lähi 12kk (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c1c98d12ec12e6f9f78c1429c46f6093bf9156ca9e4a65e5cc16390962eae6cd",
+              "effective_from": "2026-12-17",
+              "effective_to": null
+            }
+          }
+        },
+        "louna-lahi-24kk-perusmaksu-0-4kk-24-months": {
+          "component": "supply",
+          "name": "Louna Lähi 24kk + perusmaksu 0€/4kk (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9377e7f201da08255e106a17d909dce6d015138bce002bf659609bc6efb5556f",
+              "effective_from": "2026-12-17",
+              "effective_to": null
+            }
+          }
+        },
+        "louna-lahi-6kk-6-months": {
+          "component": "supply",
+          "name": "Louna Lähi 6kk (6 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:74f1e0e7674c9ce82781c26b6dc1be3d3b13ceca2fe7c1cd997ab5235f564b2a",
+              "effective_from": "2026-12-17",
+              "effective_to": null
+            }
+          }
+        },
+        "louna-porssi-open-ended": {
+          "component": "supply",
+          "name": "Louna Pörssi (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c31cf18510a6a139a081559d2b7638e2375778d49b9bd667a2727ac8aa419c16",
+              "effective_from": "2025-04-01",
+              "effective_to": null
+            }
+          }
+        },
+        "louna-varma-yritykset-yosahko-open-ended-day-and-night": {
+          "component": "supply",
+          "name": "Louna Varma (yritykset, yösähkö) (open-ended, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eda60d4bf34bf1261f2f364a7246c6216ba273cd84b98f0014bd02f4288301ff",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vaasan-sahko-myynti": {
+      "name": "Vaasan Sähkö Myynti",
+      "tariffs": {
+        "kiintea-12-kk-yleissahko-12-months": {
+          "component": "supply",
+          "name": "Kiinteä 12 kk (yleissähkö) (12 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f893931645abe01a16310a395b0008192839b29ba302210f8ce8728ed1df6a35",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        },
+        "kiintea-12-kk-yosahko-12-months-day-and-night": {
+          "component": "supply",
+          "name": "Kiinteä 12 kk (yösähkö) (12 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:006849af53b9ecca415393b63a174f695d1172c77d81ed330292f00abf2ea789",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        },
+        "kiintea-24-kk-yleissahko-24-months": {
+          "component": "supply",
+          "name": "Kiinteä 24 kk (yleissähkö) (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:29fdae1eb7887d83f23f16eaee49f844c8396d3bb22dcc31ba78b5f029ab983c",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        },
+        "kiintea-24-kk-yosahko-24-months-day-and-night": {
+          "component": "supply",
+          "name": "Kiinteä 24 kk (yösähkö) (24 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1f3d4658d98f44fed1f085e082aa30ae2a22e6d1e2d9efd7963531760f59b396",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        },
+        "kiintea-6-kk-yleissahko-6-months": {
+          "component": "supply",
+          "name": "Kiinteä 6 kk (yleissähkö) (6 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:77512fb292cde5de684962a22c429fd8f43c387c4b5bbb1423d612d809c41996",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        },
+        "kiintea-6-kk-yosahko-6-months-day-and-night": {
+          "component": "supply",
+          "name": "Kiinteä 6 kk (yösähkö) (6 months, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:31a7f77acf61b6b34acc544a301dd21871557707ed0df49f5eabb7beaa1ef37f",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        },
+        "perussahko-yleissahko-open-ended": {
+          "component": "supply",
+          "name": "Perussähkö (yleissähkö) (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:14fc91359c14b4b43eee29bed3900476cfdd7d4b23132c129bf8a76612468254",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "perussahko-yosahko-open-ended-day-and-night": {
+          "component": "supply",
+          "name": "Perussähkö (yösähkö) (open-ended, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:38eb6e8ab77504887cd4746f20e91ace91b0eff937e1f43565c2a68b21d6665a",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "porssisahko-fiksu-open-ended": {
+          "component": "supply",
+          "name": "Pörssisähkö Fiksu (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cd2cd3af85219e4f81430e25201cff20640489faa4933510051a8dd69232a354",
+              "effective_from": "2026-10-21",
+              "effective_to": null
+            }
+          }
+        },
+        "porssisahko-tuuli-open-ended": {
+          "component": "supply",
+          "name": "Pörssisähkö Tuuli (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d0c55db020ed2e7dc4d4173cab185261a4c7d2bf819fe3cc44d4d85d9bebd5e9",
+              "effective_from": "2025-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tuulisahko-yleissahko-open-ended": {
+          "component": "supply",
+          "name": "Tuulisähkö (yleissähkö) (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fa24cbbf96b978141a06523b46ba47241b837f6d4778f562315492899812d1ed",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tuulisahko-yosahko-open-ended-day-and-night": {
+          "component": "supply",
+          "name": "Tuulisähkö (yösähkö) (open-ended, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:25c9ebf4fcf4c1fc8ef3a278e0ef292a37af47db5aedddfe91349f6ee326acbd",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vattenfall": {
+      "name": "Vattenfall",
+      "tariffs": {
+        "helppo-porssisahko-perusmaksu-50-3kk-open-ended-up-to-4-200-kwh-a-year": {
+          "component": "supply",
+          "name": "Helppo Pörssisähkö - Perusmaksu -50% 3kk (open-ended, up to 4,200 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a2190fcdce5d4993214e40cceb71c86313b935f7aad1aaccc9c1009544719565",
+              "effective_from": "2026-11-23",
+              "effective_to": null
+            }
+          }
+        },
+        "hintavarma-24-kk-perusmaksu-nyt-50-24-months": {
+          "component": "supply",
+          "name": "Hintavarma 24 kk - Perusmaksu nyt -50% (24 months)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cfdaa5b3a49741c562ee5b6f3fa0fc34f19a274db33613aa3bae6d8e19bb0907",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        },
+        "hintavarma-6-kk-6-months-up-to-20-000-kwh-a-year": {
+          "component": "supply",
+          "name": "Hintavarma 6 kk (6 months, up to 20,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4124731933461e11b5e3084bec1d1c61b9d0c3109ae31748f99accdfce49bfe6",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "kesto-open-ended": {
+          "component": "supply",
+          "name": "Kesto (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6009e12c223ea169f77b02b6277bf48919d6609364d74334c5386a57c46cfcd5",
+              "effective_from": "2026-11-23",
+              "effective_to": null
+            }
+          }
+        },
+        "optimi-porssisahko-perusmaksu-50-12kk-open-ended": {
+          "component": "supply",
+          "name": "Optimi Pörssisähkö - Perusmaksu -50% 12kk (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c59e7cbecf21f5b75e40daf4cac7210ae6cb1ec23a44ad98368ed4dba723a58d",
+              "effective_from": "2026-11-23",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vetelin-energia": {
+      "name": "Vetelin Energia",
+      "tariffs": {
+        "aikasahko-u-open-ended-day-and-night": {
+          "component": "supply",
+          "name": "Aikasähkö U (open-ended, day and night)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6ebcc091dd14c7d3cc5ee13d66075b02fe632aaa8c6804fa2d7cbd0048b7b7b2",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        },
+        "kausisahko-u-open-ended-seasonal": {
+          "component": "supply",
+          "name": "Kausisähkö U (open-ended, seasonal)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9d4a5df11173fec31f5838ac04cab962dec9a5c1545a2a77c919cc0a955c6ce6",
+              "effective_from": "2026-12-02",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vihrea-alyenergia": {
+      "name": "Vihreä Älyenergia",
+      "tariffs": {
+        "hintalukko-porssisahko-kiinnitysmahdollisuus-open-ended": {
+          "component": "supply",
+          "name": "Hintalukko - Pörssisähkö - Kiinnitysmahdollisuus! (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b17afc9144f8d1596bc0bc5d1910ac8ceac74c17c56ce02746cb8c1c6edc4187",
+              "effective_from": "2026-05-07",
+              "effective_to": null
+            }
+          }
+        },
+        "opiskelijan-verraton-porssisahko-open-ended-up-to-5-000-kwh-a-year": {
+          "component": "supply",
+          "name": "Opiskelijan Verraton - Pörssisähkö (open-ended, up to 5,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:13bdf0bad46cf7a5f6874d724a1288dd5f52150fab46814664e0def04e3c4978",
+              "effective_from": "2026-11-11",
+              "effective_to": null
+            }
+          }
+        },
+        "vakaa-valinta-open-ended-up-to-7-000-kwh-a-year": {
+          "component": "supply",
+          "name": "Vakaa Valinta (open-ended, up to 7,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:36d7e11bb04d86e7c9c4defa8a5532b39cb7cae55cf17a6e8de40ad701c0ee72",
+              "effective_from": "2026-10-09",
+              "effective_to": null
+            }
+          }
+        },
+        "vankka-kiintea-12-kk-12-months-up-to-7-000-kwh-a-year": {
+          "component": "supply",
+          "name": "Vankka - Kiinteä 12 kk (12 months, up to 7,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9c1c877aeece5b1f99e986234d71ea7c3a4e0d8959229ba6babdc56034890070",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        },
+        "vankka-kiintea-24-kk-24-months-up-to-7-000-kwh-a-year": {
+          "component": "supply",
+          "name": "Vankka - Kiinteä 24 kk (24 months, up to 7,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b4bf75d1f4e5c21b6c97b712d1dd1a74a69355ddda65bb82ed296c9486f3c49c",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        },
+        "verraton-porssisahko-tarjous-ensimmaiset-12-kk-open-ended": {
+          "component": "supply",
+          "name": "Verraton pörssisähkö - tarjous ensimmäiset 12 kk! (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2f506700558ec180dc6b99deb0365b41eb8b4d7588cab354d3a870d2e46b3b5e",
+              "effective_from": "2026-12-14",
+              "effective_to": null
+            }
+          }
+        },
+        "vire-tuuli-kiintea-12-kk-2-kk-ilman-perusmaksua-12-months-up-to-7-000-kwh-a-year": {
+          "component": "supply",
+          "name": "Vire Tuuli - Kiinteä 12 kk - 2 kk ilman perusmaksua! (12 months, up to 7,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ceba17b70ee6823371a79fd75db49a86ccf8eea4decce650cbb09931e57191a4",
+              "effective_from": "2026-12-28",
+              "effective_to": null
+            }
+          }
+        },
+        "vire-tuuli-kiintea-24-kk-2-kk-ilman-perusmaksua-24-months-up-to-7-000-kwh-a-year": {
+          "component": "supply",
+          "name": "Vire Tuuli - Kiinteä 24 kk - 2 kk ilman perusmaksua! (24 months, up to 7,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:050ce2605553e98c1df9a1311d975c4d2d0929e2714dfa0106dbe7d75f57c5c2",
+              "effective_from": "2026-12-28",
+              "effective_to": null
+            }
+          }
+        },
+        "vire-tuuli-opiskelija-open-ended-up-to-5-000-kwh-a-year": {
+          "component": "supply",
+          "name": "Vire Tuuli – Opiskelija (open-ended, up to 5,000 kWh a year)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a664fa7dfee035744c972fe71a94d8ff7c5d18474b7624b00b22508e63f83ef7",
+              "effective_from": "2026-05-08",
+              "effective_to": null
+            }
+          }
+        },
+        "vire-tuuli-porssisahko-open-ended": {
+          "component": "supply",
+          "name": "Vire Tuuli – pörssisähkö (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:469c444339b6afe4eb69763d5e64297d0b432ee88041b119952a8d04139de636",
+              "effective_from": "2026-12-28",
+              "effective_to": null
+            }
+          }
+        },
+        "voima-porssisahko-tarjous-ensimmaiset-4-kk-open-ended": {
+          "component": "supply",
+          "name": "Voima pörssisähkö - tarjous ensimmäiset 4 kk! (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fd4ea92cd26abe09e8ac73dffe8b911b0118438a2377aa1fa98a3de99472d448",
+              "effective_from": "2026-11-11",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vimpelin-voima": {
+      "name": "Vimpelin Voima",
+      "tariffs": {
+        "spot-energia-open-ended": {
+          "component": "supply",
+          "name": "Spot-energia (open-ended)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fc54e19d9b6c263aa5b2f8e63bd606d6614d876ec2670c7339e1a9b18e896a17",
+              "effective_from": "2025-11-01",
               "effective_to": null
             }
           }

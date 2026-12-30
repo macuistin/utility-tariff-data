@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "name": "Aikasähkö 1 vuotta (12 months, day and night)",
+  "provider": "Nurmijärven Sähkö",
+  "component": "supply",
+  "effective_from": "2026-10-27",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Night"
+    },
+    {
+      "hours": "07:00-22:00",
+      "name": "Day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "0.1361753",
+        "Night": "0.07721116"
+      },
+      "standing": "0.147487"
+    }
+  }
+}

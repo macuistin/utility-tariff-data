@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Yleissähkö 1 vuotta (12 months)",
+  "provider": "Nurmijärven Sähkö",
+  "component": "supply",
+  "effective_from": "2026-10-27",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.09760956"
+      },
+      "standing": "0.130721"
+    }
+  }
+}

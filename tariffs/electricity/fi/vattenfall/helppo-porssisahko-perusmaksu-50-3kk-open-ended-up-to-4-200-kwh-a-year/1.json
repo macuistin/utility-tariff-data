@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "name": "Helppo Pörssisähkö - Perusmaksu -50% 3kk (open-ended, up to 4,200 kWh a year)",
+  "provider": "Vattenfall",
+  "component": "supply",
+  "effective_from": "2026-11-23",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "adder": "0",
+            "kind": "series_energy",
+            "series": "entsoe_day_ahead"
+          },
+          "new_customer_fee_discount": {
+            "amount": "-0.117099",
+            "kind": "per_day",
+            "term_months": 3
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "fi": {
+      "label": "Finland",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "0.234459"
+    }
+  }
+}

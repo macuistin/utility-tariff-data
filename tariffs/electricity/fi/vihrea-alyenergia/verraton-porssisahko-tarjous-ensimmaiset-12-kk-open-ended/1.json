@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "Verraton pörssisähkö - tarjous ensimmäiset 12 kk! (open-ended)",
+  "provider": "Vihreä Älyenergia",
+  "component": "supply",
+  "effective_from": "2026-12-14",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "adder": "0.0047012",
+            "kind": "series_energy",
+            "series": "entsoe_day_ahead"
+          },
+          "new_customer_energy_discount": {
+            "amount": "-0.00199203",
+            "kind": "per_kwh",
+            "term_months": 12
+          },
+          "new_customer_fee_discount": {
+            "amount": "-0.052393",
+            "kind": "per_day",
+            "term_months": 12
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "fi": {
+      "label": "Finland",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "0.130721"
+    }
+  }
+}

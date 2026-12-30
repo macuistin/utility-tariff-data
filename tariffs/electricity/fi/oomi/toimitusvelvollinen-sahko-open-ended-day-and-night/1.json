@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "name": "Toimitusvelvollinen Sähkö (open-ended, day and night)",
+  "provider": "Oomi",
+  "component": "supply",
+  "effective_from": "2026-01-01",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Night"
+    },
+    {
+      "hours": "07:00-22:00",
+      "name": "Day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "0.14262948",
+        "Night": "0.11553785"
+      },
+      "standing": "0.129935"
+    }
+  }
+}

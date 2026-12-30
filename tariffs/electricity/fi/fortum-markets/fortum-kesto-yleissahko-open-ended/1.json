@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Fortum Kesto, yleissähkö (open-ended)",
+  "provider": "Fortum Markets",
+  "component": "supply",
+  "effective_from": "2026-11-06",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.15928287"
+      },
+      "standing": "0.129935"
+    }
+  }
+}

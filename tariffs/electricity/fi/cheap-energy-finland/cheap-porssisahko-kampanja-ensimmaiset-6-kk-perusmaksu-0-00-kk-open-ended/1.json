@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "Cheap Pörssisähkö - KAMPANJA - ensimmäiset 6 kk perusmaksu 0,00 €/kk! (open-ended)",
+  "provider": "Cheap Energy Finland",
+  "component": "supply",
+  "effective_from": "2026-10-22",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "adder": "0.00621514",
+            "kind": "series_energy",
+            "series": "entsoe_day_ahead"
+          },
+          "new_customer_energy_discount": {
+            "amount": "-0.00310757",
+            "kind": "per_kwh",
+            "term_months": 6
+          },
+          "new_customer_fee_discount": {
+            "amount": "-0.128363",
+            "kind": "per_day",
+            "term_months": 6
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "fi": {
+      "label": "Finland",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "0.128363"
+    }
+  }
+}

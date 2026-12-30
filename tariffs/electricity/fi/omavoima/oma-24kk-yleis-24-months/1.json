@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "OMA 24kk yleis (24 months)",
+  "provider": "Omavoima",
+  "component": "supply",
+  "effective_from": "2026-12-08",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0850996"
+      },
+      "standing": "0.130983"
+    }
+  }
+}

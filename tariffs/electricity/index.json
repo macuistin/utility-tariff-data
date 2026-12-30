@@ -319,12 +319,12 @@
     },
     "FI": {
       "availability": "partial",
-      "checksum": "sha256:64e2e89d713b95ea98786b58ccc0938e12ba57b0009388e15324dfce02aa6655",
+      "checksum": "sha256:29e6f65798b5286db8f24412f273585af24c8bffee34b5de0c7df35edd6cf564",
       "complete_bill": "paired",
       "path": "fi/index.json",
-      "providers": 2,
-      "reason": "Two kinds of plan are held, and a bill needs one of each. Elenia's plans (a network company, one of many in Finland) hold the network transfer price, the fee by main fuse size and the electricity tax, but no energy price. Helen's plans (a supplier) hold only the energy price and the basic fee of its fixed-price contracts, with no network charge and no tax other than VAT. Pair one of each for a whole bill, and only for a customer on Elenia's network. Other network companies (Caruna, Helen Sähköverkko and the rest), other suppliers, spot-price, package and consumption-effect contracts, and large customers are not held.",
-      "tariffs": 7
+      "providers": 34,
+      "reason": "Two kinds of plan are held, and a bill needs one of each. Elenia's plans (a network company, one of many in Finland) hold the network transfer price, the fee by main fuse size and the electricity tax, but no energy price. Suppliers' plans hold only the energy price and the monthly fee, with no network charge and no tax other than VAT: the fixed-price and spot contracts sold in the whole country. Pair one of each for a whole bill, and only for a customer on Elenia's network. Other network companies (Caruna, Helen Sähköverkko and the rest), package and consumption-effect contracts, contracts sold in one region, and large customers are not held.",
+      "tariffs": 187
     },
     "FR": {
       "availability": "partial",

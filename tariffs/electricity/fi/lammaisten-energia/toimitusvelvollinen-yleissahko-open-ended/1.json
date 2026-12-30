@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "name": "Toimitusvelvollinen Yleissähkö (open-ended)",
+  "provider": "Lammaisten Energia",
+  "component": "supply",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "1x25a": {
+      "label": "Main fuse 1 x 25 A",
+      "rates": {
+        "All day": "0.15537849"
+      },
+      "standing": "0.068635"
+    },
+    "3x25a": {
+      "label": "Main fuse 3 x 25 A",
+      "rates": {
+        "All day": "0.15537849"
+      },
+      "standing": "0.119194"
+    },
+    "3x35a": {
+      "label": "Main fuse 3 x 35 A",
+      "rates": {
+        "All day": "0.15537849"
+      },
+      "standing": "0.119194"
+    }
+  }
+}

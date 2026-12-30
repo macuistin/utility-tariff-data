@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Oomi Vakaa (open-ended)",
+  "provider": "Oomi",
+  "component": "supply",
+  "effective_from": "2026-02-28",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.11075697"
+      },
+      "standing": "0.129935"
+    }
+  }
+}

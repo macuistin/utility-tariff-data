@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "IISI-HELPPOSÄHKÖ KAUSISÄHKÖ 24 kk (24 months, seasonal)",
+  "provider": "Lammaisten Energia",
+  "component": "supply",
+  "effective_from": "2026-10-29",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Other time"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "hours": "07:00-22:00",
+      "months": [
+        1,
+        2,
+        3,
+        11,
+        12
+      ],
+      "name": "Winter weekday"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Other time": "0.09721116",
+        "Winter weekday": "0.09721116"
+      },
+      "standing": "0.145391"
+    }
+  }
+}

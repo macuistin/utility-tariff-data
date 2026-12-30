@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "Lallin Määris 1v / kausisähkö (12 months, seasonal)",
+  "provider": "Köyliön-Säkylän Energia",
+  "component": "supply",
+  "effective_from": "2026-12-22",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Other time"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "hours": "07:00-22:00",
+      "months": [
+        1,
+        2,
+        3,
+        11,
+        12
+      ],
+      "name": "Winter weekday"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Other time": "0.08605578",
+        "Winter weekday": "0.08605578"
+      },
+      "standing": "0.128101"
+    }
+  }
+}

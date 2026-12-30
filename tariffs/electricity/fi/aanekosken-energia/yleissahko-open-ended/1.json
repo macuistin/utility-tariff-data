@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Yleissähkö (open-ended)",
+  "provider": "Äänekosken Energia",
+  "component": "supply",
+  "effective_from": "2025-11-19",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.12669323"
+      },
+      "standing": "0.07728"
+    }
+  }
+}

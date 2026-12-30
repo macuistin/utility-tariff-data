@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "IISI-HELPPOSÄHKÖ YLEISSÄHKÖ 12 kk (12 months)",
+  "provider": "Lammaisten Energia",
+  "component": "supply",
+  "effective_from": "2026-09-11",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.10406375"
+      },
+      "standing": "0.145391"
+    }
+  }
+}

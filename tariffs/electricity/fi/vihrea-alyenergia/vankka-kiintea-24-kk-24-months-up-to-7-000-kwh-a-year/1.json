@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Vankka - Kiinteä 24 kk (24 months, up to 7,000 kWh a year)",
+  "provider": "Vihreä Älyenergia",
+  "component": "supply",
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0863745"
+      },
+      "standing": "0.130721"
+    }
+  }
+}

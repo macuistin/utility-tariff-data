@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "Fortum Kesto, kausisähkö (open-ended, seasonal)",
+  "provider": "Fortum Markets",
+  "component": "supply",
+  "effective_from": "2026-11-06",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Other time"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "hours": "07:00-22:00",
+      "months": [
+        1,
+        2,
+        3,
+        11,
+        12
+      ],
+      "name": "Winter weekday"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Other time": "0.15418327",
+        "Winter weekday": "0.17059761"
+      },
+      "standing": "0.129935"
+    }
+  }
+}

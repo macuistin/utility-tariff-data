@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "Ankkuri Kiinteä 9kk (7 to 11 months)",
+  "provider": "Aalto energia",
+  "component": "supply",
+  "effective_from": "2026-12-14",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "new_customer_fee_discount": {
+            "amount": "-0.15587",
+            "kind": "per_day",
+            "term_months": 1
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.0787251"
+      },
+      "standing": "0.15587"
+    }
+  }
+}

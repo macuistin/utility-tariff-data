@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Voima 24 kk (24 months)",
+  "provider": "Imatran Seudun Sähkö",
+  "component": "supply",
+  "effective_from": "2026-12-22",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.08047809"
+      },
+      "standing": "0.15456"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Ranta 18 kk (fixed term)",
+  "provider": "Kokkolan Energia",
+  "component": "supply",
+  "effective_from": "2026-12-23",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.08693227"
+      },
+      "standing": "0.104524"
+    }
+  }
+}

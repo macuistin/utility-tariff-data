@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Hintavarma 6 kk (6 months, up to 20,000 kWh a year)",
+  "provider": "Vattenfall",
+  "component": "supply",
+  "effective_from": "2026-12-22",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.09545817"
+      },
+      "standing": "0.129673"
+    }
+  }
+}

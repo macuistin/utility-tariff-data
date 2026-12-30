@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "Louna Lähi 24kk + perusmaksu 0€/4kk (24 months)",
+  "provider": "Turku Energia",
+  "component": "supply",
+  "effective_from": "2026-12-17",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "new_customer_fee_discount": {
+            "amount": "-0.15325",
+            "kind": "per_day",
+            "term_months": 4
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.07721116"
+      },
+      "standing": "0.15325"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "Spot sähkö (open-ended)",
+  "provider": "Keuruun Sähkö",
+  "component": "supply",
+  "effective_from": "2024-09-03",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "adder": "0.00406375",
+            "kind": "series_energy",
+            "series": "entsoe_day_ahead"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "fi": {
+      "label": "Finland",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "0.106096"
+    }
+  }
+}

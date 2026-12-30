@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Pikku Cheap 12 kk (12 months)",
+  "provider": "Cheap Energy Finland",
+  "component": "supply",
+  "effective_from": "2026-10-27",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.09394422"
+      },
+      "standing": "0.07728"
+    }
+  }
+}

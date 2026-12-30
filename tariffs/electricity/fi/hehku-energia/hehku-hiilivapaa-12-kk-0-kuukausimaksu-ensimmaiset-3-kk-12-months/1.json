@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "Hehku Hiilivapaa 12 kk - 0€ KUUKAUSIMAKSU ENSIMMÄISET 3 KK! (12 months)",
+  "provider": "Hehku Energia",
+  "component": "supply",
+  "effective_from": "2026-09-14",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "new_customer_fee_discount": {
+            "amount": "-0.128363",
+            "kind": "per_day",
+            "term_months": 3
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.09553785"
+      },
+      "standing": "0.128363"
+    }
+  }
+}

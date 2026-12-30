@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "name": "Louna Varma (yritykset, yösähkö) (open-ended, day and night)",
+  "provider": "Turku Energia",
+  "component": "supply",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Night"
+    },
+    {
+      "hours": "07:00-22:00",
+      "name": "Day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "0.09713147",
+        "Night": "0.07681275"
+      },
+      "standing": "0.116837"
+    }
+  }
+}

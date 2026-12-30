@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "Hehku KIINTEÄ 36 kk - Tarjous! Perusmaksu 0€ ensimmäiset 6KK! (over 24 months)",
+  "provider": "Hehku Energia",
+  "component": "supply",
+  "effective_from": "2026-12-22",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "new_customer_fee_discount": {
+            "amount": "-0.15456",
+            "kind": "per_day",
+            "term_months": 6
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.08199203"
+      },
+      "standing": "0.15456"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Optimi takuu 6 kuukautta (6 months)",
+  "provider": "Pohjois-Karjalan Sähkö",
+  "component": "supply",
+  "effective_from": "2026-09-15",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.12741036"
+      },
+      "standing": "0.119456"
+    }
+  }
+}

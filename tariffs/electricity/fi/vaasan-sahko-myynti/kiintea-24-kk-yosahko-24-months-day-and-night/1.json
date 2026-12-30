@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "name": "Kiinteä 24 kk (yösähkö) (24 months, day and night)",
+  "provider": "Vaasan Sähkö Myynti",
+  "component": "supply",
+  "effective_from": "2026-12-10",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "new_customer_fee_discount": {
+            "amount": "-0.15456",
+            "kind": "per_day",
+            "term_months": 2
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Night"
+    },
+    {
+      "hours": "07:00-22:00",
+      "name": "Day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "0.08478088",
+        "Night": "0.07187251"
+      },
+      "standing": "0.15456"
+    }
+  }
+}
