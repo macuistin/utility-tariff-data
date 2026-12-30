@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "FULLHOUSE Residential(AGN SA)-AGN SA (AGN Metro/Barossa/Peterborough + AGN Mount Gambier + AGN Port Pirie + AGN Riverland/Murray Bridge + AGN Whyalla)",
+  "provider": "Globird Energy",
+  "service": "gas",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "l9a1aac4363",
+    "url": "https://powercompare.org/country/au/gas/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "GST",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "tier1": {
+                "from_kwh": "0",
+                "price": "0.2628",
+                "upto_kwh": "13.888889"
+              },
+              "tier2": {
+                "from_kwh": "13.888889",
+                "price": "0.1584"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "day"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "0.2628"
+      },
+      "standing": "0.78"
+    }
+  }
+}

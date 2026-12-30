@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "GloBird FULLHOUSE Residential(North)-Australian Gas Networks (Australian Gas Networks)",
+  "provider": "GloBird Energy",
+  "service": "gas",
+  "effective_from": "2026-12-19",
+  "source": {
+    "id": "l0f8080780c",
+    "url": "https://powercompare.org/country/au/gas/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "GST",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "tier1": {
+                "from_kwh": "0",
+                "price": "0.13104",
+                "upto_kwh": "13.888889"
+              },
+              "tier2": {
+                "from_kwh": "13.888889",
+                "price": "0.09792"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "day"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "0.13104"
+      },
+      "standing": "0.77"
+    }
+  }
+}

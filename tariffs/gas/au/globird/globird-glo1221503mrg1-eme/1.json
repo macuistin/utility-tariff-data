@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "GLOHOME Residential(Allgas)-Allgas Energy (Allgas Energy QLD)",
+  "provider": "Globird Energy",
+  "service": "gas",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "l8a3ab1a0c7",
+    "url": "https://powercompare.org/country/au/gas/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "GST",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "tier1": {
+                "from_kwh": "0",
+                "price": "0.2088",
+                "upto_kwh": "22.777778"
+              },
+              "tier2": {
+                "from_kwh": "22.777778",
+                "price": "0.18"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "day"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "0.2088"
+      },
+      "standing": "1.3"
+    }
+  }
+}

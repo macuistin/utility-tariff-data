@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "GloBird FULLHOUSE Residential(Melbourne Metropolitan Area)-Multinet (Multinet)",
+  "provider": "GloBird Energy",
+  "service": "gas",
+  "effective_from": "2026-12-19",
+  "source": {
+    "id": "lfa87c3c817",
+    "url": "https://powercompare.org/country/au/gas/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "GST",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "tier1": {
+                "from_kwh": "0",
+                "price": "0.12384",
+                "upto_kwh": "27.777778"
+              },
+              "tier2": {
+                "from_kwh": "27.777778",
+                "price": "0.09468"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "day"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "0.12384"
+      },
+      "standing": "0.78"
+    }
+  }
+}

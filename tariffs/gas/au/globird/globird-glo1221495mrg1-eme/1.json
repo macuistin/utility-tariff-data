@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "FULLHOUSE Residential(Jemena)-Jemena Gas (Jemena Coastal Network)",
+  "provider": "Globird Energy",
+  "service": "gas",
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "l3bb8ea4568",
+    "url": "https://powercompare.org/country/au/gas/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "GST",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "tier1": {
+                "from_kwh": "0",
+                "price": "0.2232",
+                "upto_kwh": "5.75"
+              },
+              "tier2": {
+                "from_kwh": "5.75",
+                "price": "0.1602"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "day"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "0.2232"
+      },
+      "standing": "0.6"
+    }
+  }
+}

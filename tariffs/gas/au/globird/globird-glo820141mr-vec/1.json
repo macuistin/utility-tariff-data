@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "GloBird GLOHOME Residential(Adjoining Central)-AusNet Services (gas) (AusNet Services (gas))",
+  "provider": "GloBird Energy",
+  "service": "gas",
+  "effective_from": "2026-12-19",
+  "source": {
+    "id": "l1b2d2f451a",
+    "url": "https://powercompare.org/country/au/gas/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "GST",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "blocks": {
+              "tier1": {
+                "from_kwh": "0",
+                "price": "0.1278",
+                "upto_kwh": "27.777778"
+              },
+              "tier2": {
+                "from_kwh": "27.777778",
+                "price": "0.1152"
+              }
+            },
+            "kind": "tiered_energy",
+            "limits": "day"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "0.1278"
+      },
+      "standing": "1.08"
+    }
+  }
+}
