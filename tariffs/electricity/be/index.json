@@ -504,6 +504,11 @@
         "cosy-fixed": {
           "component": "supply",
           "name": "Cosy Fixed",
+          "regions": [
+            "BE-BRU",
+            "BE-VLG",
+            "BE-WAL"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:1a30cec903e5f6321f15b756d46e3fb2f94a2d171f5389fa47146527d55937ce",
@@ -513,6 +518,11 @@
             "2": {
               "checksum": "sha256:eba129d2c9ef072ff867e157d5e467157e2fe12d928afa3b49f5728f44a3d4b6",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
+            },
+            "3": {
+              "checksum": "sha256:7524f1151e1c37e745a3fcd01838ffafdc7244cad3dfd43f0e0322d58a27b456",
+              "effective_from": "2026-12-31",
               "effective_to": null
             }
           }
@@ -520,6 +530,11 @@
         "online-fixed": {
           "component": "supply",
           "name": "Online Fixed",
+          "regions": [
+            "BE-BRU",
+            "BE-VLG",
+            "BE-WAL"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:c175a083c055237e7e3a888512a0b0e414d3c546e7e975eece987731122c4847",
@@ -529,6 +544,11 @@
             "2": {
               "checksum": "sha256:96fba2f6ddc281ef0b2e97100f2e84b458e262639d4a3120e3741a7a73b52aa9",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
+            },
+            "3": {
+              "checksum": "sha256:3b338c6a18813bd2da3bc8cce798bfbdf6200e668a70f829b2e2b6b3d745c16d",
+              "effective_from": "2026-12-31",
               "effective_to": null
             }
           }
@@ -536,6 +556,11 @@
         "smart-fixed": {
           "component": "supply",
           "name": "Smart Fixed",
+          "regions": [
+            "BE-BRU",
+            "BE-VLG",
+            "BE-WAL"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:4bb5bce0f081ed01512e6656e04c7046fa4bd491386071e028b01fd87b8df080",
@@ -545,6 +570,11 @@
             "2": {
               "checksum": "sha256:7cb49846353a9db3ab1288dc3a926540dedff67f77217e6b7ae3f5281e81869a",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
+            },
+            "3": {
+              "checksum": "sha256:1b90a4765679405b2ea22e779e6d0cb81c3106f28d56d1993a6be0cd0ce80845",
+              "effective_from": "2026-12-31",
               "effective_to": null
             }
           }
@@ -552,6 +582,11 @@
         "zen-fixed": {
           "component": "supply",
           "name": "Zen Fixed",
+          "regions": [
+            "BE-BRU",
+            "BE-VLG",
+            "BE-WAL"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:3a997ed0a70a4b2febcdcf0ed9db8f841f4b9f2003cb89c651f1ff006df946dd",
@@ -561,6 +596,11 @@
             "2": {
               "checksum": "sha256:b2271bfc98672f79789b7c81f3ac60ef49716d682c2c8a5a8cdad9a7908b0da4",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
+            },
+            "3": {
+              "checksum": "sha256:8016957ea53b48d8b4361e4dc9c68a6ba9e2fb9cac6460a864a42f43f184e391",
+              "effective_from": "2026-12-31",
               "effective_to": null
             }
           }

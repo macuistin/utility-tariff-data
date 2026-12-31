@@ -27,10 +27,10 @@ Last updated: 2026-12-31
 | Fluvius West (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-12-31 | sd086dac118 |
 | Fluvius Zenne-Dijle (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-12-31 | sd086dac118 |
 | Fluvius Zenne-Dijle (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-12-31 | sd086dac118 |
-| Mega | Cosy Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lbbbe981651 |
-| Mega | Online Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lbbbe981651 |
-| Mega | Smart Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lbbbe981651 |
-| Mega | Zen Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lbbbe981651 |
+| Mega | Cosy Fixed | import | Current | 2026-11-01 | open | 3 | 2026-12-31 | lbbbe981651 |
+| Mega | Online Fixed | import | Current | 2026-11-01 | open | 3 | 2026-12-31 | lbbbe981651 |
+| Mega | Smart Fixed | import | Current | 2026-11-01 | open | 3 | 2026-12-31 | lbbbe981651 |
+| Mega | Zen Fixed | import | Current | 2026-11-01 | open | 3 | 2026-12-31 | lbbbe981651 |
 | TotalEnergies | Elektriciteit Vast | import | Current | 2026-11-01 | open | 3 | 2026-12-31 | lb0b8aa5448 |
 | TotalEnergies | myComfort Vast | import | Current | 2026-11-01 | open | 3 | 2026-12-31 | lb0b8aa5448 |
 | TotalEnergies | myEssential Vast | import | Current | 2026-11-01 | open | 3 | 2026-12-31 | lb0b8aa5448 |
