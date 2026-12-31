@@ -1,11 +1,11 @@
-Last updated: 2026-12-24
+Last updated: 2026-12-31
 
 # Ireland: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 89 tariffs. 74 current, 3 upcoming, 12 ended, as of the date above.
+- Held: 11 providers and 92 tariffs. 77 current, 3 upcoming, 12 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -45,7 +45,9 @@ Last updated: 2026-12-24
 | Electric Ireland | Energysaver 12% | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | s1cc1d6be0a |
 | Electric Ireland | Energysaver Nightsaver 12% | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | s1cc1d6be0a |
 | Electric Ireland | Green Electricity | import | Current | 2026-10-01 | open | 2 | 2026-11-13 | l6ee535daef |
+| Electric Ireland | Green Electricity 24hr Standard | import | Current | 2026-12-30 | open | 1 | 2026-12-30 | la7dd310a3e |
 | Electric Ireland | Green Electricity NightSaver | import | Current | 2026-10-01 | open | 2 | 2026-11-13 | l5f53746e59 |
+| Electric Ireland | Green Electricity NightSaver Standard | import | Current | 2026-12-30 | open | 1 | 2026-12-30 | la7dd310a3e |
 | Electric Ireland | Home Electric+ Night Boost | import | Current | 2026-10-01 | open | 2 | 2026-11-13 | ld7efc647f3 |
 | Electric Ireland | Home Electric+ Saver 10 | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | l6cb25b31fe |
 | Electric Ireland | Home Electric + Saver 14% | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | l67001a5b2d |
@@ -77,9 +79,10 @@ Last updated: 2026-12-24
 | Energia | SST Variable price | import | Ended | 2026-11-17 | 2026-12-03 | 2 | 2026-11-23 | l2ccb10b35e |
 | Energia | Standard, 24hr Standard Green | import | Ended | 2026-11-09 | 2026-12-03 | 3 | 2026-11-23 | l2ccb10b35e |
 | Flogas | Flogas Microgen Export | export | Current | 2026-11-01 | open | 1 | 2026-11-01 | l3d9088fd42 |
-| Flogas | NightSaver Standard Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | lf1247deb98 |
+| Flogas | NightSaver Standard Green | import | Current | 2026-11-09 | open | 4 | 2026-12-31 | lf1247deb98 |
 | Flogas | Standard, 24hr Standard Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | lf1247deb98 |
 | Pinergy | Pinergy Microgen Export | export | Current | 2026-11-01 | open | 1 | 2026-11-01 | l3d9088fd42 |
+| Pinergy | NightSaver Pay-as-you-go | import | Current | 2026-12-30 | open | 1 | 2026-12-30 | l63097fae64 |
 | Pinergy | Standard, 24hr Pay-as-you-go Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | l63097fae64 |
 | PrePay Power | Dynamic | import | Current | 2026-11-29 | open | 3 | 2026-11-30 | l7478b52028 |
 | PrePay Power | Dynamic Export | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l7478b52028 |

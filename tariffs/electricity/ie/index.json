@@ -549,6 +549,16 @@
             }
           }
         },
+        "electric-ireland-green-electricity-24hr-standard": {
+          "name": "Green Electricity 24hr Standard",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b67b0af2ae47c8c21b5aa98b61981cf6d7c91792632cb39ad6f493643cd7e303",
+              "effective_from": "2026-12-30",
+              "effective_to": null
+            }
+          }
+        },
         "electric-ireland-green-electricity-nightsaver": {
           "name": "Green Electricity NightSaver",
           "revisions": {
@@ -560,6 +570,16 @@
             "2": {
               "checksum": "sha256:daabac5cda2b7c660497c95fddbc769ae2132ddef285a324cbdba4d16cabe36b",
               "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "electric-ireland-green-electricity-nightsaver-standard": {
+          "name": "Green Electricity NightSaver Standard",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d0c494ff08b1b120a7e2cd618e1cacb3000f7818a1d59c88003c10066c79948f",
+              "effective_from": "2026-12-30",
               "effective_to": null
             }
           }
@@ -1035,6 +1055,11 @@
             "3": {
               "checksum": "sha256:f6c6e9435d9b9ea364c4151be22719001665568abd6a776309ce9aa90770e867",
               "effective_from": "2026-11-23",
+              "effective_to": "2026-12-31"
+            },
+            "4": {
+              "checksum": "sha256:cdd88a91df11d41cab3cd3ec5f0824d7a90a86119b0e9c490d7afb7f6dd085ff",
+              "effective_from": "2026-12-31",
               "effective_to": null
             }
           }
@@ -1072,6 +1097,16 @@
             "1": {
               "checksum": "sha256:5ea57e04b6ffa08b30f244594fbc79e7b8714ddd1589900f6dd08766fc30cd12",
               "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "pinergy-nightsaver-pay-as-you-go": {
+          "name": "NightSaver Pay-as-you-go",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:13c4b2524cf187044f05db2681b22f61b0243a2a45104a730748bfd3ee93ee16",
+              "effective_from": "2026-12-30",
               "effective_to": null
             }
           }
