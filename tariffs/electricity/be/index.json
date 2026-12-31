@@ -5,10 +5,10 @@
   "timezone": "Europe/Brussels",
   "vat_percent": "6",
   "availability": "partial",
-  "reason": "Only the fixed-price single-rate plans of Mega, TotalEnergies, Eneco and Elegant are held, from their monthly tariff cards. A bill also has network costs, levies and the green-power contribution, and a product may carry a sign-up discount, none of which are in these plans, so a bill priced from them is below a real bill. The one exception is TotalEnergies, whose card price already includes the green-power contribution. Indexed and dynamic products are not held. Flanders' network operators are held as their own plans (a capacity tariff on the monthly peak for a digital meter, a fixed term for an analogue meter), not added to the supplier plans.",
+  "reason": "The fixed-price single-rate plans of Mega, TotalEnergies, Eneco and Elegant are held, from their monthly tariff cards. A supplier's plan can still lack the green-power contribution and the federal excise duty, which its next revision adds, and a bill priced from it is then below a real bill. In Flanders the network cost is a plan of its own for each network operator (a capacity tariff on the average monthly peak for a digital meter, a fixed term for an analogue meter), to be taken with a supplier's plan. The network costs and regional charges of Brussels and Wallonia are not held, so a bill there is below a real bill. Not held: indexed and dynamic products, day and night prices, sign-up discounts, the social tariff, and the ceiling on the Flemish network cost.",
   "reason_local": {
     "language": "nl",
-    "text": "Alleen de vastprijsplannen met enkelvoudige meter van Mega, TotalEnergies, Eneco en Elegant zijn opgenomen, uit hun maandelijkse tariefkaarten. Een factuur bevat ook netwerkkosten, heffingen en de bijdrage voor groene stroom, en een product kan een instapkorting hebben. Die zitten niet in deze plannen, dus een daaruit berekende factuur ligt onder een echte factuur. Alleen de prijs van TotalEnergies bevat de bijdrage voor groene stroom al. Geïndexeerde en dynamische producten zijn niet opgenomen. De Vlaamse netbeheerders staan als eigen plannen (een capaciteitstarief op de maandpiek voor een digitale meter, een vaste term voor een analoge meter), niet bij de leveranciersplannen opgeteld."
+    "text": "De vastprijsplannen met enkelvoudige meter van Mega, TotalEnergies, Eneco en Elegant zijn opgenomen, uit hun maandelijkse tariefkaarten. In een leveranciersplan kunnen de bijdrage voor groene stroom en de federale accijns nog ontbreken. De volgende versie van het plan voegt ze toe. Tot dan ligt een daaruit berekende factuur onder een echte factuur. In Vlaanderen zijn de netkosten een apart plan per netbeheerder (een capaciteitstarief op de gemiddelde maandpiek voor een digitale meter, een vaste term voor een analoge meter). Dat plan neem je samen met een leveranciersplan. De netkosten en gewestelijke heffingen van Brussel en Wallonië zijn niet opgenomen, dus een factuur daar ligt onder een echte factuur. Niet opgenomen: geïndexeerde en dynamische producten, dag- en nachtprijzen, instapkortingen, het sociaal tarief en het maximumtarief voor de Vlaamse netkosten."
   },
   "inputs": {
     "bill_start_day": {
@@ -40,6 +40,17 @@
         }
       },
       "percent": "$country.vat_percent"
+    }
+  },
+  "regions": {
+    "BE-BRU": {
+      "name": "Brussels"
+    },
+    "BE-VLG": {
+      "name": "Flanders"
+    },
+    "BE-WAL": {
+      "name": "Wallonia"
     }
   },
   "supplier_pages": {
