@@ -159,15 +159,15 @@
     },
     "CH": {
       "availability": "partial",
-      "checksum": "sha256:137b6c86e612c25719571b333d6261c67b56e299bff7cd71e7a2614188eb0ee9",
+      "checksum": "sha256:a29fc0a44c91fa831704a2b98f9fcb4fc35f48ff43f1d8f8a6438f2cbbb32ae4",
       "path": "ch/index.json",
-      "providers": 283,
+      "providers": 284,
       "reason": "Grid operators' standard household tariffs are held where the regulator's figures show one rate for all hours, with energy, grid, metering, the federal levy and the municipal charge included. Where an operator prices day and night apart or by season, the tariff is held only when the operator's own tariff file gives the hours and the regulator's figures confirm it. The others are not held. Two utilities are held from their own tariff files without metering and municipal charges, so a bill priced from them is below a real bill. One tariff with a new price each quarter hour is held, Primeo Dynamisch in Region Basel and Gretzenbach, from 1 January 2027, with every charge but not checked against a real bill. The dynamic tariffs of other companies are not.",
       "reason_local": {
         "language": "de",
         "text": "Hinterlegt sind die Standardtarife für Haushalte jener Netzbetreiber, deren Zahlen bei der ElCom einen einzigen Preis für alle Stunden zeigen, mit Energie, Netz, Messung, Netzzuschlag und Gemeindeabgaben. Hat ein Betreiber Hoch- und Niedertarif oder Saisontarife, ist der Tarif nur hinterlegt, wenn die Tarifdatei des Betreibers die Zeiten nennt und die Zahlen der ElCom sie bestätigen. Die übrigen sind nicht hinterlegt. Zwei Werke sind aus ihren eigenen Tarifdateien ohne Messung und Gemeindeabgaben hinterlegt. Eine daraus berechnete Rechnung liegt daher unter einer echten Rechnung. Ein Tarif mit einem neuen Preis für jede Viertelstunde ist hinterlegt: Primeo Dynamisch in der Region Basel und in Gretzenbach ab 1. Januar 2027, mit allen Abgaben, aber noch nicht mit einer echten Rechnung verglichen. Die dynamischen Tarife anderer Unternehmen sind nicht hinterlegt."
       },
-      "tariffs": 283
+      "tariffs": 285
     },
     "CL": {
       "availability": "partial",
@@ -372,15 +372,15 @@
     },
     "GR": {
       "availability": "partial",
-      "checksum": "sha256:d6511a9689aa652f88e1a32b52dcf000e03516aabf961437f94e6d46af37cbcd",
+      "checksum": "sha256:7b5441b1454bfb260e915f997ff9c91b4de2911b6b2dff4b2dc3c62f0506d385",
       "path": "gr/index.json",
-      "providers": 1,
+      "providers": 2,
       "reason": "Household programmes of three suppliers, from their own pages and price lists: DEI (G1, myHome4All, Online, Enter and Maxima), HERON (Basic Home and Yellow One Home) and Protergia (the Value programmes). Where a price depends on paying on time, the plan holds that price and says so. The bill holds the supplier's energy price and monthly fixed charge and the regulated charges of a home with no hourly meter from HERON's price list of regulated charges (transmission, distribution, the renewables levy and the public service charge by the day use of four months), and needs the agreed power in kVA. Excise duty, the 0.5% special fee, VAT, the broadcasting fee and municipal charges are not in it, so a bill is lower than a real one. Night meters, programmes shown as a base charge plus a monthly adjustment, programmes priced after the month ends, dynamic hourly programmes, student programmes and every other supplier are not held. The regulator's site (raaey.gr) and the comparison site energycost.gr refuse automated requests.",
       "reason_local": {
         "language": "el",
         "text": "Οικιακά προγράμματα τριών προμηθευτών, από τις σελίδες και τους τιμοκαταλόγους τους: ΔΕΗ (Γ1, myHome4All, Online, Enter και Maxima), HERON (Basic Home και Yellow One Home) και Protergia (τα προγράμματα Value). Όπου η τιμή εξαρτάται από την εμπρόθεσμη πληρωμή, ισχύει αυτή η τιμή και το αναφέρει το όνομα. Ο λογαριασμός περιλαμβάνει την τιμή ενέργειας και το πάγιο του προμηθευτή και τις ρυθμιζόμενες χρεώσεις για παροχή χωρίς ωριαίο μετρητή από τον τιμοκατάλογο ρυθμιζόμενων χρεώσεων της HERON (σύστημα μεταφοράς, δίκτυο διανομής, ΕΤΜΕΑΡ και ΥΚΩ ανά κλίμακα τετραμήνου), και χρειάζεται τη συμφωνημένη ισχύ σε kVA. Δεν περιλαμβάνονται ο ΕΦΚ, το ειδικό τέλος 5‰, ο ΦΠΑ, το τέλος ΕΡΤ και τα δημοτικά τέλη, οπότε ένας πραγματικός λογαριασμός είναι υψηλότερος. Δεν περιλαμβάνονται νυχτερινοί μετρητές, προγράμματα με βασική χρέωση και μηνιαία προσαρμογή, προγράμματα με τιμή που ορίζεται μετά το τέλος του μήνα, δυναμικά ωριαία προγράμματα, φοιτητικά προγράμματα και οι υπόλοιποι προμηθευτές."
       },
-      "tariffs": 2
+      "tariffs": 7
     },
     "GY": {
       "availability": "partial",

@@ -4811,6 +4811,31 @@
         }
       }
     },
+    "primeo-energie": {
+      "name": "Primeo Energie",
+      "tariffs": {
+        "dynamic-basel": {
+          "name": "Primeo Dynamisch (Region Basel)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1275d86aeb7c98f969cfb9b810601f1d46f5b27f1014df6a4ec7fb65b02e9bf5",
+              "effective_from": "2027-01-01",
+              "effective_to": "2028-01-01"
+            }
+          }
+        },
+        "dynamic-gretzenbach": {
+          "name": "Primeo Dynamisch (Gretzenbach)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:35f604bfef4d175bc4afbb99d2ed1f9f296f7bd0cdaf1375f02b3a576cc7f76d",
+              "effective_from": "2027-01-01",
+              "effective_to": "2028-01-01"
+            }
+          }
+        }
+      }
+    },
     "regio-energie-amriswil-rea": {
       "name": "Regio Energie Amriswil (REA)",
       "tariffs": {

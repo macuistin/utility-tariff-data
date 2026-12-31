@@ -75,6 +75,61 @@
           }
         }
       }
+    },
+    "protergia": {
+      "name": "Protergia",
+      "tariffs": {
+        "value-balance-12m-2-0": {
+          "name": "Value Balance 12M 2.0",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:09b4b8c9eb70343043f3bf89c02b0a32714471aa9d2e37e05bdd058d171c056b",
+              "effective_from": "2026-12-31",
+              "effective_to": null
+            }
+          }
+        },
+        "value-lite-2-0": {
+          "name": "Value Lite 2.0",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:42e88450b72beb6a5860a12b6f2cf322c3072a59148a844892b56ba28be05fcb",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "value-special": {
+          "name": "Value Special (paid on time)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:61b63660cc9370430d485f7f7892c5e2b5b3f2e01bd25d40a25ab9757d42d92a",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "value-standard-2-0": {
+          "name": "Value Standard 2.0 (paid on time)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:020ab07f43a9376613d2d35720c54f7945d9f21640e65c5bfb723da074c3afe0",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "value-sure-12m-5-0": {
+          "name": "Value Sure 12M 5.0 (paid on time)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5434fb9a236774b684f5b9668befae025aba1416402cf0e83a6426d84b965f1f",
+              "effective_from": "2026-12-31",
+              "effective_to": null
+            }
+          }
+        }
+      }
     }
   }
 }

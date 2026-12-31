@@ -5,7 +5,7 @@ Last updated: 2026-12-31
 [All countries](../STATUS.md)
 
 - Coverage: partial. Grid operators' standard household tariffs are held where the regulator's figures show one rate for all hours, with energy, grid, metering, the federal levy and the municipal charge included. Where an operator prices day and night apart or by season, the tariff is held only when the operator's own tariff file gives the hours and the regulator's figures confirm it. The others are not held. Two utilities are held from their own tariff files without metering and municipal charges, so a bill priced from them is below a real bill. One tariff with a new price each quarter hour is held, Primeo Dynamisch in Region Basel and Gretzenbach, from 1 January 2027, with every charge but not checked against a real bill. The dynamic tariffs of other companies are not.
-- Held: 283 providers and 283 tariffs. 233 current, 50 upcoming, 0 ended, as of the date above.
+- Held: 284 providers and 285 tariffs. 233 current, 52 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -266,6 +266,8 @@ Last updated: 2026-12-31
 | Politische Gemeinde Wäldi, Werkbetrieb | Basic (E) + Basic (N) | import | Upcoming | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Politische Gemeinde Wigoltingen, Elektrizitätswerk | Grundpreis (E) + Grundpreis (N) | import | Current | 2026-01-01 | open | 2 | 2026-01-01 | l3867bd2dd6 |
 | Politische Gemeinde Wilen b. Wil, Elektrizitätsversorgung | Haushalt & Kleingewerbe | import | Current | 2026-01-01 | open | 2 | 2026-01-01 | lbf40c8d8de |
+| Primeo Energie | Primeo Dynamisch (Region Basel) | import | Upcoming | 2027-01-01 | 2028-01-01 | 1 | 2027-01-01 | s995552d2b4 |
+| Primeo Energie | Primeo Dynamisch (Gretzenbach) | import | Upcoming | 2027-01-01 | 2028-01-01 | 1 | 2027-01-01 | s995552d2b4 |
 | Regio Energie Amriswil (REA) | Strom Small Standard | import | Current | 2026-01-01 | open | 2 | 2026-01-01 | lb9d6a75583 |
 | Regionalwerke AG Baden | primastrom + Netz - OL7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf6640acd45 |
 | Services Industriels de Lausanne | Duo | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l41a3fe6ce5 |

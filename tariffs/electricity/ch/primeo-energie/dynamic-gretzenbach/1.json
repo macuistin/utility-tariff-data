@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "name": "Primeo Dynamisch (Gretzenbach)",
+  "provider": "Primeo Energie",
+  "min_term_months": 12,
+  "effective_from": "2027-01-01",
+  "effective_to": "2028-01-01",
+  "source": {
+    "id": "s995552d2b4",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "base": {
+            "amount": "6",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          },
+          "concession": {
+            "amount": "0.01",
+            "kind": "per_kwh"
+          },
+          "energy_and_grid": {
+            "kind": "series_energy",
+            "series": "primeo_dynamic"
+          },
+          "metering": {
+            "amount": "4",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          },
+          "power_reserve": {
+            "amount": "0.0017",
+            "kind": "per_kwh"
+          },
+          "renewables_levy": {
+            "amount": "0.023",
+            "kind": "per_kwh"
+          },
+          "solidarity_costs": {
+            "amount": "0.0019",
+            "kind": "per_kwh"
+          },
+          "system_services": {
+            "amount": "0.0019",
+            "kind": "per_kwh"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Dynamic"
+    }
+  ],
+  "areas": {
+    "elag": {
+      "label": "Gretzenbach",
+      "rates": {
+        "Dynamic": "0"
+      },
+      "standing": "0"
+    }
+  }
+}
