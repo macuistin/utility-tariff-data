@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "Regulated electricity tariff",
+  "provider": "SP Group",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l8c15a50b31",
+    "url": "https://powercompare.org/country/sg/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.3068"
+      },
+      "standing": "0"
+    }
+  }
+}

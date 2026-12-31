@@ -134,7 +134,11 @@
       "supplier_page": "https://www.fluvius.be/nl/factuur-en-tarieven",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:200643ca8c4dfb24d8b93c99c5c5a8876d0defa5edf107034526e2de4e561b08",
@@ -147,14 +151,18 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:e06306edfa634613b77c1d88ae0d1966aefd77ed2a2c3cd4805505490fb95c4f",
+              "checksum": "sha256:54aae279992ad1876e0a717c993f1d98c5e59167b4343877db37ecee024e376e",
               "effective_from": "2027-01-01",
               "effective_to": "2028-01-01"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:99b5f1166a1d9c447ed43bf55ce8d1f19896614cb4362d6e638de9a11129574d",
@@ -167,9 +175,19 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:ed8994c45e362fa2340c82a9a7e32a12e7d351602db4f272cf8c4641b2aa1c6e",
+              "checksum": "sha256:c7de48588b679188e044c9ce11587aff643a9a5a2a2065688fde1b779ecf5562",
               "effective_from": "2027-01-01",
-              "effective_to": "2028-01-01"
+              "effective_to": "2028-01-01",
+              "superseded_by": 4
+            },
+            "4": {
+              "checksum": "sha256:626c9e334dcd7c4ae45cb963befe2d707567102249ee3cb858bd3d8c8c88d983",
+              "corrects": 3,
+              "effective_from": "2027-01-01",
+              "effective_to": "2028-01-01",
+              "forms": {
+                "2": "sha256:dcc09489b1c73335260e4d224072a0d868923e27524b1cefeaeeeca0b32987d8"
+              }
             }
           }
         }
@@ -180,7 +198,11 @@
       "supplier_page": "https://www.fluvius.be/nl/factuur-en-tarieven",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:cd5d779f76e14e15c0840ebb1eb6ea91784191561859133b7297a0cd428445a9",
@@ -193,14 +215,18 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:2bcfecdb02e90926383cc04080c1fd96b7a84d4cb3de9dc3f42b992ae024a4b6",
+              "checksum": "sha256:c753f4235967ea30682376a5e7b4fa4a7d56de1e3f87a3ed0a812320a78a1533",
               "effective_from": "2027-01-01",
               "effective_to": "2028-01-01"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:956e03bef71658060872206365eff9c09c1bc02f384587d71f345ececaa16c4d",
@@ -213,9 +239,19 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:f26efbbf73a39c00695339d53078c0f0d65a6e8466c12a5308c53f31af1ed8ce",
+              "checksum": "sha256:8637d8980683f23b3c477150c6b71bf898efcf94fac850764d673fdd4288f70e",
               "effective_from": "2027-01-01",
-              "effective_to": "2028-01-01"
+              "effective_to": "2028-01-01",
+              "superseded_by": 4
+            },
+            "4": {
+              "checksum": "sha256:6b9efc41848af2ab74755cae55b3514c18494e7be84aaf226f69ca86b995acfc",
+              "corrects": 3,
+              "effective_from": "2027-01-01",
+              "effective_to": "2028-01-01",
+              "forms": {
+                "2": "sha256:825a7222bf90f18198a16a6a8ac39e0df1d97febf3853f737764ebd5afff847b"
+              }
             }
           }
         }
@@ -226,7 +262,11 @@
       "supplier_page": "https://www.fluvius.be/nl/factuur-en-tarieven",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:9b2f7dbbd0633c18b68b2256abeff1514d9ea14d4bd09c9f9dc8d9f6c3100b0b",
@@ -239,14 +279,18 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:1f679a49364c3e1fbbd3b8ef27208f96bfe8a58715722260f6dd7bf259bd0513",
+              "checksum": "sha256:9943ef790ed035aa845ae46e0332f51ddc326414ccb57f95b53fc07100932ffd",
               "effective_from": "2027-01-01",
               "effective_to": "2028-01-01"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:4b459a1053fd7c2b711124a083ed39bce86ca2032f47249e554c3f70ca724222",
@@ -259,9 +303,19 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:a7dea068d1fca5c8a9f01df82e7607274b25d6fd25fc5433a7469dfd877574ba",
+              "checksum": "sha256:c4c37042900e8c3ad2e1cdb7aa19439f111a9514f2ceae599569d12ada270324",
               "effective_from": "2027-01-01",
-              "effective_to": "2028-01-01"
+              "effective_to": "2028-01-01",
+              "superseded_by": 4
+            },
+            "4": {
+              "checksum": "sha256:d0926d842c01ed092d46b92afc521533922967ba150b72acd9eea1b9e9a8e401",
+              "corrects": 3,
+              "effective_from": "2027-01-01",
+              "effective_to": "2028-01-01",
+              "forms": {
+                "2": "sha256:d5a7f130fc9765528cf6a158fbf2ad705a52c48a3a880eda49281576dedf9c53"
+              }
             }
           }
         }
@@ -272,7 +326,11 @@
       "supplier_page": "https://www.fluvius.be/nl/factuur-en-tarieven",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:395d331eb927fc9775f18e30d08059e361936794a188099b37d7cbef1aba87ce",
@@ -285,14 +343,18 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:a63d5561ed4fc75639b2adff7b10b63e7236b1c21476afd148c0eb4378c572e8",
+              "checksum": "sha256:1be80b0132b690ee1546da8c21456148048b88cd8622db843523eb5bbf709390",
               "effective_from": "2027-01-01",
               "effective_to": "2028-01-01"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:d3bd43049895a7aa2ff326ec70edda2b6e47cd7113a775f6445a764841e0ef30",
@@ -305,9 +367,19 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:7f0ee6bddf3bbb4c1af3f56a458565be7038c194ca085c7808e0eb868ca89d75",
+              "checksum": "sha256:f32200c8d1a8b27a2ad1b5dcbe86e56a0760fe247aa92345003e4123c2424333",
               "effective_from": "2027-01-01",
-              "effective_to": "2028-01-01"
+              "effective_to": "2028-01-01",
+              "superseded_by": 4
+            },
+            "4": {
+              "checksum": "sha256:3b9d23f6c987973d8aa08789b3c7172e671a4eef9cc940ae82e56e6b2f9b22d1",
+              "corrects": 3,
+              "effective_from": "2027-01-01",
+              "effective_to": "2028-01-01",
+              "forms": {
+                "2": "sha256:ac8e0b59431263bf6251efc8a15a0f3c63426f6b79da8922ed6193ce91578aa0"
+              }
             }
           }
         }
@@ -318,7 +390,11 @@
       "supplier_page": "https://www.fluvius.be/nl/factuur-en-tarieven",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:d969a6ed22ed4f0c8213d6a56b651fe45fc4c6ea5926ffa6e2d686daf9832425",
@@ -331,14 +407,18 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:8b985e4e1c261edd36e72276103039f33e6592c279775de9f753be833938dbff",
+              "checksum": "sha256:3d836004f558440074c1d8370cd06223f48d3175b9ccdc2256c2576c2fd7123b",
               "effective_from": "2027-01-01",
               "effective_to": "2028-01-01"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:ff2afa6072b7165c028fcdd3c55d8ea998ccc0ae85b71800ad6e4d5b2676f76e",
@@ -351,9 +431,19 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:721efb9a07438f229417f515dc7a13b0f44e41e63550e61245d6b92f95aab217",
+              "checksum": "sha256:a6979612e60ed3c38ca11355981cc9f6b0ff8313f8089ee14a910038587357c4",
               "effective_from": "2027-01-01",
-              "effective_to": "2028-01-01"
+              "effective_to": "2028-01-01",
+              "superseded_by": 4
+            },
+            "4": {
+              "checksum": "sha256:37a947ae1551e09f7616c9b71741773f2c00070447df8a2760c6bf0c522805de",
+              "corrects": 3,
+              "effective_from": "2027-01-01",
+              "effective_to": "2028-01-01",
+              "forms": {
+                "2": "sha256:be95c1c379cfc75c791a5b8c3c02446d7c7f512011fcb54ab8a76ae4ae53460e"
+              }
             }
           }
         }
@@ -364,7 +454,11 @@
       "supplier_page": "https://www.fluvius.be/nl/factuur-en-tarieven",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:cbff8531d8d2285349786b18b0b9d9ca811ae7d26be09bc09f8132bede95be85",
@@ -377,14 +471,18 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:58c9c3ec78bb1892025bfdfc0a95768839d9509a8b90fbfcc8a46619791dcbec",
+              "checksum": "sha256:72d3a55ab690b2047315395f25ec2f93c02bcea9c10edbc4c745511246a72551",
               "effective_from": "2027-01-01",
               "effective_to": "2028-01-01"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:adaffe11b38a4e3b347c17f2a6f0d9fe7ecb3c8eb8589d7f19d44040455b3e81",
@@ -397,9 +495,19 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:60306989c236de9d3cf993c774167047db2c5641630bd5fb595d1e2a865634cc",
+              "checksum": "sha256:d63e5f8b57db16bc3aff3a5d9684001b730f7c6d2ccfd9b3229ea0c426e635d6",
               "effective_from": "2027-01-01",
-              "effective_to": "2028-01-01"
+              "effective_to": "2028-01-01",
+              "superseded_by": 4
+            },
+            "4": {
+              "checksum": "sha256:77f19f851df2837c1f4483a5ea680fe70a35d4607810b563fb04332e9c14b1c7",
+              "corrects": 3,
+              "effective_from": "2027-01-01",
+              "effective_to": "2028-01-01",
+              "forms": {
+                "2": "sha256:da90625b55c92d6f8a56fdc63422742a84f0a7601c4bd10f7ef750c116e00670"
+              }
             }
           }
         }
@@ -410,7 +518,11 @@
       "supplier_page": "https://www.fluvius.be/nl/factuur-en-tarieven",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:3b4f8c78f7a43c3581ea91dedf59d8a2a84977fbe34a10377b2adfa8f393ff73",
@@ -423,14 +535,18 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:522e9f207b89ac48a8a95b2c9c17d488b4db32ca423f0e0781a3691f37fad9d1",
+              "checksum": "sha256:00019dd3f31ddf0b120a4bb45041e10356ac504ad2f8f418ab9c6db6cec03c99",
               "effective_from": "2027-01-01",
               "effective_to": "2028-01-01"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:581bf30efb64d5627b2922e9e1c31b3354624605177ca764503d55c83886c6a3",
@@ -443,9 +559,19 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:5c7188efe2a00e2ea912880f7c48a0ad0388b5d366bb01478ebafd275f97a288",
+              "checksum": "sha256:23225bb76facaa0d393661184f4b99b0d8e5bbc9fcc24fd84609b6c2b37bcc8c",
               "effective_from": "2027-01-01",
-              "effective_to": "2028-01-01"
+              "effective_to": "2028-01-01",
+              "superseded_by": 4
+            },
+            "4": {
+              "checksum": "sha256:a203700abba899995680eaaf1b4683aebf9b034773c458342c20ad78beae42c3",
+              "corrects": 3,
+              "effective_from": "2027-01-01",
+              "effective_to": "2028-01-01",
+              "forms": {
+                "2": "sha256:4d35847638e62d01cfe3edc93427ab03bb8f688676328146c364832eeb3a215d"
+              }
             }
           }
         }
@@ -456,7 +582,11 @@
       "supplier_page": "https://www.fluvius.be/nl/factuur-en-tarieven",
       "tariffs": {
         "distributienet-analoge-meter": {
+          "component": "network",
           "name": "Distributienettarief, analoge meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:a0bbd02741def33752c18f2bbd88313283717e5022decdd821b4a3a65704a686",
@@ -469,14 +599,18 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:ae18a75697d47e9a55a82771d1102f7b02e82c5953c1c99da10f53cdeebc1075",
+              "checksum": "sha256:9822a98f6b6a3b1d7de36bdd7302aa68d0d337c54dad808453309bfeae8d859c",
               "effective_from": "2027-01-01",
               "effective_to": "2028-01-01"
             }
           }
         },
         "distributienet-digitale-meter": {
+          "component": "network",
           "name": "Distributienettarief, digitale meter",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:ad7107ebbd054818752025a0acc8326b8f9ef5ba625553f72823c08536d13cd2",
@@ -489,9 +623,19 @@
               "effective_to": "2027-01-01"
             },
             "3": {
-              "checksum": "sha256:1d9e722ce2bca8c0b552e5605d29175781fa13a30875a755b6c906c00d1d7d4c",
+              "checksum": "sha256:49ca0a24fc7ed407962385bb8c5162d3be703b4f04b0080a76f12f64608a1002",
               "effective_from": "2027-01-01",
-              "effective_to": "2028-01-01"
+              "effective_to": "2028-01-01",
+              "superseded_by": 4
+            },
+            "4": {
+              "checksum": "sha256:1c15ea2606cf7cd9d673fa5098c904ab4b30c9e4679e72844a8417dfb76a02d3",
+              "corrects": 3,
+              "effective_from": "2027-01-01",
+              "effective_to": "2028-01-01",
+              "forms": {
+                "2": "sha256:e294bf3c66f3c7361bab994867f68858c0ca9033a1c7faa441522fcc402851a8"
+              }
             }
           }
         }
