@@ -75,6 +75,9 @@
         "zeker-vast": {
           "component": "supply",
           "name": "Zeker & Vast",
+          "regions": [
+            "BE-VLG"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:07d6a20c680f5a54cc3eb018f6cb27a0d5de013a83ba8e5ff26673bf1ca19437",
@@ -84,6 +87,11 @@
             "2": {
               "checksum": "sha256:9cae04839f7f90c40d88d7a08e72ad2fc3377a11e7799e8e7c90fadbe1d54f12",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
+            },
+            "3": {
+              "checksum": "sha256:d82b0343b31fa5a4d8e6e8feff3ea7783494ff52fc6004a8170a3824b7d6c4a6",
+              "effective_from": "2026-12-31",
               "effective_to": null
             }
           }
@@ -556,6 +564,11 @@
         "elektriciteit-vast": {
           "component": "supply",
           "name": "Elektriciteit Vast",
+          "regions": [
+            "BE-BRU",
+            "BE-VLG",
+            "BE-WAL"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:51bd855ea277f1ba37c89aae9af3c627e7f1eb8b8e3654d4f25efefea23bcd93",
@@ -565,6 +578,11 @@
             "2": {
               "checksum": "sha256:59f68f87f81ec0bce516cb635d2c7290b69f739aada595ec34835f2081b158ef",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
+            },
+            "3": {
+              "checksum": "sha256:a6d63e529d74ee511c991f20e5a72f6031e56188f96dd4af31b4e8f73920fa49",
+              "effective_from": "2026-12-31",
               "effective_to": null
             }
           }
@@ -572,6 +590,11 @@
         "mycomfort-vast": {
           "component": "supply",
           "name": "myComfort Vast",
+          "regions": [
+            "BE-BRU",
+            "BE-VLG",
+            "BE-WAL"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:e04dbe9f92499698e2287071328a64fdc703dbb0509f15925c3ddc12cf484da7",
@@ -581,6 +604,11 @@
             "2": {
               "checksum": "sha256:ff399fe595c39a0a03cfabb7f975fe52beee466d541b3ebf7fe149382cc38255",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
+            },
+            "3": {
+              "checksum": "sha256:f2968ff3244cedd77d1cbcca7e2df0a7671b72fccd21354464a16286a3b5adc2",
+              "effective_from": "2026-12-31",
               "effective_to": null
             }
           }
@@ -588,6 +616,11 @@
         "myessential-vast": {
           "component": "supply",
           "name": "myEssential Vast",
+          "regions": [
+            "BE-BRU",
+            "BE-VLG",
+            "BE-WAL"
+          ],
           "revisions": {
             "1": {
               "checksum": "sha256:a8723fd31f1cb0439e54681709ea056ab8374f11f402b28270a1d99a4daec9b1",
@@ -597,6 +630,11 @@
             "2": {
               "checksum": "sha256:ba80ded68d53634f59c013efbc295c7e1695992e8cce7b8f7067fe475967520e",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-31"
+            },
+            "3": {
+              "checksum": "sha256:3f1c2ae44b585fca0c5cd474a2045d9dab0ed220f33c4d0f1296822ff72d968e",
+              "effective_from": "2026-12-31",
               "effective_to": null
             }
           }

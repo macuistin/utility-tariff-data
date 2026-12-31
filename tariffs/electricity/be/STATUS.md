@@ -9,7 +9,7 @@ Last updated: 2026-12-31
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Elegant | Zeker & Vast | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | l415874812e |
+| Elegant | Zeker & Vast | import | Current | 2026-11-01 | open | 3 | 2026-12-31 | l415874812e |
 | Eneco | Zon & Wind Fix One | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | l91264f2b33 |
 | Fluvius Antwerpen (network operator) | Distributienettarief, analoge meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-12-31 | sd086dac118 |
 | Fluvius Antwerpen (network operator) | Distributienettarief, digitale meter | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-12-31 | sd086dac118 |
@@ -31,6 +31,6 @@ Last updated: 2026-12-31
 | Mega | Online Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lbbbe981651 |
 | Mega | Smart Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lbbbe981651 |
 | Mega | Zen Fixed | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lbbbe981651 |
-| TotalEnergies | Elektriciteit Vast | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lb0b8aa5448 |
-| TotalEnergies | myComfort Vast | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lb0b8aa5448 |
-| TotalEnergies | myEssential Vast | import | Current | 2026-11-01 | open | 2 | 2026-12-01 | lb0b8aa5448 |
+| TotalEnergies | Elektriciteit Vast | import | Current | 2026-11-01 | open | 3 | 2026-12-31 | lb0b8aa5448 |
+| TotalEnergies | myComfort Vast | import | Current | 2026-11-01 | open | 3 | 2026-12-31 | lb0b8aa5448 |
+| TotalEnergies | myEssential Vast | import | Current | 2026-11-01 | open | 3 | 2026-12-31 | lb0b8aa5448 |
