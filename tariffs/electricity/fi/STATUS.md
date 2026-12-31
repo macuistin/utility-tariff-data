@@ -1,4 +1,4 @@
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 # Finland: electricity tariff status
 
@@ -42,8 +42,8 @@ Last updated: 2026-12-30
 | Hehku Energia | Hehku PÖRSSI - MARGINAALI VAIN 0,26 SNT/KWH JA PERUSMAKSU 0€ ENSIMMÄISET 4 KK! (open-ended) | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | s5d2ab16a24 |
 | Hehku Energia | Hehku Spot (open-ended) | import | Current | 2026-03-04 | open | 1 | 2026-03-04 | s5d2ab16a24 |
 | Helen | Basic Electricity, continuous, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | lf46192489d |
-| Helen | Fixed-term Basic Electricity, 1 year, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 3 | 2026-12-24 | lf46192489d |
-| Helen | Fixed-term Basic Electricity, 2 years, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 3 | 2026-12-24 | lf46192489d |
+| Helen | Fixed-term Basic Electricity, 1 year, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 4 | 2026-12-31 | lf46192489d |
+| Helen | Fixed-term Basic Electricity, 2 years, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 4 | 2026-12-31 | lf46192489d |
 | Helen | Fixed-term Basic Electricity, 6 months, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 2 | 2026-12-15 | lf46192489d |
 | Helen | Markkinahintasähkö (open-ended) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s5d2ab16a24 |
 | Helen | Pörssisähkö (open-ended) | import | Current | 2025-10-02 | open | 1 | 2025-10-02 | s5d2ab16a24 |
