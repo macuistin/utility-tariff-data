@@ -1,4 +1,4 @@
-Last updated: 2026-12-24
+Last updated: 2026-12-31
 
 # Norway: electricity tariff status
 
@@ -340,9 +340,9 @@ Last updated: 2026-12-24
 | Smart Energi | Spot Time | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Smart Energi | Varmepumpestrøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Sodvin AS | Fastpris 1 år | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l1cf94b0707 |
-| Sodvin AS | Fastprisavtale Private NO3 12 mnd | import | Current | 2026-11-23 | open | 5 | 2026-12-21 | l1cf94b0707 |
+| Sodvin AS | Fastprisavtale Private NO3 12 mnd | import | Current | 2026-11-23 | open | 6 | 2026-12-28 | l1cf94b0707 |
 | Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Ended | 2026-11-23 | 2026-12-07 | 2 | 2026-12-01 | l1cf94b0707 |
-| Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Current | 2026-12-07 | open | 3 | 2026-12-21 | l1cf94b0707 |
+| Sodvin AS | Fastprisavtale Private NO3 6 mnd | import | Current | 2026-12-07 | open | 4 | 2026-12-28 | l1cf94b0707 |
 | Sodvin AS | Sodvin Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Sodvin AS | VIP timespot  | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | SØR AURDAL ENERGI AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
@@ -356,7 +356,7 @@ Last updated: 2026-12-24
 | Strøyma AS | Strøyma TimeSpot med Solkonto (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6038efe539 |
 | Sunndal Energi AS | Sunndal fastpris 1 år | import | Current | 2026-08-31 | 2027-06-12 | 1 | 2026-08-31 | l1cf94b0707 |
 | Sunndal Energi AS | Sunndal Timespot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
-| Sunndal Energi AS | Sunndal variabel pris | import | Current | 2026-11-24 | open | 3 | 2026-12-16 | l6038efe539 |
+| Sunndal Energi AS | Sunndal variabel pris | import | Current | 2026-11-24 | open | 4 | 2026-12-31 | l6038efe539 |
 | Svorka AS | Buvik IL Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Svorka AS | Ranheim strøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1cf94b0707 |
 | Svorka AS | Solkonto Privat (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l1cf94b0707 |
