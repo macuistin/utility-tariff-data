@@ -9,14 +9,14 @@ Last updated: 2027-01-01
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ZSE | DomovKlasik (DD2) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc3f52dfb90 |
+| ZSE | DomovKlasik (DD2) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s6b6aee0417 |
 | ZSE | DomovKlasik (DD2), SSD distribution D1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld5cb2fe825 |
 | ZSE | DomovKlasik (DD2), SSD distribution D2 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld5cb2fe825 |
 | ZSE | DomovKlasik (DD2), VSD distribution D1 | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l8add0a6eef |
 | ZSE | DomovKlasik (DD2), VSD distribution D2 | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l8add0a6eef |
 | ZSE | DomovKlasik (DD2), ZSD distribution D1 | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lc670f2e444 |
 | ZSE | DomovKlasik (DD2), ZSD distribution D2 | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lc670f2e444 |
-| ZSE | DomovMini (DD1) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lc3f52dfb90 |
+| ZSE | DomovMini (DD1) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s6b6aee0417 |
 | ZSE | DomovMini (DD1), SSD distribution D1 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld5cb2fe825 |
 | ZSE | DomovMini (DD1), SSD distribution D2 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld5cb2fe825 |
 | ZSE | DomovMini (DD1), VSD distribution D1 | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l8add0a6eef |

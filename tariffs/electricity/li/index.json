@@ -41,12 +41,20 @@
       "supplier_page": "https://www.lkw.li/angebot-und-leistungen/strom-und-waerme/stromtarife.html",
       "tariffs": {
         "household-lkwclassic-single": {
-          "name": "Household under 10,000 kWh, LKWclassic single tariff",
+          "name": "Household, LKWclassic single tariff",
           "revisions": {
             "1": {
               "checksum": "sha256:515bf8282eef881ea811e384fbd697ae1daa9020a60503f6bdcfad61c48ed26c",
               "effective_from": "2026-01-01",
-              "effective_to": null
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:939001314cbe39a5dc8c083594ff3c2800958f46794c4170b3730b89fa2c45ff",
+              "effective_from": "2027-01-01",
+              "effective_to": null,
+              "forms": {
+                "2": "sha256:00cfb2cad909ba02bc23d2879a56ba327b059dfb5c6e600f83f899a229422b83"
+              }
             }
           }
         }

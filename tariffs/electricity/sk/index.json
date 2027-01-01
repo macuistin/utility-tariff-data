@@ -41,12 +41,16 @@
       "supplier_page": "https://www.zse.sk/produkty/elektrina",
       "tariffs": {
         "domov-klasik": {
-          "component": "supply",
           "name": "DomovKlasik (DD2)",
           "revisions": {
             "1": {
               "checksum": "sha256:f14368c813b4318fcb4c92f1ba095db749e7c700abc49d39d384a458a2328061",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:9721011e72542c8e86d7d2170bd72af4f41209726d0c9b610c929982dd68fafb",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -112,12 +116,16 @@
           }
         },
         "domov-mini": {
-          "component": "supply",
           "name": "DomovMini (DD1)",
           "revisions": {
             "1": {
               "checksum": "sha256:04207e76af87f3974523d91968f324e794fc1199c1aa16c216bebd6bb9b95e5b",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:1665f3c661502b33fd482eb9e7b60e8a75ac7188d679e0bdddd55f077b654ddb",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
