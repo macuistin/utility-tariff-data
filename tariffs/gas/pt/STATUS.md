@@ -28,8 +28,8 @@ Last updated: 2027-01-01
 | Endesa | Quero+ Gás + Plano Amigo (DD) | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |
 | Endesa | Quero+ Gás (DD) | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
 | Endesa | Quero+ Gás + Plano Amigo (DD) | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
-| Endesa | Quero+ Gás (FD) | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
-| Endesa | Quero+ Gás + Plano Amigo (FD) | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
+| Endesa | Quero+ Gás (FD + DD) | import | Current | 2026-10-15 | open | 3 | 2027-01-01 | l728aa6e576 |
+| Endesa | Quero+ Gás + Plano Amigo (FD + DD) | import | Current | 2026-10-15 | open | 3 | 2027-01-01 | l728aa6e576 |
 | Endesa | Quero+ Gás (FD + DD) | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
 | Endesa | Quero+ Gás + Plano Amigo (FD + DD) | import | Current | 2026-10-15 | open | 2 | 2026-12-03 | l728aa6e576 |
 | Endesa | Tarifa Aniversário | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | l728aa6e576 |

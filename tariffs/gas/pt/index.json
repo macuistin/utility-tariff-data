@@ -370,7 +370,7 @@
           }
         },
         "end-07": {
-          "name": "Quero+ Gás (FD)",
+          "name": "Quero+ Gás (FD + DD)",
           "revisions": {
             "1": {
               "checksum": "sha256:abf65e50150d72bf163885224f4d4d4b75e6abace668c62be0ffba2a6e8477f6",
@@ -380,12 +380,17 @@
             "2": {
               "checksum": "sha256:176cb69e7658b95abc15cf09d5f345a197bb79327bd060a165d8e8e267888e05",
               "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "3": {
+              "checksum": "sha256:a5c1c2fb8213a0d91b7ec726714c8e049c66d2f85625c642ae233d3f1164996b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
         },
         "end-08": {
-          "name": "Quero+ Gás + Plano Amigo (FD)",
+          "name": "Quero+ Gás + Plano Amigo (FD + DD)",
           "revisions": {
             "1": {
               "checksum": "sha256:56d22ed68726231ad763cae5ca53ec4779de389befa916ea44e7a993964dfcd1",
@@ -395,6 +400,11 @@
             "2": {
               "checksum": "sha256:f164d9d9d55bf15aac37028d1bfa7d0c1f28f10be02f9411f3ba22931cca9c9b",
               "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "3": {
+              "checksum": "sha256:edb758a5aea941fcd8ba52f57bf4f2f47115bd4e8daaac3a34b0fd05fd700ca5",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
