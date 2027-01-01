@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Gas natural residencial, estrato 4",
+  "provider": "EPM",
+  "service": "gas",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sec64d18905",
+    "url": "https://powercompare.org/country/co/gas/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "fixed": {
+          "amount": "4413.89",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        },
+        "use": {
+          "amount": "348.054315",
+          "kind": "per_kwh",
+          "round": "none"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Gas"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Gas": "348.054315"
+      },
+      "standing": "0"
+    }
+  }
+}
