@@ -1,4 +1,4 @@
-Last updated: 2026-12-25
+Last updated: 2027-01-01
 
 # Honduras: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-12-25
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Empresa Nacional de Energía Eléctrica | Residential | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | se43b2b88a4 |
+| Empresa Nacional de Energía Eléctrica | Residential | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | se43b2b88a4 |
