@@ -11,11 +11,23 @@
     },
     "BE": {
       "availability": "partial",
-      "checksum": "sha256:6ecaa053554b1f9a53b66bb5ed98cfcce522ce94ceba7a30e5f527f385384d12",
+      "checksum": "sha256:4280588572e55e00f261add7405c7a83298322a2e57f14184535febb54cc3269",
       "path": "be/index.json",
       "providers": 1,
       "reason": "The household water tariff of VIVAQUA, the one operator of the Brussels-Capital Region, with its supply and sanitation parts together and VAT included. The social intervention is not held. The Flemish and Walloon operators are not held yet.",
       "tariffs": 1
+    },
+    "CO": {
+      "availability": "partial",
+      "checksum": "sha256:c92cc010940fdd203a3ee5dbbae4ce7e2d9f9d10a48cf881f4c07d6170fd94b1",
+      "path": "co/index.json",
+      "providers": 0,
+      "reason": "The household water and wastewater prices of EPM for Medellín and eleven towns around it, one plan for each town and residential class (estrato). Classes 1 to 3 pay a lower price up to the basic consumption, 13 m3 a month, or 11 m3 in Rionegro and El Retiro. Other Colombian water companies and business use are not held.",
+      "reason_local": {
+        "language": "es",
+        "text": "Los precios de acueducto y alcantarillado residencial de EPM para Medellín y once municipios cercanos, un plan por municipio y estrato. Los estratos 1 a 3 pagan un precio menor hasta el consumo básico, de 13 m3 al mes, o de 11 m3 en Rionegro y El Retiro. No se incluyen otras empresas de acueducto colombianas ni el uso no residencial."
+      },
+      "tariffs": 0
     },
     "GB": {
       "availability": "partial",

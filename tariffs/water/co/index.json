@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "country": "CO",
+  "currency": "COP",
+  "timezone": "America/Bogota",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "The household water and wastewater prices of EPM for Medellín and eleven towns around it, one plan for each town and residential class (estrato). Classes 1 to 3 pay a lower price up to the basic consumption, 13 m3 a month, or 11 m3 in Rionegro and El Retiro. Other Colombian water companies and business use are not held.",
+  "reason_local": {
+    "language": "es",
+    "text": "Los precios de acueducto y alcantarillado residencial de EPM para Medellín y once municipios cercanos, un plan por municipio y estrato. Los estratos 1 a 3 pagan un precio menor hasta el consumo básico, de 13 m3 al mes, o de 11 m3 en Rionegro y El Retiro. No se incluyen otras empresas de acueducto colombianas ni el uso no residencial."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "units": {
+    "water": {
+      "display": "m3"
+    }
+  },
+  "providers": {}
+}

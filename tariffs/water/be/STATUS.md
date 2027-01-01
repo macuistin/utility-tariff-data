@@ -1,4 +1,4 @@
-Last updated: 2026-12-15
+Last updated: 2027-01-01
 
 # Belgium: water tariff status
 
@@ -7,4 +7,4 @@ Last updated: 2026-12-15
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| VIVAQUA | Domestic linear rate, Brussels-Capital Region | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | se24e04ff58 |
+| VIVAQUA | Domestic linear rate, Brussels-Capital Region | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | se24e04ff58 |

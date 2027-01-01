@@ -21,6 +21,18 @@
       },
       "tariffs": 2
     },
+    "CO": {
+      "availability": "partial",
+      "checksum": "sha256:ec75b0d8e84b7ca6ef9e6e370f0a3b21209dad71eb93bf451ba50d2d5561f2bd",
+      "path": "co/index.json",
+      "providers": 0,
+      "reason": "The household natural gas prices of EPM for Medellín and its region, one plan for each residential class (estrato). Classes 1 and 2 pay a lower price for the first 20 m3 a month. The prices change every month and the list has no tax line. Other Colombian gas companies and business use are not held.",
+      "reason_local": {
+        "language": "es",
+        "text": "Los precios del gas natural residencial de EPM para Medellín y su región, un plan por estrato. Los estratos 1 y 2 pagan un precio menor por los primeros 20 m3 al mes. Los precios cambian cada mes y la lista no incluye impuestos. No se incluyen otras empresas de gas colombianas ni el uso no residencial."
+      },
+      "tariffs": 0
+    },
     "DK": {
       "availability": "partial",
       "checksum": "sha256:33f8df0b271f93b45ba15c4ba18908f79227c4a5f09696c7e8e2b8102382a386",
@@ -66,7 +78,7 @@
     },
     "HR": {
       "availability": "partial",
-      "checksum": "sha256:b01e2670f2173e76a7d54c8f41b1d19ab3e3c34013f411846460ec9141b3221d",
+      "checksum": "sha256:3ad5671158e1cf076ef5a1a48e486ce88594ccaee7f7c59f0faec10eee8bcee1",
       "path": "hr/index.json",
       "providers": 1,
       "reason": "The public service gas supply price set by the regulator (HERA) for households, in each of the distribution areas, for each of the twelve tariff models by yearly use. Each tariff model is a tariff and each distribution area an area. The price per kWh is the end price without VAT: the price of gas, the distribution cost and the supply cost. The fixed monthly fee includes the extra charge for a dwelling. VAT is the reduced rate on gas, which the government has extended to 31 March 2027. The government's subsidy of the end price per kWh in each area is not held, so a bill is above what households pay. Gas offers on the free market are not held.",

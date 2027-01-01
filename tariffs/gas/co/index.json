@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "country": "CO",
+  "currency": "COP",
+  "timezone": "America/Bogota",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "The household natural gas prices of EPM for Medellín and its region, one plan for each residential class (estrato). Classes 1 and 2 pay a lower price for the first 20 m3 a month. The prices change every month and the list has no tax line. Other Colombian gas companies and business use are not held.",
+  "reason_local": {
+    "language": "es",
+    "text": "Los precios del gas natural residencial de EPM para Medellín y su región, un plan por estrato. Los estratos 1 y 2 pagan un precio menor por los primeros 20 m3 al mes. Los precios cambian cada mes y la lista no incluye impuestos. No se incluyen otras empresas de gas colombianas ni el uso no residencial."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "units": {
+    "gas": {
+      "as_of": "2027-01-01",
+      "display": "m3",
+      "kwh_per_m3": "10.973",
+      "source": "https://app.upme.gov.co/Calculadora_Emisiones1/new/Informe_Final_FECOC_Correcciones_UPME_FunNatura.pdf"
+    }
+  },
+  "providers": {}
+}
