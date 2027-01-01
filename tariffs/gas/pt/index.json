@@ -59,6 +59,7 @@
       "tariffs": {
         "audax-06": {
           "name": "TOP T1 - Fixo de 12 meses",
+          "replaced_by": "audax-renovables/audax-12",
           "revisions": {
             "1": {
               "checksum": "sha256:63117f57d7a2c2317dfd919cc2e05b925e0e8d2a16cad2049431c05698427ea8",
@@ -71,14 +72,15 @@
               "effective_to": "2026-12-14"
             },
             "3": {
-              "checksum": "sha256:8258ff47ed8b1886cf7eaab39595b7f3f63ef129c95efc2762df623a607f3dd4",
+              "checksum": "sha256:63b23abe08d3f2896a17db35696d8b1dadade7a0cfa4141ae23c1f5f58d0be06",
               "effective_from": "2026-12-14",
-              "effective_to": null
+              "effective_to": "2026-12-28"
             }
           }
         },
         "audax-07": {
           "name": "TOP T2 - Fixo de 12 meses",
+          "replaced_by": "audax-renovables/audax-14",
           "revisions": {
             "1": {
               "checksum": "sha256:9f756240c0de88d6a246e7f6c94f57fa091903fdc6b96cae1e26a47257c3eaea",
@@ -91,14 +93,15 @@
               "effective_to": "2026-12-14"
             },
             "3": {
-              "checksum": "sha256:df75304733e43c84e7b6631e815abd1159528c4459943120ff872b67e7c0825a",
+              "checksum": "sha256:25c5b7bf9e15e1e2d74fa2cd115587f710e39e07e9ded3978996e09f2dbb9475",
               "effective_from": "2026-12-14",
-              "effective_to": null
+              "effective_to": "2026-12-28"
             }
           }
         },
         "audax-08": {
           "name": "TOP T3 - Fixo de 12 meses",
+          "replaced_by": "audax-renovables/audax-16",
           "revisions": {
             "1": {
               "checksum": "sha256:00951096a74e53757ed6e3b3a0f9e99387c69e9b30a61c70630288a15aaf78af",
@@ -111,8 +114,41 @@
               "effective_to": "2026-12-14"
             },
             "3": {
-              "checksum": "sha256:6e02a2ec373e4c4833b64844acce65db853541e2eb6b50ee6b9ef1654b523443",
+              "checksum": "sha256:51c3e8a4bef81eb1eb12904403743addfc1e65b0b97a7dd51eafc11e68725f57",
               "effective_from": "2026-12-14",
+              "effective_to": "2026-12-28"
+            }
+          }
+        },
+        "audax-12": {
+          "name": "TOP T1 - Fixo de 12 meses",
+          "replaces": "audax-renovables/audax-06",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3834b406d5bd2e4c554148e0b3f8752a9a3b26674036e90119a627f6476082f6",
+              "effective_from": "2026-12-28",
+              "effective_to": null
+            }
+          }
+        },
+        "audax-14": {
+          "name": "TOP T2 - Fixo de 12 meses",
+          "replaces": "audax-renovables/audax-07",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f959187a244c1fa32ce5bfe32b49d3b97ab68c5ff966da6a9b463422cf7513c5",
+              "effective_from": "2026-12-28",
+              "effective_to": null
+            }
+          }
+        },
+        "audax-16": {
+          "name": "TOP T3 - Fixo de 12 meses",
+          "replaces": "audax-renovables/audax-08",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:714b11626cec0bca96cbad19ebc81f994d56dc6421a8ba8bb3d82e184ea3f00c",
+              "effective_from": "2026-12-28",
               "effective_to": null
             }
           }
@@ -189,23 +225,50 @@
       "name": "EDP Comercial",
       "supplier_page": "https://www.edp.pt/particulares/energia/tarifarios/",
       "tariffs": {
-        "edpc-83": {
+        "edpc-81": {
           "name": "Gás",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8e897a8f0fd858320b8cbef29818224e51c82f01aa456cf91a9c6dc14b803b06",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edpc-82": {
+          "name": "Gás DD+FE (desconto por débito direto e fatura eletrónica)",
+          "replaces": "edp-comercial/edpc-84",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:94108cfd7f2b1ef734e0f79e4f70730b5c0e5a3dd657fb8cd5a035f298d5b8ea",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "edpc-83": {
+          "name": "Gás DD ou FE (desconto por débito direto ou fatura eletrónica)",
           "revisions": {
             "1": {
               "checksum": "sha256:2f212d0cbbd065d32cdeb29407d5f2e555be3028e2ac23245fb8b02f52613e91",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:c203f7a506f5dbc864fddc66fde56b940ceeb070201ccb13630cf4222de4b2f6",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
         },
         "edpc-84": {
           "name": "Gás DD+FE (desconto por débito direto e fatura eletrónica)",
+          "replaced_by": "edp-comercial/edpc-82",
           "revisions": {
             "1": {
-              "checksum": "sha256:2d98bf614e164567e0f8f5ee68ef1d28a34b0790070d86abc02d9a8d49612b63",
+              "checksum": "sha256:a91d6f0e38eb167ec56e3feac1189af6a66546b40bc714e15dd9e63458c651a8",
               "effective_from": "2026-10-01",
-              "effective_to": null
+              "effective_to": "2027-01-01"
             }
           }
         },
@@ -213,7 +276,8 @@
           "name": "Gás DD ou FE (desconto por débito direto ou fatura eletrónica)",
           "revisions": {
             "1": {
-              "checksum": "sha256:d9d70fb94957fb7496ed204137964355de4209af385b4b460e76f608ed40571c",
+              "checksum": "sha256:3a729107396aa71d904e2bcce5c2a0b4aa5c6d33fa2a2b82b0669464b6f14ad1",
+              "closed_to_new": true,
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -250,6 +314,26 @@
             },
             "2": {
               "checksum": "sha256:bf2d7d2adb815800ed1794a4f2b758072d2102c5329fbfd3959bd540af06be11",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "end-03": {
+          "name": "Quero+ Gás (DD)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7e66c2c8dd351cdb56492400d9e8431698ca97ba2df6b45145a144124bacc4c7",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "end-04": {
+          "name": "Quero+ Gás + Plano Amigo (DD)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3af7a66ddfc8033a134cd17aa769d3ddf4535844aebff8240bfedc9b631b8840",
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -324,7 +408,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:e985e36b88188fa5416f5934b3069310037cd956b802217bd75d69a97295ba13",
+              "checksum": "sha256:cddcafdb21dfce975b7aa0f885a6e29cbdc064fea2e7f268169bd4dd71bf629f",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -339,7 +424,88 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:200f519d1e9730cd5ff94d6bccf00b7d4cee647b6efd24ddd819afb555c22c69",
+              "checksum": "sha256:a39cf7260f9b6978475c141915325368a697ef7e4d5ed50e6df948236a64dcfe",
+              "closed_to_new": true,
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "end-17": {
+          "name": "Tarifa Aniversário",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7664bb4248fcba4a2d70dca3877fb4182c9b34d441471b2fabbd1374a0f17a4d",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "end-18": {
+          "name": "Tarifa Aniversário + Plano Amigo",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:397ea7d9870dc99769486b5447d5d2154781f1dc25545722675e90178f496afe",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "end-19": {
+          "name": "Tarifa Digital gás",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b77d49a7cfaf8afe2c18777d752329a0be71e2be9a921d6a2f04b8243cb6e44f",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "end-20": {
+          "name": "Tarifa Digital gás + Plano Amigo",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:45ebee13980ba8b36ae752550c805289755559de2436146eadba3e31e8613672",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "end-21": {
+          "name": "Tarifa + Gás",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:829726a9df7c72a1b6254d92aa2f13d0799124a11388d5bb29f5de98a250f863",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "end-22": {
+          "name": "Tarifa +Gás + Plano Amigo",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3c0b7e6787d5b86239591ea2f20e4c1b961304ca4ff40b3a5933395d660a4aaa",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "end-25": {
+          "name": "Tarifa Stores gás",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c5213804d0826496b060bb890e576ecd20f06269f3cbe2e9013bf5f482c82bcd",
+              "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "end-26": {
+          "name": "Tarifa Stores gás + Plano Amigo",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e4df606084ac801b2ebeaa49dded0f04b771a6101eddc04855a6a5131feebe3d",
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -354,7 +520,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:7664bb4248fcba4a2d70dca3877fb4182c9b34d441471b2fabbd1374a0f17a4d",
+              "checksum": "sha256:545f9d83d699950171d1a1313b2d2454ad947175fbee02cab9fad4a5bcf8eca7",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -369,7 +536,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:397ea7d9870dc99769486b5447d5d2154781f1dc25545722675e90178f496afe",
+              "checksum": "sha256:a1e8c12188d7a11ca4170767dbd51ec3cae201bb29866ce199e6adba1e6aadfe",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -384,7 +552,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:b77d49a7cfaf8afe2c18777d752329a0be71e2be9a921d6a2f04b8243cb6e44f",
+              "checksum": "sha256:f82baab9a7fc203f48b4f890fff9220d69dd7dca22f9b6c319237d49ea85ec11",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -399,7 +568,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:45ebee13980ba8b36ae752550c805289755559de2436146eadba3e31e8613672",
+              "checksum": "sha256:ed445f52960344b57a2b27ae973688b0afa8f3966c65affb50d94d7492ef3af9",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -414,7 +584,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:829726a9df7c72a1b6254d92aa2f13d0799124a11388d5bb29f5de98a250f863",
+              "checksum": "sha256:51dc2be4e9bfb22ea93a18253141385624376c73f3cea90fe5239a427eaa70f1",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -429,7 +600,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:3c0b7e6787d5b86239591ea2f20e4c1b961304ca4ff40b3a5933395d660a4aaa",
+              "checksum": "sha256:26357e12afe4e2affae4bf90f58d845a01da1ff2333f212a3e1736dd2f7fd1c8",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -444,7 +616,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:c5213804d0826496b060bb890e576ecd20f06269f3cbe2e9013bf5f482c82bcd",
+              "checksum": "sha256:a3d9b97578b85aa9014b476e663b1bc22e6d55ca65d051dc377c9662dfd2f120",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -459,7 +632,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:e4df606084ac801b2ebeaa49dded0f04b771a6101eddc04855a6a5131feebe3d",
+              "checksum": "sha256:0a8cba2ab8866549ca226874548392223067a8f45bfb55c161c9d759a8539c18",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -476,6 +650,11 @@
             "1": {
               "checksum": "sha256:548dfea2c50652906cb0893f76467434ba0491418d2b8418b82c6734177ca3ac",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:368049e4976b4907a83803bf30e6c2510dde3aaeb7fec53d97571cafb4e639a7",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -486,63 +665,135 @@
       "name": "Galp",
       "supplier_page": "https://www.galp.com/pt/casa/planos-eletricidade-e-gas/eletricidade-mais-barata",
       "tariffs": {
-        "galp-146": {
+        "galp-133": {
           "name": "Plano COMBINA GásNatural (DD) + NOS (Inclui descontos associados ao pagamento por débito direto)",
+          "replaces": "galp/galp-146",
           "revisions": {
             "1": {
-              "checksum": "sha256:bedbf79658a00221d2515dc96737a8e857f8466db1c83e49aef145189aad000a",
+              "checksum": "sha256:2fc22681bdb0f6a439c571c8430c69a7c8be0cff3e5e8f36a865653d5ee53413",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "galp-144": {
+          "name": "Plano COMBINA GásNatural (DD) (Inclui descontos associados ao pagamento por débito direto)",
+          "replaces": "galp/galp-157",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d3eb3c7ec809ad0179f5cb3424deff749f550f4ce2b7c29ea8c61a7c8cb2df04",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "galp-145": {
+          "name": "Plano COMBINA GásNatural + NOS",
+          "replaces": "galp/galp-158",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6b2a19aad28c0aa0a72e5f0aca7f64e57977e121297e5fed597a049991c9e95f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "galp-146": {
+          "name": "Plano COMBINA GásNatural (DD) + NOS (Inclui descontos associados ao pagamento por débito direto)",
+          "replaced_by": "galp/galp-133",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:548f74823296a4f8fd46063b33818812bc7c4d196d8580115e3c79a3b859f13c",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            }
+          }
+        },
+        "galp-154": {
+          "name": "Plano COMBINA GásNatural",
+          "replaces": "galp/galp-167",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:314c3c01aeba4d779c5b9fcf1c9b8dc6899e75b3ac179c93453916e21c1f860d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
         },
         "galp-157": {
           "name": "Plano COMBINA GásNatural (DD) (Inclui descontos associados ao pagamento por débito direto)",
+          "replaced_by": "galp/galp-144",
           "revisions": {
             "1": {
-              "checksum": "sha256:9b80b1caca6ee430bca4fdef6ba71d8cccba24fb542e20d4606238ccf0ccb748",
+              "checksum": "sha256:49b59c109e062126433ff817ff21fc900e26d84b6522f512af81eb0088e76681",
               "effective_from": "2026-10-01",
-              "effective_to": null
+              "effective_to": "2027-01-01"
             }
           }
         },
         "galp-158": {
           "name": "Plano COMBINA GásNatural + NOS",
+          "replaced_by": "galp/galp-145",
           "revisions": {
             "1": {
-              "checksum": "sha256:636b3b835f72d2a35c1d51ece263a4d8a70e9bba567e7be14e371dcc5237dba0",
+              "checksum": "sha256:4db09c18d690ac5751133afeec45f152f82ed9c812776fa15dd5d34f2a34e745",
               "effective_from": "2026-10-01",
-              "effective_to": null
+              "effective_to": "2027-01-01"
             }
           }
         },
         "galp-167": {
           "name": "Plano COMBINA GásNatural",
+          "replaced_by": "galp/galp-154",
           "revisions": {
             "1": {
-              "checksum": "sha256:643b3dc2f0ba813e9c42dfc464df7de1fad6102304d19582f08a805a6d2f1345",
+              "checksum": "sha256:e8fd81b28a5dba23b56807535f5ab3889be0523c675668aecc7f08fdb487bc4a",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            }
+          }
+        },
+        "galp-25": {
+          "name": "Casa & Estrada Gás Natural & Combustível (DD) (Inclui descontos associados ao pagamento por débito direto)",
+          "replaces": "galp/galp-38",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:956ecd997a36ceefb695d1d1144313b20894216a6e00b89649ed7c18574769b9",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "galp-36": {
+          "name": "Casa & Estrada Gás Natural & Combustível",
+          "replaces": "galp/galp-49",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:14ee173d29f2f298a7fe0bf9b85b5967fafb1cca15adacee7cae165fc1c555cd",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
         },
         "galp-38": {
           "name": "Casa & Estrada Gás Natural & Combustível (DD) (Inclui descontos associados ao pagamento por débito direto)",
+          "replaced_by": "galp/galp-25",
           "revisions": {
             "1": {
-              "checksum": "sha256:d958db7ee15a433ad619c9cb080e615c972f74e7fc211c9586cedf9f41cb11a1",
+              "checksum": "sha256:960f3f7e7e5ccb9c1612571924344ef9744c9917bda28cad1baf20b3c40756f0",
               "effective_from": "2026-10-01",
-              "effective_to": null
+              "effective_to": "2027-01-01"
             }
           }
         },
         "galp-49": {
           "name": "Casa & Estrada Gás Natural & Combustível",
+          "replaced_by": "galp/galp-36",
           "revisions": {
             "1": {
-              "checksum": "sha256:9e59fc5168391f5a6aa754ef3058bdf28958e6a3ba046a1eb11771842d25c3a1",
+              "checksum": "sha256:5d276ea358d3b1134171c9613d286110d7155266f6b244982c83ecbdffbbc560",
               "effective_from": "2026-10-01",
-              "effective_to": null
+              "effective_to": "2027-01-01"
             }
           }
         }
@@ -573,13 +824,25 @@
             }
           }
         },
-        "gold-12": {
+        "gold-11": {
           "name": "Monogás ACP+ com desconto Campanha Amigo (Apenas para clientes ACP)",
+          "replaces": "goldenergy/gold-12",
           "revisions": {
             "1": {
-              "checksum": "sha256:d1cb835222cbb7a93d4e178d557dcfd50dda0a78e5b115b1693594b2fc337a4e",
-              "effective_from": "2026-10-01",
+              "checksum": "sha256:213ee5a567889b3e4659a72d85c5175baf7e089241dcc7eb296b44f1f9abd2af",
+              "effective_from": "2027-01-01",
               "effective_to": null
+            }
+          }
+        },
+        "gold-12": {
+          "name": "Monogás ACP+ com desconto Campanha Amigo (Apenas para clientes ACP)",
+          "replaced_by": "goldenergy/gold-11",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e3bf1ebb3da48ad6e225d19ed118893cad134bb178bdd1b70d32c64bb52441d0",
+              "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
             }
           }
         },
@@ -649,7 +912,8 @@
           "name": "Gold Monogas",
           "revisions": {
             "1": {
-              "checksum": "sha256:34695ab4ad74787ed371a326595d9b1f8b6d180492c506abb255461771a4cc2b",
+              "checksum": "sha256:e8eedcf02619d4828e43f94c81d34295daa171bcf9ea2280eb95b2e6153c4a2c",
+              "closed_to_new": true,
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -662,6 +926,16 @@
               "checksum": "sha256:e8eedcf02619d4828e43f94c81d34295daa171bcf9ea2280eb95b2e6153c4a2c",
               "closed_to_new": true,
               "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "gold-99": {
+          "name": "Gold Monogas",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:19e9ae6fb399b312c99e256bdddf87d28f6f999511238e7192c08835b3ba180d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -707,11 +981,22 @@
       "name": "JAF Plus",
       "supplier_page": "https://jafplus.pt/particulares/tarifarios/",
       "tariffs": {
-        "jafplus-02": {
+        "jafplus-01": {
           "name": "Mais Energia (Mais Energia)",
           "revisions": {
             "1": {
               "checksum": "sha256:962bd85d5d14926230661a3b428a4f0280180c05cb1db25d0944c9957c6404a7",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "jafplus-02": {
+          "name": "Mais Energia (Mais Energia)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:da1c6c3056eccc2a48194657756531bc5b7ecaab59e40850272bddc886b058d3",
+              "closed_to_new": true,
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -745,6 +1030,11 @@
             "1": {
               "checksum": "sha256:5f4b8ac85a765d78d0f77e0d33acdabd4951e42293133b7dc726419372f45c69",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-30"
+            },
+            "2": {
+              "checksum": "sha256:616b72276aacd86f124b7f62e54f4ba634e7035b4c7e6d6aec6892cf94ac6a7c",
+              "effective_from": "2026-12-30",
               "effective_to": null
             }
           }
@@ -766,6 +1056,11 @@
             "1": {
               "checksum": "sha256:d2383e44d6bbbea95e99474a85d08989829f6f76391cfb564d498f87490a011e",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-30"
+            },
+            "2": {
+              "checksum": "sha256:740c334365c3d81ec24c8c90170732407cd277439e787a236bdbc6c3c0d9955f",
+              "effective_from": "2026-12-30",
               "effective_to": null
             }
           }
@@ -787,6 +1082,11 @@
             "1": {
               "checksum": "sha256:c77091f9403ad292388f0b6d3e2789de3c8c47c9e4c3c3248c99d3488fac4871",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-30"
+            },
+            "2": {
+              "checksum": "sha256:b00e096fd605d39e830c8730c5defbbf2eefcfee0766e31a2d67bb2425906986",
+              "effective_from": "2026-12-30",
               "effective_to": null
             }
           }
@@ -808,6 +1108,11 @@
             "1": {
               "checksum": "sha256:42cf5b70fd03ca7f945724a9ce06f9d17a5a11e89b41cad81af08b2d05bf9319",
               "effective_from": "2026-12-01",
+              "effective_to": "2026-12-30"
+            },
+            "2": {
+              "checksum": "sha256:496c67dca0a7f94b703965423e79c96469dc49b5c2640eb6f3bcac3ae246b8cb",
+              "effective_from": "2026-12-30",
               "effective_to": null
             }
           }
@@ -819,6 +1124,11 @@
               "checksum": "sha256:29144e3ef8f6dc6213deb5c2e784291eef5184dfa9ef648a6c40f5112c10660f",
               "closed_to_new": true,
               "effective_from": "2026-11-05",
+              "effective_to": "2026-12-30"
+            },
+            "2": {
+              "checksum": "sha256:08aa4747b43682f4bc60831c080d7cd30217bfd1f9fd7991a89e26b7db695126",
+              "effective_from": "2026-12-30",
               "effective_to": null
             }
           }
@@ -827,7 +1137,8 @@
           "name": "TARIFA FÁCIL PLUS GAS (GAS)",
           "revisions": {
             "1": {
-              "checksum": "sha256:52d98b8d30604ef13b0a07e7211d08163bc57d6096d0bb2e45453415f974e829",
+              "checksum": "sha256:8b6abad0540a6269a39e006ca040c420d0efd97c20a572ba4f648792879b04be",
+              "closed_to_new": true,
               "effective_from": "2026-11-05",
               "effective_to": null
             }
@@ -851,12 +1162,17 @@
       "supplier_page": "https://www.repsol.pt/contratacao-online/inicio/",
       "tariffs": {
         "repsol-100": {
-          "name": "VIVA Gás Natural FE (VIVA Gás Natural - 2% Desc (FE))",
+          "name": "VIVA Gás Natural (VIVA Gás Natural)",
           "replaces": "repsol/repsol-90",
           "revisions": {
             "1": {
               "checksum": "sha256:ebab6573094617c17d43325438f57b23134635cf6869a3123bb02d5c363b21f4",
               "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:9226206c818482a1eaaeb8cec7d55e891de145b2e83126828fa5f4e6ed3e7a3b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -866,7 +1182,8 @@
           "replaces": "repsol/repsol-91",
           "revisions": {
             "1": {
-              "checksum": "sha256:08365c4702be420d57b6dc60049b0870bdc751fcdd6208ea8be1c8383da65525",
+              "checksum": "sha256:0981d93f22985e335d373d473dee94d48df053fce3c7b2196a897203bb29b840",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -877,7 +1194,8 @@
           "replaces": "repsol/repsol-92",
           "revisions": {
             "1": {
-              "checksum": "sha256:7c443a379fc0a46bda8fc5a3c0c818597d1df4bf7b1d607c5e37b7ba5736ce53",
+              "checksum": "sha256:380e79da3130d1f85d0c2d7d1a38f695f82392efaf14f6c1f75dae683ffb08de",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -927,47 +1245,95 @@
             }
           }
         },
+        "repsol-129": {
+          "name": "VIVA+ Gás Natural DD (VIVA+ Gás Natural - 13% Desc (DD))",
+          "replaces": "repsol/repsol-135",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4f3ba561985a3bfa086a08fedf7c4ec74d57881f2fb20b2dcb61256d8600e593",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-130": {
+          "name": "VIVA+ Gás Natural DD + FE (VIVA+ Gás Natural - 15% Desc (DD + FE))",
+          "replaces": "repsol/repsol-136",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:36788b21859fa494c43ea7393615e0becb1bb0bc76aed497056af1f82a768c7b",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-131": {
+          "name": "VIVA+ Gás Natural (VIVA+ Gás Natural - 5% Desc (Bem-vindo à Repsol))",
+          "replaces": "repsol/repsol-137",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f6d0166db31b3afcb89d3afadfcd06678bfb0e6b81aa4be3f3d83f22c51b1834",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-132": {
+          "name": "VIVA+ Gás Natural FE (VIVA+ Gás Natural - 7% Desc (FE))",
+          "replaces": "repsol/repsol-138",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d62499242f260ddf493637eda62fa2e85ee22458d5c71432e3de1b0036d50bf0",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "repsol-135": {
           "name": "VIVA+ Gás Natural DD (VIVA+ Gás Natural - 13% Desc (DD))",
+          "replaced_by": "repsol/repsol-129",
           "replaces": "repsol/repsol-117",
           "revisions": {
             "1": {
-              "checksum": "sha256:298a0c42366d9b02e715f6e9ee89b12ecfa059435a9a19e8d3e703217c010502",
+              "checksum": "sha256:a5fec57b48f6a9600f031ce0591320fa8cd4139d3dcbc0fb75d6a9c8e5781027",
               "effective_from": "2026-12-03",
-              "effective_to": null
+              "effective_to": "2027-01-01"
             }
           }
         },
         "repsol-136": {
           "name": "VIVA+ Gás Natural DD + FE (VIVA+ Gás Natural - 15% Desc (DD + FE))",
+          "replaced_by": "repsol/repsol-130",
           "replaces": "repsol/repsol-118",
           "revisions": {
             "1": {
-              "checksum": "sha256:4ef46d069c76e2d94d9345edeb31c2818651496cc5b90bf2afcce6282dd5f1b1",
+              "checksum": "sha256:d28f684f7ac6d90b0724fe94c945bbafad117475a1895887adfc972bca05cb1d",
               "effective_from": "2026-12-03",
-              "effective_to": null
+              "effective_to": "2027-01-01"
             }
           }
         },
         "repsol-137": {
           "name": "VIVA+ Gás Natural (VIVA+ Gás Natural - 5% Desc (Bem-vindo à Repsol))",
+          "replaced_by": "repsol/repsol-131",
           "replaces": "repsol/repsol-119",
           "revisions": {
             "1": {
-              "checksum": "sha256:5540c56616d93b22790d463abd9bde84bc2d21d6e8ff09926227fbd21c4ca6ab",
+              "checksum": "sha256:70281ea8a4835fffa8158e798c49327c6ef6cdfe83b873871cd423b3c37ca2ed",
               "effective_from": "2026-12-03",
-              "effective_to": null
+              "effective_to": "2027-01-01"
             }
           }
         },
         "repsol-138": {
           "name": "VIVA+ Gás Natural FE (VIVA+ Gás Natural - 7% Desc (FE))",
+          "replaced_by": "repsol/repsol-132",
           "replaces": "repsol/repsol-120",
           "revisions": {
             "1": {
-              "checksum": "sha256:3b78b5355332e69cf7f1af3073b7156a3e3b1642354e671b1e70cb2fe1ad2375",
+              "checksum": "sha256:20de05ee07ee4a9bb154036639333953df72034fab5ae268a8f09dd3fb8fae96",
               "effective_from": "2026-12-03",
-              "effective_to": null
+              "effective_to": "2027-01-01"
             }
           }
         },
@@ -1020,7 +1386,8 @@
           "replaces": "repsol/repsol-145",
           "revisions": {
             "1": {
-              "checksum": "sha256:5218c69a1c9d2d9e7907874bb55b4875f1d5076ec45fa4e6e5a8171c74f0975e",
+              "checksum": "sha256:5f0a179e95c1eec886c9ee43006f990ffbd4bf866878ec450ebb639add9a944d",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1031,7 +1398,8 @@
           "replaces": "repsol/repsol-146",
           "revisions": {
             "1": {
-              "checksum": "sha256:235c21225696e4d2f5339fff8b382ddd9a5647b20e0561d4323b571dcd1201f3",
+              "checksum": "sha256:e2689a4037f73d798ccb0def39f30f5427fb632444ef9faac0a5acc6e7322edf",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1042,7 +1410,8 @@
           "replaces": "repsol/repsol-147",
           "revisions": {
             "1": {
-              "checksum": "sha256:94bef41984af7bff70aab0573cb12c95b588d705febf3b2a784132024b02a399",
+              "checksum": "sha256:c8ef9aa1ba8ae3ea2f6c9a37b6b4a36ef9e8f771fe377e724fe20ba8161f8a5f",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1053,7 +1422,8 @@
           "replaces": "repsol/repsol-148",
           "revisions": {
             "1": {
-              "checksum": "sha256:e1bb9c1a7180eb1e378fcb1cba93f4e00bbb645c5abf7ef32c4a398caac64353",
+              "checksum": "sha256:7fc90ef69f45616882326f5c5ae13dc9169dcedda2e5b2b4cff3daaf0c35f50f",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1103,24 +1473,54 @@
             }
           }
         },
+        "repsol-37": {
+          "name": "Tarifa Santander Gás DD (Tarifa Santander Gás - 13% Desc (DD))",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4fa35a2be7010a8cdfe89793b463e9ab4826778ba26e6825f42e1f6ecc31093f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-38": {
+          "name": "Tarifa Santander Gás DD + FE (Tarifa Santander Gás - 15% Desc (DD + FE))",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:07b0bcdb1d87656795a4a1fd0b9225a6446dd37b55546c00d685ff9e8c0c4bd4",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "repsol-39": {
-          "name": "Tarifa Santander Gás FE (Tarifa Santander Gás - 10% Desc (FE))",
+          "name": "Tarifa Santander Gás (Tarifa Santander Gás - 5% Desc)",
           "replaces": "repsol/repsol-33",
           "revisions": {
             "1": {
               "checksum": "sha256:10ed3cfd2d27597318b53937f82028aa1bf0443921c7a8b8acd0cd2917919f50",
               "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:69cfe0bc7a32a784aa22f2c7dee68c80cfb2e2b99dc720c58ec86d2f19e208d0",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
         },
         "repsol-40": {
-          "name": "Tarifa Santander Gás DD (Tarifa Santander Gás - 16% Desc (DD))",
+          "name": "Tarifa Santander Gás FE (Tarifa Santander Gás - 7% Desc (FE))",
           "replaces": "repsol/repsol-34",
           "revisions": {
             "1": {
               "checksum": "sha256:821ae84749d42c29b7b6673346f424a04ffc5e898bcaaf1a3ff88f9ed53042c7",
               "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:66a082a2751adedb1ca42e8230e8f59dccae3e6acc7c07d100ecbed536ad398f",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1130,7 +1530,8 @@
           "replaces": "repsol/repsol-35",
           "revisions": {
             "1": {
-              "checksum": "sha256:ca2e27c2524b4eba308dce25ce471fcac79e4f236c4e7f442b838951cef2a73b",
+              "checksum": "sha256:6cfaf246427d616d6e7848752dce2fbdc4eef233f81db30adef8ac83ae7e6a5e",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1141,7 +1542,8 @@
           "replaces": "repsol/repsol-36",
           "revisions": {
             "1": {
-              "checksum": "sha256:bf8082b8fc1cb5c2130dba20d30d6b271c979ffa95216634e421d1a0243daf04",
+              "checksum": "sha256:39c433b662fb065a5887225cf023d861ab6155e3ac9f00d8f16b4d8ddf943266",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1191,24 +1593,54 @@
             }
           }
         },
+        "repsol-65": {
+          "name": "Tarifa Vodafone Gás - 13% Desc (DD) + 30€ Saldo My Repsol (Tarifa Vodafone Gás - 13% Desc (DD) + 30€ Saldo My Repsol)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8d6c28ae9d3e3cd41bf44af1a7e586b39fb09dd97bb6878bf28a41acb4be26c5",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-66": {
+          "name": "Tarifa Vodafone Gás - 15% Desc (DD + FE) + 30€ Saldo My Repsol (Tarifa Vodafone Gás - 15% Desc (DD + FE) + 30€ Saldo My Repsol)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:579a2c62f62a57679a9f8d0fc4452c6032b4305576275ded41f07eb1bf4a5098",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "repsol-67": {
-          "name": "Tarifa Vodafone Gás FE (Tarifa Vodafone Gás - 10% Desc (FE))",
+          "name": "Tarifa Vodafone Gás - 5% Desc + 30€ Saldo My Repsol (Tarifa Vodafone Gás - 5% Desc + 30€ Saldo My Repsol)",
           "replaces": "repsol/repsol-61",
           "revisions": {
             "1": {
               "checksum": "sha256:e9b37dd1b81a7b0f80ffef1fd4f3ea0bde693892ed204fcf772f3ea11a973da4",
               "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:4fc593d0e04fb8a916d8b5964e7e1913edf4a8963f25ef06a386d10416500a92",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
         },
         "repsol-68": {
-          "name": "Tarifa Vodafone Gás DD (Tarifa Vodafone Gás - 16% Desc (DD))",
+          "name": "Tarifa Vodafone Gás - 7% Desc (FE) + 30€ Saldo My Repsol (Tarifa Vodafone Gás - 7% Desc (FE) + 30€ Saldo My Repsol)",
           "replaces": "repsol/repsol-62",
           "revisions": {
             "1": {
               "checksum": "sha256:c9facc8d6a1d191c02889432f58fe9fec81af26862fbe69cab653291da00ba7c",
               "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e1034fb32d2d9ad884de8eb2bdf4c9b0fe6c1baa804f36d6438f2c0ba3846443",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1218,7 +1650,8 @@
           "replaces": "repsol/repsol-63",
           "revisions": {
             "1": {
-              "checksum": "sha256:a2ce55b594bc9f3b0539c6b0938f8a56ff694eee1ad1a48811e307bc60b3f205",
+              "checksum": "sha256:5bf30879bd1f94a3ca932d1da0cd09141a508dcdc219d6e20bab15c0a8856fdf",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1229,7 +1662,8 @@
           "replaces": "repsol/repsol-64",
           "revisions": {
             "1": {
-              "checksum": "sha256:25ce1872ad689c98312afd78e590f60636485a7e18f1fb2bea14500155aee54e",
+              "checksum": "sha256:9b04b3fbd3b8bc1b653ca336d1d4252d1311d1941d48236d6507b5d78517ee7e",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1279,13 +1713,38 @@
             }
           }
         },
-        "repsol-99": {
+        "repsol-97": {
           "name": "VIVA Gás Natural DD + FE (VIVA Gás Natural - 10% Desc (DD + FE))",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:90f03eac98b2526f476e7198ba23f07cdd7038f087cf4192caed1b04568b7230",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-98": {
+          "name": "VIVA Gás Natural FE (VIVA Gás Natural - 2% Desc (FE))",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:084848ecffc805f747787cf9e7840bd9eb549bbc818dca603a98069db072c832",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-99": {
+          "name": "VIVA Gás Natural DD (VIVA Gás Natural - 8% Desc (DD))",
           "replaces": "repsol/repsol-89",
           "revisions": {
             "1": {
               "checksum": "sha256:f9926964c2be94479cac100f94867afa5eaaadda9e0b3d119e214bfa5a8594a1",
               "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e0417ad4367d5f518cb5a4ced6d2cb117fb89a993c887608ce41cdade3d5493e",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }

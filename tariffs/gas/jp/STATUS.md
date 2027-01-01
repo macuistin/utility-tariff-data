@@ -1,4 +1,4 @@
-Last updated: 2026-12-26
+Last updated: 2027-01-01
 
 # Japan: gas tariff status
 
@@ -7,7 +7,7 @@ Last updated: 2026-12-26
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rakuten Energy (楽天エナジー) | Gas Plan S, Gunma area (群馬地区) | import | Current | 2026-12-01 | open | 2 | 2026-12-01 | s240821e443 |
-| Rakuten Energy (楽天エナジー) | Gas Plan S, Osaka area, Kansai Electric (関西電力) | import | Current | 2026-12-01 | open | 2 | 2026-12-01 | s240821e443 |
-| Rakuten Energy (楽天エナジー) | Gas Plan S, Nagoya area, Toho Gas (東邦ガス) | import | Current | 2026-12-01 | open | 2 | 2026-12-01 | s240821e443 |
-| Rakuten Energy (楽天エナジー) | Gas Plan S, Tokyo area (東京地区等) | import | Current | 2026-12-01 | open | 2 | 2026-12-01 | s240821e443 |
+| Rakuten Energy (楽天エナジー) | Gas Plan S, Gunma area (群馬地区) | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | s240821e443 |
+| Rakuten Energy (楽天エナジー) | Gas Plan S, Osaka area, Kansai Electric (関西電力) | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | s240821e443 |
+| Rakuten Energy (楽天エナジー) | Gas Plan S, Nagoya area, Toho Gas (東邦ガス) | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | s240821e443 |
+| Rakuten Energy (楽天エナジー) | Gas Plan S, Tokyo area (東京地区等) | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | s240821e443 |

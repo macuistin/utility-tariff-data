@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "TARIFA ENERGY (GAS)",
+  "provider": "Plenitude",
+  "service": "gas",
+  "effective_from": "2026-12-30",
+  "source": {
+    "id": "l728aa6e576",
+    "url": "https://powercompare.org/country/pt/gas/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "step-1": {
+      "label": "Step 1, 0 to 220 m3 a year",
+      "rates": {
+        "All day": "0.138316"
+      },
+      "standing": "0.1659"
+    },
+    "step-2": {
+      "label": "Step 2, 221 to 500 m3 a year",
+      "rates": {
+        "All day": "0.138209"
+      },
+      "standing": "0.2015"
+    },
+    "step-3": {
+      "label": "Step 3, 501 to 1,000 m3 a year",
+      "rates": {
+        "All day": "0.138194"
+      },
+      "standing": "0.236"
+    },
+    "step-4": {
+      "label": "Step 4, 1,001 to 10,000 m3 a year",
+      "rates": {
+        "All day": "0.138083"
+      },
+      "standing": "0.2957"
+    }
+  }
+}
