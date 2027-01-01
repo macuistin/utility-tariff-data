@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "name": "Tarifa de último recurso TUR 2 (5,000 to 15,000 kWh a year)",
+  "provider": "Comercializadoras de último recurso",
+  "service": "gas",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l8609d1423d",
+    "url": "https://powercompare.org/country/es/gas/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "IVA",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "fixed_term": {
+            "amount": "8.15",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          },
+          "hydrocarbon_tax": {
+            "amount": "$country.hydrocarbon_tax",
+            "kind": "per_kwh"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.05582347"
+      },
+      "standing": "0"
+    }
+  }
+}
