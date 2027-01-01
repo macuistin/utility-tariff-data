@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "StromPrivat_23_07",
+  "provider": "HALLAG Kommunal GmbH",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "hallag-kommunal-gmbh": {
+      "label": "Grid area of HALLAG Kommunal GmbH, grid costs included",
+      "rates": {
+        "All day": "0.19074"
+      },
+      "standing": "0.325808"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Wels Strom Fix 27",
+  "provider": "Wels Strom GmbH",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "eww-ag": {
+      "label": "Grid area of eww ag, grid costs included",
+      "rates": {
+        "All day": "0.24879"
+      },
+      "standing": "0.395836"
+    }
+  }
+}

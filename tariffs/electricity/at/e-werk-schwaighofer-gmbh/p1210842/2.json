@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Privat EWS",
+  "provider": "E-Werk Schwaighofer GmbH",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "e-werk-schwaighofer-gmbh": {
+      "label": "Grid area of E-Werk Schwaighofer GmbH, grid costs included",
+      "rates": {
+        "All day": "0.21239"
+      },
+      "standing": "0.319233"
+    }
+  }
+}

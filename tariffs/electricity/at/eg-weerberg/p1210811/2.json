@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EGW ÖKO",
+  "provider": "EG Weerberg",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrogenossenschaft-weerberg-reg-gen-m-b-h": {
+      "label": "Grid area of Elektrogenossenschaft Weerberg reg.Gen.m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.19524"
+      },
+      "standing": "0.323068"
+    }
+  }
+}

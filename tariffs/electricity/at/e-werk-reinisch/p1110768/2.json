@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Strom Privathaushalt",
+  "provider": "E-Werk Reinisch",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "e-werk-ingrid-reinisch": {
+      "label": "Grid area of E-Werk Ingrid Reinisch, grid costs included",
+      "rates": {
+        "All day": "0.18403"
+      },
+      "standing": "0.260844"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Privat OK",
+  "provider": "Lichtgenossenschaft Neukirchen eGen",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "lichtgenossenschaft-neukirchen-egen": {
+      "label": "Grid area of Lichtgenossenschaft Neukirchen eGen, grid costs included",
+      "rates": {
+        "All day": "0.22194"
+      },
+      "standing": "0.314849"
+    }
+  }
+}

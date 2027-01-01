@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Admonter Ökostrom KLASSIK",
+  "provider": "Envesta GmbH",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "envesta-energie-und-dienstleistungs-gmbh": {
+      "label": "Grid area of Envesta Energie- und Dienstleistungs GmbH, grid costs included",
+      "rates": {
+        "All day": "0.24016"
+      },
+      "standing": "0.432658"
+    }
+  }
+}

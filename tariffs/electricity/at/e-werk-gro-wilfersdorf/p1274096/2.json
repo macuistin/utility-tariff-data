@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "PRIVAT27 Fix",
+  "provider": "E-Werk Großwilfersdorf",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "feistritzthaler-elektrizitatswerk-egen": {
+      "label": "Grid area of Feistritzthaler Elektrizitätswerk eGen, grid costs included",
+      "rates": {
+        "All day": "0.29116"
+      },
+      "standing": "0.391562"
+    }
+  }
+}

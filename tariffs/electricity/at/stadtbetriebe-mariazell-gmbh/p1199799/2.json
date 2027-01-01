@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Privat",
+  "provider": "Stadtbetriebe Mariazell GmbH",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "stadtbetriebe-mariazell-ges-m-b-h": {
+      "label": "Grid area of Stadtbetriebe Mariazell Ges.m.b.H., grid costs included",
+      "rates": {
+        "All day": "0.240951"
+      },
+      "standing": "0.320569"
+    }
+  }
+}

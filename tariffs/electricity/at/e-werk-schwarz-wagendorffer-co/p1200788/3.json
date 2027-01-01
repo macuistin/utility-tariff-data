@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Ausseer Strom",
+  "provider": "E-Werk Schwarz, Wagendorffer & Co",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "schwarz-wagendorffer-co-elektrizitatswerk-gmbh": {
+      "label": "Grid area of Schwarz, Wagendorffer & Co, Elektrizitätswerk GmbH, grid costs included",
+      "rates": {
+        "All day": "0.21379"
+      },
+      "standing": "0.421151"
+    }
+  }
+}

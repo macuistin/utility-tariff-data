@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EWG grün Flex",
+  "provider": "E-Werk Gleinstätten GmbH",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "e-werk-gleinstatten-gmbh": {
+      "label": "Grid area of E-Werk Gleinstätten GmbH, grid costs included",
+      "rates": {
+        "All day": "0.41116"
+      },
+      "standing": "0.335671"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "OPTIMA Entspannt plus 100% Öko gebunden",
+  "provider": "Wien Energie",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Supplier's part only, without grid costs",
+      "rates": {
+        "All day": "0.145099"
+      },
+      "standing": "0.189041"
+    },
+    "wiener-netze-gmbh": {
+      "label": "Grid area of Wiener Netze GmbH, grid costs included",
+      "rates": {
+        "All day": "0.246954"
+      },
+      "standing": "0.445355"
+    }
+  }
+}

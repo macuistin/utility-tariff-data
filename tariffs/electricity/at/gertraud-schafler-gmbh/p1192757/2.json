@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "PRIVAT",
+  "provider": "Gertraud Schafler GmbH",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "gertraud-schafler-gmbh": {
+      "label": "Grid area of Gertraud Schafler GmbH, grid costs included",
+      "rates": {
+        "All day": "0.24236"
+      },
+      "standing": "0.391562"
+    }
+  }
+}

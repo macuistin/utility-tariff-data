@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Privat HT 2027",
+  "provider": "EVU-Mureck",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "stadtgemeinde-mureck-inhaberin-der-nicht-prot-fa-evu-der-stadtgemeinde-mureck": {
+      "label": "Grid area of Stadtgemeinde Mureck, Inhaberin der nicht prot. Fa. \"EVU der Stadtgemeinde Mureck\", grid costs included",
+      "rates": {
+        "All day": "0.24936"
+      },
+      "standing": "0.306082"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Haushalt Normaltarif",
+  "provider": "KWK Klausbauer",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "klausbauer-wasser-kraft-gesmbh-co-kg": {
+      "label": "Grid area of Klausbauer Wasser Kraft GesmbH. & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.29586"
+      },
+      "standing": "0.334712"
+    }
+  }
+}

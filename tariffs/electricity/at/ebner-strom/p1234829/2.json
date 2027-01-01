@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "Ebner HAUSHALT Strom",
+  "provider": "EBNER STROM",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "ebner-strom-gmbh": {
+      "label": "Grid area of Ebner Strom GmbH, grid costs included",
+      "rates": {
+        "All day": "0.23216"
+      },
+      "standing": "0.284055"
+    },
+    "linz-netz-gmbh": {
+      "label": "Grid area of LINZ NETZ GmbH, grid costs included",
+      "rates": {
+        "All day": "0.23216"
+      },
+      "standing": "0.284055"
+    },
+    "netz-niederosterreich-gmbh": {
+      "label": "Grid area of Netz Niederösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.24739"
+      },
+      "standing": "0.284055"
+    },
+    "netz-oberosterreich-gmbh": {
+      "label": "Grid area of Netz Oberösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.23929"
+      },
+      "standing": "0.284055"
+    },
+    "wusterstrom-e-werk-gmbh": {
+      "label": "Grid area of wüsterstrom E-Werk GmbH, grid costs included",
+      "rates": {
+        "All day": "0.24739"
+      },
+      "standing": "0.284055"
+    }
+  }
+}

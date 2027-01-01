@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "HAIM_Privat",
+  "provider": "Kraftwerk Haim KG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "kraftwerk-haim-kg": {
+      "label": "Grid area of Kraftwerk Haim KG, grid costs included",
+      "rates": {
+        "All day": "0.18324"
+      },
+      "standing": "0.30937"
+    }
+  }
+}

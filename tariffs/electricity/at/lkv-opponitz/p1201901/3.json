@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Optima",
+  "provider": "LKV Opponitz",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "licht-und-kraftstromvertrieb-der-gemeinde-opponitz": {
+      "label": "Grid area of Licht- und Kraftstromvertrieb der Gemeinde Opponitz, grid costs included",
+      "rates": {
+        "All day": "0.27289"
+      },
+      "standing": "0.391562"
+    }
+  }
+}

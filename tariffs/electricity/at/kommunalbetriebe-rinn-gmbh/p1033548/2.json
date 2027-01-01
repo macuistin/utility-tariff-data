@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Strom für Daheim",
+  "provider": "Kommunalbetriebe Rinn GmbH",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "kommunalbetriebe-rinn-gmbh": {
+      "label": "Grid area of Kommunalbetriebe Rinn GmbH, grid costs included",
+      "rates": {
+        "All day": "0.19624"
+      },
+      "standing": "0.268274"
+    }
+  }
+}

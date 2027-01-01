@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "IMST Natur 08_23",
+  "provider": "Stadtwerke Imst",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "stadtgemeinde-imst-inhaberin-der-nicht-prot-fa-stadtwerke-imst": {
+      "label": "Grid area of Stadtgemeinde Imst, Inhaberin der nicht prot. Fa. \"Stadtwerke Imst\", grid costs included",
+      "rates": {
+        "All day": "0.191944"
+      },
+      "standing": "0.323001"
+    }
+  }
+}

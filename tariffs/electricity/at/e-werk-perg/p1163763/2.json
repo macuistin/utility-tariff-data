@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "HeimatStrom",
+  "provider": "E-Werk Perg",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerk-perg-gmbh": {
+      "label": "Grid area of Elektrizitätswerk Perg GmbH, grid costs included",
+      "rates": {
+        "All day": "0.19666"
+      },
+      "standing": "0.325808"
+    }
+  }
+}

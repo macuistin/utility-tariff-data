@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "OPTIMA Ybbstal",
+  "provider": "OPTIMA Ybbstal",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "licht-und-kraftvertrieb-der-gemeinde-hollenstein-an-der-ybbs": {
+      "label": "Grid area of Licht- und Kraftvertrieb der Gemeinde Hollenstein an der Ybbs, grid costs included",
+      "rates": {
+        "All day": "0.218103"
+      },
+      "standing": "0.391562"
+    }
+  }
+}

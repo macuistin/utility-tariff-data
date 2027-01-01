@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Sölkstrom 2",
+  "provider": "Elektrowerk Schöder GmbH",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerk-mariahof-gmbh": {
+      "label": "Grid area of Elektrizitätswerk Mariahof GmbH, grid costs included",
+      "rates": {
+        "All day": "0.25036"
+      },
+      "standing": "0.368548"
+    },
+    "elektrowerk-schoder-gmbh": {
+      "label": "Grid area of Elektrowerk Schöder GmbH, grid costs included",
+      "rates": {
+        "All day": "0.25036"
+      },
+      "standing": "0.368548"
+    }
+  }
+}

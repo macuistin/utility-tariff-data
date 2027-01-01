@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Ennstal Strom 100 % ÖKO",
+  "provider": "E-Werk Gröbming",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerk-grobming-kg": {
+      "label": "Grid area of Elektrizitätswerk Gröbming KG., grid costs included",
+      "rates": {
+        "All day": "0.23036"
+      },
+      "standing": "0.421151"
+    }
+  }
+}

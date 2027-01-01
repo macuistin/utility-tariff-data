@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Clam Privat",
+  "provider": "E-Werk Clam",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerk-clam-carl-philip-clam-martinic-e-u": {
+      "label": "Grid area of Elektrizitätswerk Clam Carl-Philip Clam-Martinic e.U., grid costs included",
+      "rates": {
+        "All day": "0.21766"
+      },
+      "standing": "0.342247"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Optima Aktiv",
+  "provider": "EVN Energievertrieb",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "netz-niederosterreich-gmbh": {
+      "label": "Grid area of Netz Niederösterreich GmbH, grid costs included",
+      "rates": {
+        "All day": "0.41849"
+      },
+      "standing": "0.408658"
+    }
+  }
+}

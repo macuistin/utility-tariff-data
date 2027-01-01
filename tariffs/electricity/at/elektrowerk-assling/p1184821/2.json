@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EWA-Öko Privat",
+  "provider": "Elektrowerk Assling",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrowerk-assling-egen": {
+      "label": "Grid area of Elektrowerk Assling eGen , grid costs included",
+      "rates": {
+        "All day": "0.14694"
+      },
+      "standing": "0.260055"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Home 2026_11",
+  "provider": "Stadtwerke Hartberg",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "stadtwerke-hartberg-energieversorgungs-gmbh": {
+      "label": "Grid area of Stadtwerke Hartberg Energieversorgungs GmbH, grid costs included",
+      "rates": {
+        "All day": "0.29136"
+      },
+      "standing": "0.390904"
+    }
+  }
+}

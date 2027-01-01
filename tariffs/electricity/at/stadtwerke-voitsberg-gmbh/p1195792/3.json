@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Privat FIX",
+  "provider": "Stadtwerke Voitsberg GmbH",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "stadtwerke-voitsberg-gmbh": {
+      "label": "Grid area of Stadtwerke Voitsberg GmbH, grid costs included",
+      "rates": {
+        "All day": "0.26036"
+      },
+      "standing": "0.388274"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Almtal-Strom Privat",
+  "provider": "KFD - Almtaler Wasserkraft",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "k-u-f-drack-gmbh-co-kg": {
+      "label": "Grid area of K.u.F. Drack GmbH & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.29489"
+      },
+      "standing": "0.310027"
+    }
+  }
+}

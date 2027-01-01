@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "EWSA Midi Strom",
+  "provider": "EWSA",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "e-werk-sarmingstein-ing-h-engelmann-co-kg": {
+      "label": "Grid area of E-Werk Sarmingstein Ing. H. Engelmann & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.22066"
+      },
+      "standing": "0.273753"
+    }
+  }
+}

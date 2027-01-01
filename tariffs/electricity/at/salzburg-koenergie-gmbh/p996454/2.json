@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Öko Privat Strom 24 UZ46",
+  "provider": "Salzburg Ökoenergie GmbH",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "salzburg-netz-gmbh": {
+      "label": "Grid area of Salzburg Netz GmbH, grid costs included",
+      "rates": {
+        "All day": "0.296729"
+      },
+      "standing": "0.30937"
+    }
+  }
+}

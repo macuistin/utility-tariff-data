@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Öko",
+  "provider": "E-Werk Prantl",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerk-prantl-gesellschaft-m-b-h-co-kg": {
+      "label": "Grid area of Elektrizitätswerk Prantl Gesellschaft m.b.H. & Co KG, grid costs included",
+      "rates": {
+        "All day": "0.21074"
+      },
+      "standing": "0.292932"
+    }
+  }
+}

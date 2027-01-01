@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Winkler-Strom Privat",
+  "provider": "Elektrizitätswerk Winkler GmbH",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "elektrizitatswerk-winkler-gmbh": {
+      "label": "Grid area of Elektrizitätswerk Winkler GmbH, grid costs included",
+      "rates": {
+        "All day": "0.18644"
+      },
+      "standing": "0.306082"
+    }
+  }
+}

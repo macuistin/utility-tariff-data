@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Basistarif Haushalt",
+  "provider": "Reverterasches Elektrizitätswerk",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6c103cbf12",
+    "url": "https://powercompare.org/country/at/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "reverterasches-elektrizitatswerk": {
+      "label": "Grid area of Reverterasches Elektrizitätswerk, grid costs included",
+      "rates": {
+        "All day": "0.23169"
+      },
+      "standing": "0.325808"
+    }
+  }
+}
