@@ -662,7 +662,7 @@
     },
     "NO": {
       "availability": "partial",
-      "checksum": "sha256:7a6b4160e7ac0d7d88fa890b9d8bcfcf7ef31b7795ef36de56d4675e940938a4",
+      "checksum": "sha256:838430c71c99628ee6617fdcadf4d339744cde18bbdb9c49c14e5eb14236c0c5",
       "path": "no/index.json",
       "providers": 129,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The suppliers' plans hold the energy price and monthly fee of fixed, variable and hourly spot price contracts, from Forbrukerrådet's price comparison. The grid companies' plans (NVE) hold the grid charge for households: energy by hour on a weekday and at the weekend, a monthly fixed part by the household's own peak in kW (the bill needs the peaks of the month), the electricity tax and VAT, but not another season's price or public holidays. An hourly spot contract is priced on the hourly spot price of its price area plus the supplier's markup. A supplier's plan alone leaves out the grid tariff and the electricity tax, so a bill priced from it is below a real bill. Monthly spot price contracts, Norgespris and surplus buy-back are not held. Prices include 25% VAT; the VAT-free prices of Nordland, Troms and Finnmark are not held.",
@@ -792,7 +792,7 @@
     },
     "SK": {
       "availability": "partial",
-      "checksum": "sha256:8e60b05b07f4e8fa71f8da75f0f307c5f4984dc735485d295414ecf45dcfecd9",
+      "checksum": "sha256:94982fbc5d38badf1c1e9e539741133193cc40405a86a9ab039a5fee28ddb171",
       "path": "sk/index.json",
       "providers": 1,
       "reason": "Only ZSE's two single-rate household products are held, for the supply alone and with each of the three distributors' charges. The two-rate products, the targeted energy aid, the nuclear fund levy and the system operation charges are not, so a bill priced from them differs from a real bill.",

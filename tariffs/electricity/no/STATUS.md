@@ -1,4 +1,4 @@
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 # Norway: electricity tariff status
 
@@ -83,11 +83,11 @@ Last updated: 2026-12-31
 | ELINETT AS | Nettleie husholdning, Møre og Romsdal | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | ELMEA AS | Nettleie husholdning, Nordland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | ELVENETT AS | Nettleie husholdning, Buskerud | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
-| ELVIA AS | Nettleie husholdning, Oslo | import | Current | 2026-11-28 | open | 2 | 2026-12-04 | l587de14bbe |
-| ELVIA AS | Nettleie husholdning, Østfold | import | Current | 2026-11-28 | open | 2 | 2026-12-04 | l587de14bbe |
-| ELVIA AS | Nettleie husholdning, Akershus | import | Current | 2026-11-28 | open | 2 | 2026-12-04 | l587de14bbe |
-| ELVIA AS | Nettleie husholdning, Buskerud | import | Current | 2026-11-28 | open | 2 | 2026-12-04 | l587de14bbe |
-| ELVIA AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 2 | 2026-12-04 | l587de14bbe |
+| ELVIA AS | Nettleie husholdning, Oslo | import | Current | 2026-11-28 | open | 3 | 2027-01-01 | l587de14bbe |
+| ELVIA AS | Nettleie husholdning, Østfold | import | Current | 2026-11-28 | open | 3 | 2027-01-01 | l587de14bbe |
+| ELVIA AS | Nettleie husholdning, Akershus | import | Current | 2026-11-28 | open | 3 | 2027-01-01 | l587de14bbe |
+| ELVIA AS | Nettleie husholdning, Buskerud | import | Current | 2026-11-28 | open | 3 | 2027-01-01 | l587de14bbe |
+| ELVIA AS | Nettleie husholdning, Innlandet | import | Current | 2026-11-28 | open | 3 | 2027-01-01 | l587de14bbe |
 | Energihuset Marked AS | Kraft Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | ENIDA AS | Nettleie husholdning, Rogaland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
 | ENIDA AS | Nettleie husholdning, Agder | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
