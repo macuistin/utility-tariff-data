@@ -1,4 +1,4 @@
-Last updated: 2026-12-08
+Last updated: 2027-01-01
 
 # Andorra: electricity tariff status
 
@@ -9,4 +9,4 @@ Last updated: 2026-12-08
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Forces Elèctriques d'Andorra (FEDA) | Tarifa blava domèstica, flat (BDP) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf24986705c |
+| Forces Elèctriques d'Andorra (FEDA) | Tarifa blava domèstica, flat (BDP) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s0ab206c648 |
