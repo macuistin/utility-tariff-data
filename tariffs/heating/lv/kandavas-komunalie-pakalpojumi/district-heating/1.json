@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Kandavas komunālie pakalpojumi",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "kandava-kurorta-iela-7a-tukuma-novads": {
+      "label": "Kandava, Kūrorta iela 7A, Tukuma novads",
+      "rates": {
+        "Heat": "0.08441"
+      },
+      "standing": "0"
+    },
+    "vanes-ciems-tukuma-novads": {
+      "label": "Vānes ciems, Tukuma novads",
+      "rates": {
+        "Heat": "0.08441"
+      },
+      "standing": "0"
+    },
+    "zantes-ciems-tukuma-novads": {
+      "label": "Zantes ciems, Tukuma novads",
+      "rates": {
+        "Heat": "0.08441"
+      },
+      "standing": "0"
+    }
+  }
+}

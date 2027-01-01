@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "ORNAMENTS",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "bebrenes-ciema-bebrenes-visparizglitojosas-un-profesionalas-vidusskolas-katlumajas-siltumapgades-zona": {
+      "label": "Bebrenes ciema Bebrenes vispārizglītojošās un profesionālās vidusskolas katlumājas siltumapgādes zona",
+      "rates": {
+        "Heat": "0.08189"
+      },
+      "standing": "0"
+    },
+    "dvietes-ciems": {
+      "label": "Dvietes ciems",
+      "rates": {
+        "Heat": "0.08189"
+      },
+      "standing": "0"
+    },
+    "pasulienes-ciems": {
+      "label": "Pašulienes ciems",
+      "rates": {
+        "Heat": "0.08189"
+      },
+      "standing": "0"
+    },
+    "sederes-ciems": {
+      "label": "Šederes ciems",
+      "rates": {
+        "Heat": "0.08189"
+      },
+      "standing": "0"
+    },
+    "subate": {
+      "label": "Subate",
+      "rates": {
+        "Heat": "0.08189"
+      },
+      "standing": "0"
+    },
+    "sventes-ciems": {
+      "label": "Sventes ciems",
+      "rates": {
+        "Heat": "0.08189"
+      },
+      "standing": "0"
+    }
+  }
+}

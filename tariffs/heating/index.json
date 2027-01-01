@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "countries": {
+    "EE": {
+      "availability": "partial",
+      "checksum": "sha256:43a5e53a9b597d8353b37d1ef8d94418fde63a9ad00540840f9ee688729453ee",
+      "path": "ee/index.json",
+      "providers": 60,
+      "reason": "The maximum district heating price of each network, as the Competition Authority approves it. A supplier may charge less. The state's payment to households for heat above 110 EUR per MWh, from December 2026 to March 2027, is not held, so a home on a dearer network pays less than shown. A network with a charge per kW is not held.",
+      "tariffs": 60
+    },
+    "LV": {
+      "availability": "partial",
+      "checksum": "sha256:5295c02ff65369e6a26f328a0d1a60510f6229b607a7917628a45cfcef52c00f",
+      "path": "lv/index.json",
+      "providers": 56,
+      "reason": "The district heating tariff of each supplier the national regulator (SPRK) regulates, by the place served, with the 12% VAT rate on heat for homes. A business pays the standard rate. Tariffs with a separate charge for capacity are not held.",
+      "tariffs": 56
+    }
+  }
+}

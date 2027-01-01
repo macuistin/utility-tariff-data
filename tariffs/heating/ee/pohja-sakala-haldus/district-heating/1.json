@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "Põhja-Sakala Haldus",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sede4c5e5f3",
+    "url": "https://powercompare.org/country/ee/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "olustvere-vorgupiirkond": {
+      "label": "Olustvere võrgupiirkond",
+      "rates": {
+        "Heat": "0.06427"
+      },
+      "standing": "0"
+    },
+    "surgavere-vorgupiirkond": {
+      "label": "Sürgavere võrgupiirkond",
+      "rates": {
+        "Heat": "0.08072"
+      },
+      "standing": "0"
+    },
+    "suure-jaani-vorgupiirkond": {
+      "label": "Suure-Jaani võrgupiirkond",
+      "rates": {
+        "Heat": "0.06745"
+      },
+      "standing": "0"
+    },
+    "vohma-vorgupiirkond": {
+      "label": "Võhma võrgupiirkond",
+      "rates": {
+        "Heat": "0.06429"
+      },
+      "standing": "0"
+    }
+  }
+}

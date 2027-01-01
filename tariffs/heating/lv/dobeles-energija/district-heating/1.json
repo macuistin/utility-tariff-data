@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Dobeles enerģija",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "dobele": {
+      "label": "Dobele",
+      "rates": {
+        "Heat": "0.10054"
+      },
+      "standing": "0"
+    },
+    "kronauce-tervetes-pagasts": {
+      "label": "Kroņauce, Tērvetes pagasts",
+      "rates": {
+        "Heat": "0.10054"
+      },
+      "standing": "0"
+    },
+    "tervetes-ciems-tervetes-pagasta-dobeles-novada": {
+      "label": "Tērvetes ciems Tērvetes pagastā, Dobeles novadā",
+      "rates": {
+        "Heat": "0.10054"
+      },
+      "standing": "0"
+    }
+  }
+}

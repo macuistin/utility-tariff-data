@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Rēzeknes novada komunālserviss",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "luznavas-ciems": {
+      "label": "Lūznavas ciems",
+      "rates": {
+        "Heat": "0.07031"
+      },
+      "standing": "0"
+    },
+    "maltas-ciems": {
+      "label": "Maltas ciems",
+      "rates": {
+        "Heat": "0.07031"
+      },
+      "standing": "0"
+    },
+    "vilani": {
+      "label": "Viļāni",
+      "rates": {
+        "Heat": "0.07443"
+      },
+      "standing": "0"
+    }
+  }
+}

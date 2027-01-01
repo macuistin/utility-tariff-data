@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Saldus komunālserviss",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "ezeres-ciems": {
+      "label": "Ezeres ciems",
+      "rates": {
+        "Heat": "0.10574"
+      },
+      "standing": "0"
+    },
+    "namiki": {
+      "label": "Namiķi",
+      "rates": {
+        "Heat": "0.10574"
+      },
+      "standing": "0"
+    },
+    "pampalu-ciems": {
+      "label": "Pampāļu ciems",
+      "rates": {
+        "Heat": "0.10574"
+      },
+      "standing": "0"
+    },
+    "saldus": {
+      "label": "Saldus",
+      "rates": {
+        "Heat": "0.10574"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Tukuma siltums",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "dzukstes-ciems-tukuma-novada": {
+      "label": "Džūkstes ciems, Tukuma novadā",
+      "rates": {
+        "Heat": "0.06853"
+      },
+      "standing": "0"
+    },
+    "lapmezciems": {
+      "label": "Lapmežciems",
+      "rates": {
+        "Heat": "0.06076"
+      },
+      "standing": "0"
+    },
+    "pures-ciems-tukuma-novada": {
+      "label": "Pūres ciems, Tukuma novadā",
+      "rates": {
+        "Heat": "0.06853"
+      },
+      "standing": "0"
+    },
+    "raudas-ciems": {
+      "label": "Raudas ciems",
+      "rates": {
+        "Heat": "0.06076"
+      },
+      "standing": "0"
+    },
+    "semes-ciems-tukuma-novada": {
+      "label": "Sēmes ciems, Tukuma novadā",
+      "rates": {
+        "Heat": "0.06853"
+      },
+      "standing": "0"
+    },
+    "slampes-ciems-tukuma-novada": {
+      "label": "Slampes ciems, Tukuma novadā",
+      "rates": {
+        "Heat": "0.06853"
+      },
+      "standing": "0"
+    },
+    "tukums": {
+      "label": "Tukums",
+      "rates": {
+        "Heat": "0.06853"
+      },
+      "standing": "0"
+    },
+    "tumes-ciems-tukuma-novada": {
+      "label": "Tumes ciems, Tukuma novadā",
+      "rates": {
+        "Heat": "0.06853"
+      },
+      "standing": "0"
+    },
+    "vienibas-ciems-tukuma-novada": {
+      "label": "Vienības ciems, Tukuma novadā",
+      "rates": {
+        "Heat": "0.06853"
+      },
+      "standing": "0"
+    }
+  }
+}

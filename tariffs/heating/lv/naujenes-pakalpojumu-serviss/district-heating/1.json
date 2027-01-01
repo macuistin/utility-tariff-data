@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Naujenes pakalpojumu serviss",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "kalkunes-ciems": {
+      "label": "Kalkūnes ciems",
+      "rates": {
+        "Heat": "0.0813"
+      },
+      "standing": "0"
+    },
+    "kalupes-ciems-kalupes-pagasta": {
+      "label": "Kalupes ciems Kalupes pagastā",
+      "rates": {
+        "Heat": "0.0813"
+      },
+      "standing": "0"
+    },
+    "kraujas-ciems": {
+      "label": "Kraujas ciems",
+      "rates": {
+        "Heat": "0.0813"
+      },
+      "standing": "0"
+    },
+    "lociku-ciems": {
+      "label": "Lociku ciems",
+      "rates": {
+        "Heat": "0.0813"
+      },
+      "standing": "0"
+    },
+    "naujenes-ciems": {
+      "label": "Naujenes ciems",
+      "rates": {
+        "Heat": "0.0813"
+      },
+      "standing": "0"
+    },
+    "randenes-ciems": {
+      "label": "Randenes ciems",
+      "rates": {
+        "Heat": "0.0813"
+      },
+      "standing": "0"
+    },
+    "vecstropu-ciems": {
+      "label": "Vecstropu ciems",
+      "rates": {
+        "Heat": "0.0813"
+      },
+      "standing": "0"
+    }
+  }
+}

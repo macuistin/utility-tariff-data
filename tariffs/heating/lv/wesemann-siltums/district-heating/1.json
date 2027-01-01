@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Wesemann - Siltums",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "teritorija-adazos-starp-ubelu-un-krastupes-ielu-adazu-pagasta-adazu-novada": {
+      "label": "Teritorija Ādažos starp Ūbeļu un Krastupes ielu, Ādažu pagastā, Ādažu novadā",
+      "rates": {
+        "Heat": "0.16274"
+      },
+      "standing": "0"
+    }
+  }
+}

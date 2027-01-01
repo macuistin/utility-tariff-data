@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "MS siltums",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "keipenes-pagasts": {
+      "label": "Ķeipenes pagasts",
+      "rates": {
+        "Heat": "0.07991"
+      },
+      "standing": "0"
+    },
+    "lauberes-pagasts": {
+      "label": "Lauberes pagasts",
+      "rates": {
+        "Heat": "0.07991"
+      },
+      "standing": "0"
+    },
+    "madlienas-pagasts": {
+      "label": "Madlienas pagasts",
+      "rates": {
+        "Heat": "0.07991"
+      },
+      "standing": "0"
+    },
+    "suntazu-pagasts": {
+      "label": "Suntažu pagasts",
+      "rates": {
+        "Heat": "0.07991"
+      },
+      "standing": "0"
+    },
+    "taurupe": {
+      "label": "Taurupe",
+      "rates": {
+        "Heat": "0.07136"
+      },
+      "standing": "0"
+    }
+  }
+}

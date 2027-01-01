@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "Lääne-Nigula Haldus OÜ",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sede4c5e5f3",
+    "url": "https://powercompare.org/country/ee/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "linnamae-vorgupiirkond": {
+      "label": "Linnamäe võrgupiirkond",
+      "rates": {
+        "Heat": "0.06777"
+      },
+      "standing": "0"
+    },
+    "martna-vorgupiirkond": {
+      "label": "Martna võrgupiirkond",
+      "rates": {
+        "Heat": "0.08832"
+      },
+      "standing": "0"
+    },
+    "purksi-kula-vorgupiirkond": {
+      "label": "Pürksi küla võrgupiirkond",
+      "rates": {
+        "Heat": "0.06234"
+      },
+      "standing": "0"
+    }
+  }
+}

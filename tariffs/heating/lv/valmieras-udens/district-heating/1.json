@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Valmieras ūdens",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "apdzivota-vieta-penci-burtnieku-pagasta-valmieras-novada": {
+      "label": "apdzīvota vieta „Penči” Burtnieku pagastā, Valmieras novadā",
+      "rates": {
+        "Heat": "0.16277"
+      },
+      "standing": "0"
+    },
+    "berzaines-ciems-valmieras-novads": {
+      "label": "Bērzaines ciems, Valmieras novads",
+      "rates": {
+        "Heat": "0.1319"
+      },
+      "standing": "0"
+    },
+    "burtnieku-ciems-valmieras-novads": {
+      "label": "Burtnieku ciems, Valmieras novads",
+      "rates": {
+        "Heat": "0.12648"
+      },
+      "standing": "0"
+    },
+    "nauksenu-ciems": {
+      "label": "Naukšēnu ciems",
+      "rates": {
+        "Heat": "0.08316"
+      },
+      "standing": "0"
+    },
+    "rubenes-ciems-valmieras-novads": {
+      "label": "Rubenes ciems, Valmieras novads",
+      "rates": {
+        "Heat": "0.10222"
+      },
+      "standing": "0"
+    },
+    "rujiena": {
+      "label": "Rūjiena",
+      "rates": {
+        "Heat": "0.07593"
+      },
+      "standing": "0"
+    },
+    "vaidavas-ciems-valmieras-novads": {
+      "label": "Vaidavas ciems, Valmieras novads",
+      "rates": {
+        "Heat": "0.11116"
+      },
+      "standing": "0"
+    },
+    "valmiera": {
+      "label": "Valmiera",
+      "rates": {
+        "Heat": "0.08754"
+      },
+      "standing": "0"
+    },
+    "viestura-laukums-valmiermuiza-valmieras-novada": {
+      "label": "Viestura laukums, Valmiermuiža, Valmieras novadā",
+      "rates": {
+        "Heat": "0.08754"
+      },
+      "standing": "0"
+    },
+    "zilakalna-ciems-valmieras-novads": {
+      "label": "Zilākalna ciems, Valmieras novads",
+      "rates": {
+        "Heat": "0.08029"
+      },
+      "standing": "0"
+    }
+  }
+}

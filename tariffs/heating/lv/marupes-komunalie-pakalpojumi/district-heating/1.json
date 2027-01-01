@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Mārupes komunālie pakalpojumi",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "marupes-ciems": {
+      "label": "Mārupes ciems",
+      "rates": {
+        "Heat": "0.11728"
+      },
+      "standing": "0"
+    },
+    "pinki": {
+      "label": "Piņķi",
+      "rates": {
+        "Heat": "0.0956"
+      },
+      "standing": "0"
+    },
+    "skultes-ciems": {
+      "label": "Skultes ciems",
+      "rates": {
+        "Heat": "0.11728"
+      },
+      "standing": "0"
+    },
+    "tiraines-ciems": {
+      "label": "Tīraines ciems",
+      "rates": {
+        "Heat": "0.11728"
+      },
+      "standing": "0"
+    }
+  }
+}

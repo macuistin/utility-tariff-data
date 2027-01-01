@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "Utilitas Eesti AS",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sede4c5e5f3",
+    "url": "https://powercompare.org/country/ee/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "haapsalu-vorgupiirkond": {
+      "label": "Haapsalu võrgupiirkond",
+      "rates": {
+        "Heat": "0.07197"
+      },
+      "standing": "0"
+    },
+    "jogeva-vorgupiirkond": {
+      "label": "Jõgeva võrgupiirkond",
+      "rates": {
+        "Heat": "0.08119"
+      },
+      "standing": "0"
+    },
+    "kardla-vorgupiirkond": {
+      "label": "Kärdla võrgupiirkond",
+      "rates": {
+        "Heat": "0.08219"
+      },
+      "standing": "0"
+    },
+    "keila-vorgupiirkond": {
+      "label": "Keila võrgupiirkond",
+      "rates": {
+        "Heat": "0.07942"
+      },
+      "standing": "0"
+    },
+    "paide-vorgupiirkond": {
+      "label": "Paide võrgupiirkond",
+      "rates": {
+        "Heat": "0.07646"
+      },
+      "standing": "0"
+    },
+    "rapla-vorgupiirkond": {
+      "label": "Rapla võrgupiirkond",
+      "rates": {
+        "Heat": "0.08827"
+      },
+      "standing": "0"
+    },
+    "valga-vorgupiirkond": {
+      "label": "Valga võrgupiirkond",
+      "rates": {
+        "Heat": "0.06995"
+      },
+      "standing": "0"
+    }
+  }
+}

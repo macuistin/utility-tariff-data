@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "Nevel Eesti OÜ",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sede4c5e5f3",
+    "url": "https://powercompare.org/country/ee/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "lavassaare-vorgupiirkond": {
+      "label": "Lavassaare võrgupiirkond",
+      "rates": {
+        "Heat": "0.07931"
+      },
+      "standing": "0"
+    },
+    "mooste-vorgupiirkond": {
+      "label": "Mooste võrgupiirkond",
+      "rates": {
+        "Heat": "0.07521"
+      },
+      "standing": "0"
+    },
+    "palivere-vorgupiirkond": {
+      "label": "Palivere võrgupiirkond",
+      "rates": {
+        "Heat": "0.0874"
+      },
+      "standing": "0"
+    },
+    "taebla-vorgupiirkond": {
+      "label": "Taebla võrgupiirkond",
+      "rates": {
+        "Heat": "0.09744"
+      },
+      "standing": "0"
+    },
+    "tootsi-vorgupiirkond": {
+      "label": "Tootsi võrgupiirkond",
+      "rates": {
+        "Heat": "0.07847"
+      },
+      "standing": "0"
+    },
+    "uuemoisa-vorgupiirkond": {
+      "label": "Uuemõisa võrgupiirkond",
+      "rates": {
+        "Heat": "0.07921"
+      },
+      "standing": "0"
+    }
+  }
+}

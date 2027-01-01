@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Lielvārdes Remte",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "jumprava": {
+      "label": "Jumprava",
+      "rates": {
+        "Heat": "0.0855"
+      },
+      "standing": "0"
+    },
+    "ledmane": {
+      "label": "Lēdmane",
+      "rates": {
+        "Heat": "0.15054"
+      },
+      "standing": "0"
+    },
+    "lielvarde": {
+      "label": "Lielvārde",
+      "rates": {
+        "Heat": "0.0848"
+      },
+      "standing": "0"
+    }
+  }
+}

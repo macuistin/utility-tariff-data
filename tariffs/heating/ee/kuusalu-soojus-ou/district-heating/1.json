@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "Kuusalu Soojus OÜ",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sede4c5e5f3",
+    "url": "https://powercompare.org/country/ee/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "kolga-vorgupiirkond": {
+      "label": "Kolga võrgupiirkond",
+      "rates": {
+        "Heat": "0.11427"
+      },
+      "standing": "0"
+    },
+    "kuusalu-vorgupiirkond": {
+      "label": "Kuusalu võrgupiirkond",
+      "rates": {
+        "Heat": "0.09856"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Olaines ūdens un siltums",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "jaunolaine": {
+      "label": "Jaunolaine",
+      "rates": {
+        "Heat": "0.07251"
+      },
+      "standing": "0"
+    },
+    "olaine": {
+      "label": "Olaine",
+      "rates": {
+        "Heat": "0.07251"
+      },
+      "standing": "0"
+    },
+    "parolaines-ciems": {
+      "label": "Pārolaines ciems",
+      "rates": {
+        "Heat": "0.07251"
+      },
+      "standing": "0"
+    },
+    "stunisu-ciemats": {
+      "label": "Stūnīšu ciemats",
+      "rates": {
+        "Heat": "0.07251"
+      },
+      "standing": "0"
+    }
+  }
+}

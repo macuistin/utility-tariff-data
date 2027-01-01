@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "LK Komunālie pakalpojumi",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "bormani-kokneses-pagasta": {
+      "label": "Bormaņi Kokneses pagastā",
+      "rates": {
+        "Heat": "0.06768"
+      },
+      "standing": "0"
+    },
+    "koknese": {
+      "label": "Koknese",
+      "rates": {
+        "Heat": "0.06768"
+      },
+      "standing": "0"
+    },
+    "plavinas": {
+      "label": "Pļaviņas",
+      "rates": {
+        "Heat": "0.0741"
+      },
+      "standing": "0"
+    }
+  }
+}

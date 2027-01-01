@@ -1,0 +1,384 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "SW Energia OÜ",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sede4c5e5f3",
+    "url": "https://powercompare.org/country/ee/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "abja-moisakula-oisu-vorgupiirkond": {
+      "label": "Abja-Mõisaküla-Õisu võrgupiirkond",
+      "rates": {
+        "Heat": "0.08981"
+      },
+      "standing": "0"
+    },
+    "abja-vorgupiirkond": {
+      "label": "Abja võrgupiirkond",
+      "rates": {
+        "Heat": "0.07905"
+      },
+      "standing": "0"
+    },
+    "ala-vorgupiirkond": {
+      "label": "Ala võrgupiirkond",
+      "rates": {
+        "Heat": "0.09098"
+      },
+      "standing": "0"
+    },
+    "arukula-vorgupiirkond": {
+      "label": "Aruküla võrgupiirkond",
+      "rates": {
+        "Heat": "0.07616"
+      },
+      "standing": "0"
+    },
+    "haiba-vorgupiirkond": {
+      "label": "Haiba võrgupiirkond",
+      "rates": {
+        "Heat": "0.08505"
+      },
+      "standing": "0"
+    },
+    "harku-vorgupiirkond": {
+      "label": "Harku võrgupiirkond",
+      "rates": {
+        "Heat": "0.08999"
+      },
+      "standing": "0"
+    },
+    "harkujarve-vorgupiirkond": {
+      "label": "Harkujärve võrgupiirkond",
+      "rates": {
+        "Heat": "0.09674"
+      },
+      "standing": "0"
+    },
+    "helme-vorgupiirkond": {
+      "label": "Helme võrgupiirkond",
+      "rates": {
+        "Heat": "0.08668"
+      },
+      "standing": "0"
+    },
+    "ilmatsalu-vorgupiirkond": {
+      "label": "Ilmatsalu võrgupiirkond",
+      "rates": {
+        "Heat": "0.10696"
+      },
+      "standing": "0"
+    },
+    "kaardi-vorgupiirkond": {
+      "label": "Käärdi võrgupiirkond",
+      "rates": {
+        "Heat": "0.08942"
+      },
+      "standing": "0"
+    },
+    "kanepi-vorgupiirkond": {
+      "label": "Kanepi võrgupiirkond",
+      "rates": {
+        "Heat": "0.0832"
+      },
+      "standing": "0"
+    },
+    "kehtna-lokuta-vorgupiirkond": {
+      "label": "Kehtna-Lokuta võrgupiirkond",
+      "rates": {
+        "Heat": "0.07451"
+      },
+      "standing": "0"
+    },
+    "kohila-vorgupiirkond": {
+      "label": "Kohila võrgupiirkond",
+      "rates": {
+        "Heat": "0.07825"
+      },
+      "standing": "0"
+    },
+    "kolga-jaani-vorgupiirkond": {
+      "label": "Kolga-Jaani võrgupiirkond",
+      "rates": {
+        "Heat": "0.09082"
+      },
+      "standing": "0"
+    },
+    "kopli-liinide-vorgupiirkond": {
+      "label": "Kopli liinide võrgupiirkond",
+      "rates": {
+        "Heat": "0.10965"
+      },
+      "standing": "0"
+    },
+    "libatse-vorgupiirkond": {
+      "label": "Libatse võrgupiirkond",
+      "rates": {
+        "Heat": "0.12513"
+      },
+      "standing": "0"
+    },
+    "luua-vorgupiirkond": {
+      "label": "Luua võrgupiirkond",
+      "rates": {
+        "Heat": "0.10844"
+      },
+      "standing": "0"
+    },
+    "luunja-vorgupiirkond": {
+      "label": "Luunja võrgupiirkond",
+      "rates": {
+        "Heat": "0.07426"
+      },
+      "standing": "0"
+    },
+    "melliste-vorgupiirkond": {
+      "label": "Melliste võrgupiirkond",
+      "rates": {
+        "Heat": "0.08557"
+      },
+      "standing": "0"
+    },
+    "moisakula-vorgupiirkond": {
+      "label": "Mõisaküla võrgupiirkond",
+      "rates": {
+        "Heat": "0.08814"
+      },
+      "standing": "0"
+    },
+    "mustla-vorgupiirkond": {
+      "label": "Mustla võrgupiirkond",
+      "rates": {
+        "Heat": "0.07037"
+      },
+      "standing": "0"
+    },
+    "mustvee-avinurme-kaapa-voore-vorgupiirkond": {
+      "label": "Mustvee-Avinurme-Kääpa-Voore võrgupiirkond",
+      "rates": {
+        "Heat": "0.08449"
+      },
+      "standing": "0"
+    },
+    "noo-vorgupiirkond": {
+      "label": "Nõo võrgupiirkond",
+      "rates": {
+        "Heat": "0.08129"
+      },
+      "standing": "0"
+    },
+    "oisu-vorgupiirkond": {
+      "label": "Õisu võrgupiirkond",
+      "rates": {
+        "Heat": "0.09336"
+      },
+      "standing": "0"
+    },
+    "olgina-vorgupiirkond": {
+      "label": "Olgina võrgupiirkond",
+      "rates": {
+        "Heat": "0.07676"
+      },
+      "standing": "0"
+    },
+    "padise-ja-paldiski-vorgupiirkond": {
+      "label": "Padise ja Paldiski võrgupiirkond",
+      "rates": {
+        "Heat": "0.07234"
+      },
+      "standing": "0"
+    },
+    "paikuse-seljametsa-ja-nooda-vorgupiirkond": {
+      "label": "Paikuse, Seljametsa ja Nooda võrgupiirkond",
+      "rates": {
+        "Heat": "0.08157"
+      },
+      "standing": "0"
+    },
+    "pari-vorgupiirkond": {
+      "label": "Päri võrgupiirkond",
+      "rates": {
+        "Heat": "0.09173"
+      },
+      "standing": "0"
+    },
+    "parksepa-vorgupiirkond": {
+      "label": "Parksepa võrgupiirkond",
+      "rates": {
+        "Heat": "0.07836"
+      },
+      "standing": "0"
+    },
+    "puhja-aleviku-vorgupiirkond": {
+      "label": "Puhja aleviku võrgupiirkond",
+      "rates": {
+        "Heat": "0.08298"
+      },
+      "standing": "0"
+    },
+    "raasiku-vorgupiirkond": {
+      "label": "Raasiku võrgupiirkond",
+      "rates": {
+        "Heat": "0.09218"
+      },
+      "standing": "0"
+    },
+    "rakke-triigi-vorgupiirkond": {
+      "label": "Rakke-Triigi võrgupiirkond",
+      "rates": {
+        "Heat": "0.08752"
+      },
+      "standing": "0"
+    },
+    "rapla-vosa-vorgupiirkond": {
+      "label": "Rapla Võsa võrgupiirkond",
+      "rates": {
+        "Heat": "0.09296"
+      },
+      "standing": "0"
+    },
+    "roela-vorgupiirkond": {
+      "label": "Roela võrgupiirkond",
+      "rates": {
+        "Heat": "0.09175"
+      },
+      "standing": "0"
+    },
+    "rouge-aleviku-vorgupiirkond": {
+      "label": "Rõuge aleviku võrgupiirkond",
+      "rates": {
+        "Heat": "0.07994"
+      },
+      "standing": "0"
+    },
+    "sangaste-vorgupiirkond": {
+      "label": "Sangaste võrgupiirkond",
+      "rates": {
+        "Heat": "0.07426"
+      },
+      "standing": "0"
+    },
+    "sauga-vorgupiirkond": {
+      "label": "Sauga võrgupiirkond",
+      "rates": {
+        "Heat": "0.08643"
+      },
+      "standing": "0"
+    },
+    "saverna-ja-krootuse-vorgupiirkond": {
+      "label": "Saverna ja Krootuse võrgupiirkond",
+      "rates": {
+        "Heat": "0.08174"
+      },
+      "standing": "0"
+    },
+    "sindi-vorgupiirkond": {
+      "label": "Sindi võrgupiirkond",
+      "rates": {
+        "Heat": "0.0763"
+      },
+      "standing": "0"
+    },
+    "sinimae-vorgupiirkond": {
+      "label": "Sinimäe võrgupiirkond",
+      "rates": {
+        "Heat": "0.10422"
+      },
+      "standing": "0"
+    },
+    "toravere-vorgupiirkond": {
+      "label": "Tõravere võrgupiirkond",
+      "rates": {
+        "Heat": "0.07865"
+      },
+      "standing": "0"
+    },
+    "torva-vorgupiirkond": {
+      "label": "Tõrva võrgupiirkond",
+      "rates": {
+        "Heat": "0.08383"
+      },
+      "standing": "0"
+    },
+    "turi-sarevere-vorgupiirkond": {
+      "label": "Türi-Särevere võrgupiirkond",
+      "rates": {
+        "Heat": "0.07711"
+      },
+      "standing": "0"
+    },
+    "ulenurme-torvandi-uhti-kambja-uhendatud-vorgupiirkond": {
+      "label": "Ülenurme-Tõrvandi-Uhti-Kambja ühendatud võrgupiirkond",
+      "rates": {
+        "Heat": "0.08199"
+      },
+      "standing": "0"
+    },
+    "uulu-vorgupiirkond": {
+      "label": "Uulu võrgupiirkond",
+      "rates": {
+        "Heat": "0.08409"
+      },
+      "standing": "0"
+    },
+    "vaatsa-vorgupiirkond": {
+      "label": "Väätsa võrgupiirkond",
+      "rates": {
+        "Heat": "0.08528"
+      },
+      "standing": "0"
+    },
+    "vaike-kamari-vorgupiirkond": {
+      "label": "Väike-Kamari võrgupiirkond",
+      "rates": {
+        "Heat": "0.10069"
+      },
+      "standing": "0"
+    },
+    "vana-antsla-vorgupiirkond": {
+      "label": "Vana-Antsla võrgupiirkond",
+      "rates": {
+        "Heat": "0.0956"
+      },
+      "standing": "0"
+    },
+    "vana-vigala-vorgupiirkond": {
+      "label": "Vana-Vigala võrgupiirkond",
+      "rates": {
+        "Heat": "0.07896"
+      },
+      "standing": "0"
+    },
+    "vardja-vorgupiirkond": {
+      "label": "Vardja võrgupiirkond",
+      "rates": {
+        "Heat": "0.11584"
+      },
+      "standing": "0"
+    },
+    "voisiku-vorgupiirkond": {
+      "label": "Võisiku võrgupiirkond",
+      "rates": {
+        "Heat": "0.12215"
+      },
+      "standing": "0"
+    },
+    "vonnu-vorgupiirkond": {
+      "label": "Võnnu võrgupiirkond",
+      "rates": {
+        "Heat": "0.07854"
+      },
+      "standing": "0"
+    }
+  }
+}

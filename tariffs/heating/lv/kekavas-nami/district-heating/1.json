@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Ķekavas nami",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "daugmale": {
+      "label": "Daugmale",
+      "rates": {
+        "Heat": "0.0845"
+      },
+      "standing": "0"
+    },
+    "katlakalns": {
+      "label": "Katlakalns",
+      "rates": {
+        "Heat": "0.10416"
+      },
+      "standing": "0"
+    },
+    "kekava": {
+      "label": "Ķekava",
+      "rates": {
+        "Heat": "0.10416"
+      },
+      "standing": "0"
+    },
+    "ramava": {
+      "label": "Rāmava",
+      "rates": {
+        "Heat": "0.10416"
+      },
+      "standing": "0"
+    },
+    "valdlauci": {
+      "label": "Valdlauči",
+      "rates": {
+        "Heat": "0.10416"
+      },
+      "standing": "0"
+    }
+  }
+}

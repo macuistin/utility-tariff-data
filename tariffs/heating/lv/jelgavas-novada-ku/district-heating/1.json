@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Jelgavas novada KU",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "anes-ciems": {
+      "label": "Ānes ciems",
+      "rates": {
+        "Heat": "0.14069"
+      },
+      "standing": "0"
+    },
+    "brankas-ciems": {
+      "label": "Brankas ciems",
+      "rates": {
+        "Heat": "0.13718"
+      },
+      "standing": "0"
+    },
+    "kalnciema-pagasts": {
+      "label": "Kalnciema pagasts",
+      "rates": {
+        "Heat": "0.12921"
+      },
+      "standing": "0"
+    },
+    "ozolnieki": {
+      "label": "Ozolnieki",
+      "rates": {
+        "Heat": "0.07893"
+      },
+      "standing": "0"
+    }
+  }
+}

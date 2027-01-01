@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Alūksnes enerģija",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "aluksne": {
+      "label": "Alūksne",
+      "rates": {
+        "Heat": "0.07669"
+      },
+      "standing": "0"
+    },
+    "jaunlaicene-jaunlaicenes-pag": {
+      "label": "Jaunlaicene, Jaunlaicenes pag.",
+      "rates": {
+        "Heat": "0.07669"
+      },
+      "standing": "0"
+    },
+    "malupe-malupes-pagasta": {
+      "label": "Mālupe, Mālupes pagastā",
+      "rates": {
+        "Heat": "0.07669"
+      },
+      "standing": "0"
+    }
+  }
+}

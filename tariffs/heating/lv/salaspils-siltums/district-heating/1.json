@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Salaspils Siltums",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "acone": {
+      "label": "Acone",
+      "rates": {
+        "Heat": "0.12213"
+      },
+      "standing": "0"
+    },
+    "salaspils": {
+      "label": "Salaspils",
+      "rates": {
+        "Heat": "0.06963"
+      },
+      "standing": "0"
+    },
+    "saulkalne": {
+      "label": "Saulkalne",
+      "rates": {
+        "Heat": "0.06963"
+      },
+      "standing": "0"
+    }
+  }
+}

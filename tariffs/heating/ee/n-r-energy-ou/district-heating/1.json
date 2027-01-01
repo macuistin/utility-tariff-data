@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "N.R. Energy OÜ",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sede4c5e5f3",
+    "url": "https://powercompare.org/country/ee/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "jarlepa-vorgupiirkond": {
+      "label": "Järlepa võrgupiirkond",
+      "rates": {
+        "Heat": "0.06709"
+      },
+      "standing": "0"
+    },
+    "kaerepere-vorgupiirkond": {
+      "label": "Kaerepere võrgupiirkond",
+      "rates": {
+        "Heat": "0.11404"
+      },
+      "standing": "0"
+    },
+    "keila-joa-vorgupiirkond": {
+      "label": "Keila-Joa võrgupiirkond",
+      "rates": {
+        "Heat": "0.0885"
+      },
+      "standing": "0"
+    },
+    "kiili-vorgupiirkond": {
+      "label": "Kiili võrgupiirkond",
+      "rates": {
+        "Heat": "0.10019"
+      },
+      "standing": "0"
+    },
+    "klooga-vorgupiirkond": {
+      "label": "Klooga võrgupiirkond",
+      "rates": {
+        "Heat": "0.10921"
+      },
+      "standing": "0"
+    },
+    "koigi-vorgupiirkond": {
+      "label": "Koigi võrgupiirkond",
+      "rates": {
+        "Heat": "0.09121"
+      },
+      "standing": "0"
+    },
+    "laekvere-vorgupiirkond": {
+      "label": "Laekvere võrgupiirkond",
+      "rates": {
+        "Heat": "0.09877"
+      },
+      "standing": "0"
+    },
+    "loksa-vorgupiirkond": {
+      "label": "Loksa võrgupiirkond",
+      "rates": {
+        "Heat": "0.11254"
+      },
+      "standing": "0"
+    },
+    "marja-vorgupiirkond": {
+      "label": "Märja võrgupiirkond",
+      "rates": {
+        "Heat": "0.11701"
+      },
+      "standing": "0"
+    },
+    "marjamaa-vorgupiirkond": {
+      "label": "Märjamaa võrgupiirkond",
+      "rates": {
+        "Heat": "0.1083"
+      },
+      "standing": "0"
+    },
+    "oisu-vorgupiirkond": {
+      "label": "Oisu võrgupiirkond",
+      "rates": {
+        "Heat": "0.11556"
+      },
+      "standing": "0"
+    },
+    "orgita-vorgupiirkond": {
+      "label": "Orgita võrgupiirkond",
+      "rates": {
+        "Heat": "0.08901"
+      },
+      "standing": "0"
+    },
+    "rongu-vorgupiirkond": {
+      "label": "Rõngu võrgupiirkond",
+      "rates": {
+        "Heat": "0.12084"
+      },
+      "standing": "0"
+    },
+    "rummu-vorgupiirkond": {
+      "label": "Rummu võrgupiirkond",
+      "rates": {
+        "Heat": "0.10655"
+      },
+      "standing": "0"
+    },
+    "tapa-vorgupiirkond": {
+      "label": "Tapa võrgupiirkond",
+      "rates": {
+        "Heat": "0.0845"
+      },
+      "standing": "0"
+    },
+    "tarbja-vorgupiirkond": {
+      "label": "Tarbja võrgupiirkond",
+      "rates": {
+        "Heat": "0.11787"
+      },
+      "standing": "0"
+    },
+    "turba-vorgupiirkond": {
+      "label": "Turba võrgupiirkond",
+      "rates": {
+        "Heat": "0.10251"
+      },
+      "standing": "0"
+    },
+    "turi-alliku-vorgupiirkond": {
+      "label": "Türi-Alliku võrgupiirkond",
+      "rates": {
+        "Heat": "0.09977"
+      },
+      "standing": "0"
+    },
+    "vana-voidu-vorgupiirkond": {
+      "label": "Vana-Võidu võrgupiirkond",
+      "rates": {
+        "Heat": "0.10057"
+      },
+      "standing": "0"
+    }
+  }
+}

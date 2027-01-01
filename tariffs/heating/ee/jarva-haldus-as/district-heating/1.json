@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "Järva Haldus AS",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sede4c5e5f3",
+    "url": "https://powercompare.org/country/ee/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "aravete-vorgupiirkond": {
+      "label": "Aravete võrgupiirkond",
+      "rates": {
+        "Heat": "0.09631"
+      },
+      "standing": "0"
+    },
+    "imavere-vorgupiirkond": {
+      "label": "Imavere võrgupiirkond",
+      "rates": {
+        "Heat": "0.08111"
+      },
+      "standing": "0"
+    },
+    "jarva-jaani-louna-vorgupiirkond": {
+      "label": "Järva-Jaani (Lõuna) võrgupiirkond",
+      "rates": {
+        "Heat": "0.10091"
+      },
+      "standing": "0"
+    },
+    "koeru-alevik-vorgupiirkond": {
+      "label": "Koeru alevik võrgupiirkond",
+      "rates": {
+        "Heat": "0.06598"
+      },
+      "standing": "0"
+    },
+    "pohja-vorgupiirkond": {
+      "label": "Põhja võrgupiirkond",
+      "rates": {
+        "Heat": "0.08521"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Madonas siltums",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "aizpurves-ciems-dzelzavas-pagasta": {
+      "label": "Aizpurves ciems, Dzelzavas pagastā",
+      "rates": {
+        "Heat": "0.09531"
+      },
+      "standing": "0"
+    },
+    "barkavas-ciems-barkavas-pagasta": {
+      "label": "Barkavas ciems Barkavas pagastā",
+      "rates": {
+        "Heat": "0.09531"
+      },
+      "standing": "0"
+    },
+    "bikseres-ciems-sarkanu-pagasta": {
+      "label": "Biksēres ciems Sarkaņu pagastā",
+      "rates": {
+        "Heat": "0.09531"
+      },
+      "standing": "0"
+    },
+    "dzelzavas-ciems-dzelzavas-pagasta": {
+      "label": "Dzelzavas ciems Dzelzavas pagastā",
+      "rates": {
+        "Heat": "0.09531"
+      },
+      "standing": "0"
+    },
+    "erglu-ciems": {
+      "label": "Ērgļu ciems",
+      "rates": {
+        "Heat": "0.0691"
+      },
+      "standing": "0"
+    },
+    "kusas-ciems-aronas-pagasta": {
+      "label": "Kusas ciems Aronas pagastā",
+      "rates": {
+        "Heat": "0.09531"
+      },
+      "standing": "0"
+    },
+    "laudonas-ciems": {
+      "label": "Ļaudonas ciems",
+      "rates": {
+        "Heat": "0.0691"
+      },
+      "standing": "0"
+    },
+    "liezeres-ciems-liezeres-pagasta": {
+      "label": "Liezēres ciems, Liezēres pagastā",
+      "rates": {
+        "Heat": "0.09531"
+      },
+      "standing": "0"
+    },
+    "lubana": {
+      "label": "Lubāna",
+      "rates": {
+        "Heat": "0.0691"
+      },
+      "standing": "0"
+    },
+    "madona": {
+      "label": "Madona",
+      "rates": {
+        "Heat": "0.09531"
+      },
+      "standing": "0"
+    },
+    "ozolu-ciems-liezeres-pagasta": {
+      "label": "Ozolu ciems, Liezēres pagastā",
+      "rates": {
+        "Heat": "0.09531"
+      },
+      "standing": "0"
+    }
+  }
+}

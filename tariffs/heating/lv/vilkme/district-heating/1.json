@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "VILKME",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "edelveisi-akacijas-varaviksnes-ropazu-ciems": {
+      "label": "\"Ēdelveisi\", \"Akācijas\", \"Varavīksnes\", Ropažu ciems",
+      "rates": {
+        "Heat": "0.12708"
+      },
+      "standing": "0"
+    },
+    "mucenieku-ciems": {
+      "label": "Mucenieku ciems",
+      "rates": {
+        "Heat": "0.12698"
+      },
+      "standing": "0"
+    },
+    "ropazu-ciems": {
+      "label": "Ropažu ciems",
+      "rates": {
+        "Heat": "0.1273"
+      },
+      "standing": "0"
+    },
+    "silakroga-ciems": {
+      "label": "Silakroga ciems",
+      "rates": {
+        "Heat": "0.12154"
+      },
+      "standing": "0"
+    },
+    "vangazi": {
+      "label": "Vangaži",
+      "rates": {
+        "Heat": "0.09759"
+      },
+      "standing": "0"
+    },
+    "zakumuizas-ciems": {
+      "label": "Zaķumuižas ciems",
+      "rates": {
+        "Heat": "0.12697"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "VNK serviss",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "blazmas-ciems": {
+      "label": "Blāzmas ciems",
+      "rates": {
+        "Heat": "0.09131"
+      },
+      "standing": "0"
+    },
+    "jurkalnes-ciems": {
+      "label": "Jūrkalnes ciems",
+      "rates": {
+        "Heat": "0.09676"
+      },
+      "standing": "0"
+    },
+    "piltene": {
+      "label": "Piltene",
+      "rates": {
+        "Heat": "0.07919"
+      },
+      "standing": "0"
+    },
+    "stiklu-ciems": {
+      "label": "Stiklu ciems",
+      "rates": {
+        "Heat": "0.1381"
+      },
+      "standing": "0"
+    },
+    "targales-ciems": {
+      "label": "Tārgales ciems",
+      "rates": {
+        "Heat": "0.07604"
+      },
+      "standing": "0"
+    },
+    "ugales-ciems": {
+      "label": "Ugāles ciems",
+      "rates": {
+        "Heat": "0.08594"
+      },
+      "standing": "0"
+    },
+    "usmas-ciems": {
+      "label": "Usmas ciems",
+      "rates": {
+        "Heat": "0.09707"
+      },
+      "standing": "0"
+    },
+    "uzavas-ciems": {
+      "label": "Užavas ciems",
+      "rates": {
+        "Heat": "0.119"
+      },
+      "standing": "0"
+    },
+    "ventavas-ciems": {
+      "label": "Ventavas ciems",
+      "rates": {
+        "Heat": "0.10971"
+      },
+      "standing": "0"
+    }
+  }
+}

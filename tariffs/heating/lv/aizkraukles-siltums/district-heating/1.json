@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Aizkraukles siltums",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "aizkraukle": {
+      "label": "Aizkraukle",
+      "rates": {
+        "Heat": "0.07795"
+      },
+      "standing": "0"
+    },
+    "aizkraukles-pagasts": {
+      "label": "Aizkraukles pagasts",
+      "rates": {
+        "Heat": "0.07795"
+      },
+      "standing": "0"
+    },
+    "irsu-pagasts": {
+      "label": "Iršu pagasts",
+      "rates": {
+        "Heat": "0.07795"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "TALSU NAMSAIMNIEKS",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "jaunpagasts-virbu-pagasts": {
+      "label": "Jaunpagasts, Virbu pagasts",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    },
+    "laidze-laidzes-pagasts": {
+      "label": "Laidze, Laidzes pagasts",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    },
+    "lauciene-laucienes-pagasts": {
+      "label": "Lauciene, Laucienes pagasts",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    },
+    "mundigciems-libagu-pagasts": {
+      "label": "Mundigciems, Lībagu pagasts",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    },
+    "pastende-gibulu-pagasts": {
+      "label": "Pastende, Ģibuļu pagasts",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    },
+    "priedes-abavas-pagasts": {
+      "label": "Priedes, Abavas pagasts",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    },
+    "roja": {
+      "label": "Roja",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    },
+    "rude": {
+      "label": "Rude",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    },
+    "sabile": {
+      "label": "Sabile",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    },
+    "stende": {
+      "label": "Stende",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    },
+    "valdemarpils": {
+      "label": "Valdemārpils",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    },
+    "vandzenes-skolas-ciems": {
+      "label": "Vandzenes skolas ciems",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    },
+    "zvirgzdi-laidzes-pagasts": {
+      "label": "Zvirgzdi, Laidzes pagasts",
+      "rates": {
+        "Heat": "0.10118"
+      },
+      "standing": "0"
+    }
+  }
+}

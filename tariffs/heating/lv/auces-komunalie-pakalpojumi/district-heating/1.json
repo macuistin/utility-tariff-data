@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Auces komunālie pakalpojumi",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "auce": {
+      "label": "Auce",
+      "rates": {
+        "Heat": "0.07246"
+      },
+      "standing": "0"
+    },
+    "bene": {
+      "label": "Bēne",
+      "rates": {
+        "Heat": "0.07246"
+      },
+      "standing": "0"
+    },
+    "lielauce": {
+      "label": "Lielauce",
+      "rates": {
+        "Heat": "0.07246"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Siltums KIM",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "gaujas-ciems-incukalna-pagasta-siguldas-novada": {
+      "label": "Gaujas ciems Inčukalna pagastā, Siguldas novadā",
+      "rates": {
+        "Heat": "0.10736"
+      },
+      "standing": "0"
+    },
+    "incukalns-incukalna-pagasta-siguldas-novada": {
+      "label": "Inčukalns Inčukalna pagastā, Siguldas novadā",
+      "rates": {
+        "Heat": "0.10736"
+      },
+      "standing": "0"
+    },
+    "malpils": {
+      "label": "Mālpils",
+      "rates": {
+        "Heat": "0.10736"
+      },
+      "standing": "0"
+    },
+    "raganas-ciems-krimuldas-pagasta-siguldas-novada": {
+      "label": "Raganas ciems Krimuldas pagastā, Siguldas novadā",
+      "rates": {
+        "Heat": "0.10736"
+      },
+      "standing": "0"
+    }
+  }
+}

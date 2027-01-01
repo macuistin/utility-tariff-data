@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "Elveso AS",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sede4c5e5f3",
+    "url": "https://powercompare.org/country/ee/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "juri-vorgupiirkond": {
+      "label": "Jüri võrgupiirkond",
+      "rates": {
+        "Heat": "0.06205"
+      },
+      "standing": "0"
+    },
+    "vaida-vorgupiirkond": {
+      "label": "Vaida võrgupiirkond",
+      "rates": {
+        "Heat": "0.08404"
+      },
+      "standing": "0"
+    }
+  }
+}

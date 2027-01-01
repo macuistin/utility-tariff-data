@@ -1,0 +1,943 @@
+{
+  "schema": 1,
+  "country": "EE",
+  "currency": "EUR",
+  "timezone": "Europe/Tallinn",
+  "vat_percent": "24",
+  "availability": "partial",
+  "reason": "The maximum district heating price of each network, as the Competition Authority approves it. A supplier may charge less. The state's payment to households for heat above 110 EUR per MWh, from December 2026 to March 2027, is not held, so a home on a dearer network pays less than shown. A network with a charge per kW is not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {
+    "adven-eesti-as": {
+      "name": "Adven Eesti AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eccbd5daf2f4e5a7f45c076f77f05425e5676a8a542f9c9bd013a984f28c9c7a",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "alutaguse-haldus-ou": {
+      "name": "Alutaguse Haldus OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:550ffcf3ad58f625670b290d829217c344f55ded7e7ca798a6835c42267f14a8",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "askoterm-ou": {
+      "name": "Askoterm OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3d057f05d32dee14f845344a60013f7053679c5ce26f17f1a5a9aa4350b410e0",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "danpower-eesti-as": {
+      "name": "Danpower Eesti AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:373307f7b7617239841b521e9d9768c098996899b0c8ef192b911bb04f3368de",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "eksiiv-ou": {
+      "name": "Eksiiv OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b3fa2e0d40413926edc59a20ad17d1a90f8979259ecffbf5476c22d271ccb2cd",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elva-soojus-ou": {
+      "name": "Elva Soojus OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:af76ec098ee4ec180f41d4a361968ef6a52662bf4deb942b3a4af0a5ca2bd38d",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elveso-as": {
+      "name": "Elveso AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ac7eeaf832f416618f42cc4fd3e92ea65d3b3f4114e120c24e9ab7ba863b9f6b",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gren-eesti-as": {
+      "name": "Gren Eesti AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4078b0775f25eaef435b5a7f8aab8a8cce8bc0ab7ebd5aebc827eb91ac760056",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gren-tartu-as": {
+      "name": "Gren Tartu AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:db19d31918bb549712a241daf8d327af41e30827494594f8932a022b6bc81fe8",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gren-viljandi-as": {
+      "name": "Gren Viljandi AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6bdab309a5179e15bcdc3c4e78c1acb086d039d940e358680458dbf0e055458c",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gren-viru-as": {
+      "name": "Gren Viru AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5e134214f1443afa1bcb26ad02812b6393aed2b69b01026e3c6864b14c6dc2ac",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "haljala-soojus-as": {
+      "name": "Haljala Soojus AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f08362233bec7f4be52a619185e56d3af1b93d6509cb34c2a60e69335d0b0e3e",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "janeda-mois-ou": {
+      "name": "Jäneda Mõis OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:35dd6794ef29b0b01ca5cd558a74f02e3da09f9a56f0af76926b22d0f88c2957",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "jarva-haldus-as": {
+      "name": "Järva Haldus AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ec266d8660c392bc420fb235b46b90f071f79f2c6773eb8fc3825e262ecfff16",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "jarvakandi-soojus-ou": {
+      "name": "Järvakandi Soojus OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:81036bfa1c2ee88f8d04285c351593eca8efa96ba374ff09bb8d46f8df71bb26",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kadrina-soojus-as": {
+      "name": "Kadrina Soojus AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f9ffcbd8ab5582e88da96af71117f4a0c94388f886fe4f3f15cad4ecea9f5bbe",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "karksi-nuia-soojus-ou": {
+      "name": "Karksi-Nuia Soojus OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f42f438c8b1b3640beea895337d35177bfd2cac7824451c98b5b7a347c36a307",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kenadron-ou": {
+      "name": "Kenadron OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a6456b59c5d9280c58afef06dbe0b3fe2b5f210928dcfc97939b5a38857755c9",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kivioli-soojus-as": {
+      "name": "Kiviõli Soojus AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7eb839307099f30078a441b043ea579ad32a5c8ddcfe5efa00a62f5d98217014",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kose-vesi-ou": {
+      "name": "Kose Vesi OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:260a177463cf6826fa287a4e35b0644b26c4326e90d7f30908552386a35f176c",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kovek-as": {
+      "name": "Kovek AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:420bebe4a0ee4d39cbc65f75b9d3e6bce44f69f8b7a73cc634f0f483e66a670f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kuldala-soojus-ou": {
+      "name": "Kuldala Soojus OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4204209693b4418dd604665e44586b7edf7dd9de354557c2ae5503cb17adb367",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kuressaare-soojus-as": {
+      "name": "Kuressaare Soojus AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:27033b326974bbd5dbaa5f04b740010b26081c24c7d857326f41c1466e892ede",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kuusalu-soojus-ou": {
+      "name": "Kuusalu Soojus OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:06676d93a5b2db63b9e62e7e9f6bb47e1d723422b89f65cb200ecf5ebc4f09ab",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "laane-nigula-haldus-ou": {
+      "name": "Lääne-Nigula Haldus OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6967b5fa1b59bb85e4ab5d4006debdd2ca4d5072c5c804eccbeb178e1d4df98c",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lihula-soojus-osauhing": {
+      "name": "Lihula Soojus Osaühing",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c47334d36085253e69b25904a14acff32a9b607dd72727a4923a84fa1677d1d1",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "muhu-vallavalitsus": {
+      "name": "Muhu Vallavalitsus",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6eca1ef809affff3d2bd240614553f4a80ce05540140aee5343386a08c73eb9e",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "n-r-energy-ou": {
+      "name": "N.R. Energy OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0c6a5033efe01e3b44bd6be0aeebb2fe888db79f20d945d067f69334d6e29ed3",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "narva-soojusvork-as": {
+      "name": "Narva Soojusvõrk AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:43fb1cdf0e6a8afd3a67be880fbbcd22aecf0d54de0540d0771aa1d5cef396fb",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "nevel-eesti-ou": {
+      "name": "Nevel Eesti OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ba1f0f87d9a770286e3e69426ed7879a57c128c17704d14ea68c427f7359bc39",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "osk-grupp-ou": {
+      "name": "OSK Grupp OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:02cf08dad198d02f7a15b0e9c434119730f9cc7266ab7a4340fc517a8d4804f3",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "otepaa-soojuse-ou": {
+      "name": "Otepää Soojuse OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a5aa72ceaf639e548489c616763f8fd25979a7706e421b28e23d552687d55134",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ovaal-maja-ou": {
+      "name": "Ovaal Maja OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:79ebe014c5355911cbd6c9d964e597f5dd7cf550b348523750e5ca32239a690a",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "paide-linnavalitsus": {
+      "name": "Paide Linnavalitsus",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f529019cafadbd977ee542af0252b4221a69ab0f42e977322c1dc40b1559f98e",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "pohja-sakala-haldus": {
+      "name": "Põhja-Sakala Haldus",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d489733b0d24a696e2bfb7d8a28730a912a432dd40770aba8e242eda2765d9fc",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "polva-soojus-as": {
+      "name": "Põlva Soojus AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:43bc05db157671746ae93e25d8f3e39f58578500307008b774fa8eb6fe16bb67",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "porguvalja-soojus-ou": {
+      "name": "Põrguvälja Soojus OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c4e6320e54b48b2145b6b56be1412f30e42ba84553825936cc8965ec7d183f26",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "puurmani-soojus-ou": {
+      "name": "Puurmani Soojus OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:00128038c08309e34a8e6e6b14c10ef9b904fb5518de4e039862bf7d932d79d4",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "raivo-remont-ou": {
+      "name": "Raivo Remont OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:98304dbb583b93af274ed41f291f9d7111a7f11c8eab8da82193760e5ab43e6b",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "rakvere-soojus-as": {
+      "name": "Rakvere Soojus AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bf5422b538aa2e51c72a2effb60bd5795b9584770ae4e0f94e497f305b565bcf",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ramsi-turvas-as": {
+      "name": "Ramsi Turvas AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eb7c14475c19a70c72aa36a8b20ee1acdfe27902250e41e3853e914759b7a1c5",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "revekor-as": {
+      "name": "Revekor AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b5c91e9de041f5527986e94db1932c817a8314864d30d522a22f24b47ddc9c2a",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "rouge-kommunaalteenus-ou": {
+      "name": "Rõuge Kommunaalteenus OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2bab966a38abb4f24c33d85c71aaa2c70bcd012f0b27498ddc7626c47bf2a1e2",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "saku-maja-as": {
+      "name": "Saku Maja AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:79819cb958159badd22f6384a99dd72762e2e310702736771cfc9ca322d1b814",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "sanwood-as": {
+      "name": "Sanwood AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c00e77517958cf0a745d1b823cfcd500e89e58213991401cc7fedbf757518673",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "silikaat-as": {
+      "name": "Silikaat AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cb9e9ce7b6f3876cc1ef36219c625f666b03d318d8e756673309cb0f13645ebe",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "silpower-as": {
+      "name": "Silpower AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bb09522e594fc17b6927b8aa9d33535c2ba95c055b67ebd5377f335ba1c2abfc",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "strantum-ou": {
+      "name": "Strantum OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:147708635eef2698915e00a400980ab117b4ec6965f41fc17a18394ea5f871a6",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "sufe-ou": {
+      "name": "SuFe OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cecdfbd46e856d31a17fb2e52c64e3324199163dee591f2fa3b37f2b08133251",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "sw-energia-ou": {
+      "name": "SW Energia OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7231f62cc4c49306839f585a862cc5d27082242812edad3bb1e3026c7216c6cd",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tabivere-soojus-ou": {
+      "name": "Tabivere Soojus OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:188ca78ec2f3fe5cfd6dfa1d9f315b313e5254b54fe811920a056aef33cb7d9a",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tamsalu-kalor-as": {
+      "name": "Tamsalu Kalor AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f3885d1ec9eb1d9fde515474b3151e5b72bb5cdd4c23e4e5c4b533d210c7b911",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tartu-valla-haldus-ou": {
+      "name": "Tartu Valla Haldus OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eb00001fe7141bdf60fecc6dcd1d23c6a2d2f1c251c0ac40ab206e687d5f576e",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tiskre-kommunaal-ou": {
+      "name": "Tiskre Kommunaal OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:02c5c894dd9971c773af48189218a3885b9b0a262c379af5c8b83ea7df970ea0",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ttp-as": {
+      "name": "TTP AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ec2061fb53151489e4906d3a4db860f0294d10db3db26eb8c1ab35b82cc9be19",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "utilitas-eesti-as": {
+      "name": "Utilitas Eesti AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:32f4b00d9889a93d05ce37a2b3bae99d268338a1525a560d427f8cf8123a4084",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "utilitas-tallinn-as": {
+      "name": "Utilitas Tallinn AS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3a89a5f0856260334b0145a46ba56a0647c7e0646769b9d20f7722dfbe7b02f0",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vabaajakeskus-tuuletorn": {
+      "name": "Vabaajakeskus Tuuletorn",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cb9bfc762ffba1fcab86f93c81a43f927ebeb3268ffed4bfde618dd53f546df4",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vaks-ou": {
+      "name": "Vaks OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:76621f33e01d8d2e0240da2c5d9b8f47b294cdfe9e0f1aa7c6113e2e0a1676b7",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "velko-av-ou": {
+      "name": "Velko AV OÜ",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8bcf3aa561392eb4749d9fb8e6cad28d62ac5f97eec6229c9b6aeea4fe866c70",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

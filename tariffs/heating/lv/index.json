@@ -1,0 +1,883 @@
+{
+  "schema": 1,
+  "country": "LV",
+  "currency": "EUR",
+  "timezone": "Europe/Riga",
+  "vat_percent": "12",
+  "availability": "partial",
+  "reason": "The district heating tariff of each supplier the national regulator (SPRK) regulates, by the place served, with the 12% VAT rate on heat for homes. A business pays the standard rate. Tariffs with a separate charge for capacity are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {
+    "adazu-namsaimnieks": {
+      "name": "Ādažu namsaimnieks",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3304a6f6a3883fed6dece5969ce565dbeb65ae53efbbaf3df9a9391ce15654d0",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "adven-latvia": {
+      "name": "Adven Latvia",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bda85645991635d59f536f18d9a6d390745a63624815b7a0fe1a9584b9618a2a",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "adven-sigulda": {
+      "name": "Adven Sigulda",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e70c9425c3685f16ac52421ead49de8d0be22e47cadef57830f885dea8def775",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "aizkraukles-siltums": {
+      "name": "Aizkraukles siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d9be34e2497ba0e6cbd988296d9fa18c655f3a7410713ca771e9b134176a478d",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "aizputes-nami": {
+      "name": "Aizputes nami",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0b8c6717f60ddd1d41d22568118c1446db05fedab5c399f89231ef85054d1325",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "aluksnes-energija": {
+      "name": "Alūksnes enerģija",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:17101d53f8ab3d47cf264e866f4e8654ea9c43dc2fd1265e32c597cda50ee438",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "auces-komunalie-pakalpojumi": {
+      "name": "Auces komunālie pakalpojumi",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:49d3ad716a9e95775adee5d089ac8443e99b77dda8885e4fbd5f73598049858f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "balozu-komunala-saimnieciba": {
+      "name": "Baložu komunālā saimniecība",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:19d01a255a769314b7eb06f6ec579c50148d48e78441982638852c699fc05825",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "balvu-energija": {
+      "name": "Balvu Enerģija",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4fe31c31689cca4c7f8675a9009b03190bd299b6f78e17fa2e3d592befb1425e",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "bauskas-novada-komunalserviss": {
+      "name": "Bauskas novada komunālserviss",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e0b10fb82ec5ebea7d21aac76c53db62fe777f108b2bfde92bcb802f65e8dba3",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "brocenu-energija": {
+      "name": "Brocēnu Enerģija",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:97e88f94412b3f26fbcbbe178fbeb31569d52ca06c8d20a85ff56aac4059c375",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "cs-smiltene": {
+      "name": "CS Smiltene",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dfe5281f7b4ed0f3591ce1ce3df18646ae3fa2ac7ee17adee2518250b65002fe",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "daugavpils-siltumtikli": {
+      "name": "Daugavpils siltumtīkli",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a768e058c51701ec90a588d337321da95b9ff4ab4408355a8d25f6cb9ce672aa",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "dobeles-energija": {
+      "name": "Dobeles enerģija",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:096a1dbd6367e4414d3d360f2ea76708c2c49902cc395429128b6ac55ea2c8a2",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gren-gulbene": {
+      "name": "GREN GULBENE",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f3efe190eb9e1efdfddf0bcea03a59846a1135830fd7fe7e3a67cc88bc867d31",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gren-jelgava": {
+      "name": "Gren Jelgava",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:348cb8b0bd8d34ec6d3f27187bc976a89f02d745178e1d04daa0ce188ee5e586",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "grobinas-namserviss": {
+      "name": "GROBIŅAS NAMSERVISS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3641233ac51d2933714b0b006ef4467cca9f988d09a5fbc2a3fcc6fba39c5328",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ikskiles-maja": {
+      "name": "Ikšķiles māja",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:55cb0adeacfc608d8633d9711ec6573225f7d1d4f908b697b09cff5491bc0e3c",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ilukstes-siltums": {
+      "name": "Ilūkstes siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:271cf5568f087b2d8906ed6a0a54694e1a4e9bdb334c8ed5863092bc9aeebdf0",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "industry-service-partner": {
+      "name": "Industry Service Partner",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a76b950bfc2353a51ce37960cf7e176360f0cb3c77a7658c2dd11714da0ad969",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "jekabpils-siltums": {
+      "name": "Jēkabpils siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a0345170e6ef6212771f15eb66e9f4f3a2a366afc91005054cd02ae95b01bd07",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "jelgavas-novada-ku": {
+      "name": "Jelgavas novada KU",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:44168f2a478f0812826ed8c3f12fe6a27801ccfce6f09d0daea4a76ba19a3237",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "jurmalas-siltums": {
+      "name": "Jūrmalas siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cf3c93b7d309c225b29a883f6ce45c8f23121ab691f6068039a7afbe0d6a4332",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kandavas-komunalie-pakalpojumi": {
+      "name": "Kandavas komunālie pakalpojumi",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:902e1f7ad3d7f69a418f6c28d94bd89bb3f0d5afb7aaaa4a04707ef9af4c0a4c",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kekavas-nami": {
+      "name": "Ķekavas nami",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6a3f80fc7d14ebb1554a4866cfd89efacd8e331bbf4e9ec73c93b1a6e7240073",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kraslavas-nami": {
+      "name": "Krāslavas nami",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:269badf26ff8d0d5074aa9712949105d47c946a7c806407204bd46e0be3cdd4d",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kuldigas-siltumtikli": {
+      "name": "Kuldīgas Siltumtīkli",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:da0130b2c3d091515c31ce41fd3db58a50b6675a9fad7e1efa57d5f6d711ee8b",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lielvardes-remte": {
+      "name": "Lielvārdes Remte",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0bb50314169b6950a4d83e7301ff868783681369914cc32f3fadc4a34db47276",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "liepajas-energija": {
+      "name": "Liepājas enerģija",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cfd02d13b8eccbc2492e2f2ef3b95929cc13ee4bee6e60f507da3f87d37136b6",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "limbazu-siltums": {
+      "name": "Limbažu siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b5a0413990695e64847b9c867d57c4b4adc214636d10c63f2b8d4bad7175c790",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "livanu-siltums": {
+      "name": "Līvānu siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:04f0eaa6586d697408f7ac83b95681f7b71e17aaed7595a022be5f72aa5d74da",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lk-komunalie-pakalpojumi": {
+      "name": "LK Komunālie pakalpojumi",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:13f055cbf3cd923ec292c4b8dcbc5a1a6e0448312260323db86e6cd8f310aa14",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "lns-pakalpojumi": {
+      "name": "LNS pakalpojumi",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:465d070299eedc749b8e908778fcf9c42f94a4067cd28e5ca4a5d0a2b6579189",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "madonas-siltums": {
+      "name": "Madonas siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:13d04e53b5b5973f7b0cda30c0e484de2a542c6bcf7cc454640fa861b92f88dc",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "marupes-komunalie-pakalpojumi": {
+      "name": "Mārupes komunālie pakalpojumi",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:895fdc64d31105635d0f2a7e25a15f5f0cb38b51f26173132bc1c755da80bc9d",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ms-siltums": {
+      "name": "MS siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:da59b02af73cdb8c5fcd85b563ce44590da3aff5f718879a3af5f55f6d03cdfa",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "naujenes-pakalpojumu-serviss": {
+      "name": "Naujenes pakalpojumu serviss",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8e89204c5e94859d799a336ce15f80fbe523974c957f78dde479fb3985f5db23",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "olaines-udens-un-siltums": {
+      "name": "Olaines ūdens un siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:26c6b76aeb8473dde57c077dee6dc6fad1022b288d42ae60e700e62d47088ef4",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ornaments": {
+      "name": "ORNAMENTS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6a4c382dfa73fd688f6632202d5c51577a35dbbe15d23425dded49f4bf4257af",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "preilu-saimnieks": {
+      "name": "Preiļu saimnieks",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4dd03f0a0fadcef3059f17aa37bb658bbd18c1c87f52bf0aa2ef153d48b0f50c",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "rezeknes-novada-komunalserviss": {
+      "name": "Rēzeknes novada komunālserviss",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e100baf6be779242d3f9a5b2b8b40a23311598c12fe97481fdb3ab9543e973f8",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "rezeknes-siltumtikli": {
+      "name": "Rēzeknes siltumtīkli",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7e3567cf56a317c5e824bb2aa57576e31a6dae7cced110161870ffd37643bf85",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "rigas-siltums": {
+      "name": "Rīgas siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5f19267a70030f676e77d4a888d8c2f7fe2cf69d0be2fd1c1e7e5f8a84f28131",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "salaspils-siltums": {
+      "name": "Salaspils Siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:34f8ef2b6b127bcd87673f96134e33a38a9504cb7b51d335ea1b2f4ce0b3a2a8",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "saldus-komunalserviss": {
+      "name": "Saldus komunālserviss",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bf53e1075caee4da7a38cea697e82655fa06ee8c46a15cdbec6cc6218e2ff1ad",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "saulkrastu-komunalserviss": {
+      "name": "Saulkrastu komunālserviss",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:46cf6df52e635bb3c2b35468050453f29a9e3ce6049a68ae4d0b2cc61852f334",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "siltums-kim": {
+      "name": "Siltums KIM",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:90ba24f4e37bf1697dccbeba2529c0e654f9c3d615bb2d7bf7839dbdb88c3bb3",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "talsu-bio-energija": {
+      "name": "Talsu BIO-Enerģija",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3ae983e2e5d88b1d5897b89dd43336fc33e1ba478ea3fc9d1ab8d028de90066c",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "talsu-namsaimnieks": {
+      "name": "TALSU NAMSAIMNIEKS",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cbdca019fb2be2de0fc8ebdfe817106fcfc670a38c923b34dddb4d99432400f5",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tukuma-siltums": {
+      "name": "Tukuma siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c0beae095b4a35795a73e67947aed39709fe59fca1bb3d3a0c84279bd54376cf",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "valmieras-udens": {
+      "name": "Valmieras ūdens",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2e87ef01d1013c3ea891f0859390e7565bd8e8233f5261581abdf4ae82500c83",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ventspils-siltums": {
+      "name": "Ventspils siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:362bb2f015da906691b16b0741978987dc14cef804be10cffcb6405af3bf0e7c",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vilkme": {
+      "name": "VILKME",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5df83f19382fd4a89ed9f46d83f885ceba112f1fbde2fb3a005e7db5180f73e3",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "vnk-serviss": {
+      "name": "VNK serviss",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7feaf0d6e7bfe1a7c8cba7e3ead0297cb5e37422caa4c61c289bda72fce7a5e4",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "wesemann-siltums": {
+      "name": "Wesemann - Siltums",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:05e9beb8c2325864d5106422fc4d0a0a703854dc65eec119554ac1ce2faa9a6f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "xo-energy": {
+      "name": "XO Energy",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:db4d4bb23d48abf7cdc453dd73c7a037d8a73e9a7bcade6d4b08fbf4ec06f5bd",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

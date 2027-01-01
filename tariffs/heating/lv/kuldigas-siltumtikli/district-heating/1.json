@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Kuldīgas Siltumtīkli",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "alsunga": {
+      "label": "Alsunga",
+      "rates": {
+        "Heat": "0.08547"
+      },
+      "standing": "0"
+    },
+    "kuldiga": {
+      "label": "Kuldīga",
+      "rates": {
+        "Heat": "0.08547"
+      },
+      "standing": "0"
+    },
+    "mezvaldes-ciema-rumbas-pagasta": {
+      "label": "Mežvaldes ciemā, Rumbas pagastā",
+      "rates": {
+        "Heat": "0.08547"
+      },
+      "standing": "0"
+    },
+    "padures-ciema-padures-pagasta": {
+      "label": "Padures ciemā, Padures pagastā",
+      "rates": {
+        "Heat": "0.08547"
+      },
+      "standing": "0"
+    },
+    "pelcu-ciema-pelcu-pagasta": {
+      "label": "Pelču ciemā, Pelču pagastā",
+      "rates": {
+        "Heat": "0.08547"
+      },
+      "standing": "0"
+    },
+    "priedaines-ciema-kurmales-pagasta": {
+      "label": "Priedaines ciemā, Kurmāles pagastā",
+      "rates": {
+        "Heat": "0.08547"
+      },
+      "standing": "0"
+    },
+    "rendas-ciema-rendas-pagasta": {
+      "label": "Rendas ciemā, Rendas pagastā",
+      "rates": {
+        "Heat": "0.08547"
+      },
+      "standing": "0"
+    },
+    "varmes-ciems-varmes-pagasta": {
+      "label": "Vārmes ciems, Vārmes pagastā",
+      "rates": {
+        "Heat": "0.08547"
+      },
+      "standing": "0"
+    }
+  }
+}

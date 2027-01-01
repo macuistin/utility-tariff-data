@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Ādažu namsaimnieks",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "adazi": {
+      "label": "Ādaži",
+      "rates": {
+        "Heat": "0.12302"
+      },
+      "standing": "0"
+    },
+    "carnikava": {
+      "label": "Carnikava",
+      "rates": {
+        "Heat": "0.09576"
+      },
+      "standing": "0"
+    },
+    "kadagas-ciems": {
+      "label": "Kadagas ciems",
+      "rates": {
+        "Heat": "0.12302"
+      },
+      "standing": "0"
+    }
+  }
+}

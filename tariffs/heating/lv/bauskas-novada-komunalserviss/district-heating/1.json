@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Bauskas novada komunālserviss",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "bauska": {
+      "label": "Bauska",
+      "rates": {
+        "Heat": "0.08973"
+      },
+      "standing": "0"
+    },
+    "codes-ciems-codes-pagasta": {
+      "label": "Codes ciems Codes pagastā",
+      "rates": {
+        "Heat": "0.08973"
+      },
+      "standing": "0"
+    },
+    "garozas-ciems-mezotnes-pagasta": {
+      "label": "Garozas ciems Mežotnes pagastā",
+      "rates": {
+        "Heat": "0.08973"
+      },
+      "standing": "0"
+    },
+    "iecava": {
+      "label": "Iecava",
+      "rates": {
+        "Heat": "0.08973"
+      },
+      "standing": "0"
+    },
+    "misas-ciems-vecumnieku-pagasta": {
+      "label": "Misas ciems Vecumnieku pagastā",
+      "rates": {
+        "Heat": "0.08973"
+      },
+      "standing": "0"
+    },
+    "pilsrundales-ciems-rundales-pagasta": {
+      "label": "Pilsrundāles ciems Rundāles pagastā",
+      "rates": {
+        "Heat": "0.08973"
+      },
+      "standing": "0"
+    },
+    "saulaines-ciems-rundales-pagasta": {
+      "label": "Saulaines ciems Rundāles pagastā",
+      "rates": {
+        "Heat": "0.08973"
+      },
+      "standing": "0"
+    },
+    "valles-ciems-valles-pagasta": {
+      "label": "Valles ciems Valles pagastā",
+      "rates": {
+        "Heat": "0.08973"
+      },
+      "standing": "0"
+    },
+    "vecumnieku-ciems-vecumnieku-pagasta": {
+      "label": "Vecumnieku ciems Vecumnieku pagastā",
+      "rates": {
+        "Heat": "0.08973"
+      },
+      "standing": "0"
+    }
+  }
+}

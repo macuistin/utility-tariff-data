@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "Adven Eesti AS",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sede4c5e5f3",
+    "url": "https://powercompare.org/country/ee/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "adavere-vorgupiirkond": {
+      "label": "Adavere võrgupiirkond",
+      "rates": {
+        "Heat": "0.08679"
+      },
+      "standing": "0"
+    },
+    "haabneeme-viimsi-vorgupiirkond": {
+      "label": "Haabneeme-Viimsi võrgupiirkond",
+      "rates": {
+        "Heat": "0.08244"
+      },
+      "standing": "0"
+    },
+    "laagri-vorgupiirkond": {
+      "label": "Laagri võrgupiirkond",
+      "rates": {
+        "Heat": "0.07794"
+      },
+      "standing": "0"
+    },
+    "loo-kostivere-vorgupiirkond": {
+      "label": "Loo-Kostivere võrgupiirkond",
+      "rates": {
+        "Heat": "0.09542"
+      },
+      "standing": "0"
+    },
+    "narva-joesuu-vorgupiirkond": {
+      "label": "Narva-Jõesuu võrgupiirkond",
+      "rates": {
+        "Heat": "0.08623"
+      },
+      "standing": "0"
+    },
+    "poltsamaa-vorgupiirkond": {
+      "label": "Põltsamaa võrgupiirkond",
+      "rates": {
+        "Heat": "0.09181"
+      },
+      "standing": "0"
+    },
+    "pussi-vorgupiirkond": {
+      "label": "Püssi võrgupiirkond",
+      "rates": {
+        "Heat": "0.10326"
+      },
+      "standing": "0"
+    },
+    "saue-vorgupiirkond": {
+      "label": "Saue võrgupiirkond",
+      "rates": {
+        "Heat": "0.09041"
+      },
+      "standing": "0"
+    },
+    "someru-vorgupiirkond": {
+      "label": "Sõmeru võrgupiirkond",
+      "rates": {
+        "Heat": "0.11693"
+      },
+      "standing": "0"
+    },
+    "vaike-maarja-vorgupiirkond": {
+      "label": "Väike-Maarja võrgupiirkond",
+      "rates": {
+        "Heat": "0.08973"
+      },
+      "standing": "0"
+    },
+    "vandra-vorgupiirkond": {
+      "label": "Vändra võrgupiirkond",
+      "rates": {
+        "Heat": "0.11858"
+      },
+      "standing": "0"
+    },
+    "viiratsi-vorgupiirkond": {
+      "label": "Viiratsi võrgupiirkond",
+      "rates": {
+        "Heat": "0.08962"
+      },
+      "standing": "0"
+    },
+    "viru-nigula-valla-vorgupiirkonnad-aseri-kunda-viru-nigula": {
+      "label": "Viru-Nigula valla võrgupiirkonnad (Aseri, Kunda, Viru-Nigula)",
+      "rates": {
+        "Heat": "0.09164"
+      },
+      "standing": "0"
+    }
+  }
+}

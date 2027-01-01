@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Jēkabpils siltums",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "brodu-ciems-abelu-pagasta-jekabpils-novada": {
+      "label": "Brodu ciems Ābeļu pagastā, Jēkabpils novadā",
+      "rates": {
+        "Heat": "0.08484"
+      },
+      "standing": "0"
+    },
+    "jekabpils": {
+      "label": "Jēkabpils",
+      "rates": {
+        "Heat": "0.08484"
+      },
+      "standing": "0"
+    },
+    "kuku-ciems-kuku-pagasta": {
+      "label": "Kūku ciems Kūku pagastā",
+      "rates": {
+        "Heat": "0.08484"
+      },
+      "standing": "0"
+    },
+    "mezares-ciems-mezares-pagasta-jekabpils-novada": {
+      "label": "Mežāres ciems Mežāres pagastā, Jēkabpils novadā",
+      "rates": {
+        "Heat": "0.08484"
+      },
+      "standing": "0"
+    },
+    "spungenu-ciems-krustpils-pagasta": {
+      "label": "Spunģēnu ciems Krustpils pagastā",
+      "rates": {
+        "Heat": "0.08484"
+      },
+      "standing": "0"
+    },
+    "variesu-ciems-variesu-pagasta-jekabpils-novada": {
+      "label": "Variešu ciems Variešu pagastā, Jēkabpils novadā",
+      "rates": {
+        "Heat": "0.08484"
+      },
+      "standing": "0"
+    }
+  }
+}

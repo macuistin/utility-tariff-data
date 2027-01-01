@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "GROBIŅAS NAMSERVISS",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "cimdenieku-ciems": {
+      "label": "Cimdenieku ciems",
+      "rates": {
+        "Heat": "0.10389"
+      },
+      "standing": "0"
+    },
+    "durbe": {
+      "label": "Durbe",
+      "rates": {
+        "Heat": "0.10389"
+      },
+      "standing": "0"
+    },
+    "grobina": {
+      "label": "Grobiņa",
+      "rates": {
+        "Heat": "0.10389"
+      },
+      "standing": "0"
+    },
+    "kapsedes-ciems": {
+      "label": "Kapsēdes ciems",
+      "rates": {
+        "Heat": "0.10389"
+      },
+      "standing": "0"
+    },
+    "liegu-ciems": {
+      "label": "Lieģu ciems",
+      "rates": {
+        "Heat": "0.10389"
+      },
+      "standing": "0"
+    },
+    "nicas-ciems": {
+      "label": "Nīcas ciems",
+      "rates": {
+        "Heat": "0.10389"
+      },
+      "standing": "0"
+    },
+    "pavilosta": {
+      "label": "Pāvilosta",
+      "rates": {
+        "Heat": "0.10389"
+      },
+      "standing": "0"
+    },
+    "robeznieku-ciems": {
+      "label": "Robežnieku ciems",
+      "rates": {
+        "Heat": "0.10389"
+      },
+      "standing": "0"
+    },
+    "vecpils-ciems": {
+      "label": "Vecpils ciems",
+      "rates": {
+        "Heat": "0.10389"
+      },
+      "standing": "0"
+    },
+    "vergales-ciems": {
+      "label": "Vērgales ciems",
+      "rates": {
+        "Heat": "0.10389"
+      },
+      "standing": "0"
+    }
+  }
+}

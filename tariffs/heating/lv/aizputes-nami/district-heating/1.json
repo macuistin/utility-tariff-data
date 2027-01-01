@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Aizputes nami",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "aizpute": {
+      "label": "Aizpute",
+      "rates": {
+        "Heat": "0.09108"
+      },
+      "standing": "0"
+    },
+    "ciravas-pagasts-dienvidkurzemes-novada": {
+      "label": "Cīravas pagasts, Dienvidkurzemes novadā",
+      "rates": {
+        "Heat": "0.09108"
+      },
+      "standing": "0"
+    }
+  }
+}

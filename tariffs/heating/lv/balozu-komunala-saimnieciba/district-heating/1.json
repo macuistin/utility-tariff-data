@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Baložu komunālā saimniecība",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "balozi": {
+      "label": "Baloži",
+      "rates": {
+        "Heat": "0.10555"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Limbažu siltums",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "aloja-limbazu-novada": {
+      "label": "Aloja Limbažu novadā",
+      "rates": {
+        "Heat": "0.07931"
+      },
+      "standing": "0"
+    },
+    "limbazi": {
+      "label": "Limbaži",
+      "rates": {
+        "Heat": "0.07931"
+      },
+      "standing": "0"
+    },
+    "salacgriva": {
+      "label": "Salacgrīva",
+      "rates": {
+        "Heat": "0.07561"
+      },
+      "standing": "0"
+    },
+    "umurgas-ciema-umurgas-pagasta": {
+      "label": "Umurgas ciemā, Umurgas pagastā",
+      "rates": {
+        "Heat": "0.07931"
+      },
+      "standing": "0"
+    }
+  }
+}

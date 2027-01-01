@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Industry Service Partner",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s6be7c50842",
+    "url": "https://powercompare.org/country/lv/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "jaunmarupes-ciems-marupes-pagasta": {
+      "label": "Jaunmārupes ciems Mārupes pagastā",
+      "rates": {
+        "Heat": "0.11143"
+      },
+      "standing": "0"
+    }
+  }
+}

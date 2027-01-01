@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "Alutaguse Haldus OÜ",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sede4c5e5f3",
+    "url": "https://powercompare.org/country/ee/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "alutaguse-valla-vorgupiirkond-iisaku-kiikla-maetaguse-ja-tudulinna": {
+      "label": "Alutaguse valla võrgupiirkond (Iisaku, Kiikla, Mäetaguse ja Tudulinna)",
+      "rates": {
+        "Heat": "0.07705"
+      },
+      "standing": "0"
+    }
+  }
+}
