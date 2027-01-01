@@ -1,11 +1,11 @@
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 # Ireland: electricity tariff status
 
 [All countries](../STATUS.md)
 
 - Coverage: available.
-- Held: 11 providers and 92 tariffs. 77 current, 3 upcoming, 12 ended, as of the date above.
+- Held: 11 providers and 92 tariffs. 78 current, 0 upcoming, 14 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -27,11 +27,11 @@ Last updated: 2026-12-31
 | Bord Gais Energy | Standard 24hr Dual Fuel | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | lc0b0b088a8 |
 | Bord Gais Energy | Standard 24hr Free Hive Dual Fuel | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | lc0b0b088a8 |
 | Bord Gais Energy | Standard, 24hr Standard Green | import | Current | 2026-11-09 | open | 3 | 2026-11-23 | l4dc5ddf5cb |
-| Community Power | NightSaver Standard Green | import | Current | 2026-11-09 | 2027-01-01 | 2 | 2026-11-23 | l2bea68af34 |
-| Community Power | Smart SST | import | Upcoming | 2027-01-01 | open | 1 | 2027-01-01 | l6510a2547e |
-| Community Power | Standard, 24hr Standard Green | import | Current | 2026-11-09 | 2027-01-01 | 2 | 2026-11-23 | l2bea68af34 |
-| Community Power | Standard Variable Rate (24hr) | import | Upcoming | 2027-01-01 | open | 1 | 2027-01-01 | l6510a2547e |
-| Community Power | Standard Variable Rate (Day/Night) | import | Upcoming | 2027-01-01 | open | 1 | 2027-01-01 | l6510a2547e |
+| Community Power | NightSaver Standard Green | import | Ended | 2026-11-09 | 2027-01-01 | 2 | 2026-11-23 | l2bea68af34 |
+| Community Power | Smart SST | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | l6510a2547e |
+| Community Power | Standard, 24hr Standard Green | import | Ended | 2026-11-09 | 2027-01-01 | 2 | 2026-11-23 | l2bea68af34 |
+| Community Power | Standard Variable Rate (24hr) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | l6510a2547e |
+| Community Power | Standard Variable Rate (Day/Night) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | l6510a2547e |
 | Ecopower | 24 Hour | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | la22dde5353 |
 | Ecopower | 24 Hour Smart | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | la22dde5353 |
 | Ecopower | 24 Hr Nightsaver | import | Current | 2026-12-03 | open | 1 | 2026-12-03 | la22dde5353 |

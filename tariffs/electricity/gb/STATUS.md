@@ -1,4 +1,4 @@
-Last updated: 2026-12-27
+Last updated: 2027-01-01
 
 # United Kingdom: electricity tariff status
 
@@ -31,7 +31,7 @@ Last updated: 2026-12-27
 | EDF | Simply Fixed Nov27v5 | import | Ended | 2026-11-24 | 2026-11-25 | 2 | 2026-11-24 | l0020176612 |
 | EDF | Simply Fixed Nov27v6 | import | Ended | 2026-11-25 | 2026-11-28 | 2 | 2026-11-25 | lfc26f2b881 |
 | EDF | Simply Fixed Nov27v7 | import | Current | 2026-11-28 | open | 2 | 2026-11-28 | le2dbbd693a |
-| EDF | Standard Variable | import | Current | 2026-11-24 | open | 6 | 2026-12-26 | l38773e6e21 |
+| EDF | Standard Variable | import | Current | 2026-11-24 | open | 6 | 2027-01-01 | l38773e6e21 |
 | EDF | Export 12m V2 (fixed 12 months, EDF electricity customers) | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | lc402ad60dc |
 | EDF | Export Exclusive 12m V3 (fixed 12 months, with solar or battery bought from EDF) | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | lc402ad60dc |
 | EDF | SEG Export Variable (variable, anyone) | export | Current | 2026-12-02 | open | 1 | 2026-12-02 | lc402ad60dc |
@@ -46,7 +46,7 @@ Last updated: 2026-12-27
 | E.ON Next | Next Fixed 24m v87 | import | Ended | 2026-11-23 | 2026-11-24 | 2 | 2026-11-23 | lc8dd8633bb |
 | E.ON Next | Next Fixed 24m v88 | import | Ended | 2026-11-24 | 2026-12-03 | 2 | 2026-11-24 | l5046a2cab9 |
 | E.ON Next | Next Fixed 24m v89 | import | Current | 2026-12-03 | open | 3 | 2026-12-26 | l75ce1b9ec2 |
-| E.ON Next | Next Flex | import | Current | 2026-11-24 | open | 4 | 2026-12-26 | lfc5a854456 |
+| E.ON Next | Next Flex | import | Current | 2026-11-24 | open | 4 | 2027-01-01 | lfc5a854456 |
 | E.ON Next | Next Flex Export v1 | export | Current | 2025-10-31 | open | 1 | 2025-10-31 | le1e87e8a93 |
 | E.ON Next | Next Lower Daily Fixed 24m v87 | import | Ended | 2026-11-23 | 2026-11-24 | 2 | 2026-11-23 | lb3b1767000 |
 | E.ON Next | Next Lower Daily Fixed 24m v88 | import | Ended | 2026-11-24 | 2026-12-03 | 2 | 2026-11-24 | l0c8e15cdae |
@@ -72,7 +72,7 @@ Last updated: 2026-12-27
 | Good Energy | Good Energy Heat Pump Fix 18m Dec26 | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | lc138656d82 |
 | Good Energy | Solar Savings Exclusive | export | Current | 2025-05-06 | open | 1 | 2025-05-06 | l53f65f1a20 |
 | Good Energy | Solar Savings | export | Current | 2026-11-24 | open | 1 | 2026-11-24 | l70749d3b53 |
-| Good Energy | Good Energy Standard | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | sca21a158da |
+| Good Energy | Good Energy Standard | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | sca21a158da |
 | Good Energy | Zapmap Exclusive EV Bundle Dec26 | import | Ended | 2026-11-25 | 2026-12-23 | 1 | 2026-11-25 | l09f7d43bac |
 | Good Energy | Zapmap Exclusive EV Bundle Jan27 | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | sca21a158da |
 | Good Energy | Zapmap Exclusive EV Bundle Nov26 | import | Ended | 2026-10-30 | 2026-11-25 | 1 | 2026-10-30 | l32bb1598f4 |
@@ -146,10 +146,10 @@ Last updated: 2026-12-27
 | Octopus Energy | Octopus Outgoing Smart Export Guarantee July 2020 v1 | export | Current | 2026-11-09 | open | 1 | 2026-11-09 | l7ea0153f60 |
 | Octopus Energy | Octopus Outgoing Smart Export Guarantee October 2026 v1 | export | Current | 2026-10-21 | open | 1 | 2026-10-21 | l44df5be99e |
 | Octopus Energy | Outgoing Octopus | export | Current | 2024-10-26 | open | 2 | 2026-03-01 | l23244a59f7 |
-| Octopus Energy | Flexible Octopus | import | Current | 2026-11-09 | open | 3 | 2026-11-21 | s3c54eaf39e |
-| Ofgem price cap | Price cap, direct debit and other, single rate | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | lbf79cec0b1 |
-| Ofgem price cap | Price cap, prepayment, single rate | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | lbf79cec0b1 |
-| Ofgem price cap | Price cap, standard credit, single rate | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2026-10-01 | lbf79cec0b1 |
+| Octopus Energy | Flexible Octopus | import | Current | 2026-11-09 | open | 3 | 2027-01-01 | s3c54eaf39e |
+| Ofgem price cap | Price cap, direct debit and other, single rate | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2027-01-01 | lbf79cec0b1 |
+| Ofgem price cap | Price cap, prepayment, single rate | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2027-01-01 | lbf79cec0b1 |
+| Ofgem price cap | Price cap, standard credit, single rate | import | Current | 2026-10-01 | 2027-04-01 | 2 | 2027-01-01 | lbf79cec0b1 |
 | OVO | SEG Beyond Exclusive | export | Current | 2026-11-24 | open | 1 | 2026-11-24 | l9dedc0ca31 |
 | OVO | SEG | export | Current | 2026-11-24 | open | 1 | 2026-11-24 | l9dedc0ca31 |
 | Sainsbury's Energy | Sainsburys Energy Fix and Save 12m v44 | import | Ended | 2026-11-23 | 2026-11-24 | 2 | 2026-11-23 | l6ffa777646 |
@@ -158,13 +158,13 @@ Last updated: 2026-12-27
 | Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v63 | import | Ended | 2026-11-23 | 2026-11-24 | 2 | 2026-11-23 | l8a147a5ef8 |
 | Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v64 | import | Ended | 2026-11-24 | 2026-12-03 | 2 | 2026-11-24 | ldae8d530c4 |
 | Sainsbury's Energy | Sainsburys Fix and Reward Fixed 24m v65 | import | Current | 2026-12-03 | open | 3 | 2026-12-25 | l829b3c6221 |
-| Sainsbury's Energy | Sainsbury's Standard Variable | import | Current | 2026-11-23 | open | 4 | 2026-12-26 | lc666499dda |
+| Sainsbury's Energy | Sainsbury's Standard Variable | import | Current | 2026-11-23 | open | 4 | 2027-01-01 | lc666499dda |
 | ScottishPower | SmartGen (anyone) | export | Current | 2026-08-26 | open | 1 | 2026-08-26 | s387f4e4c6b |
 | ScottishPower | SmartGen Premium (ScottishPower electricity customers) | export | Current | 2026-08-26 | open | 1 | 2026-08-26 | s387f4e4c6b |
 | ScottishPower | SmartGen Premium Plus (customers who installed solar or battery with ScottishPower) | export | Current | 2026-08-26 | open | 1 | 2026-08-26 | s387f4e4c6b |
-| Utility Warehouse | EV Double Gold | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s1e5db75b17 |
-| Utility Warehouse | EV Gold | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s1e5db75b17 |
-| Utility Warehouse | EV Value | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s1e5db75b17 |
+| Utility Warehouse | EV Double Gold | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s1e5db75b17 |
+| Utility Warehouse | EV Gold | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s1e5db75b17 |
+| Utility Warehouse | EV Value | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s1e5db75b17 |
 | Utility Warehouse | Fixed 104 | import | Ended | 2026-11-18 | 2026-11-25 | 1 | 2026-11-18 | lcef045b220 |
 | Utility Warehouse | Fixed 105 | import | Ended | 2026-11-25 | 2026-12-02 | 1 | 2026-11-25 | lc37681ab9b |
 | Utility Warehouse | Fixed 106 | import | Ended | 2026-12-02 | 2026-12-16 | 1 | 2026-12-02 | la88de75cf3 |
@@ -187,6 +187,6 @@ Last updated: 2026-12-27
 | Utility Warehouse | Fixed Start 109 | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s1e5db75b17 |
 | Utility Warehouse | Smart Export Guarantee Bundle (UW energy plus two or more services) | export | Current | 2024-10-01 | open | 1 | 2024-10-01 | l788e9fdac2 |
 | Utility Warehouse | Smart Export Guarantee Standard (anyone) | export | Current | 2022-05-01 | open | 1 | 2022-05-01 | l788e9fdac2 |
-| Utility Warehouse | Variable Double Gold | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s1e5db75b17 |
-| Utility Warehouse | Variable Gold | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s1e5db75b17 |
-| Utility Warehouse | Variable Value | import | Current | 2026-10-01 | open | 2 | 2026-10-01 | s1e5db75b17 |
+| Utility Warehouse | Variable Double Gold | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s1e5db75b17 |
+| Utility Warehouse | Variable Gold | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s1e5db75b17 |
+| Utility Warehouse | Variable Value | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s1e5db75b17 |

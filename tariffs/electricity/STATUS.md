@@ -1,4 +1,4 @@
-Last updated: 2026-12-25
+Last updated: 2027-01-01
 
 # Electricity tariffs: status of every country
 
@@ -23,6 +23,7 @@ Last updated: 2026-12-25
 | China | CN | partial | 2026-12-13 | [CN](cn/STATUS.md) |
 | Chile | CL | partial | 2026-12-01 | [CL](cl/STATUS.md) |
 | Colombia | CO | partial | 2026-11-27 | [CO](co/STATUS.md) |
+| Costa Rica | CR | partial | 2027-01-01 | [CR](cr/STATUS.md) |
 | Croatia | HR | partial | 2026-12-01 | [HR](hr/STATUS.md) |
 | Cyprus | CY | partial | 2026-12-01 | [CY](cy/STATUS.md) |
 | Czechia | CZ | partial | 2026-11-27 | [CZ](cz/STATUS.md) |

@@ -56,10 +56,10 @@
     },
     "AU": {
       "availability": "partial",
-      "checksum": "sha256:e94c08ba0926866b5e365062b48e764d334fd152292ccbc548092fca4b44d090",
+      "checksum": "sha256:4b72f197d8a4e94892e5e1373af8b2bfb3d2002daabe96f7e42a72c85e20bec7",
       "path": "au/index.json",
       "providers": 18,
-      "reason": "Retailer plans, about 8 per retailer for 17 of 20 retailers. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped. Retailer plans are held for New South Wales, Victoria, ACT and Tasmania, and none yet for Queensland and South Australia. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.",
+      "reason": "Retailer plans. Each sync adds a flat and a time of use plan for the retailers and networks that lack one. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped, and so are plans for a group or for a home with a car, a battery or solar. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.",
       "tariffs": 236
     },
     "AZ": {
@@ -211,6 +211,18 @@
       },
       "tariffs": 8
     },
+    "CR": {
+      "availability": "partial",
+      "checksum": "sha256:3fda4bde52d464048d21a2aeeff8405a21a7437e833a105fd4530ba88f7f01e5",
+      "path": "cr/index.json",
+      "providers": 0,
+      "reason": "The ordinary residential tariff (T-RE) of five of the eight distributors, CNFL, JASEC, Coopeguanacaste, Coopesantos and Coopealfaroruiz, from the regulator's open data: a minimum monthly charge and a price per kWh that rises by block. Sales tax, the fire service levy and street lighting are not held, so it is not a whole bill. Not held: ICE, ESPH and Coopelesca, whose fixed fee and price depend on the block the month reaches, and the hourly tariffs.",
+      "reason_local": {
+        "language": "es",
+        "text": "La tarifa residencial ordinaria (T-RE) de cinco de las ocho distribuidoras, CNFL, JASEC, Coopeguanacaste, Coopesantos y Coopealfaroruiz, según los datos abiertos de la Aresep: un cargo mínimo mensual y un precio por kWh que sube por bloque. No se incluyen el impuesto de ventas, el tributo de bomberos ni el alumbrado público, por lo que no es la factura completa. Tampoco se incluyen el ICE, la ESPH y Coopelesca, cuyo cargo fijo y precio dependen del bloque que alcanza el mes, ni las tarifas horarias."
+      },
+      "tariffs": 0
+    },
     "CY": {
       "availability": "partial",
       "checksum": "sha256:0940912b4e141f66db40c52bcaa025c9a09981d06290e28da462ec5acb98cbf5",
@@ -328,14 +340,14 @@
     },
     "FR": {
       "availability": "partial",
-      "checksum": "sha256:78814d54e020447f2475723a5dcce3f6f3b3c779597e357964edd8e92e0856e2",
+      "checksum": "sha256:011071d7ddd529f17c384aa636e75c6b4202ed4f1927bb178f40617c18194013",
       "complete_bill": true,
       "path": "fr/index.json",
       "providers": 2,
-      "reason": "Regulated Tarif Bleu, Base option only. Off-peak (Heures Creuses) and Tempo options are skipped. Prices are all-taxes figures, and the real VAT is 5.5% on the subscription and 20% on energy.",
+      "reason": "The regulated Tarif Bleu (options Base and Tempo), EDF's market offers and the offers of the other suppliers on the energy ombudsman's comparison site, option Base, on the Enedis network. Prices have all taxes in, for a new contract. Not held: option Heures Creuses (its hours are set per meter), offers with weekend, hourly or car charging rates, and local networks.",
       "reason_local": {
         "language": "fr",
-        "text": "Seul le Tarif Bleu réglementé, option Base, est inclus. Les options Heures Creuses et Tempo sont ignorées. Les prix sont des montants toutes taxes comprises, alors que la TVA réelle est de 5,5 % sur l'abonnement et de 20 % sur l'énergie."
+        "text": "Le Tarif Bleu réglementé (options Base et Tempo), les offres de marché d'EDF et celles des autres fournisseurs présents sur le comparateur du Médiateur national de l'énergie, option Base, sur le réseau Enedis. Les prix sont toutes taxes comprises, pour un nouveau contrat. Ne sont pas inclus : l'option Heures Creuses (ses horaires dépendent du compteur), les offres à tarif week-end, horaire ou de recharge de véhicule, et les réseaux locaux."
       },
       "tariffs": 36
     },
@@ -514,10 +526,10 @@
     },
     "LI": {
       "availability": "partial",
-      "checksum": "sha256:388020192d7a9ab86d227d29c1ca02e966c98b4ed83a0c7d296612ad3ec8913e",
+      "checksum": "sha256:51c77e3ba5c1efefe520362185d67cfc1adfa1c637bab17d76d501954ef09211",
       "path": "li/index.json",
       "providers": 1,
-      "reason": "Only the 2026 household price of LKW (Liechtensteinische Kraftwerke): the LKWclassic single tariff energy price plus network use for a household under 10,000 kWh a year without feed-in, with summer and winter half-year prices, a fixed meter and base charge a month, the Swissgrid levies and the renewable levy. Prices exclude VAT and the block adds 8.1 per cent, the Swiss rate, which is not confirmed. The 2027 network structure (a charge per kW) is not held. Larger users, customers with feed-in, dynamic tariffs and other suppliers are not held.",
+      "reason": "Only LKW (Liechtensteinische Kraftwerke): the LKWclassic single tariff energy price plus network use for a household on low voltage, with summer, winter and winter high-load prices, a monthly price per kW of the month's highest 15 minutes, a meter charge, the Swissgrid levies and the renewable levy. Prices exclude VAT and the block adds 8.1 per cent, the Swiss rate, which is not confirmed. Dynamic tariffs and other suppliers are not held.",
       "tariffs": 1
     },
     "LK": {
@@ -780,10 +792,10 @@
     },
     "SK": {
       "availability": "partial",
-      "checksum": "sha256:9369c9ac5129739d9b7580b95c7dc980f5e6e5e1247c71d841b1e6d65a5441d0",
+      "checksum": "sha256:07e07bebcbe8b0b5f9952f4a25989a58b570cd195fdf065932edb0468df16597",
       "path": "sk/index.json",
       "providers": 1,
-      "reason": "Only ZSE's two single-rate household products are held, at the price for supplying the energy. The network charges, the monthly payments, the two-rate products and the targeted energy aid are not, so a bill priced from them differs from a real bill.",
+      "reason": "Only ZSE's two single-rate household products are held, for the supply alone and with each of the three distributors' charges. The two-rate products, the targeted energy aid, the nuclear fund levy and the system operation charges are not, so a bill priced from them differs from a real bill.",
       "tariffs": 14
     },
     "SM": {
@@ -879,10 +891,10 @@
     },
     "US": {
       "availability": "partial",
-      "checksum": "sha256:68d81b0a9c60f53c64ff4089f5383596833620733e26c02a23b188c748c36b28",
+      "checksum": "sha256:6ec0cc7dfa944bb7defef28d6b53b5c8dd4f90575c696009a452e4f980a4437d",
       "path": "us/index.json",
       "providers": 177,
-      "reason": "Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.",
+      "reason": "Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. In Ohio the fixed-price offers of the certified suppliers are held too, for the supply part of the bill only. The delivery part is its own tariff, for every large Ohio utility but Duke Energy Ohio. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.",
       "tariffs": 668
     },
     "UY": {

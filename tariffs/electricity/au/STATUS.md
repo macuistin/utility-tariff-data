@@ -1,10 +1,10 @@
-Last updated: 2026-12-08
+Last updated: 2027-01-01
 
 # Australia: electricity tariff status
 
 [All countries](../STATUS.md)
 
-- Coverage: partial. Retailer plans, about 8 per retailer for 17 of 20 retailers. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped. Retailer plans are held for New South Wales, Victoria, ACT and Tasmania, and none yet for Queensland and South Australia. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.
+- Coverage: partial. Retailer plans. Each sync adds a flat and a time of use plan for the retailers and networks that lack one. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped, and so are plans for a group or for a home with a car, a battery or solar. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.
 - Held: 18 providers and 236 tariffs. 232 current, 0 upcoming, 4 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |

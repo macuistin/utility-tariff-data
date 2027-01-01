@@ -1,10 +1,10 @@
-Last updated: 2026-12-17
+Last updated: 2027-01-01
 
 # France: electricity tariff status
 
 [All countries](../STATUS.md)
 
-- Coverage: partial. Regulated Tarif Bleu, Base option only. Off-peak (Heures Creuses) and Tempo options are skipped. Prices are all-taxes figures, and the real VAT is 5.5% on the subscription and 20% on energy.
+- Coverage: partial. The regulated Tarif Bleu (options Base and Tempo), EDF's market offers and the offers of the other suppliers on the energy ombudsman's comparison site, option Base, on the Enedis network. Prices have all taxes in, for a new contract. Not held: option Heures Creuses (its hours are set per meter), offers with weekend, hourly or car charging rates, and local networks.
 - Bill: complete. Each tariff held prices a whole bill, and only coverage is partial.
 - Held: 2 providers and 36 tariffs. 36 current, 0 upcoming, 0 ended, as of the date above.
 

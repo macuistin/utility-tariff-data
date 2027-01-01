@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "country": "CR",
+  "currency": "CRC",
+  "timezone": "America/Costa_Rica",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "The ordinary residential tariff (T-RE) of five of the eight distributors, CNFL, JASEC, Coopeguanacaste, Coopesantos and Coopealfaroruiz, from the regulator's open data: a minimum monthly charge and a price per kWh that rises by block. Sales tax, the fire service levy and street lighting are not held, so it is not a whole bill. Not held: ICE, ESPH and Coopelesca, whose fixed fee and price depend on the block the month reaches, and the hourly tariffs.",
+  "reason_local": {
+    "language": "es",
+    "text": "La tarifa residencial ordinaria (T-RE) de cinco de las ocho distribuidoras, CNFL, JASEC, Coopeguanacaste, Coopesantos y Coopealfaroruiz, según los datos abiertos de la Aresep: un cargo mínimo mensual y un precio por kWh que sube por bloque. No se incluyen el impuesto de ventas, el tributo de bomberos ni el alumbrado público, por lo que no es la factura completa. Tampoco se incluyen el ICE, la ESPH y Coopelesca, cuyo cargo fijo y precio dependen del bloque que alcanza el mes, ni las tarifas horarias."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band",
+          "round_bands": false
+        },
+        "standing": {
+          "kind": "per_day"
+        }
+      }
+    }
+  },
+  "providers": {}
+}
