@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "SA -ENGIE - Movie Perks Elec (SA Power Networks) export",
+  "provider": "ENGIE",
+  "direction": "export",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "effective_from": "2026-12-23",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Single Rate Solar FiT"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single Rate Solar FiT": "0.01"
+      }
+    }
+  }
+}

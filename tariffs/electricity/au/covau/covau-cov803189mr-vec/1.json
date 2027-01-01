@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Super Saver Residential Single (Jemena)",
+  "provider": "CovaU",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-07-31",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "covau/covau-cov803189mr-vec-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2247"
+      },
+      "standing": "1.0402"
+    }
+  }
+}

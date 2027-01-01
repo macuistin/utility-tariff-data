@@ -5,7 +5,7 @@ Last updated: 2027-01-01
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. In Ohio the fixed-price offers of the certified suppliers are held too, for the supply part of the bill only. The delivery part is its own tariff, for every large Ohio utility but Duke Energy Ohio. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.
-- Held: 177 providers and 668 tariffs. 667 current, 0 upcoming, 1 ended, as of the date above.
+- Held: 181 providers and 672 tariffs. 671 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -44,6 +44,7 @@ Last updated: 2027-01-01
 | Abundance Energy | Straight Forward 36, Lubbock Power and Light | import | Current | 2026-11-16 | open | 4 | 2026-12-28 | s27e907fdee |
 | Abundance Energy | Straight Forward 36, Oncor | import | Current | 2026-11-16 | open | 4 | 2026-12-28 | s27e907fdee |
 | Abundance Energy | Straight Forward 36, TNMP | import | Current | 2026-11-16 | open | 4 | 2026-12-28 | s27e907fdee |
+| AEP Ohio | AEP Ohio delivery, residential | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s4694479f2c |
 | AES Ohio (Dayton Power and Light) | AES Ohio territory, Default supply, Electric Generation Service Standard Offer Rate Residential Sheet G10 | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | la4d99ea5e9 |
 | AES Ohio (Dayton Power and Light) | AES Ohio territory, Delivery, Electric Distribution Service Residential Sheet D17 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ledde9c8835 |
 | Aiken Electric Coop Inc | SINGLE-PHASE SERVICE AP | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | l418d01dd0e |
@@ -409,6 +410,7 @@ Last updated: 2027-01-01
 | Holyoke Gas & Electric Department | Residential Electric Schedule (Mass. DPU 239E) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ld5fc0ebf8e |
 | Huntsville Utilities | Schedule RS | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | le639d1759c |
 | Idaho Power Company | Schedule 1 Residential Service, Standard Plan | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l406fe40043 |
+| The Illuminating Company | The Illuminating Company delivery, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s4694479f2c |
 | Interstate Power and Light | Electric Residential Service, rate code 400 | import | Current | 2024-10-01 | open | 1 | 2024-10-01 | l51a73618ea |
 | Just Energy | Basics PTC - 24, AEP Texas Central | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | s27e907fdee |
 | Just Energy | Basics PTC - 24, AEP Texas North | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | s27e907fdee |
@@ -466,6 +468,7 @@ Last updated: 2027-01-01
 | NorthWestern Energy | Rate 14: Residential Space Heating and Cooling | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | la224f74602 |
 | NorthWestern Energy | Rate 15: Residential Dual Fuel and Controlled Service. | import | Current | 2025-05-01 | open | 1 | 2025-05-01 | lf5718bece4 |
 | Norwich Public Utilities | Residential Electric Service Rate ERES | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | lec379021d1 |
+| Ohio Edison | Ohio Edison delivery, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s4694479f2c |
 | Ohio Power Co | Residential Time-of-Day Bundled Ohio Power Rate Zone (RS-TOD) | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | l92ac5e5753 |
 | Ohio Power Co | Residential Time-of-Day  Ohio Power Rate Zone (RS-TOD) | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | l12016ee4de |
 | Omaha Public Power District | Rate Schedule 110 Standard Residential Service | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l3a3598c194 |
@@ -642,6 +645,7 @@ Last updated: 2027-01-01
 | Think Energy | Think Clean 24, Lubbock Power and Light | import | Current | 2026-11-02 | open | 1 | 2026-11-02 | s27e907fdee |
 | Think Energy | Think Clean 24, Oncor | import | Current | 2026-10-05 | open | 1 | 2026-10-05 | s27e907fdee |
 | Think Energy | Think Clean 24, TNMP | import | Current | 2026-09-16 | open | 1 | 2026-09-16 | s27e907fdee |
+| Toledo Edison | Toledo Edison delivery, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s4694479f2c |
 | Town of Belmont, Massachusetts (Utility Company) | RESIDENTIAL TIME OF USE RATE A TOU | import | Current | 2025-06-01 | open | 1 | 2025-06-01 | lc5152a95a2 |
 | Tri-County Elec Member Corp | Residential Prepay - Single Phase | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | l84743ccafe |
 | Tri-County Elec Member Corp | Residential Service - Single Phase | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | l1baa8cde7f |

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "name": "Offre Base",
+  "provider": "Enercoop",
+  "effective_from": "2026-11-06",
+  "source": {
+    "id": "se5a3aee8f3",
+    "url": "https://powercompare.org/country/fr/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "12-kva": {
+      "label": "12 kVA",
+      "rates": {
+        "Base": "0.2571"
+      },
+      "standing": "0.853342"
+    },
+    "15-kva": {
+      "label": "15 kVA",
+      "rates": {
+        "Base": "0.2571"
+      },
+      "standing": "1.024603"
+    },
+    "18-kva": {
+      "label": "18 kVA",
+      "rates": {
+        "Base": "0.2571"
+      },
+      "standing": "1.199397"
+    },
+    "24-kva": {
+      "label": "24 kVA",
+      "rates": {
+        "Base": "0.2571"
+      },
+      "standing": "1.550603"
+    },
+    "3-kva": {
+      "label": "3 kVA",
+      "rates": {
+        "Base": "0.2541"
+      },
+      "standing": "0.320685"
+    },
+    "30-kva": {
+      "label": "30 kVA",
+      "rates": {
+        "Base": "0.2571"
+      },
+      "standing": "1.900603"
+    },
+    "36-kva": {
+      "label": "36 kVA",
+      "rates": {
+        "Base": "0.2571"
+      },
+      "standing": "2.250603"
+    },
+    "6-kva": {
+      "label": "6 kVA",
+      "rates": {
+        "Base": "0.2541"
+      },
+      "standing": "0.497863"
+    },
+    "9-kva": {
+      "label": "9 kVA",
+      "rates": {
+        "Base": "0.2571"
+      },
+      "standing": "0.677397"
+    }
+  }
+}

@@ -36,5 +36,81 @@
       }
     }
   },
-  "providers": {}
+  "providers": {
+    "cnfl": {
+      "name": "Compañía Nacional de Fuerza y Luz (CNFL)",
+      "tariffs": {
+        "residential": {
+          "name": "Residential (T-RE)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1f136a4909dc8c6da578031286ef65ea987a694f898b74cf56d0f787bab18dfe",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "coopealfaroruiz": {
+      "name": "Coopealfaroruiz",
+      "tariffs": {
+        "residential": {
+          "name": "Residential (T-RE)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4ae43bde7ea8d357369815b0ca0f9c98809b1799edfa91d9f81a513dd776d185",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "coopeguanacaste": {
+      "name": "Coopeguanacaste",
+      "tariffs": {
+        "residential": {
+          "name": "Residential (T-RE)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e3d816d82492ee5ddcfcb40349a0bd932d3894e6089c820887f3a24cb93368a8",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "coopesantos": {
+      "name": "Coopesantos",
+      "tariffs": {
+        "residential": {
+          "name": "Residential (T-RE)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9a7ef10fd62b18d6f91a1ba55a6a35f1c132c4bac174aa8ae15024c39669f8b6",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "jasec": {
+      "name": "Junta Administrativa del Servicio Eléctrico Municipal de Cartago (JASEC)",
+      "tariffs": {
+        "residential": {
+          "name": "Residential (T-RE)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ccf18bc6bfdf46301304b360674fd71936180f0d4777e23e196151be5e053ef8",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

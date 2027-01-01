@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "name": "Offre Énrfixe+ Élec'",
+  "provider": "ilek",
+  "effective_from": "2026-12-04",
+  "source": {
+    "id": "se5a3aee8f3",
+    "url": "https://powercompare.org/country/fr/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "12-kva": {
+      "label": "12 kVA",
+      "rates": {
+        "Base": "0.2446"
+      },
+      "standing": "1.425014"
+    },
+    "15-kva": {
+      "label": "15 kVA",
+      "rates": {
+        "Base": "0.2446"
+      },
+      "standing": "1.635726"
+    },
+    "18-kva": {
+      "label": "18 kVA",
+      "rates": {
+        "Base": "0.2446"
+      },
+      "standing": "1.795534"
+    },
+    "24-kva": {
+      "label": "24 kVA",
+      "rates": {
+        "Base": "0.2446"
+      },
+      "standing": "2.153808"
+    },
+    "3-kva": {
+      "label": "3 kVA",
+      "rates": {
+        "Base": "0.2461"
+      },
+      "standing": "0.599616"
+    },
+    "30-kva": {
+      "label": "30 kVA",
+      "rates": {
+        "Base": "0.2446"
+      },
+      "standing": "2.594575"
+    },
+    "36-kva": {
+      "label": "36 kVA",
+      "rates": {
+        "Base": "0.2446"
+      },
+      "standing": "2.917342"
+    },
+    "6-kva": {
+      "label": "6 kVA",
+      "rates": {
+        "Base": "0.2461"
+      },
+      "standing": "0.825315"
+    },
+    "9-kva": {
+      "label": "9 kVA",
+      "rates": {
+        "Base": "0.2446"
+      },
+      "standing": "1.121616"
+    }
+  }
+}

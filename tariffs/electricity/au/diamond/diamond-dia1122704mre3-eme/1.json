@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "name": "Diamond Everyday - Single Rate (Energex)",
+  "provider": "Diamond Energy",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-08-07",
+  "effective_to": "2027-06-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "diamond/diamond-dia1122704mre3-eme-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.254313"
+      },
+      "standing": "1.745599"
+    }
+  }
+}

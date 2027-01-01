@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Origin Everyday Rewards Variable - Oct'26 (Time of Use with Dedicated Circuit) (Citipower)",
+  "provider": "Origin Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-09-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "origin/origin-or2800716mr-vec-export",
+  "bands": [
+    {
+      "name": "Tariff 3"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Tariff 1"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Tariff 2"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Tariff 3 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Tariff 1": "0.3378",
+        "Tariff 2": "0.1463",
+        "Tariff 3": "0.1867",
+        "Tariff 3 2": "0.1867"
+      },
+      "standing": "1.0682"
+    }
+  }
+}

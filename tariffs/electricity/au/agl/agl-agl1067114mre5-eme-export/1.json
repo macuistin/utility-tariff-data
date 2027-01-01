@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Residential Smart Saver (Energex) export",
+  "provider": "AGL",
+  "direction": "export",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-12-09",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "AGL Retailer Feed-in Tariff (exc GST if any)"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "AGL Retailer Feed-in Tariff (exc GST if any)": "0.03"
+      }
+    }
+  }
+}

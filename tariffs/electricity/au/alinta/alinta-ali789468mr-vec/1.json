@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "HomeDeal Next - Single Rate (Powercor)",
+  "provider": "Alinta Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-09-07",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "alinta/alinta-ali789468mr-vec-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2052"
+      },
+      "standing": "1.004"
+    }
+  }
+}

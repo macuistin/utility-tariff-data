@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "Residential Smart Saver (Energex)",
+  "provider": "AGL",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-12-09",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "agl/agl-agl1067114mre5-eme-export",
+  "bands": [
+    {
+      "name": "Time of Use Shoulder"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Time of Use Peak"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Time of Use Off Peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Time of Use Off Peak": "0.0603",
+        "Time of Use Peak": "0.4126",
+        "Time of Use Shoulder": "0.2184"
+      },
+      "standing": "1.536"
+    }
+  }
+}

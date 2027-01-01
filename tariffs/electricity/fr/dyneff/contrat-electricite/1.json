@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "name": "Contrat + Electricité",
+  "provider": "Dyneff",
+  "effective_from": "2026-12-04",
+  "source": {
+    "id": "se5a3aee8f3",
+    "url": "https://powercompare.org/country/fr/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "12-kva": {
+      "label": "12 kVA",
+      "rates": {
+        "Base": "0.2113"
+      },
+      "standing": "0.781151"
+    },
+    "15-kva": {
+      "label": "15 kVA",
+      "rates": {
+        "Base": "0.2113"
+      },
+      "standing": "0.900822"
+    },
+    "18-kva": {
+      "label": "18 kVA",
+      "rates": {
+        "Base": "0.2113"
+      },
+      "standing": "1.023781"
+    },
+    "24-kva": {
+      "label": "24 kVA",
+      "rates": {
+        "Base": "0.2113"
+      },
+      "standing": "1.286795"
+    },
+    "3-kva": {
+      "label": "3 kVA",
+      "rates": {
+        "Base": "0.2113"
+      },
+      "standing": "0.398795"
+    },
+    "30-kva": {
+      "label": "30 kVA",
+      "rates": {
+        "Base": "0.2113"
+      },
+      "standing": "1.527781"
+    },
+    "36-kva": {
+      "label": "36 kVA",
+      "rates": {
+        "Base": "0.2113"
+      },
+      "standing": "1.771397"
+    },
+    "6-kva": {
+      "label": "6 kVA",
+      "rates": {
+        "Base": "0.2113"
+      },
+      "standing": "0.521425"
+    },
+    "9-kva": {
+      "label": "9 kVA",
+      "rates": {
+        "Base": "0.2113"
+      },
+      "standing": "0.653589"
+    }
+  }
+}

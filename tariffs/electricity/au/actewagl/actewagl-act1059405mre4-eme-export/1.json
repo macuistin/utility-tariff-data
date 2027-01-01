@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Energy Rewards - home 6% off supply & usage (Endeavour) export",
+  "provider": "ActewAGL",
+  "direction": "export",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-11-03",
+  "effective_to": "2027-07-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Voluntary retailer buyback rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Voluntary retailer buyback rate": "0.025"
+      }
+    }
+  }
+}

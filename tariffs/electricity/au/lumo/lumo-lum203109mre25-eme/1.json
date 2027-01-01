@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "name": "Lumo Basic (SA Power Networks)",
+  "provider": "Lumo Energy (SA)",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "lumo/lumo-lum203109mre25-eme-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.3577"
+      },
+      "standing": "1.1"
+    }
+  }
+}

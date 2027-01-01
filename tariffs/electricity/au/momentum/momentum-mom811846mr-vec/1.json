@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Bill Boss Electricity (Jemena)",
+  "provider": "Momentum Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-11-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "momentum/momentum-mom811846mr-vec-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.25"
+      },
+      "standing": "1.155"
+    }
+  }
+}

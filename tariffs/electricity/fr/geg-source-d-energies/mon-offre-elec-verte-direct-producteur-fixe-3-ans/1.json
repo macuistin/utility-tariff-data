@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "name": "Mon Offre Elec Verte Direct Producteur - Fixe 3 ans",
+  "provider": "GEG Source d'Energies",
+  "effective_from": "2026-11-13",
+  "source": {
+    "id": "se5a3aee8f3",
+    "url": "https://powercompare.org/country/fr/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "12-kva": {
+      "label": "12 kVA",
+      "rates": {
+        "Base": "0.2272"
+      },
+      "standing": "0.851151"
+    },
+    "15-kva": {
+      "label": "15 kVA",
+      "rates": {
+        "Base": "0.2271"
+      },
+      "standing": "0.981151"
+    },
+    "18-kva": {
+      "label": "18 kVA",
+      "rates": {
+        "Base": "0.2267"
+      },
+      "standing": "1.115014"
+    },
+    "24-kva": {
+      "label": "24 kVA",
+      "rates": {
+        "Base": "0.2259"
+      },
+      "standing": "1.401041"
+    },
+    "3-kva": {
+      "label": "3 kVA",
+      "rates": {
+        "Base": "0.2349"
+      },
+      "standing": "0.435151"
+    },
+    "30-kva": {
+      "label": "30 kVA",
+      "rates": {
+        "Base": "0.2259"
+      },
+      "standing": "1.663178"
+    },
+    "36-kva": {
+      "label": "36 kVA",
+      "rates": {
+        "Base": "0.2259"
+      },
+      "standing": "1.927918"
+    },
+    "6-kva": {
+      "label": "6 kVA",
+      "rates": {
+        "Base": "0.2287"
+      },
+      "standing": "0.56863"
+    },
+    "9-kva": {
+      "label": "9 kVA",
+      "rates": {
+        "Base": "0.2281"
+      },
+      "standing": "0.712493"
+    }
+  }
+}

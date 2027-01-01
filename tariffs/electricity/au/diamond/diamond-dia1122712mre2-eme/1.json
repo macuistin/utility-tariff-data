@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "name": "Diamond Everyday - Time of Use (Energex)",
+  "provider": "Diamond Energy",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-08-07",
+  "effective_to": "2027-06-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "diamond/diamond-dia1122712mre2-eme-export",
+  "bands": [
+    {
+      "name": "Shoulder"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Off-Peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.063498",
+        "Peak": "0.433827",
+        "Shoulder": "0.228385"
+      },
+      "standing": "1.533542"
+    }
+  }
+}

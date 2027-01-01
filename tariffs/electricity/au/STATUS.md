@@ -5,16 +5,40 @@ Last updated: 2027-01-01
 [All countries](../STATUS.md)
 
 - Coverage: partial. Retailer plans. Each sync adds a flat and a time of use plan for the retailers and networks that lack one. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped, and so are plans for a group or for a home with a car, a battery or solar. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.
-- Held: 18 providers and 236 tariffs. 232 current, 0 upcoming, 4 ended, as of the date above.
+- Held: 27 providers and 394 tariffs. 390 current, 0 upcoming, 4 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st Energy | 1st Quartz - Time of Use (Essential Energy Standard) | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | sf2a85e91fb |
+| 1st Energy | 1st Quartz - Tariff 31, 41 and 61, Residential (TasNetworks) | import | Current | 2026-07-07 | open | 1 | 2026-07-07 | sf2a85e91fb |
+| 1st Energy | 1st Quartz - Tariff 31, 41 and 61, Residential (TasNetworks) export | export | Current | 2026-07-07 | open | 1 | 2026-07-07 | sf2a85e91fb |
+| 1st Energy | 1st Emerald - Single Rate (SA Power Networks) | import | Current | 2026-08-27 | open | 1 | 2026-08-27 | sf2a85e91fb |
+| 1st Energy | 1st Emerald - Time of Use (SA Power Networks) | import | Current | 2026-08-27 | open | 1 | 2026-08-27 | sf2a85e91fb |
+| 1st Energy | 1st Home - Single Rate (Ausgrid) | import | Current | 2026-10-14 | open | 1 | 2026-10-14 | sf2a85e91fb |
+| 1st Energy | 1st Home - Single Rate (Endeavour) | import | Current | 2026-10-14 | open | 1 | 2026-10-14 | sf2a85e91fb |
+| 1st Energy | 1st Home - Single Rate (Essential Energy Standard) | import | Current | 2026-10-14 | open | 1 | 2026-10-14 | sf2a85e91fb |
+| 1st Energy | 1st Home, Residential - Anytime (AusNet Services (electricity)) | import | Current | 2026-10-13 | open | 1 | 2026-10-13 | sf2a85e91fb |
+| 1st Energy | 1st Home, Residential - Anytime (AusNet Services (electricity)) export | export | Current | 2026-10-13 | open | 1 | 2026-10-13 | sf2a85e91fb |
+| 1st Energy | 1st Home, Residential - Anytime (United Energy) | import | Current | 2026-10-13 | open | 1 | 2026-10-13 | sf2a85e91fb |
+| 1st Energy | 1st Home, Residential - Anytime (United Energy) export | export | Current | 2026-10-13 | open | 1 | 2026-10-13 | sf2a85e91fb |
+| 1st Energy | 1st Home, Residential - Time of Use (AusNet Services (electricity)) | import | Current | 2026-10-13 | open | 1 | 2026-10-13 | sf2a85e91fb |
+| 1st Energy | 1st Home, Residential - Time of Use (AusNet Services (electricity)) export | export | Current | 2026-10-13 | open | 1 | 2026-10-13 | sf2a85e91fb |
+| 1st Energy | 1st Home, Residential - Time of Use (United Energy) | import | Current | 2026-10-13 | open | 1 | 2026-10-13 | sf2a85e91fb |
+| 1st Energy | 1st Home, Residential - Time of Use (United Energy) export | export | Current | 2026-10-13 | open | 1 | 2026-10-13 | sf2a85e91fb |
+| ActewAGL | Energy Rewards - home 6% off supply & usage (Endeavour) | import | Current | 2026-11-03 | 2027-07-01 | 1 | 2026-11-03 | sf2a85e91fb |
+| ActewAGL | Energy Rewards - home 6% off supply & usage (Endeavour) export | export | Current | 2026-11-03 | 2027-07-01 | 1 | 2026-11-03 | sf2a85e91fb |
+| AGL | AGL Residential Smart Saver (United Energy) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| AGL | AGL Residential Smart Saver (United Energy) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
 | AGL | Residential Smart Saver (Westpac) - New To AGL (Powercor) | import | Current | 2026-11-09 | open | 2 | 2026-11-13 | l5db5c9d6f6 |
 | AGL | Residential Smart Saver (Westpac) - New To AGL (Powercor) export | export | Current | 2026-11-09 | open | 1 | 2026-11-09 | l5db5c9d6f6 |
 | AGL | Residential Smart Saver (Westpac) - New To AGL (United Energy) | import | Current | 2026-11-09 | open | 2 | 2026-11-13 | l2d108a5cb8 |
 | AGL | Residential Smart Saver (Westpac) - New To AGL (United Energy) export | export | Current | 2026-11-09 | open | 1 | 2026-11-09 | l2d108a5cb8 |
+| AGL | Residential Smart Saver (Energex) | import | Current | 2026-12-09 | open | 1 | 2026-12-09 | sf2a85e91fb |
+| AGL | Residential Smart Saver (Energex) export | export | Current | 2026-12-09 | open | 1 | 2026-12-09 | sf2a85e91fb |
 | AGL | Residential Smart Saver - BP Fuel New To AGL (Essential Energy Far West + Essential Energy Standard + Essential Energy) | import | Current | 2026-11-10 | open | 2 | 2026-11-13 | l59253cf6a1 |
 | AGL | Residential Smart Saver - BP Fuel New To AGL (Essential Energy Far West + Essential Energy Standard + Essential Energy) export | export | Current | 2026-11-10 | open | 1 | 2026-11-10 | l59253cf6a1 |
+| AGL | Residential Smart Saver (Essential Energy Far West + Essential Energy Standard + Essential Energy) | import | Current | 2026-12-09 | open | 1 | 2026-12-09 | sf2a85e91fb |
+| AGL | Residential Smart Saver (Essential Energy Far West + Essential Energy Standard + Essential Energy) export | export | Current | 2026-12-09 | open | 1 | 2026-12-09 | sf2a85e91fb |
 | Alinta Energy | SolarBalance Choice - Single Rate + CL (SA Power Networks) | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | lf959846afc |
 | Alinta Energy | SolarBalance Choice - Demand Single Rate (SA Power Networks) | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l384bec8983 |
 | Alinta Energy | SolarBalance Choice - Time of Use (Interval) (SA Power Networks) | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l9dd97cdb0f |
@@ -23,6 +47,16 @@ Last updated: 2027-01-01
 | Alinta Energy | SolarBalance Ready - Demand Single Rate (Energex) | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | le2400009bf |
 | Alinta Energy | SolarBalance Smart - Single Rate + CL (Endeavour) | import | Ended | 2026-11-06 | 2026-11-12 | 1 | 2026-11-06 | l08334a1fc5 |
 | Alinta Energy | SolarBalance Smart - Single Rate + CL (Essential Energy Standard + Essential Energy + Essential Energy Far West) | import | Ended | 2026-11-06 | 2026-11-12 | 1 | 2026-11-06 | l7b598690da |
+| Alinta Energy | HomeDeal Next - Time of Use (Interval) (AusNet Services (electricity)) | import | Current | 2026-09-07 | open | 1 | 2026-09-07 | sf2a85e91fb |
+| Alinta Energy | HomeDeal Next - Time of Use (Interval) (AusNet Services (electricity)) export | export | Current | 2026-09-07 | open | 1 | 2026-09-07 | sf2a85e91fb |
+| Alinta Energy | HomeDeal Next - Single Rate (Citipower) | import | Current | 2026-09-07 | open | 1 | 2026-09-07 | sf2a85e91fb |
+| Alinta Energy | HomeDeal Next - Single Rate (Citipower) export | export | Current | 2026-09-07 | open | 1 | 2026-09-07 | sf2a85e91fb |
+| Alinta Energy | HomeDeal Next - Single Rate (Powercor) | import | Current | 2026-09-07 | open | 1 | 2026-09-07 | sf2a85e91fb |
+| Alinta Energy | HomeDeal Next - Single Rate (Powercor) export | export | Current | 2026-09-07 | open | 1 | 2026-09-07 | sf2a85e91fb |
+| Alinta Energy | HomeDeal Smart - Time of Use (Interval) (Citipower) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | sf2a85e91fb |
+| Alinta Energy | HomeDeal Smart - Time of Use (Interval) (Citipower) export | export | Current | 2026-11-05 | open | 1 | 2026-11-05 | sf2a85e91fb |
+| Alinta Energy | HomeDeal Smart - Time of Use (Interval) (Powercor) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | sf2a85e91fb |
+| Alinta Energy | HomeDeal Smart - Time of Use (Interval) (Powercor) export | export | Current | 2026-11-05 | open | 1 | 2026-11-05 | sf2a85e91fb |
 | Alinta Energy | SolarBalance Ready - Single Rate (Citipower) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | le064dcff87 |
 | Alinta Energy | SolarBalance Ready - Single Rate (United Energy) | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | l61ec3de495 |
 | Amber Electric | Amber Plan (Energex) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | la866587c9d |
@@ -49,9 +83,42 @@ Last updated: 2027-01-01
 | Arcline by RACV - Energy | RACV Member Plan (Powercor) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | lf8cd21e644 |
 | Arcline by RACV - Energy | RACV Member Plan (United Energy) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | l9f10ce1ad2 |
 | CovaU | Freedom Residential Anytime + CL(41) & CL(61) (TasNetworks) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l350e6d8c97 |
+| CovaU | Freedom Residential Single (Endeavour) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
 | CovaU | Freedom Residential TOU + CL1 (Essential Energy Far West + Essential Energy Standard + Essential Energy) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l6dba3e79a2 |
 | CovaU | Freedom Residential Single (Energex) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | laaf9b82986 |
 | CovaU | Freedom Residential Flexible + CL (SA Power Networks) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l9ec07311e8 |
+| CovaU | Super Saver Residential Single (Citipower) | import | Current | 2026-07-31 | open | 1 | 2026-07-31 | sf2a85e91fb |
+| CovaU | Super Saver Residential Single (Citipower) export | export | Current | 2026-07-31 | open | 1 | 2026-07-31 | sf2a85e91fb |
+| CovaU | Super Saver Residential Single (Jemena) | import | Current | 2026-07-31 | open | 1 | 2026-07-31 | sf2a85e91fb |
+| CovaU | Super Saver Residential Single (Jemena) export | export | Current | 2026-07-31 | open | 1 | 2026-07-31 | sf2a85e91fb |
+| CovaU | Super Saver Residential Single (United Energy) | import | Current | 2026-07-31 | open | 1 | 2026-07-31 | sf2a85e91fb |
+| CovaU | Super Saver Residential Single (United Energy) export | export | Current | 2026-07-31 | open | 1 | 2026-07-31 | sf2a85e91fb |
+| CovaU | Super Saver Residential TOU (Citipower) | import | Current | 2026-07-31 | open | 1 | 2026-07-31 | sf2a85e91fb |
+| CovaU | Super Saver Residential TOU (Citipower) export | export | Current | 2026-07-31 | open | 1 | 2026-07-31 | sf2a85e91fb |
+| CovaU | Super Saver Residential TOU (Jemena) | import | Current | 2026-07-31 | open | 1 | 2026-07-31 | sf2a85e91fb |
+| CovaU | Super Saver Residential TOU (Jemena) export | export | Current | 2026-07-31 | open | 1 | 2026-07-31 | sf2a85e91fb |
+| CovaU | Super Saver Residential TOU (United Energy) | import | Current | 2026-07-31 | open | 1 | 2026-07-31 | sf2a85e91fb |
+| CovaU | Super Saver Residential TOU (United Energy) export | export | Current | 2026-07-31 | open | 1 | 2026-07-31 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Single Rate (Energex) | import | Current | 2026-08-07 | 2027-06-30 | 1 | 2026-08-07 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Single Rate (Energex) export | export | Current | 2026-08-07 | 2027-06-30 | 1 | 2026-08-07 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Time of Use (Energex) | import | Current | 2026-08-07 | 2027-06-30 | 1 | 2026-08-07 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Time of Use (Energex) export | export | Current | 2026-08-07 | 2027-06-30 | 1 | 2026-08-07 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Single Rate (Essential Energy Far West + Essential Energy Standard + Essential Energy) | import | Current | 2026-08-07 | 2027-07-01 | 1 | 2026-08-07 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Single Rate (Essential Energy Far West + Essential Energy Standard + Essential Energy) export | export | Current | 2026-08-07 | 2027-07-01 | 1 | 2026-08-07 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Time of Use (Essential Energy Far West + Essential Energy Standard + Essential Energy) | import | Current | 2026-08-07 | 2027-07-01 | 1 | 2026-08-07 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Time of Use (Essential Energy Far West + Essential Energy Standard + Essential Energy) export | export | Current | 2026-08-07 | 2027-07-01 | 1 | 2026-08-07 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Time of Use (AusNet Services (electricity)) | import | Current | 2026-07-31 | 2027-07-30 | 1 | 2026-07-31 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Time of Use (AusNet Services (electricity)) export | export | Current | 2026-07-31 | 2027-07-30 | 1 | 2026-07-31 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Time of Use (Jemena) | import | Current | 2026-07-31 | 2027-07-30 | 1 | 2026-07-31 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Time of Use (Jemena) export | export | Current | 2026-07-31 | 2027-07-30 | 1 | 2026-07-31 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Time of Use (United Energy) | import | Current | 2026-07-31 | 2027-07-30 | 1 | 2026-07-31 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Time of Use (United Energy) export | export | Current | 2026-07-31 | 2027-07-30 | 1 | 2026-07-31 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Single Rate (AusNet Services (electricity)) | import | Current | 2026-07-31 | 2027-07-30 | 1 | 2026-07-31 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Single Rate (AusNet Services (electricity)) export | export | Current | 2026-07-31 | 2027-07-30 | 1 | 2026-07-31 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Single Rate (Jemena) | import | Current | 2026-07-31 | 2027-07-30 | 1 | 2026-07-31 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Single Rate (Jemena) export | export | Current | 2026-07-31 | 2027-07-30 | 1 | 2026-07-31 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Single Rate (United Energy) | import | Current | 2026-07-31 | 2027-07-30 | 1 | 2026-07-31 | sf2a85e91fb |
+| Diamond Energy | Diamond Everyday - Single Rate (United Energy) export | export | Current | 2026-07-31 | 2027-07-30 | 1 | 2026-07-31 | sf2a85e91fb |
 | Dodo Power & Gas | Real Deal (Essential Energy Far West + Essential Energy Standard + Essential Energy) | import | Current | 2026-07-27 | open | 2 | 2026-11-13 | lfd64976dea |
 | Dodo Power & Gas | Real Deal (Essential Energy Far West + Essential Energy Standard + Essential Energy) export | export | Current | 2026-07-27 | open | 1 | 2026-07-27 | lfd64976dea |
 | Dodo Power & Gas | Real Deal (Endeavour) | import | Current | 2026-10-17 | open | 2 | 2026-11-13 | l015d89ffa9 |
@@ -60,11 +127,15 @@ Last updated: 2027-01-01
 | Dodo Power & Gas | Real Deal (Ausgrid) export | export | Current | 2026-10-17 | open | 1 | 2026-10-17 | lb76b2bb7a8 |
 | Dodo Power & Gas | Real Deal (Energex) | import | Current | 2026-10-17 | open | 1 | 2026-10-17 | l4feb11804e |
 | Dodo Power & Gas | Real Deal (Energex) export | export | Current | 2026-10-17 | open | 1 | 2026-10-17 | l4feb11804e |
+| Dodo Power & Gas | Real Deal - Single Rate (Powercor) | import | Current | 2026-07-26 | open | 1 | 2026-07-26 | sf2a85e91fb |
+| Dodo Power & Gas | Real Deal - Single Rate (Powercor) export | export | Current | 2026-07-26 | open | 1 | 2026-07-26 | sf2a85e91fb |
 | Dodo Power & Gas | Real Deal - Time of Use with Controlled Load (Jemena) | import | Current | 2026-07-26 | open | 2 | 2026-11-13 | lacb63d234b |
 | Dodo Power & Gas | Real Deal - Time of Use with Controlled Load (Jemena) export | export | Current | 2026-07-26 | open | 1 | 2026-07-26 | lacb63d234b |
 | Dodo Power & Gas | Real Deal - Time of Use with Controlled Load (Powercor) | import | Current | 2026-07-26 | open | 2 | 2026-11-13 | l7e2d29d83f |
 | Dodo Power & Gas | Real Deal - Time of Use with Controlled Load (Powercor) export | export | Current | 2026-07-26 | open | 1 | 2026-07-26 | l7e2d29d83f |
 | Dodo Power & Gas | Real Deal - Single Rate with Controlled Load (United Energy) | import | Current | 2026-10-16 | open | 1 | 2026-10-16 | lcb0feba553 |
+| Dodo Power & Gas | Real Deal - Time of Use (AusNet Services (electricity)) | import | Current | 2026-10-16 | open | 1 | 2026-10-16 | sf2a85e91fb |
+| Dodo Power & Gas | Real Deal - Time of Use (United Energy) | import | Current | 2026-10-16 | open | 1 | 2026-10-16 | sf2a85e91fb |
 | EnergyAustralia | Balance Plan - My Connect - 7 Day TOU (Energex) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | lf051313607 |
 | EnergyAustralia | Balance Plan - My Connect - 7 Day TOU (Energex) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | lf051313607 |
 | EnergyAustralia | Balance Plan - My Connect - 7 Day TOU + CL 1 & 2 (Energex) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l3db5cce446 |
@@ -74,8 +145,24 @@ Last updated: 2027-01-01
 | EnergyAustralia | Solar Max (SA Power Networks) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l3b2592f005 |
 | EnergyAustralia | Solar Max (SA Power Networks) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | laeda73185b |
 | EnergyAustralia | Solar Max (SA Power Networks) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | lf752c37935 |
+| EnergyAustralia | Flexi Plan (Energex) | import | Current | 2026-12-22 | open | 1 | 2026-12-22 | sf2a85e91fb |
+| EnergyAustralia | Flexi Plan (Energex) export | export | Current | 2026-12-22 | open | 1 | 2026-12-22 | sf2a85e91fb |
+| EnergyAustralia | Flexi Plan (Evoenergy) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
+| EnergyAustralia | Flexi Plan (Evoenergy) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
+| EnergyAustralia | Rate Fix (7 day TOU Interval) (Evoenergy) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
+| EnergyAustralia | Rate Fix (7 day TOU Interval) (Evoenergy) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
 | EnergyAustralia | Balance Plan - Third Party Offer (Essential Energy Standard + Essential Energy Far West + Essential Energy) | import | Ended | 2026-10-15 | 2026-11-25 | 1 | 2026-10-15 | l76b1d6bec0 |
 | EnergyAustralia | Balance Plan - Third Party Offer (Endeavour) | import | Ended | 2026-10-15 | 2026-11-25 | 1 | 2026-10-15 | lebe42b1427 |
+| EnergyAustralia | Home 365 - Time of Use (AusNet Services (electricity)) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| EnergyAustralia | Home 365 - Time of Use (AusNet Services (electricity)) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| EnergyAustralia | Home 365 - Time of Use (Jemena) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| EnergyAustralia | Home 365 - Time of Use (Jemena) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| EnergyAustralia | Home 365 - Time of Use (United Energy) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| EnergyAustralia | Home 365 - Time of Use (United Energy) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| EnergyAustralia | Rate Fix  - Peak Only (Jemena) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| EnergyAustralia | Rate Fix  - Peak Only (Jemena) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| EnergyAustralia | Rate Fix  - Peak Only (United Energy) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| EnergyAustralia | Rate Fix  - Peak Only (United Energy) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
 | EnergyAustralia | VIC Seniors Offer - Peak Only - $200 Credit (Powercor) | import | Current | 2026-10-27 | open | 2 | 2026-11-13 | lc7dc6e5be8 |
 | EnergyAustralia | VIC Seniors Offer - Peak Only - $200 Credit (Powercor) export | export | Current | 2026-10-27 | open | 1 | 2026-10-27 | lc7dc6e5be8 |
 | EnergyAustralia | VIC Seniors Offer - Peak Only - $200 Credit (Jemena) | import | Current | 2026-10-27 | open | 2 | 2026-11-13 | le3af008b06 |
@@ -87,6 +174,8 @@ Last updated: 2027-01-01
 | ENGIE | QLD _ ENGIE Solar Elec (Energex) | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lf631c36dc7 |
 | ENGIE | SA _ ENGIE Home Business Flyer Elec (SA Power Networks) | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l462b74fefb |
 | ENGIE | SA _ ENGIE Home Business Flyer Elec (SA Power Networks) export | export | Current | 2026-07-01 | open | 1 | 2026-07-01 | l462b74fefb |
+| ENGIE | SA -ENGIE - Movie Perks Elec (SA Power Networks) | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | sf2a85e91fb |
+| ENGIE | SA -ENGIE - Movie Perks Elec (SA Power Networks) export | export | Current | 2026-12-23 | open | 1 | 2026-12-23 | sf2a85e91fb |
 | ENGIE | VIC-ENGIE Perks Plus Plus Elec (Citipower) | import | Current | 2026-11-09 | open | 2 | 2026-11-13 | l6a812d717a |
 | ENGIE | VIC-ENGIE Perks Plus Plus Elec (Citipower) export | export | Current | 2026-11-09 | open | 1 | 2026-11-09 | l6a812d717a |
 | ENGIE | VIC-ENGIE Perks Plus Plus Elec (Jemena) | import | Current | 2026-11-09 | open | 2 | 2026-11-13 | lf6c439691f |
@@ -95,6 +184,8 @@ Last updated: 2027-01-01
 | ENGIE | VIC-ENGIE Perks Plus Plus Elec (Powercor) export | export | Current | 2026-11-09 | open | 1 | 2026-11-09 | l045e5a61c3 |
 | ENGIE | VIC-ENGIE Perks Plus Plus Elec (United Energy) | import | Current | 2026-11-09 | open | 2 | 2026-11-13 | l2248fa4fd1 |
 | ENGIE | VIC-ENGIE Perks Plus Plus Elec (United Energy) export | export | Current | 2026-11-09 | open | 1 | 2026-11-09 | l2248fa4fd1 |
+| ENGIE | VIC-ENGIE Perks Plus Elec (AusNet Services (electricity)) | import | Current | 2026-12-22 | open | 1 | 2026-12-22 | sf2a85e91fb |
+| ENGIE | VIC-ENGIE Perks Plus Elec (AusNet Services (electricity)) export | export | Current | 2026-12-22 | open | 1 | 2026-12-22 | sf2a85e91fb |
 | Flipped Energy | Anytime Switched On 2.2! Controlled Load (SA Power Networks) | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | la5b813f338 |
 | Flipped Energy | Anytime Switched On 2.2! Controlled Load (SA Power Networks) export | export | Current | 2026-09-15 | open | 1 | 2026-09-15 | la5b813f338 |
 | Flipped Energy | Freedom Switched On 2.2! Controlled Load (SA Power Networks) | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | l479c4190fe |
@@ -105,19 +196,38 @@ Last updated: 2027-01-01
 | Flipped Energy | Anytime Switched On 2.2! Controlled Load (Energex) export | export | Current | 2026-09-15 | open | 1 | 2026-09-15 | ldcd020c8b7 |
 | Flipped Energy | Anytime Switched On 2.2! (SA Power Networks) | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | l46dc1aeb2a |
 | Flipped Energy | Anytime Switched On 2.2! (SA Power Networks) export | export | Current | 2026-09-15 | open | 1 | 2026-09-15 | l46dc1aeb2a |
+| Flipped Energy | Anytime Switched On 2.2! (Essential Energy) | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | sf2a85e91fb |
+| Flipped Energy | Anytime Switched On 2.2! (Essential Energy) export | export | Current | 2026-09-15 | open | 1 | 2026-09-15 | sf2a85e91fb |
+| Flipped Energy | Freedom Switched On 2.2! (Essential Energy) | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | sf2a85e91fb |
+| Flipped Energy | Freedom Switched On 2.2! (Essential Energy) export | export | Current | 2026-09-15 | open | 1 | 2026-09-15 | sf2a85e91fb |
 | Flipped Energy | Anytime Switched On 2.2! (Essential Energy Standard) | import | Current | 2026-09-15 | open | 2 | 2026-11-13 | l2aa5fd7669 |
 | Flipped Energy | Anytime Switched On 2.2! (Essential Energy Standard) export | export | Current | 2026-09-15 | open | 1 | 2026-09-15 | l2aa5fd7669 |
+| Flipped Energy | Freedom Switched On 2.2! (Essential Energy Standard) | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | sf2a85e91fb |
+| Flipped Energy | Freedom Switched On 2.2! (Essential Energy Standard) export | export | Current | 2026-09-15 | open | 1 | 2026-09-15 | sf2a85e91fb |
+| Flipped Energy | Anytime Switched On 2.3! (Endeavour) | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | sf2a85e91fb |
+| Flipped Energy | Anytime Switched On 2.3! (Endeavour) export | export | Current | 2026-09-15 | open | 1 | 2026-09-15 | sf2a85e91fb |
 | Flipped Energy | Freedom Switched On 2.3! (Energex) | import | Current | 2026-09-22 | open | 1 | 2026-09-22 | l427eefab4c |
 | Flipped Energy | Freedom Switched On 2.3! (Energex) export | export | Current | 2026-09-22 | open | 1 | 2026-09-22 | l427eefab4c |
 | Flipped Energy | Freedom Switched On 2.3! Controlled Load (Ausgrid) | import | Current | 2026-09-22 | open | 2 | 2026-11-13 | l9210901a1f |
 | Flipped Energy | Freedom Switched On 2.3! Controlled Load (Ausgrid) export | export | Current | 2026-09-22 | open | 1 | 2026-09-22 | l9210901a1f |
+| Flipped Energy | Freedom Switched On 2.3! (Endeavour) | import | Current | 2026-11-25 | open | 1 | 2026-11-25 | sf2a85e91fb |
+| Flipped Energy | Freedom Switched On 2.3! (Endeavour) export | export | Current | 2026-11-25 | open | 1 | 2026-11-25 | sf2a85e91fb |
 | Flipped Energy | Freedom Switched On! Midday Power Controlled Load (Jemena) | import | Current | 2026-03-31 | 2027-06-29 | 1 | 2026-03-31 | l6bc9b9acf0 |
 | Flipped Energy | Freedom Switched On! Midday Power Controlled Load (AusNet Services (electricity)) | import | Current | 2026-03-31 | 2027-06-29 | 1 | 2026-03-31 | lc016a3961e |
 | Flipped Energy | Freedom Switched On! Midday Power Controlled Load (Powercor) | import | Current | 2026-05-31 | 2027-06-29 | 1 | 2026-05-31 | l6fb2013046 |
 | Flipped Energy | Freedom Switched On! Midday Power (Citipower) | import | Current | 2026-05-31 | 2027-06-29 | 1 | 2026-05-31 | l8a1be13372 |
 | Flipped Energy | Freedom Switched On! Midday Power (United Energy) | import | Current | 2026-05-31 | 2027-06-29 | 1 | 2026-05-31 | l321fa164cd |
+| Flipped Energy | Freedom Switched On 2.1! (Citipower) | import | Current | 2026-05-31 | 2027-06-29 | 1 | 2026-05-31 | sf2a85e91fb |
+| GloBird Energy | ULTRAEASY Residential (Flexible Energy)-Energex (Energex) | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | sf2a85e91fb |
+| GloBird Energy | ULTRAEASY Residential (Flexible Energy)-Energex (Energex) export | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | sf2a85e91fb |
+| GloBird Energy | FULLHOUSE Residential (Flexible Rate)-SAPN (SA Power Networks) | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | sf2a85e91fb |
+| GloBird Energy | FULLHOUSE Residential (Flexible Rate)-SAPN (SA Power Networks) export | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | sf2a85e91fb |
+| GloBird Energy | GloBird  CLASSIC Residential (Flexible Rate) AusNet Services (electricity) (AusNet Services (electricity)) | import | Current | 2026-12-19 | open | 1 | 2026-12-19 | sf2a85e91fb |
+| GloBird Energy | GloBird  CLASSIC Residential (Flexible Rate) Jemena (Jemena) | import | Current | 2026-12-19 | open | 1 | 2026-12-19 | sf2a85e91fb |
 | Jacana Energy | Standard Residential (Jacana Energy, Northern Territory) | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l509e065b17 |
 | Jacana Energy | Time of Use (Jacana Energy, Northern Territory) | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l509e065b17 |
+| Kogan Energy | Kogan Energy Basic (Endeavour) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
+| Kogan Energy | Kogan Energy Basic (Endeavour) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
 | Kogan Energy | Kogan Energy with free FIRST (SA Power Networks) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l58e09225d4 |
 | Kogan Energy | Kogan Energy with free FIRST (SA Power Networks) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | l58e09225d4 |
 | Kogan Energy | Kogan Energy with free FIRST (SA Power Networks) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | lcb6a25584d |
@@ -151,12 +261,18 @@ Last updated: 2027-01-01
 | Lumo Energy (SA) | Lumo Basic (United Energy) export | export | Current | 2026-10-13 | open | 1 | 2026-10-13 | lbfb007b735 |
 | Lumo Energy (SA) | Lumo Basic (United Energy) | import | Current | 2026-10-13 | open | 2 | 2026-11-13 | l45c47d1af3 |
 | Lumo Energy (SA) | Lumo Basic (United Energy) export | export | Current | 2026-10-13 | open | 1 | 2026-10-13 | l45c47d1af3 |
+| Lumo Energy (SA) | Lumo Basic (Powercor) | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | sf2a85e91fb |
+| Lumo Energy (SA) | Lumo Basic (Powercor) export | export | Current | 2026-12-14 | open | 1 | 2026-12-14 | sf2a85e91fb |
+| Lumo Energy (SA) | Lumo Basic (United Energy) | import | Current | 2026-12-14 | open | 1 | 2026-12-14 | sf2a85e91fb |
+| Lumo Energy (SA) | Lumo Basic (United Energy) export | export | Current | 2026-12-14 | open | 1 | 2026-12-14 | sf2a85e91fb |
 | Lumo Energy (SA) | Lumo Basic (SA Power Networks) | import | Current | 2026-09-08 | open | 1 | 2026-09-08 | le5279732dd |
 | Lumo Energy (SA) | Lumo Basic (SA Power Networks) export | export | Current | 2026-09-08 | open | 1 | 2026-09-08 | le5279732dd |
 | Lumo Energy (SA) | Lumo Basic (SA Power Networks) | import | Current | 2026-09-08 | open | 1 | 2026-09-08 | la0c95b7c83 |
 | Lumo Energy (SA) | Lumo Basic (SA Power Networks) export | export | Current | 2026-09-08 | open | 1 | 2026-09-08 | la0c95b7c83 |
 | Lumo Energy (SA) | Lumo Basic (SA Power Networks) | import | Current | 2026-11-17 | open | 1 | 2026-11-17 | ld2f013337a |
 | Lumo Energy (SA) | Lumo Basic (SA Power Networks) export | export | Current | 2026-11-17 | open | 1 | 2026-11-17 | ld2f013337a |
+| Lumo Energy (SA) | Lumo Basic (SA Power Networks) | import | Current | 2026-12-15 | open | 1 | 2026-12-15 | sf2a85e91fb |
+| Lumo Energy (SA) | Lumo Basic (SA Power Networks) export | export | Current | 2026-12-15 | open | 1 | 2026-12-15 | sf2a85e91fb |
 | Momentum Energy | Suit Yourself Electricity (Energex) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l9483098987 |
 | Momentum Energy | Suit Yourself Electricity (Energex) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | l9483098987 |
 | Momentum Energy | Suit Yourself Electricity (Energex) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l3dc207466d |
@@ -173,6 +289,14 @@ Last updated: 2027-01-01
 | Momentum Energy | Bill Boss Electricity (Endeavour) export | export | Current | 2026-11-02 | open | 1 | 2026-11-02 | lea9f2fa2a1 |
 | Momentum Energy | Bill Boss Electricity (Essential Energy + Essential Energy Standard + Essential Energy Far West) | import | Current | 2026-11-02 | open | 2 | 2026-11-13 | lbf9c8ee36b |
 | Momentum Energy | Bill Boss Electricity (Essential Energy + Essential Energy Standard + Essential Energy Far West) export | export | Current | 2026-11-02 | open | 1 | 2026-11-02 | lbf9c8ee36b |
+| Momentum Energy | Warm Welcome (AusNet Services (electricity)) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| Momentum Energy | Warm Welcome (AusNet Services (electricity)) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| Momentum Energy | Warm Welcome (Jemena) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| Momentum Energy | Warm Welcome (Jemena) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| Momentum Energy | Warm Welcome (United Energy) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| Momentum Energy | Warm Welcome (United Energy) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| Momentum Energy | Bill Boss Electricity (Jemena) | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | sf2a85e91fb |
+| Momentum Energy | Bill Boss Electricity (Jemena) export | export | Current | 2026-11-01 | open | 1 | 2026-11-01 | sf2a85e91fb |
 | Momentum Energy | Bill Boss Electricity (United Energy) | import | Current | 2026-11-01 | open | 2 | 2026-11-13 | l1c6844a238 |
 | Momentum Energy | Bill Boss Electricity (United Energy) export | export | Current | 2026-11-01 | open | 1 | 2026-11-01 | l1c6844a238 |
 | Nectr | Nectr GreenPower TOU - Citipower - October 2026 (Citipower) | import | Current | 2026-09-30 | open | 2 | 2026-11-13 | l1fc521f9f6 |
@@ -194,6 +318,11 @@ Last updated: 2027-01-01
 | Nectr | Nectr GreenPower - August 2026 (SA Power Networks) | import | Current | 2026-08-07 | open | 1 | 2026-08-07 | lad9b777148 |
 | Nectr | Nectr GreenPower + CL 1 - August 2026 (SA Power Networks) | import | Current | 2026-08-07 | open | 1 | 2026-08-07 | l3ea854cfe0 |
 | Nectr | Nectr GreenPower + CL 2 - August 2026 (SA Power Networks) | import | Current | 2026-08-07 | open | 1 | 2026-08-07 | l543804f75b |
+| Indigo Power | Indigo Power Retail - Energy Shapers Plan Essential (Essential Energy Far West + Essential Energy Standard + Essential Energy) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| Origin Energy | Origin Everyday Rewards Variable - Oct'26 (Time of Use with Dedicated Circuit) (Citipower) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| Origin Energy | Origin Everyday Rewards Variable - Oct'26 (Time of Use with Dedicated Circuit) (Citipower) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| Origin Energy | Origin Everyday Rewards Variable - Oct'26 (Time of Use with Dedicated Circuit) (AusNet Services (electricity)) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| Origin Energy | Origin Everyday Rewards Variable - Oct'26 (Time of Use with Dedicated Circuit) (AusNet Services (electricity)) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
 | Origin Energy | Origin Night Shift - Oct'26 (Time of Use) (Jemena) | import | Current | 2026-10-29 | open | 2 | 2026-11-13 | l5603f65c60 |
 | Origin Energy | Origin Night Shift - Oct'26 (Time of Use) (Jemena) export | export | Current | 2026-10-29 | open | 1 | 2026-10-29 | l5603f65c60 |
 | Origin Energy | Origin Night Shift - Oct'26 (Time of Use) (United Energy) | import | Current | 2026-10-29 | open | 2 | 2026-11-13 | l530b0b5940 |
@@ -206,12 +335,27 @@ Last updated: 2027-01-01
 | Origin Energy | Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | l176030695a |
 | Origin Energy | Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | ldf29e199cd |
 | Origin Energy | Origin Affinity Variable ePlus Ongoing - One Big Switch (Energex) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | ldf29e199cd |
+| Origin Energy | Origin Go Variable Ongoing (Ergon) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
 | Origin Energy | Origin Battery Earner (Ausgrid) | import | Current | 2026-10-27 | open | 2 | 2026-11-13 | l34e52bb25e |
 | Origin Energy | Origin Battery Earner (Ausgrid) export | export | Current | 2026-10-27 | open | 1 | 2026-10-27 | l34e52bb25e |
 | Origin Energy | Origin Battery Earner (Essential Energy + Essential Energy Standard + Essential Energy Far West) | import | Current | 2026-10-27 | open | 2 | 2026-11-13 | lb7d8bff1ad |
 | Origin Energy | Origin Battery Earner (Essential Energy + Essential Energy Standard + Essential Energy Far West) export | export | Current | 2026-10-27 | open | 1 | 2026-10-27 | lb7d8bff1ad |
+| OVO Energy | The Free 4 Plan (Energex) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
+| OVO Energy | The Free 4 Plan (Energex) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
+| OVO Energy | The One Plan (Energex) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
+| OVO Energy | The One Plan (Energex) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
+| OVO Energy | The One Plan (SA Power Networks) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
+| OVO Energy | The One Plan (SA Power Networks) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
+| OVO Energy | The One Plan - NOV2026 (Citipower) | import | Current | 2026-10-29 | open | 1 | 2026-10-29 | sf2a85e91fb |
+| OVO Energy | The One Plan - NOV2026 (Citipower) export | export | Current | 2026-10-29 | open | 1 | 2026-10-29 | sf2a85e91fb |
+| OVO Energy | The One Plan - NOV2026 (AusNet Services (electricity)) | import | Current | 2026-10-29 | open | 1 | 2026-10-29 | sf2a85e91fb |
+| OVO Energy | The One Plan - NOV2026 (AusNet Services (electricity)) export | export | Current | 2026-10-29 | open | 1 | 2026-10-29 | sf2a85e91fb |
+| OVO Energy | The One Plan (Essential Energy Standard) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
+| OVO Energy | The One Plan (Essential Energy Standard) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |
 | Powershop | Switch Saver (Jemena) | import | Current | 2026-09-30 | open | 2 | 2026-11-13 | l29b8ad2750 |
 | Powershop | Switch Saver (Jemena) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | l29b8ad2750 |
+| Powershop | Switch Saver (AusNet Services (electricity)) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| Powershop | Switch Saver (AusNet Services (electricity)) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
 | Powershop | Switch Saver (Powercor) | import | Current | 2026-09-30 | open | 2 | 2026-11-13 | lb6973951fe |
 | Powershop | Switch Saver (Powercor) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | lb6973951fe |
 | Powershop | Power House (Essential Energy + Essential Energy Standard + Essential Energy Far West) | import | Current | 2026-10-01 | open | 2 | 2026-11-13 | labcad08d72 |
@@ -230,8 +374,21 @@ Last updated: 2027-01-01
 | Powershop | Solar Sharer (Energex) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | l978364131e |
 | Powershop | Solar Sharer (Energex) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l431d6e0cde |
 | Powershop | Solar Sharer (Energex) export | export | Current | 2026-10-01 | open | 1 | 2026-10-01 | l431d6e0cde |
+| Red Energy | Red Wildlife (Ausgrid) | import | Current | 2026-12-15 | open | 1 | 2026-12-15 | sf2a85e91fb |
+| Red Energy | Red Taronga Flex (Essential Energy Far West + Essential Energy Standard + Essential Energy) | import | Current | 2026-12-15 | open | 1 | 2026-12-15 | sf2a85e91fb |
+| Red Energy | Red Taronga Flex (Essential Energy Far West + Essential Energy Standard + Essential Energy) export | export | Current | 2026-12-15 | open | 1 | 2026-12-15 | sf2a85e91fb |
+| Red Energy | Red Living Energy (SunSoak) (Essential Energy Far West + Essential Energy Standard + Essential Energy) | import | Current | 2026-12-15 | open | 1 | 2026-12-15 | sf2a85e91fb |
+| Red Energy | Red BCNA (TOU Interval V2) (Energex) | import | Current | 2026-12-15 | open | 1 | 2026-12-15 | sf2a85e91fb |
+| Red Energy | Red BCNA (TOU Interval V2) (Energex) export | export | Current | 2026-12-15 | open | 1 | 2026-12-15 | sf2a85e91fb |
+| Ezi Power | Ezi Peak (Ausgrid) | import | Current | 2026-12-18 | 2028-06-30 | 1 | 2026-12-18 | sf2a85e91fb |
+| Ezi Power | Ezi Peak (Ausgrid) export | export | Current | 2026-12-18 | 2028-06-30 | 1 | 2026-12-18 | sf2a85e91fb |
+| Ezi Power | Ezi Peak (SA Power Networks) | import | Current | 2026-12-18 | 2028-06-30 | 1 | 2026-12-18 | sf2a85e91fb |
+| Ezi Power | Ezi Peak (SA Power Networks) export | export | Current | 2026-12-18 | 2028-06-30 | 1 | 2026-12-18 | sf2a85e91fb |
+| Sumo | Sumo Static (Energex) | import | Current | 2026-11-18 | open | 1 | 2026-11-18 | sf2a85e91fb |
 | Synergy | Synergy Home Plan A1 and A2 (Western Australia) | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | lb06037e0e5 |
 | Tango Energy | Home Select (Energex) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | le0a6c43936 |
+| Tango Energy | Back to Basics (Citipower) | import | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
+| Tango Energy | Back to Basics (Citipower) export | export | Current | 2026-09-30 | open | 1 | 2026-09-30 | sf2a85e91fb |
 | Tango Energy | Bonus Booster (Jemena) | import | Current | 2026-09-28 | open | 2 | 2026-11-13 | l16022019d0 |
 | Tango Energy | Bonus Booster (Jemena) export | export | Current | 2026-09-28 | open | 1 | 2026-09-28 | l16022019d0 |
 | Tango Energy | Bonus Booster (Powercor) | import | Current | 2026-09-28 | open | 2 | 2026-11-13 | l72d411e293 |
@@ -245,3 +402,4 @@ Last updated: 2027-01-01
 | Tango Energy | Home Select (SA Power Networks) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l63351c1ba7 |
 | Tango Energy | Home Select (Endeavour) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | ldf3a79d79c |
 | Tango Energy | Home Select (Essential Energy Far West + Essential Energy Standard + Essential Energy) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l8a98ac9db9 |
+| Tango Energy | Home Select (Essential Energy Far West + Essential Energy Standard + Essential Energy) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | sf2a85e91fb |

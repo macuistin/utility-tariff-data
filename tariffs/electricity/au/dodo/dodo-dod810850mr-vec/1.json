@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "name": "Real Deal - Time of Use (AusNet Services (electricity))",
+  "provider": "Dodo Power & Gas",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-10-16",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Tariff 2"
+    },
+    {
+      "hours": "15:00-21:00",
+      "name": "Tariff 1"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Tariff 2 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Tariff 1": "0.38643",
+        "Tariff 2": "0.170488",
+        "Tariff 2 2": "0.170488"
+      },
+      "standing": "0.532293"
+    }
+  }
+}

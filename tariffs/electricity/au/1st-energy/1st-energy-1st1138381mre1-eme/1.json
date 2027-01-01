@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "1st Quartz - Tariff 31, 41 and 61, Residential (TasNetworks)",
+  "provider": "1st Energy",
+  "regions": [
+    "AU-TAS"
+  ],
+  "effective_from": "2026-07-07",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "1st-energy/1st-energy-1st1138381mre1-eme-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.254"
+      },
+      "standing": "1.524"
+    }
+  }
+}

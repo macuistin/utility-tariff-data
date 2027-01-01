@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Sumo Static (Energex)",
+  "provider": "Sumo",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-11-18",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Shoulder"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Off peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off peak": "0.0602",
+        "Peak": "0.4127",
+        "Shoulder": "0.2184"
+      },
+      "standing": "1.536"
+    }
+  }
+}

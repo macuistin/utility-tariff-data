@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "name": "Diamond Everyday - Time of Use (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+  "provider": "Diamond Energy",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-08-07",
+  "effective_to": "2027-07-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "diamond/diamond-dia1123116mre2-eme-export",
+  "bands": [
+    {
+      "name": "Off-Peak"
+    },
+    {
+      "hours": "15:00-22:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "10:00-15:00",
+      "name": "Off-Peak 2"
+    },
+    {
+      "hours": "07:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.209425",
+        "Off-Peak 2": "0.209425",
+        "Peak": "0.376813",
+        "Peak 2": "0.376813"
+      },
+      "standing": "2.450645"
+    }
+  }
+}

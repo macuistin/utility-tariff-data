@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "name": "The Illuminating Company delivery, residential",
+  "provider": "The Illuminating Company",
+  "component": "network",
+  "regions": [
+    "US-OH"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s4694479f2c",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "assistance_uncollectible": {
+          "amount": "-0.000134",
+          "kind": "per_kwh"
+        },
+        "automaker_credit": {
+          "amount": "0.000029",
+          "kind": "per_kwh"
+        },
+        "customer_credit_recovery": {
+          "amount": "0.002491",
+          "kind": "per_kwh"
+        },
+        "delta_revenue": {
+          "amount": "0.000006",
+          "kind": "per_kwh"
+        },
+        "economic_development": {
+          "amount": "0.000291",
+          "kind": "per_kwh"
+        },
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "energy_efficiency": {
+          "amount": "0.000874",
+          "kind": "per_kwh"
+        },
+        "fixed": {
+          "amount": "7.382",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        },
+        "income_assistance": {
+          "amount": "0.003257",
+          "kind": "per_kwh"
+        },
+        "phase_in_recovery": {
+          "amount": "0.000445",
+          "kind": "per_kwh"
+        },
+        "state_kwh_tax": {
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.00465",
+              "upto_kwh": "2000"
+            },
+            "block2": {
+              "from_kwh": "2000",
+              "price": "0.00419",
+              "upto_kwh": "15000"
+            },
+            "block3": {
+              "from_kwh": "15000",
+              "price": "0.00363"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "tax_savings": {
+          "amount": "-0.001054",
+          "kind": "per_kwh"
+        },
+        "transmission": {
+          "amount": "0.029134",
+          "kind": "per_kwh"
+        },
+        "uncollectible": {
+          "amount": "0.000283",
+          "kind": "per_kwh"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.048397"
+      },
+      "standing": "0"
+    }
+  }
+}

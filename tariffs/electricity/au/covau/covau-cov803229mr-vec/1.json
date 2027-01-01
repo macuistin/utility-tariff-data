@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Super Saver Residential TOU (Jemena)",
+  "provider": "CovaU",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-07-31",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "covau/covau-cov803229mr-vec-export",
+  "bands": [
+    {
+      "name": "Off Peak"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Solar Soak"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Off Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.1965",
+        "Off Peak 2": "0.1965",
+        "Peak": "0.3174",
+        "Solar Soak": "0.1965"
+      },
+      "standing": "1.0402"
+    }
+  }
+}

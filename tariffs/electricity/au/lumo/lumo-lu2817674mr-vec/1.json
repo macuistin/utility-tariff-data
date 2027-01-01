@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Lumo Basic (Powercor)",
+  "provider": "Lumo Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-12-14",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "lumo/lumo-lu2817674mr-vec-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2318"
+      },
+      "standing": "1.0498"
+    }
+  }
+}

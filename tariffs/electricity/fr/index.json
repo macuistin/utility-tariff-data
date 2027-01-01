@@ -267,6 +267,46 @@
     "edf": "https://particulier.edf.fr/fr/accueil/electricite-gaz/tarif-bleu.html"
   },
   "providers": {
+    "alpiq": {
+      "name": "Alpiq",
+      "tariffs": {
+        "offre-electricite-serenite": {
+          "name": "Offre Electricite Serenite",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5d1bf8d6d1ab9c939a3f754b5b4082a44f15c728705c751d330b58bf2b20e60c",
+              "effective_from": "2026-11-06",
+              "effective_to": null
+            }
+          }
+        },
+        "offre-electricite-serenite-100-verte": {
+          "name": "Offre Electricite Serenite 100% Verte",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:63fdc20a8fe6953d1057f39a3187204476809de57f3b43e05687be1d1bc754ac",
+              "effective_from": "2026-11-06",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "dyneff": {
+      "name": "Dyneff",
+      "tariffs": {
+        "contrat-electricite": {
+          "name": "Contrat + Electricité",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:55e4e5bdd67e89d506310549f167cd7e391a992d25b2a832e4a25dc81085ce8f",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "edf": {
       "name": "EDF (tarif réglementé Bleu)",
       "supplier_page": "https://particulier.edf.fr/fr/accueil/electricite-gaz/tarif-bleu.html",
@@ -632,6 +672,306 @@
             "1": {
               "checksum": "sha256:eca800011786ab9d76c8adb80c66685487dc1a4b8b0229f693e75f98d9364dd8",
               "effective_from": "2026-08-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "enercoop": {
+      "name": "Enercoop",
+      "tariffs": {
+        "offre-base": {
+          "name": "Offre Base",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:609c288289bc11574a8323776b55428dfed665e3af7c3fd7b9df529f74ba1001",
+              "effective_from": "2026-11-06",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "engie": {
+      "name": "ENGIE",
+      "tariffs": {
+        "elec-adapt-1-an": {
+          "name": "Elec Adapt 1 an",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c48056e1fbe1cd643498d6b1a1b816fe7e35af3800abb4247a4237b22d6c6677",
+              "effective_from": "2026-11-06",
+              "effective_to": null
+            }
+          }
+        },
+        "elec-reference-verte-3-ans": {
+          "name": "Elec Référence Verte 3 ans",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:268ccb1977859c287f662b186f86761564f835645cf042fed60f4eaecae5e4b5",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gaz-de-bordeaux": {
+      "name": "Gaz de Bordeaux",
+      "tariffs": {
+        "novafixe-elec": {
+          "name": "Novafixe Elec",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a5b402f05ec0558f9f4ecc3234dc736fb19623b73630ced64f3b24cb3da1f183",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "novaflex-elec": {
+          "name": "Novaflex Elec",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ca063747a4e22cc02a516084755a1106cb19b22ba85420bbc7e62217bf5b9855",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gedia-energies-services": {
+      "name": "GEDIA Energies & Services",
+      "tariffs": {
+        "all-inclusive-particuliers": {
+          "name": "All Inclusive Particuliers",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8eae06c506ec3b2013e39d053ebc75e9061c7a236a72935b807a16a6106e1914",
+              "effective_from": "2026-12-25",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "geg-source-d-energies": {
+      "name": "GEG Source d'Energies",
+      "tariffs": {
+        "mon-offre-elec-verte-direct-producteur-fixe-3-ans": {
+          "name": "Mon Offre Elec Verte Direct Producteur - Fixe 3 ans",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3135d48db5f927e696acb42da1348ab33bd460d17854525293c40edc9b68f12d",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        },
+        "mon-offre-elec-verte-fixe-3-ans": {
+          "name": "Mon Offre Elec Verte - Fixe 3 ans",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2ab9439a9667910afcfe80464f9218d8a52bc6a2031c4c1a415fdddca13d8d84",
+              "effective_from": "2026-11-13",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ilek": {
+      "name": "ilek",
+      "tariffs": {
+        "offre-enrfixe-elec": {
+          "name": "Offre Énrfixe+ Élec'",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e57d7e276aecf7222226a7ed92d48fe5ac4e5b4947c28a66cb80024c40b23ed8",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "la-bellenergie": {
+      "name": "la bellenergie",
+      "tariffs": {
+        "offre-constance-avec-producteur-enr-vertvolt": {
+          "name": "Offre Constance avec Producteur ENR - Vertvolt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a80861ffbb3994a71d15378a2d88065fc24443cb3eb3c5bb709f1848942a978e",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "offre-constance-electricite-verte-prix-fixe-2-ans": {
+          "name": "Offre Constance - Électricité Verte - Prix Fixe 2 ans",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:72403e8e7e5c2540d2345e13d260efb484ba8d10e5a3e24fcce245c565439074",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "offre-garance-avec-producteur-enr-vertvolt": {
+          "name": "Offre Garance avec Producteur ENR - Vertvolt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8730c8d22002e77ae27de924aefd3c2311fad823589659293eff8157bf989dd4",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "offre-garance-electricite-verte-prix-fixe-3-ans": {
+          "name": "Offre Garance - Électricité Verte - Prix Fixe 3 ans",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e78f888aba519b562d94ed3f14880101749912af3846f6942916697f2166e2cf",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "offre-prudence-avec-producteur-enr-vertvolt": {
+          "name": "Offre Prudence avec Producteur ENR - Vertvolt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c6437869387628b4e193ee0cafebcffb1fb04fb6a5b73d3e74bb7a0b5d28c8c6",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        },
+        "prudence-electricite-verte-prix-fixe-1-an": {
+          "name": "Prudence - Électricité Verte - Prix Fixe 1 an",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:26de3c9438d68571ca7c82436669c286c5aa93262f1d2f36ceefbdea3686089f",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "octopus-energy": {
+      "name": "Octopus Energy",
+      "tariffs": {
+        "eco-fixe-plus": {
+          "name": "Eco-Fixe Plus",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e68067e9ddae8db210aa29c2c3290f60f2f6cbf3030bb43c980c39d42e5f00f6",
+              "effective_from": "2026-12-25",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ohm-energie": {
+      "name": "Ohm Energie",
+      "tariffs": {
+        "ohm-serenite-fixe-1-an": {
+          "name": "Ohm Sérénité Fixe 1 an",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b9f9634fb76cd26c8a9d6bc085cb6288e10e73591ce23ae177361ccc10c85bc5",
+              "effective_from": "2026-11-06",
+              "effective_to": null
+            }
+          }
+        },
+        "ohm-serenite-fixe-2-ans": {
+          "name": "Ohm Sérénité Fixe 2 ans",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1bcd652a168b885b1b004edef5089d59525fba19e05c061b67cdb0a687374245",
+              "effective_from": "2026-11-06",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "plenitude-france": {
+      "name": "Plenitude France",
+      "tariffs": {
+        "plenifix-1-an-electricite": {
+          "name": "Plenifix 1 an Electricité",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:65a9cf7ab3d9325a7b49c64fe95e9ec2b4a7446674696958f2e32dba754e1fc0",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "primeo-energie": {
+      "name": "Primeo Energie",
+      "tariffs": {
+        "offre-fixe-sereine": {
+          "name": "Offre Fixe Sereine",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6753d06ad821232b79fa8d500a3d8b67ce1ea05f15b6060bfd3a6345c15faedf",
+              "effective_from": "2026-11-20",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "selia": {
+      "name": "Sélia",
+      "tariffs": {
+        "mon-contrat-elec-vert-fixe": {
+          "name": "Mon Contrat Elec Vert Fixe",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2d3eb5279751c5fa9e56d6d50a7c36c75f87b31754edf4a0c4aa286caef5ee83",
+              "effective_from": "2026-12-25",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "totalenergies": {
+      "name": "TotalEnergies",
+      "tariffs": {
+        "offre-fixe-3-ans-electricite": {
+          "name": "Offre Fixe 3 ans Electricité",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d5932915cdba3b6529dc8859253d7f7b95960f681b2d2316dbff2f37f0e99242",
+              "effective_from": "2026-12-04",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "urban-solar-energy": {
+      "name": "Urban Solar Energy",
+      "tariffs": {
+        "essentielle-smb-particulier": {
+          "name": "Essentielle - SMB Particulier",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cb77fa41c14c8c5bae72bf18bdde71f8ceac134c08d13059944c065298972117",
+              "effective_from": "2026-11-06",
               "effective_to": null
             }
           }

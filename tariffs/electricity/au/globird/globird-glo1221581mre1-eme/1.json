@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "name": "ULTRAEASY Residential (Flexible Energy)-Energex (Energex)",
+  "provider": "Globird Energy",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "globird/globird-glo1221581mre1-eme-export",
+  "bands": [
+    {
+      "name": "Shoulder Usage"
+    },
+    {
+      "hours": "09:00-16:00",
+      "name": "Off Peak Usage"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak Usage"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Shoulder Usage 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak Usage": "0.222",
+        "Peak Usage": "0.41",
+        "Shoulder Usage": "0.222",
+        "Shoulder Usage 2": "0.222"
+      },
+      "standing": "1.55"
+    }
+  }
+}

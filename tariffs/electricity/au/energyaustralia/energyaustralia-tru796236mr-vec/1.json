@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Home 365 - Time of Use (AusNet Services (electricity))",
+  "provider": "EnergyAustralia",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-09-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "energyaustralia/energyaustralia-tru796236mr-vec-export",
+  "bands": [
+    {
+      "name": "Tariff 2"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Tariff 1"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Tariff 3"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Tariff 2 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Tariff 1": "0.43309",
+        "Tariff 2": "0.205454",
+        "Tariff 2 2": "0.205454",
+        "Tariff 3": "0.159909"
+      },
+      "standing": "1.16581"
+    }
+  }
+}

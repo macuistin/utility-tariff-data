@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "name": "Elec Référence Verte 3 ans",
+  "provider": "ENGIE",
+  "effective_from": "2026-12-04",
+  "source": {
+    "id": "se5a3aee8f3",
+    "url": "https://powercompare.org/country/fr/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "12-kva": {
+      "label": "12 kVA",
+      "rates": {
+        "Base": "0.2535"
+      },
+      "standing": "0.74863"
+    },
+    "15-kva": {
+      "label": "15 kVA",
+      "rates": {
+        "Base": "0.2535"
+      },
+      "standing": "0.866822"
+    },
+    "18-kva": {
+      "label": "18 kVA",
+      "rates": {
+        "Base": "0.2535"
+      },
+      "standing": "0.985014"
+    },
+    "24-kva": {
+      "label": "24 kVA",
+      "rates": {
+        "Base": "0.2535"
+      },
+      "standing": "1.221397"
+    },
+    "3-kva": {
+      "label": "3 kVA",
+      "rates": {
+        "Base": "0.2518"
+      },
+      "standing": "0.394082"
+    },
+    "30-kva": {
+      "label": "30 kVA",
+      "rates": {
+        "Base": "0.2535"
+      },
+      "standing": "1.457781"
+    },
+    "36-kva": {
+      "label": "36 kVA",
+      "rates": {
+        "Base": "0.2535"
+      },
+      "standing": "1.694164"
+    },
+    "6-kva": {
+      "label": "6 kVA",
+      "rates": {
+        "Base": "0.2518"
+      },
+      "standing": "0.512274"
+    },
+    "9-kva": {
+      "label": "9 kVA",
+      "rates": {
+        "Base": "0.2535"
+      },
+      "standing": "0.630466"
+    }
+  }
+}

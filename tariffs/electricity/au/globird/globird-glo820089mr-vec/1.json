@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "GloBird  CLASSIC Residential (Flexible Rate) AusNet Services (electricity) (AusNet Services (electricity))",
+  "provider": "GloBird Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-12-19",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Tariff 2"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Tariff 1"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Tariff 3"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Tariff 2 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Tariff 1": "0.433091",
+        "Tariff 2": "0.205455",
+        "Tariff 2 2": "0.205455",
+        "Tariff 3": "0.159909"
+      },
+      "standing": "1.165818"
+    }
+  }
+}

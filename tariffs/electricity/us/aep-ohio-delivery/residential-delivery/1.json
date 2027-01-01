@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "name": "AEP Ohio delivery, residential",
+  "provider": "AEP Ohio",
+  "component": "network",
+  "regions": [
+    "US-OH"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s4694479f2c",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "distribution_riders": {
+          "amount": "0.005651",
+          "kind": "per_kwh"
+        },
+        "energy": {
+          "kind": "energy_by_band"
+        },
+        "energy_efficiency": {
+          "amount": "0.000454",
+          "kind": "per_kwh"
+        },
+        "fixed": {
+          "amount": "17.433996",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        },
+        "income_assistance": {
+          "amount": "0.006621",
+          "kind": "per_kwh"
+        },
+        "state_kwh_tax": {
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.00465",
+              "upto_kwh": "2000"
+            },
+            "block2": {
+              "from_kwh": "2000",
+              "price": "0.00419",
+              "upto_kwh": "15000"
+            },
+            "block3": {
+              "from_kwh": "15000",
+              "price": "0.00363"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "tax_savings": {
+          "amount": "-0.001906",
+          "kind": "per_kwh"
+        },
+        "transmission": {
+          "amount": "0.044118",
+          "kind": "per_kwh"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.034774"
+      },
+      "standing": "0"
+    }
+  }
+}

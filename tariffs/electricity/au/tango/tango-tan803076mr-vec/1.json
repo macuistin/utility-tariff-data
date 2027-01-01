@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Back to Basics (Citipower)",
+  "provider": "Tango Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-09-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "tango/tango-tan803076mr-vec-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.235"
+      },
+      "standing": "0.94"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "name": "The Free 4 Plan (Energex)",
+  "provider": "OVO Energy",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "ovo-energy/ovo-energy-ovo704469mre26-eme-export",
+  "bands": [
+    {
+      "name": "Shoulder 1"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-15:00",
+      "name": "Shoulder 2"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Shoulder 1 2"
+    },
+    {
+      "hours": "15:00-16:00",
+      "name": "Off-Peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.0634",
+        "Peak": "0.4344",
+        "Shoulder 1": "0.2299",
+        "Shoulder 1 2": "0.2299",
+        "Shoulder 2": "0"
+      },
+      "standing": "1.3743"
+    }
+  }
+}

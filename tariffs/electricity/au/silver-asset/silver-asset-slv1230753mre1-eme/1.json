@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "Ezi Peak (SA Power Networks)",
+  "provider": "Ezi Power",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "effective_from": "2026-12-18",
+  "effective_to": "2028-06-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "silver-asset/silver-asset-slv1230753mre1-eme-export",
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "10:00-16:00",
+      "name": "Solar soak"
+    },
+    {
+      "hours": "00:00-06:00",
+      "name": "Off peak"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off peak": "0.1694",
+        "Peak": "0.436",
+        "Peak 2": "0.436",
+        "Solar soak": "0.2262"
+      },
+      "standing": "1.2711"
+    }
+  }
+}

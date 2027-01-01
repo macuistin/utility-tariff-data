@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Residential Smart Saver (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+  "provider": "AGL",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-09",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "agl/agl-agl1189636mre2-eme-export",
+  "bands": [
+    {
+      "name": "Time of Use Off Peak"
+    },
+    {
+      "hours": "15:00-22:00",
+      "name": "Time of Use Peak"
+    },
+    {
+      "hours": "10:00-15:00",
+      "name": "Time of Use Off Peak 2"
+    },
+    {
+      "hours": "07:00-10:00",
+      "name": "Time of Use Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Time of Use Off Peak": "0.2063",
+        "Time of Use Off Peak 2": "0.2063",
+        "Time of Use Peak": "0.3599",
+        "Time of Use Peak 2": "0.3599"
+      },
+      "standing": "2.3262"
+    }
+  }
+}

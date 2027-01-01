@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Red Taronga Flex (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+  "provider": "Red Energy",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "red-energy/red-energy-red552828mre21-eme-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2628"
+      },
+      "standing": "1.94"
+    }
+  }
+}

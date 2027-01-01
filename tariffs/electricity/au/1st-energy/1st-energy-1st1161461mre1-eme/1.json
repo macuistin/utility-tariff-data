@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "1st Emerald - Single Rate (SA Power Networks)",
+  "provider": "1st Energy",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "effective_from": "2026-08-27",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.308"
+      },
+      "standing": "1.325"
+    }
+  }
+}

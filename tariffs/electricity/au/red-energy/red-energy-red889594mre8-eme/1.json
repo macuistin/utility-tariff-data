@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "Red BCNA (TOU Interval V2) (Energex)",
+  "provider": "Red Energy",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "red-energy/red-energy-red889594mre8-eme-export",
+  "bands": [
+    {
+      "name": "Shoulder"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Off Peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.06349",
+        "Peak": "0.43441",
+        "Shoulder": "0.22996"
+      },
+      "standing": "1.6168"
+    }
+  }
+}

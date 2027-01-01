@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Diamond Everyday - Single Rate (Jemena) export",
+  "provider": "Diamond Energy",
+  "direction": "export",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-07-31",
+  "effective_to": "2027-07-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Current FIT policy"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Current FIT policy": "0.012"
+      }
+    }
+  }
+}

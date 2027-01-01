@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "1st Quartz - Time of Use (Essential Energy Standard)",
+  "provider": "1st Energy",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Off Peak"
+    },
+    {
+      "hours": "15:00-22:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "10:00-15:00",
+      "name": "Off Peak 2"
+    },
+    {
+      "hours": "07:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.186",
+        "Off Peak 2": "0.186",
+        "Peak": "0.325",
+        "Peak 2": "0.325"
+      },
+      "standing": "2.103"
+    }
+  }
+}

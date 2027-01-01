@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "Residential (T-RE)",
+  "provider": "Coopealfaroruiz",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sbaaf6a418a",
+    "url": "https://powercompare.org/country/cr/electricity/"
+  },
+  "bill": {
+    "total": {
+      "amount": "2114.7",
+      "kind": "minimum",
+      "of": {
+        "blocks": {
+          "block_1": {
+            "from_kwh": "0",
+            "price": "70.49",
+            "upto_kwh": "200"
+          },
+          "block_2": {
+            "from_kwh": "200",
+            "price": "91.63"
+          }
+        },
+        "kind": "tiered_energy",
+        "limits": "month"
+      },
+      "per": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "70.49"
+      },
+      "standing": "0"
+    }
+  }
+}

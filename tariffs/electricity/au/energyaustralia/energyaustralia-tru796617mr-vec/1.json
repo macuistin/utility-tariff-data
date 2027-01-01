@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Rate Fix  - Peak Only (Jemena)",
+  "provider": "EnergyAustralia",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-09-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "energyaustralia/energyaustralia-tru796617mr-vec-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.249727"
+      },
+      "standing": "1.15572"
+    }
+  }
+}

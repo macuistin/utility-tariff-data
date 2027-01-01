@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "name": "FULLHOUSE Residential (Flexible Rate)-SAPN (SA Power Networks)",
+  "provider": "Globird Energy",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "effective_from": "2026-11-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "globird/globird-glo1221585mre1-eme-export",
+  "bands": [
+    {
+      "name": "Peak Usage"
+    },
+    {
+      "hours": "01:00-06:00",
+      "name": "Off Peak Usage"
+    },
+    {
+      "hours": "10:00-15:00",
+      "name": "Shoulder Usage"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak Usage 2"
+    },
+    {
+      "hours": "00:00-01:00",
+      "name": "Peak Usage 3"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak Usage": "0.28",
+        "Peak Usage": "0.446",
+        "Peak Usage 2": "0.446",
+        "Peak Usage 3": "0.446",
+        "Shoulder Usage": "0.28"
+      },
+      "standing": "1.51"
+    }
+  }
+}

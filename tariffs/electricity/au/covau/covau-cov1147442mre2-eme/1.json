@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Freedom Residential Single (Endeavour)",
+  "provider": "CovaU",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.3294"
+      },
+      "standing": "1.4836"
+    }
+  }
+}

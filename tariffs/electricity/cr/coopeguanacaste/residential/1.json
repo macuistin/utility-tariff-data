@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "Residential (T-RE)",
+  "provider": "Coopeguanacaste",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sbaaf6a418a",
+    "url": "https://powercompare.org/country/cr/electricity/"
+  },
+  "bill": {
+    "total": {
+      "amount": "2079.6",
+      "kind": "minimum",
+      "of": {
+        "blocks": {
+          "block_1": {
+            "from_kwh": "0",
+            "price": "69.32",
+            "upto_kwh": "200"
+          },
+          "block_2": {
+            "from_kwh": "200",
+            "price": "97.73"
+          }
+        },
+        "kind": "tiered_energy",
+        "limits": "month"
+      },
+      "per": "month"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "69.32"
+      },
+      "standing": "0"
+    }
+  }
+}

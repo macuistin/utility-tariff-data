@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Freedom Switched On 2.3! (Endeavour)",
+  "provider": "Flipped Energy",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-11-25",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "flipped/flipped-fea1221400mre1-eme-export",
+  "bands": [
+    {
+      "name": "Overnight"
+    },
+    {
+      "hours": "08:00-16:00",
+      "name": "Day"
+    },
+    {
+      "hours": "16:00-20:00",
+      "name": "Evening"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "0.18",
+        "Evening": "0.37",
+        "Overnight": "0.28"
+      },
+      "standing": "1"
+    }
+  }
+}

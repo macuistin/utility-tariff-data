@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Flexi Plan (Energex) export",
+  "provider": "EnergyAustralia",
+  "direction": "export",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-12-22",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Retailer Feed-in-Tariff"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Retailer Feed-in-Tariff": "0.04"
+      }
+    }
+  }
+}

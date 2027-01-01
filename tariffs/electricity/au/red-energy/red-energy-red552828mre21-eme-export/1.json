@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Red Taronga Flex (Essential Energy Far West + Essential Energy Standard + Essential Energy) export",
+  "provider": "Red Energy",
+  "direction": "export",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Solar feed-in tariffs (FIT)"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Solar feed-in tariffs (FIT)": "0.025"
+      }
+    }
+  }
+}

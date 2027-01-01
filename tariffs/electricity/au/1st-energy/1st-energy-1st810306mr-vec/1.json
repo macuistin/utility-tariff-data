@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "1st Home, Residential - Time of Use (AusNet Services (electricity))",
+  "provider": "1st Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-10-13",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "1st-energy/1st-energy-1st810306mr-vec-export",
+  "bands": [
+    {
+      "name": "Tariff 2"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Tariff 1"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Tariff 3"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Tariff 2 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Tariff 1": "0.411",
+        "Tariff 2": "0.195",
+        "Tariff 2 2": "0.195",
+        "Tariff 3": "0.151"
+      },
+      "standing": "1.107"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "Ezi Peak (Ausgrid)",
+  "provider": "Ezi Power",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-18",
+  "effective_to": "2028-06-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "silver-asset/silver-asset-slv1230745mre1-eme-export",
+  "bands": [
+    {
+      "name": "Off peak"
+    },
+    {
+      "hours": "15:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Off peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off peak": "0.1163",
+        "Off peak 2": "0.1163",
+        "Peak": "0.5479"
+      },
+      "standing": "1.2447"
+    }
+  }
+}

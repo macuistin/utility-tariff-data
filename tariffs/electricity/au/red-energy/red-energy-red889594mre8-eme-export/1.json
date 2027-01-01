@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Red BCNA (TOU Interval V2) (Energex) export",
+  "provider": "Red Energy",
+  "direction": "export",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Solar feed-in tariffs (FIT)"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Solar feed-in tariffs (FIT)": "0.05"
+      }
+    }
+  }
+}

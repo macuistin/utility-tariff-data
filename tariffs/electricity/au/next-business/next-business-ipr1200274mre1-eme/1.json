@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "Indigo Power Retail - Energy Shapers Plan Essential (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+  "provider": "Indigo Power",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-09-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Off Peak"
+    },
+    {
+      "hours": "15:00-22:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "10:00-15:00",
+      "name": "Off Peak 2"
+    },
+    {
+      "hours": "07:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.253",
+        "Off Peak 2": "0.253",
+        "Peak": "0.37",
+        "Peak 2": "0.37"
+      },
+      "standing": "2.631"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "1st Home, Residential - Anytime (AusNet Services (electricity))",
+  "provider": "1st Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-10-13",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "1st-energy/1st-energy-1st810296mr-vec-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.276"
+      },
+      "standing": "1.107"
+    }
+  }
+}

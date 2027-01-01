@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "name": "Offre Prudence avec Producteur ENR - Vertvolt",
+  "provider": "la bellenergie",
+  "effective_from": "2026-12-04",
+  "source": {
+    "id": "se5a3aee8f3",
+    "url": "https://powercompare.org/country/fr/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "12-kva": {
+      "label": "12 kVA",
+      "rates": {
+        "Base": "0.2085"
+      },
+      "standing": "0.899534"
+    },
+    "15-kva": {
+      "label": "15 kVA",
+      "rates": {
+        "Base": "0.2085"
+      },
+      "standing": "1.019069"
+    },
+    "18-kva": {
+      "label": "18 kVA",
+      "rates": {
+        "Base": "0.2085"
+      },
+      "standing": "1.142247"
+    },
+    "24-kva": {
+      "label": "24 kVA",
+      "rates": {
+        "Base": "0.2085"
+      },
+      "standing": "1.405041"
+    },
+    "3-kva": {
+      "label": "3 kVA",
+      "rates": {
+        "Base": "0.21"
+      },
+      "standing": "0.517151"
+    },
+    "30-kva": {
+      "label": "30 kVA",
+      "rates": {
+        "Base": "0.2085"
+      },
+      "standing": "1.646164"
+    },
+    "36-kva": {
+      "label": "36 kVA",
+      "rates": {
+        "Base": "0.2085"
+      },
+      "standing": "1.889616"
+    },
+    "6-kva": {
+      "label": "6 kVA",
+      "rates": {
+        "Base": "0.21"
+      },
+      "standing": "0.63989"
+    },
+    "9-kva": {
+      "label": "9 kVA",
+      "rates": {
+        "Base": "0.2085"
+      },
+      "standing": "0.772055"
+    }
+  }
+}

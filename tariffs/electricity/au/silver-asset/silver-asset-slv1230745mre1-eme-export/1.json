@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Ezi Peak (Ausgrid) export",
+  "provider": "Ezi Power",
+  "direction": "export",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-18",
+  "effective_to": "2028-06-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All other times solar feed-in tariff"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Conditional VPP Peak FiT"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "All other times solar feed-in tariff 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All other times solar feed-in tariff": "0.02",
+        "All other times solar feed-in tariff 2": "0.02",
+        "Conditional VPP Peak FiT": "0.25"
+      }
+    }
+  }
+}

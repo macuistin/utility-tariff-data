@@ -1259,6 +1259,25 @@
         }
       }
     },
+    "aep-ohio-delivery": {
+      "name": "AEP Ohio",
+      "tariffs": {
+        "residential-delivery": {
+          "component": "network",
+          "name": "AEP Ohio delivery, residential",
+          "regions": [
+            "US-OH"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b559dfa94c59bc1a375cd87e57e1ac5dac942b0c0b20bb6e1ac2e85a7e110047",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "aes-ohio-default-supply": {
       "name": "AES Ohio (Dayton Power and Light)",
       "supplier_page": "https://www.aes-ohio.com/rates-tariffs",
@@ -7692,6 +7711,25 @@
         }
       }
     },
+    "illuminating-company-delivery": {
+      "name": "The Illuminating Company",
+      "tariffs": {
+        "residential-delivery": {
+          "component": "network",
+          "name": "The Illuminating Company delivery, residential",
+          "regions": [
+            "US-OH"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:37fc27682baa458ce4ab32a6177899944eba7f4ae8359e03903bc686307516e3",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "interstate-power-and-light": {
       "name": "Interstate Power and Light",
       "supplier_page": "https://www.alliantenergy.com/customer-service/start-stop-move-service",
@@ -8649,6 +8687,25 @@
             "1": {
               "checksum": "sha256:8bb3caaeccdf4ab8a37a4d97ddfc71c62f985f9aa2f3d13a851fed2651afa330",
               "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ohio-edison-delivery": {
+      "name": "Ohio Edison",
+      "tariffs": {
+        "residential-delivery": {
+          "component": "network",
+          "name": "Ohio Edison delivery, residential",
+          "regions": [
+            "US-OH"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7a9c9917d1d490db67287b82de76093bc4dc08997f920850e7d8f14f61e89eba",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
@@ -11536,6 +11593,25 @@
             "1": {
               "checksum": "sha256:a5f9efc0d999751577f97bc9b28a72d6c9cf45e563c340bc02e77ac27831ab6d",
               "effective_from": "2026-09-16",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "toledo-edison-delivery": {
+      "name": "Toledo Edison",
+      "tariffs": {
+        "residential-delivery": {
+          "component": "network",
+          "name": "Toledo Edison delivery, residential",
+          "regions": [
+            "US-OH"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2d85eb207d6935a747d0d37dcb6327e90f9220730bfb1374c964851e27817eca",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }

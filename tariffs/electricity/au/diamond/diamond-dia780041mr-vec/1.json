@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "name": "Diamond Everyday - Time of Use (AusNet Services (electricity))",
+  "provider": "Diamond Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-07-31",
+  "effective_to": "2027-07-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "diamond/diamond-dia780041mr-vec-export",
+  "bands": [
+    {
+      "name": "Off-Peak"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Shoulder"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Off-Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.205121",
+        "Off-Peak 2": "0.205121",
+        "Peak": "0.432738",
+        "Shoulder": "0.144418"
+      },
+      "standing": "1.118415"
+    }
+  }
+}

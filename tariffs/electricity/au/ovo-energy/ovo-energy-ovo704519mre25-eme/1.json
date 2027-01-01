@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "name": "The One Plan (SA Power Networks)",
+  "provider": "OVO Energy",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "ovo-energy/ovo-energy-ovo704519mre25-eme-export",
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "10:00-16:00",
+      "name": "Solar Sponge"
+    },
+    {
+      "hours": "00:00-06:00",
+      "name": "Off-Peak"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.2959",
+        "Peak": "0.5111",
+        "Peak 2": "0.5111",
+        "Solar Sponge": "0.1549"
+      },
+      "standing": "1.5381"
+    }
+  }
+}

@@ -81,9 +81,286 @@
     "tango": "https://www.tangoenergy.com/energyplans"
   },
   "providers": {
+    "1st-energy": {
+      "name": "1st Energy",
+      "tariffs": {
+        "1st-energy-1st1122811mre1-eme": {
+          "name": "1st Quartz - Time of Use (Essential Energy Standard)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1ee12aa1373b8f64423512b99320ecd5d18db1b7b2a1caa3404446f2f441bf32",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st1138381mre1-eme": {
+          "name": "1st Quartz - Tariff 31, 41 and 61, Residential (TasNetworks)",
+          "regions": [
+            "AU-TAS"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cb0ef04fe158a7f372ba0c138ace20181615af7e1afce02b1d11d7927ce40165",
+              "effective_from": "2026-07-07",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st1138381mre1-eme-export": {
+          "direction": "export",
+          "name": "1st Quartz - Tariff 31, 41 and 61, Residential (TasNetworks) export",
+          "regions": [
+            "AU-TAS"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f0736fa3130e8b3776308939dee9b94dd4f87c36c2bc85e7dc9ae14068055f05",
+              "effective_from": "2026-07-07",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st1161461mre1-eme": {
+          "name": "1st Emerald - Single Rate (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:635a28d285e4fa95cabbdbfd8b2612e547b41e1513ae31eda76699d2dea2f331",
+              "effective_from": "2026-08-27",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st1161463mre1-eme": {
+          "name": "1st Emerald - Time of Use (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:19c0c47a1cb92a11a72c0c093241a3fe6101c034138fbc7c9d654a2e705711d9",
+              "effective_from": "2026-08-27",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st1203976mre1-eme": {
+          "name": "1st Home - Single Rate (Ausgrid)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:261eff7db1bd8441de8ade0d014aa2ab65b24de8b8839acd2a99e9fa77e71f61",
+              "effective_from": "2026-10-14",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st1203983mre1-eme": {
+          "name": "1st Home - Single Rate (Endeavour)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:200e9758172be9ffc9c0419054aea9d63f9999e7fbb26060ccafb93002a8476c",
+              "effective_from": "2026-10-14",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st1203990mre1-eme": {
+          "name": "1st Home - Single Rate (Essential Energy Standard)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e4d0176564b20b9887d84f26e26bcf74eec3b3492610a66b5ffa5b7fd3d65ed3",
+              "effective_from": "2026-10-14",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st810296mr-vec": {
+          "name": "1st Home, Residential - Anytime (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:794aa71571f6088c0bbb3b838aecb864e5176a51441d13c7ea2f44b824790e68",
+              "effective_from": "2026-10-13",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st810296mr-vec-export": {
+          "direction": "export",
+          "name": "1st Home, Residential - Anytime (AusNet Services (electricity)) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e22092c25dae616b9187d575bfd8545704bba9211f72ef3ac01aad8c5814fb7d",
+              "effective_from": "2026-10-13",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st810297mr-vec": {
+          "name": "1st Home, Residential - Anytime (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bce3d581ffd96fd6b61f2d79cc23923e974b05dea6b152f53d26001e87d921d7",
+              "effective_from": "2026-10-13",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st810297mr-vec-export": {
+          "direction": "export",
+          "name": "1st Home, Residential - Anytime (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:afb7f50366fcd8a5a55c29bacbaf6d22d539c1f34acaaf8a3a4bd01ee5169967",
+              "effective_from": "2026-10-13",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st810306mr-vec": {
+          "name": "1st Home, Residential - Time of Use (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:05eccde5471eed3775a6173adf03171170ca904d905d4ae9233516e860402d55",
+              "effective_from": "2026-10-13",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st810306mr-vec-export": {
+          "direction": "export",
+          "name": "1st Home, Residential - Time of Use (AusNet Services (electricity)) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eff19c3e27cb28b8fe1e6cbbad446a4b8b39c1b279b0ec176fe9df66328702fc",
+              "effective_from": "2026-10-13",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st810307mr-vec": {
+          "name": "1st Home, Residential - Time of Use (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bb457a828c38e188ee84c53741d850737dc7c0b5a0be51665985e5d58a74f9b9",
+              "effective_from": "2026-10-13",
+              "effective_to": null
+            }
+          }
+        },
+        "1st-energy-1st810307mr-vec-export": {
+          "direction": "export",
+          "name": "1st Home, Residential - Time of Use (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9d00bde218843821f1723c5ffee53c25546306a2416faa2fe27757f6e18107b2",
+              "effective_from": "2026-10-13",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "actewagl": {
+      "name": "ActewAGL",
+      "tariffs": {
+        "actewagl-act1059405mre4-eme": {
+          "name": "Energy Rewards - home 6% off supply & usage (Endeavour)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c2681fe8152a9ca4acf1615cae171d8d76c508e9d8b6a8458203c698d39d0dc5",
+              "effective_from": "2026-11-03",
+              "effective_to": "2027-07-01"
+            }
+          }
+        },
+        "actewagl-act1059405mre4-eme-export": {
+          "direction": "export",
+          "name": "Energy Rewards - home 6% off supply & usage (Endeavour) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6a79de227fcd071a66c3089f7480ed1eb2b5348a089ed6b4cda194ac20d03460",
+              "effective_from": "2026-11-03",
+              "effective_to": "2027-07-01"
+            }
+          }
+        }
+      }
+    },
     "agl": {
       "name": "AGL",
       "tariffs": {
+        "agl-agd802637mr-vec": {
+          "name": "AGL Residential Smart Saver (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:af0ed880d6e8516f71d83a07333ff328bc36e810c777027501c9525f5b39118a",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "agl-agd802637mr-vec-export": {
+          "direction": "export",
+          "name": "AGL Residential Smart Saver (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2f73efb56d805082504e1e1416e0499fa35cd94757ee0f21fefc533ebf385466",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
         "agl-agd812606mr-vec": {
           "name": "Residential Smart Saver (Westpac) - New To AGL (Powercor)",
           "regions": [
@@ -148,6 +425,33 @@
             }
           }
         },
+        "agl-agl1067114mre5-eme": {
+          "name": "Residential Smart Saver (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7554ce9dd6585e5512a2a8ebf35f000763cef23bc3e7cdc2f9d053291ac2a6c0",
+              "effective_from": "2026-12-09",
+              "effective_to": null
+            }
+          }
+        },
+        "agl-agl1067114mre5-eme-export": {
+          "direction": "export",
+          "name": "Residential Smart Saver (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:769f9a3a9f69220947045b28a56b50eeb9b16be5068f3a38756fc38d2408c806",
+              "effective_from": "2026-12-09",
+              "effective_to": null
+            }
+          }
+        },
         "agl-agl1067215mre3-eme": {
           "name": "Residential Smart Saver - BP Fuel New To AGL (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
           "revisions": {
@@ -172,6 +476,33 @@
               "checksum": "sha256:fe30d51fecb5b76692656e195c62a1d6a5b4d7762dd5dabe0fffad53204d3363",
               "closed_to_new": true,
               "effective_from": "2026-11-10",
+              "effective_to": null
+            }
+          }
+        },
+        "agl-agl1189636mre2-eme": {
+          "name": "Residential Smart Saver (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3a86afc00886e869fb9d4e0d4b8725451d1dd6bbaeac4843b29e471d63424005",
+              "effective_from": "2026-12-09",
+              "effective_to": null
+            }
+          }
+        },
+        "agl-agl1189636mre2-eme-export": {
+          "direction": "export",
+          "name": "Residential Smart Saver (Essential Energy Far West + Essential Energy Standard + Essential Energy) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e34f9145cd76bccc82566084c63ca7a87dd74a6fe5cf6636ddf61da411209017",
+              "effective_from": "2026-12-09",
               "effective_to": null
             }
           }
@@ -276,6 +607,141 @@
               "checksum": "sha256:7df4bf7dde57f56de2c8e76fbadd8411fe692b0936918ceb5976e3a39b06140f",
               "effective_from": "2026-11-06",
               "effective_to": "2026-11-12"
+            }
+          }
+        },
+        "alinta-ali789419mr-vec": {
+          "name": "HomeDeal Next - Time of Use (Interval) (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e04c38798a929672452037d852d6f9eabaf984c7e26bb30496e87f00dc420c03",
+              "effective_from": "2026-09-07",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali789419mr-vec-export": {
+          "direction": "export",
+          "name": "HomeDeal Next - Time of Use (Interval) (AusNet Services (electricity)) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:32cc80b65025584e546ed98003542d8dbf6f99874da43c6a3c7ad2d54b9ff73e",
+              "effective_from": "2026-09-07",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali789464mr-vec": {
+          "name": "HomeDeal Next - Single Rate (Citipower)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a17141951eb105d402bb0a00bdfa1d42a90932623322c2576a0bef78b937b3ce",
+              "effective_from": "2026-09-07",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali789464mr-vec-export": {
+          "direction": "export",
+          "name": "HomeDeal Next - Single Rate (Citipower) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e194c964fe22e0ceab69edf47a4ec7b508ba3ff3d3367f126448688dcaa50fb0",
+              "effective_from": "2026-09-07",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali789468mr-vec": {
+          "name": "HomeDeal Next - Single Rate (Powercor)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8629dddd248e0868d2a1a9975d3d5b4e38f21b59f66dbc86271e9a766ce07b96",
+              "effective_from": "2026-09-07",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali789468mr-vec-export": {
+          "direction": "export",
+          "name": "HomeDeal Next - Single Rate (Powercor) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:594608bc66f305a102eab958df7222091917809ced6a7309fbef6acddfdf6467",
+              "effective_from": "2026-09-07",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali812655mr-vec": {
+          "name": "HomeDeal Smart - Time of Use (Interval) (Citipower)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2482abfd52618d53a1a21df9b0dec72e110f6349487e5270910bd277df9ed928",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali812655mr-vec-export": {
+          "direction": "export",
+          "name": "HomeDeal Smart - Time of Use (Interval) (Citipower) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9c304e518a775483b2e5e1c4171e6dd09065aa31db92540930ecb1711bd334a0",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali812657mr-vec": {
+          "name": "HomeDeal Smart - Time of Use (Interval) (Powercor)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e8d1f6a7cda51f6c62bc26f7fea42f3a096e48887ef81e3f57795cb52ae5f30b",
+              "effective_from": "2026-11-05",
+              "effective_to": null
+            }
+          }
+        },
+        "alinta-ali812657mr-vec-export": {
+          "direction": "export",
+          "name": "HomeDeal Smart - Time of Use (Interval) (Powercor) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:88c66be7a290309b0dc0d297f908e3593ae982cc8595ae5e737b4b0bf533f8c7",
+              "effective_from": "2026-11-05",
+              "effective_to": null
             }
           }
         },
@@ -627,6 +1093,19 @@
             }
           }
         },
+        "covau-cov1147442mre2-eme": {
+          "name": "Freedom Residential Single (Endeavour)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:91ffc2daa7837ae6c49c42cadf3fc06fe93c7cd17f7b163f09ff7911f94aa7ac",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "covau-cov1147465mre2-eme": {
           "name": "Freedom Residential TOU + CL1 (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
           "regions": [
@@ -663,6 +1142,443 @@
               "checksum": "sha256:01ac4f7f435d8fe5ac19618bf297d257e6e7ea6cce226e741b21d70af4e28c94",
               "effective_from": "2026-10-01",
               "effective_to": null
+            }
+          }
+        },
+        "covau-cov803187mr-vec": {
+          "name": "Super Saver Residential Single (Citipower)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e7dda9947026ea712863aa4ce9fdab31848e6d2f53ef2735b3f50514b4bcc5ee",
+              "effective_from": "2026-07-31",
+              "effective_to": null
+            }
+          }
+        },
+        "covau-cov803187mr-vec-export": {
+          "direction": "export",
+          "name": "Super Saver Residential Single (Citipower) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2a19afd0511c9b495760c9b22468eacda710c41eb5930cc6adab0d4f3ad9fb3a",
+              "effective_from": "2026-07-31",
+              "effective_to": null
+            }
+          }
+        },
+        "covau-cov803189mr-vec": {
+          "name": "Super Saver Residential Single (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:644c4eae71ed45a8f7e6091f349028bea3ebeb6adde8abd3e02ffa6f6bc7c6fd",
+              "effective_from": "2026-07-31",
+              "effective_to": null
+            }
+          }
+        },
+        "covau-cov803189mr-vec-export": {
+          "direction": "export",
+          "name": "Super Saver Residential Single (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:91f85c1068b6422222cb64f7afe22fe67bfa04013fdf6ebfa38544763653e366",
+              "effective_from": "2026-07-31",
+              "effective_to": null
+            }
+          }
+        },
+        "covau-cov803194mr-vec": {
+          "name": "Super Saver Residential Single (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cbaaead7bbbab9dca6765235fe167fb6884b42f0cba381b4919c28f5077aa3f7",
+              "effective_from": "2026-07-31",
+              "effective_to": null
+            }
+          }
+        },
+        "covau-cov803194mr-vec-export": {
+          "direction": "export",
+          "name": "Super Saver Residential Single (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:85016ba7db3ab510b50ba738f35d15df99d6b696b0c7f1d34685343416070dd4",
+              "effective_from": "2026-07-31",
+              "effective_to": null
+            }
+          }
+        },
+        "covau-cov803228mr-vec": {
+          "name": "Super Saver Residential TOU (Citipower)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e8fc899f19bc92ce69cd61bb4402ca5e45a4630f40d167ba987ecc02d0d55dff",
+              "effective_from": "2026-07-31",
+              "effective_to": null
+            }
+          }
+        },
+        "covau-cov803228mr-vec-export": {
+          "direction": "export",
+          "name": "Super Saver Residential TOU (Citipower) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a1b70ecfc939235012ae731137ee68a239a33426318434b6d0c04445197397da",
+              "effective_from": "2026-07-31",
+              "effective_to": null
+            }
+          }
+        },
+        "covau-cov803229mr-vec": {
+          "name": "Super Saver Residential TOU (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7118140f44c019e4bd780c248af798c7ba2e44676717ed4964407a9461f17d6e",
+              "effective_from": "2026-07-31",
+              "effective_to": null
+            }
+          }
+        },
+        "covau-cov803229mr-vec-export": {
+          "direction": "export",
+          "name": "Super Saver Residential TOU (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:08ebe97039f0c6165276aa2da28886d30ff8346526cb6cb3a93cece5534b56fa",
+              "effective_from": "2026-07-31",
+              "effective_to": null
+            }
+          }
+        },
+        "covau-cov803232mr-vec": {
+          "name": "Super Saver Residential TOU (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:df6f8e2927a31c3b88a685bfeb2bc5e518d5188a7f2d437ea9f756147957675f",
+              "effective_from": "2026-07-31",
+              "effective_to": null
+            }
+          }
+        },
+        "covau-cov803232mr-vec-export": {
+          "direction": "export",
+          "name": "Super Saver Residential TOU (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f37dd36d22b4548be2df9555d8793b72baaf7f9c763392fbfd49976b580d4da2",
+              "effective_from": "2026-07-31",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "diamond": {
+      "name": "Diamond Energy",
+      "tariffs": {
+        "diamond-dia1122704mre3-eme": {
+          "name": "Diamond Everyday - Single Rate (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6260add33997fff78e090dcb8b0191113135111b2eb5508a00d400e196bb68f0",
+              "effective_from": "2026-08-07",
+              "effective_to": "2027-06-30"
+            }
+          }
+        },
+        "diamond-dia1122704mre3-eme-export": {
+          "direction": "export",
+          "name": "Diamond Everyday - Single Rate (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:eba373522c37d11227698443f8b2b48ab5f9575a75eb415fe5022f4871a4031d",
+              "effective_from": "2026-08-07",
+              "effective_to": "2027-06-30"
+            }
+          }
+        },
+        "diamond-dia1122712mre2-eme": {
+          "name": "Diamond Everyday - Time of Use (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:022fc0680672374da7cd00443fd4e30304241a3e487fb150d897939a23007bae",
+              "effective_from": "2026-08-07",
+              "effective_to": "2027-06-30"
+            }
+          }
+        },
+        "diamond-dia1122712mre2-eme-export": {
+          "direction": "export",
+          "name": "Diamond Everyday - Time of Use (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:61748fa012a169d3434303b5a8fe58c8bdbf6d79245a1df465ef39b430c507b5",
+              "effective_from": "2026-08-07",
+              "effective_to": "2027-06-30"
+            }
+          }
+        },
+        "diamond-dia1123112mre2-eme": {
+          "name": "Diamond Everyday - Single Rate (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e656f5a9f7bde626971a035eaa91ee3724d34d6776dde1085421b4ba78b7a174",
+              "effective_from": "2026-08-07",
+              "effective_to": "2027-07-01"
+            }
+          }
+        },
+        "diamond-dia1123112mre2-eme-export": {
+          "direction": "export",
+          "name": "Diamond Everyday - Single Rate (Essential Energy Far West + Essential Energy Standard + Essential Energy) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:27625d392c829d718aa91664c000ed02307f4f75ecaad0f261c704cb415d208f",
+              "effective_from": "2026-08-07",
+              "effective_to": "2027-07-01"
+            }
+          }
+        },
+        "diamond-dia1123116mre2-eme": {
+          "name": "Diamond Everyday - Time of Use (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:07346852ea43abc4a5838f804aeb7d1a848f9c1ac71de8595880f8fb3f003816",
+              "effective_from": "2026-08-07",
+              "effective_to": "2027-07-01"
+            }
+          }
+        },
+        "diamond-dia1123116mre2-eme-export": {
+          "direction": "export",
+          "name": "Diamond Everyday - Time of Use (Essential Energy Far West + Essential Energy Standard + Essential Energy) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:138c5e07e4a5f30f41834bd2ba31d4eaff08b3b14c54b22dd63dd177a8fee579",
+              "effective_from": "2026-08-07",
+              "effective_to": "2027-07-01"
+            }
+          }
+        },
+        "diamond-dia780041mr-vec": {
+          "name": "Diamond Everyday - Time of Use (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8602d51be85f25f01993ce382b4406b02e728749914cfd5b41ccb47231de98f9",
+              "effective_from": "2026-07-31",
+              "effective_to": "2027-07-30"
+            }
+          }
+        },
+        "diamond-dia780041mr-vec-export": {
+          "direction": "export",
+          "name": "Diamond Everyday - Time of Use (AusNet Services (electricity)) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8e13a9606b8fc78c7866c442808c44070e123ea61c752c06a08b38709cd162ff",
+              "effective_from": "2026-07-31",
+              "effective_to": "2027-07-30"
+            }
+          }
+        },
+        "diamond-dia780043mr-vec": {
+          "name": "Diamond Everyday - Time of Use (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c8b529f7c06b8158ba5393e641e6f179be0a4b47651858ef3f4cb6414078e6d6",
+              "effective_from": "2026-07-31",
+              "effective_to": "2027-07-30"
+            }
+          }
+        },
+        "diamond-dia780043mr-vec-export": {
+          "direction": "export",
+          "name": "Diamond Everyday - Time of Use (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0e2f2b37d09160fe0af3bb246853e4b5cb2536b0c64ff815d08b204a0578a811",
+              "effective_from": "2026-07-31",
+              "effective_to": "2027-07-30"
+            }
+          }
+        },
+        "diamond-dia780045mr-vec": {
+          "name": "Diamond Everyday - Time of Use (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f7836a17e5fd25efc4a2a5b38476f9296f98038bb62351b203409df171966314",
+              "effective_from": "2026-07-31",
+              "effective_to": "2027-07-30"
+            }
+          }
+        },
+        "diamond-dia780045mr-vec-export": {
+          "direction": "export",
+          "name": "Diamond Everyday - Time of Use (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:86404fec9a59030af84396fbe441d7ebb9a6d06e6e222f96477677bebeca53ce",
+              "effective_from": "2026-07-31",
+              "effective_to": "2027-07-30"
+            }
+          }
+        },
+        "diamond-dia780071mr-vec": {
+          "name": "Diamond Everyday - Single Rate (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bba273689e85c94328f326051f166c62faf1cf22908c281e2dd1d0e55a63d078",
+              "effective_from": "2026-07-31",
+              "effective_to": "2027-07-30"
+            }
+          }
+        },
+        "diamond-dia780071mr-vec-export": {
+          "direction": "export",
+          "name": "Diamond Everyday - Single Rate (AusNet Services (electricity)) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1f6ced131422dd7bfca89f2a1310ad159145ba2366bd8f4bd72bdd9c48f0ac6d",
+              "effective_from": "2026-07-31",
+              "effective_to": "2027-07-30"
+            }
+          }
+        },
+        "diamond-dia780075mr-vec": {
+          "name": "Diamond Everyday - Single Rate (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c44bd6ceb902eb0ddd6c3764d4ebb5e251c687f35a867738104a2277540d5fc5",
+              "effective_from": "2026-07-31",
+              "effective_to": "2027-07-30"
+            }
+          }
+        },
+        "diamond-dia780075mr-vec-export": {
+          "direction": "export",
+          "name": "Diamond Everyday - Single Rate (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:47b28cf04746f08b67fcc543089711daa696d4471fb1efc09a13a49f30b7aa7f",
+              "effective_from": "2026-07-31",
+              "effective_to": "2027-07-30"
+            }
+          }
+        },
+        "diamond-dia780079mr-vec": {
+          "name": "Diamond Everyday - Single Rate (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a5f98215caf87118c887382f5cb7fdfb88e3c254f5101392776eac9e5e5f59c4",
+              "effective_from": "2026-07-31",
+              "effective_to": "2027-07-30"
+            }
+          }
+        },
+        "diamond-dia780079mr-vec-export": {
+          "direction": "export",
+          "name": "Diamond Everyday - Single Rate (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:34a4a43716b54d7a1e6cf59fe7dde5587930932e397b576459672457c34be113",
+              "effective_from": "2026-07-31",
+              "effective_to": "2027-07-30"
             }
           }
         }
@@ -795,6 +1711,33 @@
             }
           }
         },
+        "dodo-dod771003mr-vec": {
+          "name": "Real Deal - Single Rate (Powercor)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e7dbb3c3f3b57dd552c6ac10abb072aee5629e63d26a468602f44bc672f55ea7",
+              "effective_from": "2026-07-26",
+              "effective_to": null
+            }
+          }
+        },
+        "dodo-dod771003mr-vec-export": {
+          "direction": "export",
+          "name": "Real Deal - Single Rate (Powercor) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f9f3c97f2232adfa42b1c275b1e62f60fbe3bd9e6b0a8a115979f6f8779f8463",
+              "effective_from": "2026-07-26",
+              "effective_to": null
+            }
+          }
+        },
         "dodo-dod771012mr-vec": {
           "name": "Real Deal - Time of Use with Controlled Load (Jemena)",
           "regions": [
@@ -884,6 +1827,32 @@
               "requires": [
                 "second_meter"
               ]
+            }
+          }
+        },
+        "dodo-dod810850mr-vec": {
+          "name": "Real Deal - Time of Use (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:48693608e269a47083e74dad046a8bdfd7b9419e08fd58b29fc6d0faa352f418",
+              "effective_from": "2026-10-16",
+              "effective_to": null
+            }
+          }
+        },
+        "dodo-dod810852mr-vec": {
+          "name": "Real Deal - Time of Use (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8995d30f6c0bd4edd88498c953c6550bddafe0e49b0940dc9e5184ed02424f82",
+              "effective_from": "2026-10-16",
+              "effective_to": null
             }
           }
         }
@@ -1012,6 +1981,87 @@
             }
           }
         },
+        "energyaustralia-ene379828mre35-eme": {
+          "name": "Flexi Plan (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9641297555e8f0b79d3a4f4bcf4f4faeaf1e7ce397c1d4cb36e871ef448f6b34",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene379828mre35-eme-export": {
+          "direction": "export",
+          "name": "Flexi Plan (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2510930bff8dd9c32ad97f01b9baaf25b51944fa2ce4fd40db4b2a2e22b2a384",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene379842mre28-eme": {
+          "name": "Flexi Plan (Evoenergy)",
+          "regions": [
+            "AU-ACT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2431cd3c3ce21cf112b3d6fd29533a864d336cf8a5d4bc012e54cfc3405812c1",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene379842mre28-eme-export": {
+          "direction": "export",
+          "name": "Flexi Plan (Evoenergy) export",
+          "regions": [
+            "AU-ACT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:27cb8de11f96aa519f693a6664cff69339139684ae6342206438a5f297a85dc2",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene796999mre10-eme": {
+          "name": "Rate Fix (7 day TOU Interval) (Evoenergy)",
+          "regions": [
+            "AU-ACT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3ce695b8254c12daa34be6e3ce75a5c5e9326bc47cb505d7308876163406cc16",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-ene796999mre10-eme-export": {
+          "direction": "export",
+          "name": "Rate Fix (7 day TOU Interval) (Evoenergy) export",
+          "regions": [
+            "AU-ACT"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9ca3d147489524775530aa19b40292472dc9eccd456672124202d45d3c36affd",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "energyaustralia-ene932476mre11-eme": {
           "name": "Balance Plan - Third Party Offer (Essential Energy Standard + Essential Energy Far West + Essential Energy)",
           "revisions": {
@@ -1029,6 +2079,141 @@
               "checksum": "sha256:1e3f1fb56a6132802edea65627122d01932d76f932c899b16c26eaa7e1010ad5",
               "effective_from": "2026-10-15",
               "effective_to": "2026-11-25"
+            }
+          }
+        },
+        "energyaustralia-tru796236mr-vec": {
+          "name": "Home 365 - Time of Use (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7fd812e27bfbb6cd8fdb58db7a98adb5f84fc2dd6cca27847fe0a4931629bc2c",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-tru796236mr-vec-export": {
+          "direction": "export",
+          "name": "Home 365 - Time of Use (AusNet Services (electricity)) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c18004c6171b38da9efb4bf45c202336d0f87031fda9254b1c0823bf2a360aae",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-tru796269mr-vec": {
+          "name": "Home 365 - Time of Use (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8cc309635c81740bac0334df3468391ff8089d1dabd944d3d3f137df68feef2d",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-tru796269mr-vec-export": {
+          "direction": "export",
+          "name": "Home 365 - Time of Use (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5db0ce3225c4b462165c7b6109628110225918d98eabaeea822a71ac466925b1",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-tru796284mr-vec": {
+          "name": "Home 365 - Time of Use (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:444592347e30298f4045c08578abf361084ee3360608eeb73a3a9aa15e596082",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-tru796284mr-vec-export": {
+          "direction": "export",
+          "name": "Home 365 - Time of Use (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1764a0826fe74c19c0af58269d588225378e66af17306bdf95a82bd73f9cf9da",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-tru796617mr-vec": {
+          "name": "Rate Fix  - Peak Only (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:70dee57d77d2ffdf15a3247515bf640313a33089f9c2d2256dccab5dcb4d5237",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-tru796617mr-vec-export": {
+          "direction": "export",
+          "name": "Rate Fix  - Peak Only (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7eda1cd34df853b21ecaeb34963f10d3e2407ee6c6caa61c909219c6a2a3ceab",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-tru796633mr-vec": {
+          "name": "Rate Fix  - Peak Only (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3c2de5d6517584eef0cecad837ab760480f51022b2157631b8fbd41a9ee68b31",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "energyaustralia-tru796633mr-vec-export": {
+          "direction": "export",
+          "name": "Rate Fix  - Peak Only (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:281cadad47fbe7d8b6cfae3574998cdc9b6f6277cc73fa39b7b087d183cbcd69",
+              "effective_from": "2026-09-30",
+              "effective_to": null
             }
           }
         },
@@ -1177,6 +2362,33 @@
             }
           }
         },
+        "engie-eng1229081mre1-eme": {
+          "name": "SA -ENGIE - Movie Perks Elec (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:115064542ac448edd537271f04997bbf337a8ea29372aaa52e2632af664f2adc",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
+        "engie-eng1229081mre1-eme-export": {
+          "direction": "export",
+          "name": "SA -ENGIE - Movie Perks Elec (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:200a23bab9a89b6f20e113fed7e67b4989aee16545acfe0ac47a123c9305945e",
+              "effective_from": "2026-12-23",
+              "effective_to": null
+            }
+          }
+        },
         "engie-eng814230mr-vec": {
           "name": "VIC-ENGIE Perks Plus Plus Elec (Citipower)",
           "revisions": {
@@ -1285,6 +2497,33 @@
               "checksum": "sha256:2b2aec76bca01025ac405c72628931ff626e19250585446c87537eb97aa1d6d5",
               "closed_to_new": true,
               "effective_from": "2026-11-09",
+              "effective_to": null
+            }
+          }
+        },
+        "engie-eng819343mr-vec": {
+          "name": "VIC-ENGIE Perks Plus Elec (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8f65985cf94d9485485dc195f66483901d91b1b1a1d08c118458975041782945",
+              "effective_from": "2026-12-22",
+              "effective_to": null
+            }
+          }
+        },
+        "engie-eng819343mr-vec-export": {
+          "direction": "export",
+          "name": "VIC-ENGIE Perks Plus Elec (AusNet Services (electricity)) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3772df7816ab1586bd83ebb2eb4b6c4c7690584b23f281628847fc8d16231262",
+              "effective_from": "2026-12-22",
               "effective_to": null
             }
           }
@@ -1439,6 +2678,60 @@
             }
           }
         },
+        "flipped-fea1159354mre2-eme": {
+          "name": "Anytime Switched On 2.2! (Essential Energy)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5ba65f1c10c4399ca03ce957cc1f5e1691898cbd1be4e551c9581ca4162bfe84",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1159354mre2-eme-export": {
+          "direction": "export",
+          "name": "Anytime Switched On 2.2! (Essential Energy) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:449c16427e63aa53af8b62ba193fbbd55457de2c9ab9a4eaf8bbee254f00e841",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1159358mre2-eme": {
+          "name": "Freedom Switched On 2.2! (Essential Energy)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:96061ca0f4670a683dd07c25659378f2be6283d8ead202002a5ff4bb42670e5c",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1159358mre2-eme-export": {
+          "direction": "export",
+          "name": "Freedom Switched On 2.2! (Essential Energy) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:309e060d29d409d9ff39d23c11ddb0c0b0663ead9b62505fe3cfb81514bbe0bd",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
         "flipped-fea1159370mre2-eme": {
           "name": "Anytime Switched On 2.2! (Essential Energy Standard)",
           "regions": [
@@ -1466,6 +2759,60 @@
           "revisions": {
             "1": {
               "checksum": "sha256:5c67505bfb7b846741bd9110f639359ae17ab37b8cffa7a0479fcb260dbda9e9",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1159374mre2-eme": {
+          "name": "Freedom Switched On 2.2! (Essential Energy Standard)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d5832aac275347f81651ee7a37ab1c95a77d7684d14e9591790c8b7fe938ca82",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1159374mre2-eme-export": {
+          "direction": "export",
+          "name": "Freedom Switched On 2.2! (Essential Energy Standard) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2b4048c81befcd1a63c2213b3260f9b2bc5b378c229ff62ba85a8de9f25cb78a",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1161683mre2-eme": {
+          "name": "Anytime Switched On 2.3! (Endeavour)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6da02ad151100eac9480eef2ea15d573db2d22ea3c6694c2ce8f743c01574794",
+              "effective_from": "2026-09-15",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1161683mre2-eme-export": {
+          "direction": "export",
+          "name": "Anytime Switched On 2.3! (Endeavour) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:32853a4fad9bc7d32c8204c3420a367198be2697e1936451a8bcb8b80caac0e2",
               "effective_from": "2026-09-15",
               "effective_to": null
             }
@@ -1532,6 +2879,33 @@
             }
           }
         },
+        "flipped-fea1221400mre1-eme": {
+          "name": "Freedom Switched On 2.3! (Endeavour)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d7537f6cb36352ffc4e72852fe94c149869362f9b2ce6aa5bea7d3db36f29422",
+              "effective_from": "2026-11-25",
+              "effective_to": null
+            }
+          }
+        },
+        "flipped-fea1221400mre1-eme-export": {
+          "direction": "export",
+          "name": "Freedom Switched On 2.3! (Endeavour) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:91b457103d5dff96f90475c2e9b9b463af0bcf3d93982515c47715d2fa5af7bc",
+              "effective_from": "2026-11-25",
+              "effective_to": null
+            }
+          }
+        },
         "flipped-fli814556mr-vec": {
           "name": "Freedom Switched On! Midday Power Controlled Load (Jemena)",
           "revisions": {
@@ -1590,6 +2964,104 @@
               "effective_to": "2027-06-29"
             }
           }
+        },
+        "flipped-fli820018mr-vec": {
+          "name": "Freedom Switched On 2.1! (Citipower)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:681c1e8127de67b16f6ec0b1fceb0b668ce4a4a993446af17d1bc6e462c289b2",
+              "effective_from": "2026-05-31",
+              "effective_to": "2027-06-29"
+            }
+          }
+        }
+      }
+    },
+    "globird": {
+      "name": "GloBird Energy",
+      "tariffs": {
+        "globird-glo1221581mre1-eme": {
+          "name": "ULTRAEASY Residential (Flexible Energy)-Energex (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d3403b360a0683276996b7d4a9b774124c9c82e58c584ad8b9590975c3e69bd4",
+              "effective_from": "2026-11-30",
+              "effective_to": null
+            }
+          }
+        },
+        "globird-glo1221581mre1-eme-export": {
+          "direction": "export",
+          "name": "ULTRAEASY Residential (Flexible Energy)-Energex (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6c605ae4f5ebd167b153ba88cd258f97856db8ab79ce86fec752936cb2dd83a8",
+              "effective_from": "2026-11-30",
+              "effective_to": null
+            }
+          }
+        },
+        "globird-glo1221585mre1-eme": {
+          "name": "FULLHOUSE Residential (Flexible Rate)-SAPN (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:88c54c0ec570047ea1ab32ac4f2d0f343aa01be50c77831e1fb79dddee0fbb5f",
+              "effective_from": "2026-11-30",
+              "effective_to": null
+            }
+          }
+        },
+        "globird-glo1221585mre1-eme-export": {
+          "direction": "export",
+          "name": "FULLHOUSE Residential (Flexible Rate)-SAPN (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c5c0afdf6720ef082daea5a8b82522adb3e28609f7353d9797655385f5340a44",
+              "effective_from": "2026-11-30",
+              "effective_to": null
+            }
+          }
+        },
+        "globird-glo820089mr-vec": {
+          "name": "GloBird  CLASSIC Residential (Flexible Rate) AusNet Services (electricity) (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d44b3c6620187cb53aa667c201cc47122e7b1391d5ba88e4e24823b0820be090",
+              "effective_from": "2026-12-19",
+              "effective_to": null
+            }
+          }
+        },
+        "globird-glo820093mr-vec": {
+          "name": "GloBird  CLASSIC Residential (Flexible Rate) Jemena (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7fd0e876c884ad0dff6f759aa03581ec2a2cfb5563aa9b9edd026717f1df6991",
+              "effective_from": "2026-12-19",
+              "effective_to": null
+            }
+          }
         }
       }
     },
@@ -1628,6 +3100,33 @@
     "kogan": {
       "name": "Kogan Energy",
       "tariffs": {
+        "kogan-kog1060187mre3-eme": {
+          "name": "Kogan Energy Basic (Endeavour)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:886c23876471ae4ce986eb6166188be5be5ef3a5651573b1205ba77a5932c745",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "kogan-kog1060187mre3-eme-export": {
+          "direction": "export",
+          "name": "Kogan Energy Basic (Endeavour) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:47b436aeb7f1205f88a10adc484e7c03f570dfe6004505a1aa31a06f7cf26f1e",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "kogan-kog1060392mre2-eme": {
           "name": "Kogan Energy with free FIRST (SA Power Networks)",
           "regions": [
@@ -2099,6 +3598,60 @@
             }
           }
         },
+        "lumo-lu2817674mr-vec": {
+          "name": "Lumo Basic (Powercor)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:da3b05078f4132afa641b7e4710a11fe45a9e86aa21e53b02b26a2bfc9b7d7ad",
+              "effective_from": "2026-12-14",
+              "effective_to": null
+            }
+          }
+        },
+        "lumo-lu2817674mr-vec-export": {
+          "direction": "export",
+          "name": "Lumo Basic (Powercor) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7457f4261582e9a3e1f6bcfdf5a2e25986b93d9296da4d99b7bf34dadeed4631",
+              "effective_from": "2026-12-14",
+              "effective_to": null
+            }
+          }
+        },
+        "lumo-lu2817676mr-vec": {
+          "name": "Lumo Basic (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ee776ab1d10d4385755e4c91edd03295e9fc8702aad0daef16896ad8c2ac90ab",
+              "effective_from": "2026-12-14",
+              "effective_to": null
+            }
+          }
+        },
+        "lumo-lu2817676mr-vec-export": {
+          "direction": "export",
+          "name": "Lumo Basic (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0d61f5b997f7969c8a33526a2277a95f23f5bc03e26896e2c7be2721308bcce8",
+              "effective_from": "2026-12-14",
+              "effective_to": null
+            }
+          }
+        },
         "lumo-lum203089mre22-eme": {
           "name": "Lumo Basic (SA Power Networks)",
           "revisions": {
@@ -2164,6 +3717,33 @@
               "checksum": "sha256:024fce2a0f5edfe0e6f43698e447994f2842f562055819fec2e8bdcccaa3264b",
               "closed_to_new": true,
               "effective_from": "2026-11-17",
+              "effective_to": null
+            }
+          }
+        },
+        "lumo-lum203109mre25-eme": {
+          "name": "Lumo Basic (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:76e32eb46e7bf9740f209007e00e2f5dbda7015b4a801d0471d471dece2febe2",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        },
+        "lumo-lum203109mre25-eme-export": {
+          "direction": "export",
+          "name": "Lumo Basic (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:59fd5f52389aaf6c7f91fcb141a1ee339f98bcc2a32b6272396cddc2093a2248",
+              "effective_from": "2026-12-15",
               "effective_to": null
             }
           }
@@ -2396,6 +3976,114 @@
             "1": {
               "checksum": "sha256:ab4a95f62850f88cbe945e0a2beb0d79904c6399c77e16a130b350fe218feba1",
               "effective_from": "2026-11-02",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom799945mr-vec": {
+          "name": "Warm Welcome (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:20da139eeb8b26b74b39a6ef081aa2e989a8b410d7c4d18f55d2fcd91d842709",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom799945mr-vec-export": {
+          "direction": "export",
+          "name": "Warm Welcome (AusNet Services (electricity)) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:74038f97d4ccc1ed9d4156b14d7616b1b836ff24679f0ad69429eb12e70bd3d0",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom799953mr-vec": {
+          "name": "Warm Welcome (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4531285dfd38fd9a3ffb351c27829c97be410d5c2ca91b0bb397b874628aae44",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom799953mr-vec-export": {
+          "direction": "export",
+          "name": "Warm Welcome (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6b8105af6434ac09167a91cb3f0cc84758c4adb92efc33095964f6ffe329b82c",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom799961mr-vec": {
+          "name": "Warm Welcome (United Energy)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0da8e1f27fb428f6b4c07f319417dd5e849beb91d9534faebd5fb6799a7c2a4e",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom799961mr-vec-export": {
+          "direction": "export",
+          "name": "Warm Welcome (United Energy) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b35b1dbb8d2aae45feff54b60278fe9cb266271f9004fb71251a7a4efd2bf0da",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom811846mr-vec": {
+          "name": "Bill Boss Electricity (Jemena)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:20cd36b5dd657be467ef83702130613530f7c858b85d4503a5c9d7658f0d8bcf",
+              "effective_from": "2026-11-01",
+              "effective_to": null
+            }
+          }
+        },
+        "momentum-mom811846mr-vec-export": {
+          "direction": "export",
+          "name": "Bill Boss Electricity (Jemena) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:92343b2d9aebd84e794a3fcb59ccfe1fc36a29d218f40317f000fda63df28d27",
+              "effective_from": "2026-11-01",
               "effective_to": null
             }
           }
@@ -2732,9 +4420,81 @@
         }
       }
     },
+    "next-business": {
+      "name": "Indigo Power",
+      "tariffs": {
+        "next-business-ipr1200274mre1-eme": {
+          "name": "Indigo Power Retail - Energy Shapers Plan Essential (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4cfb4468f82fbc5dce1fe0533a95979f3358cb4814dcd554e833154d7695afe7",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "origin": {
       "name": "Origin Energy",
       "tariffs": {
+        "origin-or2800716mr-vec": {
+          "name": "Origin Everyday Rewards Variable - Oct'26 (Time of Use with Dedicated Circuit) (Citipower)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4f44ce0d4b5fbd50bc4f9b55f05c4503c44361655c404352f8076f2b8ec7fc3b",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "origin-or2800716mr-vec-export": {
+          "direction": "export",
+          "name": "Origin Everyday Rewards Variable - Oct'26 (Time of Use with Dedicated Circuit) (Citipower) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:58d290ecfbd9607c7b430f89d9b77dfa20809aae478d6ef5b7c777cdf00280c3",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "origin-or2800719mr-vec": {
+          "name": "Origin Everyday Rewards Variable - Oct'26 (Time of Use with Dedicated Circuit) (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0f6bce2706e0a8482cabbe4e60b031417b5d03bcc1810be24d64a1406fe56e5b",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "origin-or2800719mr-vec-export": {
+          "direction": "export",
+          "name": "Origin Everyday Rewards Variable - Oct'26 (Time of Use with Dedicated Circuit) (AusNet Services (electricity)) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b77b3e69dc892fca08a93d2e3e29e6f6697a6f2960bb448f2ede51c4c119d092",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
         "origin-or2811883mr-vec": {
           "name": "Origin Night Shift - Oct'26 (Time of Use) (Jemena)",
           "regions": [
@@ -2913,6 +4673,19 @@
             }
           }
         },
+        "origin-ori1161028mre2-eme": {
+          "name": "Origin Go Variable Ongoing (Ergon)",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2a5e12c8685820d790c237b8718b80f938e2a483a0ecbf89a8e57d6499ba284c",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
         "origin-ori1206293mre1-eme": {
           "name": "Origin Battery Earner (Ausgrid)",
           "regions": [
@@ -2979,6 +4752,173 @@
         }
       }
     },
+    "ovo-energy": {
+      "name": "OVO Energy",
+      "tariffs": {
+        "ovo-energy-ovo704469mre26-eme": {
+          "name": "The Free 4 Plan (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9a472672b1627e3c718d8d216a114e393b5577a838eb0760d336eac020534220",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ovo-energy-ovo704469mre26-eme-export": {
+          "direction": "export",
+          "name": "The Free 4 Plan (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b460356eb34ef3435e64afa35055c5eda652dab8f8d6da86e4796ae51f70afaa",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ovo-energy-ovo704509mre25-eme": {
+          "name": "The One Plan (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:30984902a1a549d415fa6e63aeea355604b02a55da1cbf53ec22a83f857f0b16",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ovo-energy-ovo704509mre25-eme-export": {
+          "direction": "export",
+          "name": "The One Plan (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6ffc99202275acbf2c4f1ae7fcf6775687f2a2a6fcd3af697d0cee043f79d614",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ovo-energy-ovo704519mre25-eme": {
+          "name": "The One Plan (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:31d649889ac6edb4f286c9e9edd19ee2f440e06e37c6b4be3b193dbe19ef81b3",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ovo-energy-ovo704519mre25-eme-export": {
+          "direction": "export",
+          "name": "The One Plan (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bdbb13b6cb666ca9ed517f275ae3c133847611601b0252b56b8ab3fbed9e525d",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ovo-energy-ovo811730mr-vec": {
+          "name": "The One Plan - NOV2026 (Citipower)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d63575f2f0422a38670f9ecbde346a183113785fddfc0d07b1907d58188a6759",
+              "effective_from": "2026-10-29",
+              "effective_to": null
+            }
+          }
+        },
+        "ovo-energy-ovo811730mr-vec-export": {
+          "direction": "export",
+          "name": "The One Plan - NOV2026 (Citipower) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:73a640edf419875409a86e185ab19c3db767c5f3cda0bbf05fcc582783cb15e5",
+              "effective_from": "2026-10-29",
+              "effective_to": null
+            }
+          }
+        },
+        "ovo-energy-ovo811735mr-vec": {
+          "name": "The One Plan - NOV2026 (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ca6da4555d3e289d3d737afd4952b7bb2ca8cc91a5d9bfbb50047d22581425b4",
+              "effective_from": "2026-10-29",
+              "effective_to": null
+            }
+          }
+        },
+        "ovo-energy-ovo811735mr-vec-export": {
+          "direction": "export",
+          "name": "The One Plan - NOV2026 (AusNet Services (electricity)) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5db94ffed907c4cf0a08ee6326ed7ba5e249ed1162ec1329f524e8811345c229",
+              "effective_from": "2026-10-29",
+              "effective_to": null
+            }
+          }
+        },
+        "ovo-energy-ovo932463mre9-eme": {
+          "name": "The One Plan (Essential Energy Standard)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:491c06fd3a424e81fdfd98aac0adc292855201768d7dd3e68df8b7e05c014faa",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ovo-energy-ovo932463mre9-eme-export": {
+          "direction": "export",
+          "name": "The One Plan (Essential Energy Standard) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1d352e5fe9779106a32a0e06b0d6e2232ce6c123f9890eaa54f10b7ea56d2223",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "powershop": {
       "name": "Powershop",
       "tariffs": {
@@ -3009,6 +4949,33 @@
           "revisions": {
             "1": {
               "checksum": "sha256:347996e00cdb9893f0807e2de27299de357ba9a1093959a42383d00b31f20434",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-pod803036mr-vec": {
+          "name": "Switch Saver (AusNet Services (electricity))",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0a65139d1799edf93cd759cbf433e7947e8991acd7d1aa95818f5c7ff8c21e76",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "powershop-pod803036mr-vec-export": {
+          "direction": "export",
+          "name": "Switch Saver (AusNet Services (electricity)) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:36033c1fb292fd03ecb59e00ad1a255816f754afa0fede5c289a1fe2d2f456ab",
               "effective_from": "2026-09-30",
               "effective_to": null
             }
@@ -3258,6 +5225,168 @@
         }
       }
     },
+    "red-energy": {
+      "name": "Red Energy",
+      "tariffs": {
+        "red-energy-red552695mre21-eme": {
+          "name": "Red Wildlife (Ausgrid)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5dcbc76fd60c27ec6e56320689cee5bc6b408994f62ac07fbaa7ecc7bc963c99",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        },
+        "red-energy-red552828mre21-eme": {
+          "name": "Red Taronga Flex (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d4703390c7b892209768a03ee6d92ea7ddc8df89facaaf03411cad4cf659226d",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        },
+        "red-energy-red552828mre21-eme-export": {
+          "direction": "export",
+          "name": "Red Taronga Flex (Essential Energy Far West + Essential Energy Standard + Essential Energy) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:95cee4ce7b46fdbd7d391a55504066027e1e451586b564709ed48045a61b643c",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        },
+        "red-energy-red758440mre15-eme": {
+          "name": "Red Living Energy (SunSoak) (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9e48f24db011b1af424da270cbab5991553b7a1d65e9897f47e43f61a59cac99",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        },
+        "red-energy-red889594mre8-eme": {
+          "name": "Red BCNA (TOU Interval V2) (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1d72fdde77477d25d7ee6f4f09ac6ab11741ee0b31de63e156597cca5543df59",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        },
+        "red-energy-red889594mre8-eme-export": {
+          "direction": "export",
+          "name": "Red BCNA (TOU Interval V2) (Energex) export",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3266a8d44176e8586e9eaeccba467f58b460d87377413dd0956d34195d8f0722",
+              "effective_from": "2026-12-15",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "silver-asset": {
+      "name": "Ezi Power",
+      "tariffs": {
+        "silver-asset-slv1230745mre1-eme": {
+          "name": "Ezi Peak (Ausgrid)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0935a1f25d1fda773857f06b64ab8fc8ee08b74aff71c51db6b2a9d6f483643e",
+              "effective_from": "2026-12-18",
+              "effective_to": "2028-06-30"
+            }
+          }
+        },
+        "silver-asset-slv1230745mre1-eme-export": {
+          "direction": "export",
+          "name": "Ezi Peak (Ausgrid) export",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fdb3a00e5607961c041e112ca5c5e3c1dca677982a5143a8164c01dd143bf739",
+              "effective_from": "2026-12-18",
+              "effective_to": "2028-06-30"
+            }
+          }
+        },
+        "silver-asset-slv1230753mre1-eme": {
+          "name": "Ezi Peak (SA Power Networks)",
+          "regions": [
+            "AU-SA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:af43cb071f1bc67423c5e6b3aaecd89f4369fcd07120f4a935697fed72eaa5f7",
+              "effective_from": "2026-12-18",
+              "effective_to": "2028-06-30"
+            }
+          }
+        },
+        "silver-asset-slv1230753mre1-eme-export": {
+          "direction": "export",
+          "name": "Ezi Peak (SA Power Networks) export",
+          "regions": [
+            "AU-SA"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0526aa828232933318ba12b5e8469a428d281cf638415b75c7caec881f2b6fee",
+              "effective_from": "2026-12-18",
+              "effective_to": "2028-06-30"
+            }
+          }
+        }
+      }
+    },
+    "sumo-power": {
+      "name": "Sumo",
+      "tariffs": {
+        "sumo-power-sum1212557mre2-eme": {
+          "name": "Sumo Static (Energex)",
+          "regions": [
+            "AU-QLD"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:afb514fe53c14726d06566481f4506b93d45d8e598df60b830fda79aa0069570",
+              "effective_from": "2026-11-18",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "synergy": {
       "name": "Synergy",
       "tariffs": {
@@ -3289,6 +5418,33 @@
             "1": {
               "checksum": "sha256:fcbce15f31aa746477d61900261d050ddcc8d37d957441ac835472cd86e79618",
               "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tango-tan803076mr-vec": {
+          "name": "Back to Basics (Citipower)",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e72d546f84fbd11fd366f163ab320f49886049145e596d16fd27df31ee640e37",
+              "effective_from": "2026-09-30",
+              "effective_to": null
+            }
+          }
+        },
+        "tango-tan803076mr-vec-export": {
+          "direction": "export",
+          "name": "Back to Basics (Citipower) export",
+          "regions": [
+            "AU-VIC"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:555b974bea381fa23c8cbcf96a5e3a25923d7a46a45bbb7e45083ea0ad80c0b0",
+              "effective_from": "2026-09-30",
               "effective_to": null
             }
           }
@@ -3475,6 +5631,19 @@
           "revisions": {
             "1": {
               "checksum": "sha256:4757bf9bf7ea8dd075a38c0fade963c15a50189735b536939b4db584745f648d",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "tango-tan919367mre3-eme": {
+          "name": "Home Select (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+          "regions": [
+            "AU-NSW"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:31f908bdec7b7284afb36c0187e28f557faca02ea9075aeac786d3009e4610e4",
               "effective_from": "2026-10-01",
               "effective_to": null
             }

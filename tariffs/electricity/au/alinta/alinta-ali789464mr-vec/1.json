@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "HomeDeal Next - Single Rate (Citipower)",
+  "provider": "Alinta Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-09-07",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "alinta/alinta-ali789464mr-vec-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.1888"
+      },
+      "standing": "0.881"
+    }
+  }
+}

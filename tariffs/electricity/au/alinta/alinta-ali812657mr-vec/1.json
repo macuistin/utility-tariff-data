@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "HomeDeal Smart - Time of Use (Interval) (Powercor)",
+  "provider": "Alinta Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-11-05",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "alinta/alinta-ali812657mr-vec-export",
+  "bands": [
+    {
+      "name": "Tariff 2"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Tariff 1"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Tariff 3"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Tariff 2 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Tariff 1": "0.2955",
+        "Tariff 2": "0.1595",
+        "Tariff 2 2": "0.1595",
+        "Tariff 3": "0.1224"
+      },
+      "standing": "0.9789"
+    }
+  }
+}
