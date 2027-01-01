@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "name": "DomovKlasik (DD2), VSD distribution D2",
+  "provider": "ZSE",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s1fa3880309",
+    "url": "https://powercompare.org/country/sk/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "distribution": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "VAT",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "fixed": {
+                "amount": "4.9739",
+                "kind": "per_period",
+                "per": "month",
+                "share": "days_in_period"
+              },
+              "losses": {
+                "amount": "0.005251",
+                "kind": "per_kwh"
+              },
+              "network": {
+                "amount": "0.023356",
+                "kind": "per_kwh"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        },
+        "supply": {
+          "kind": "tax",
+          "mode": "included",
+          "name": "VAT",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "energy_by_band",
+                "round_bands": true
+              },
+              "monthly": {
+                "amount": "1.79",
+                "kind": "per_period",
+                "per": "month",
+                "share": "days_in_period"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.1471"
+      },
+      "standing": "0"
+    }
+  }
+}
