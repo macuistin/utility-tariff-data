@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "The Free 4 Plan (Essential Energy Standard)",
+  "provider": "OVO Energy",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "ovo-energy/ovo-energy-ovo932460mre10-eme-export",
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "00:00-07:00",
+      "name": "Off Peak"
+    },
+    {
+      "hours": "11:00-15:00",
+      "name": "Shoulder"
+    },
+    {
+      "hours": "07:00-10:00",
+      "name": "Peak 2"
+    },
+    {
+      "hours": "22:00-00:00",
+      "name": "Off Peak 2"
+    },
+    {
+      "hours": "10:00-11:00",
+      "name": "Off Peak 3"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.2194",
+        "Off Peak 2": "0.2194",
+        "Off Peak 3": "0.2194",
+        "Peak": "0.3828",
+        "Peak 2": "0.3828",
+        "Shoulder": "0"
+      },
+      "standing": "3.0619"
+    }
+  }
+}

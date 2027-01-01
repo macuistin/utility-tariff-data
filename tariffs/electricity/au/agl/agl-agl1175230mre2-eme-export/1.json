@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Residential Three for Free (Endeavour) export",
+  "provider": "AGL",
+  "direction": "export",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-09",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All other times"
+    },
+    {
+      "hours": "17:00-21:00",
+      "name": "Evening Peak FiT"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All other times": "0",
+        "Evening Peak FiT": "0.15"
+      }
+    }
+  }
+}

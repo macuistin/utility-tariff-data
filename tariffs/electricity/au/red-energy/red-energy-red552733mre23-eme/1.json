@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "name": "Red BCNA (TOU Transitional) (Ausgrid)",
+  "provider": "Red Energy",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Off Peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "07:00-14:00",
+      "name": "Shoulder"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "14:00-20:00",
+      "name": "Peak"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "07:00-22:00",
+      "name": "Shoulder 2"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "20:00-22:00",
+      "name": "Shoulder 3"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.2631",
+        "Peak": "0.3415",
+        "Shoulder": "0.2631",
+        "Shoulder 2": "0.2631",
+        "Shoulder 3": "0.2631"
+      },
+      "standing": "1.1946"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "name": "Freedom Switched On 2.1! Midday Power (Powercor)",
+  "provider": "Flipped Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-11-10",
+  "effective_to": "2027-06-29",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "sum",
+                "of": {
+                  "energy1": {
+                    "bands": [
+                      "Evening"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.487543"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy2": {
+                    "bands": [
+                      "Solar Soak / Day",
+                      "Solar Soak / Day 2"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.193008"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy3": {
+                    "bands": [
+                      "Overnight",
+                      "Overnight 2"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.168075"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy4": {
+                    "bands": [
+                      "Solar Soak"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0",
+                        "upto_kwh": "24"
+                      },
+                      "step2": {
+                        "from_kwh": "24",
+                        "price": "0.193008"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "day"
+                  }
+                }
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Overnight"
+    },
+    {
+      "hours": "17:00-21:00",
+      "name": "Evening"
+    },
+    {
+      "hours": "14:00-17:00",
+      "name": "Solar Soak / Day"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Overnight 2"
+    },
+    {
+      "hours": "11:00-14:00",
+      "name": "Solar Soak"
+    },
+    {
+      "hours": "09:00-11:00",
+      "name": "Solar Soak / Day 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Evening": "0.487543",
+        "Overnight": "0.168075",
+        "Overnight 2": "0.168075",
+        "Solar Soak": "0",
+        "Solar Soak / Day": "0.193008",
+        "Solar Soak / Day 2": "0.193008"
+      },
+      "standing": "0.803924"
+    }
+  }
+}

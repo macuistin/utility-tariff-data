@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "Home 365 - Time of Use (United Energy)",
+  "provider": "EnergyAustralia",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "energyaustralia/energyaustralia-tru796284mr-vec-export",
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "adjust",
+            "name": "Guaranteed discount",
+            "of": {
+              "kind": "sum",
+              "of": {
+                "energy": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "standing": {
+                  "kind": "per_day"
+                }
+              }
+            },
+            "percent": "-10"
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Tariff 2"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Tariff 1"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Tariff 3"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Tariff 2 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Tariff 1": "0.366545",
+        "Tariff 2": "0.201272",
+        "Tariff 2 2": "0.201272",
+        "Tariff 3": "0.156909"
+      },
+      "standing": "1.0829"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "Power Shift (AusNet Services (electricity))",
+  "provider": "Powershop",
+  "regions": [
+    "AU-VIC"
+  ],
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2026-09-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Tariff 2"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Tariff 1"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Tariff 2 2"
+    },
+    {
+      "hours": "11:00-14:00",
+      "name": "Tariff 4"
+    },
+    {
+      "hours": "14:00-16:00",
+      "name": "Tariff 3"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Tariff 1": "0.452909",
+        "Tariff 2": "0.225272",
+        "Tariff 2 2": "0.225272",
+        "Tariff 3": "0.179636",
+        "Tariff 4": "0"
+      },
+      "standing": "1.116004"
+    }
+  }
+}

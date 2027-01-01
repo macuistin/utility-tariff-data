@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "VIC _ ENGIE Essentials Elec (Citipower)",
+  "provider": "ENGIE",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-06-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "engie/engie-eng761496mr-vec-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.236"
+      },
+      "standing": "1.1012"
+    }
+  }
+}

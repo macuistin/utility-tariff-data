@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "name": "Freedom Residential TOU + CL1 (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+  "provider": "CovaU",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6dba3e79a2",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "adjust",
+                "name": "Guaranteed discount",
+                "of": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "percent": "-15"
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Peak Charge"
+    },
+    {
+      "hours": "00:00-07:00",
+      "name": "Off-Peak Charge"
+    },
+    {
+      "hours": "10:00-15:00",
+      "name": "Off-Peak Charge 2"
+    },
+    {
+      "hours": "07:00-10:00",
+      "name": "Peak Charge 2"
+    },
+    {
+      "hours": "22:00-00:00",
+      "name": "Off-Peak Charge 3"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak Charge": "0.2534",
+        "Off-Peak Charge 2": "0.2534",
+        "Off-Peak Charge 3": "0.2534",
+        "Peak Charge": "0.4504",
+        "Peak Charge 2": "0.4504"
+      },
+      "standing": "2.39"
+    }
+  }
+}

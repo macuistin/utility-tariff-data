@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "name": "NSW -ENGIE Everyday Elec (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+  "provider": "ENGIE",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-23",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "engie/engie-eng1229687mre1-eme-export",
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "adjust",
+            "name": "Guaranteed discount",
+            "of": {
+              "kind": "sum",
+              "of": {
+                "energy": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "standing": {
+                  "kind": "per_day"
+                }
+              }
+            },
+            "percent": "-19"
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Off-Peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "09:00-17:00",
+      "name": "Shoulder"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "17:00-20:00",
+      "name": "Peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "07:00-09:00",
+      "name": "Peak 2"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "20:00-22:00",
+      "name": "Shoulder 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.2205",
+        "Peak": "0.475",
+        "Peak 2": "0.475",
+        "Shoulder": "0.323",
+        "Shoulder 2": "0.323"
+      },
+      "standing": "2.4746"
+    }
+  }
+}

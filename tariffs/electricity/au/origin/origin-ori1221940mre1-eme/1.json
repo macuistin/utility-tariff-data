@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "name": "Origin Weekend Shift (Endeavour)",
+  "provider": "Origin Energy",
+  "regions": [
+    "AU-NSW"
+  ],
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "origin/origin-ori1221940mre1-eme-export",
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "00:00-23:59",
+      "name": "Off peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off peak": "0.1644",
+        "Peak": "0.329"
+      },
+      "standing": "1.548"
+    }
+  }
+}

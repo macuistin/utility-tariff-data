@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Red Wildlife (Powercor)",
+  "provider": "Red Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-12-14",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "red-energy/red-energy-red817069mr-vec-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.218"
+      },
+      "standing": "1.08"
+    }
+  }
+}

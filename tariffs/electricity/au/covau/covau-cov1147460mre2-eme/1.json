@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "name": "Freedom Residential TOU (Ausgrid)",
+  "provider": "CovaU",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "adjust",
+                "name": "Guaranteed discount",
+                "of": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "percent": "-15"
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Off Peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "07:00-14:00",
+      "name": "Shoulder"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "14:00-20:00",
+      "name": "Peak"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "07:00-22:00",
+      "name": "Shoulder 2"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "20:00-22:00",
+      "name": "Shoulder 3"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.2456",
+        "Peak": "0.5841",
+        "Shoulder": "0.2882",
+        "Shoulder 2": "0.2882",
+        "Shoulder 3": "0.2882"
+      },
+      "standing": "1.3248"
+    }
+  }
+}

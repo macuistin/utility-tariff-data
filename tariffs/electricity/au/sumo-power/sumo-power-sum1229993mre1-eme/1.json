@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "name": "Sumo Summer Saver (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+  "provider": "Sumo",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-16",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Shoulder"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "00:00-23:59",
+      "name": "Off Peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "22:00-00:00",
+      "name": "Off Peak 2"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "00:00-07:00",
+      "name": "Off Peak 3"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "17:00-20:00",
+      "name": "Peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.2533",
+        "Off Peak 2": "0.2533",
+        "Off Peak 3": "0.2533",
+        "Peak": "0.2942",
+        "Shoulder": "0.2779"
+      },
+      "standing": "1.4216"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "name": "Red Wildlife (SA Power Networks)",
+  "provider": "Red Energy",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "red-energy/red-energy-red552649mre17-eme-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.379"
+      },
+      "standing": "1.1"
+    }
+  }
+}

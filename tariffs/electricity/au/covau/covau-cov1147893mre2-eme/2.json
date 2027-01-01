@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "Freedom Residential Flexible + CL (SA Power Networks)",
+  "provider": "CovaU",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l9ec07311e8",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "adjust",
+                "name": "Guaranteed discount",
+                "of": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "percent": "-15"
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "01:00-06:00",
+      "name": "Off Peak"
+    },
+    {
+      "hours": "10:00-15:00",
+      "name": "Solar Sponge Usage"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.3765",
+        "Peak": "0.5176",
+        "Peak 2": "0.5176",
+        "Solar Sponge Usage": "0.2353"
+      },
+      "standing": "1.42"
+    }
+  }
+}

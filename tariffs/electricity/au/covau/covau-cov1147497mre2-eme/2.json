@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "name": "Freedom Residential Single (Energex)",
+  "provider": "CovaU",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "laaf9b82986",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "adjust",
+                "name": "Guaranteed discount",
+                "of": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "percent": "-18"
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2932"
+      },
+      "standing": "1.6906"
+    }
+  }
+}

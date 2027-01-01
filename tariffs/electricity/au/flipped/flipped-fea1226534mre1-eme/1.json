@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "Freedom Switched On 2.4! (Ausgrid)",
+  "provider": "Flipped Energy",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-10",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "flipped/flipped-fea1226534mre1-eme-export",
+  "bands": [
+    {
+      "name": "Overnight"
+    },
+    {
+      "hours": "08:00-16:00",
+      "name": "Day"
+    },
+    {
+      "hours": "16:00-20:00",
+      "name": "Evening"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "0.17",
+        "Evening": "0.46094",
+        "Overnight": "0.246"
+      },
+      "standing": "1.08999"
+    }
+  }
+}

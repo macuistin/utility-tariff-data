@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "name": "Diamond Everyday - Daylight (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+  "provider": "Diamond Energy",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-08-07",
+  "effective_to": "2027-07-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "diamond/diamond-dia1123136mre2-eme-export",
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "sum",
+                "of": {
+                  "energy1": {
+                    "bands": [
+                      "Peak",
+                      "Peak 2"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.403688"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy2": {
+                    "bands": [
+                      "Off-Peak",
+                      "Off-Peak 2",
+                      "Off-Peak 3"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.24517"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy3": {
+                    "bands": [
+                      "Free Usage Period"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0",
+                        "upto_kwh": "24"
+                      },
+                      "step2": {
+                        "from_kwh": "24",
+                        "price": "0.24517"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "day"
+                  }
+                }
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Off-Peak"
+    },
+    {
+      "hours": "15:00-22:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "07:00-10:00",
+      "name": "Peak 2"
+    },
+    {
+      "hours": "11:00-14:00",
+      "name": "Free Usage Period"
+    },
+    {
+      "hours": "10:00-11:00",
+      "name": "Off-Peak 2"
+    },
+    {
+      "hours": "14:00-15:00",
+      "name": "Off-Peak 3"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Free Usage Period": "0",
+        "Off-Peak": "0.24517",
+        "Off-Peak 2": "0.24517",
+        "Off-Peak 3": "0.24517",
+        "Peak": "0.403688",
+        "Peak 2": "0.403688"
+      },
+      "standing": "2.444086"
+    }
+  }
+}

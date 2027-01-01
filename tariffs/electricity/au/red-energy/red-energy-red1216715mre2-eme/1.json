@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "name": "Red Power5 (TOU Interval V2) (Energex)",
+  "provider": "Red Energy",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "red-energy/red-energy-red1216715mre2-eme-export",
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "sum",
+                "of": {
+                  "energy1": {
+                    "bands": [
+                      "Peak"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.43441"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy2": {
+                    "bands": [
+                      "Off Peak"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0",
+                        "upto_kwh": "15"
+                      },
+                      "step2": {
+                        "from_kwh": "15",
+                        "price": "0.06349"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "day"
+                  },
+                  "energy3": {
+                    "bands": [
+                      "Shoulder"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.22996"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  }
+                }
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Shoulder"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Off Peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0",
+        "Peak": "0.43441",
+        "Shoulder": "0.22996"
+      },
+      "standing": "1.5"
+    }
+  }
+}

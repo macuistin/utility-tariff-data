@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "name": "Residential Three for Free (Endeavour)",
+  "provider": "AGL",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-09",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "agl/agl-agl1175230mre2-eme-export",
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "sum",
+                "of": {
+                  "energy1": {
+                    "bands": [
+                      "Time of Use Peak"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.4431"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy2": {
+                    "bands": [
+                      "Time of Use Off Peak"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.3411"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy3": {
+                    "bands": [
+                      "Time of Use Shoulder"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0",
+                        "upto_kwh": "24"
+                      },
+                      "step2": {
+                        "from_kwh": "24",
+                        "price": "0.1289"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "day"
+                  },
+                  "energy4": {
+                    "bands": [
+                      "Solar Soak / Shoulder"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.1289"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  }
+                }
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Time of Use Off Peak"
+    },
+    {
+      "hours": "11:00-14:00",
+      "name": "Time of Use Shoulder"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "16:00-20:00",
+      "name": "Time of Use Peak"
+    },
+    {
+      "hours": "10:00-11:00",
+      "name": "Solar Soak / Shoulder"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Solar Soak / Shoulder": "0.1289",
+        "Time of Use Off Peak": "0.3411",
+        "Time of Use Peak": "0.4431",
+        "Time of Use Shoulder": "0"
+      },
+      "standing": "1.666"
+    }
+  }
+}

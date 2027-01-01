@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "name": "GloBird  FOUR4FREE Residential (Two Rate) Powercor (Powercor)",
+  "provider": "GloBird Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2026-12-19",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "sum",
+                "of": {
+                  "energy1": {
+                    "bands": [
+                      "Time of Use",
+                      "Time of Use 2"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.357",
+                        "upto_kwh": "15"
+                      },
+                      "step2": {
+                        "from_kwh": "15",
+                        "price": "0.377"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "day"
+                  },
+                  "energy2": {
+                    "bands": [
+                      "Time of Use 3"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.000001",
+                        "upto_kwh": "30"
+                      },
+                      "step2": {
+                        "from_kwh": "30",
+                        "price": "0.09"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "day"
+                  }
+                }
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Time of Use"
+    },
+    {
+      "hours": "15:00-00:00",
+      "name": "Time of Use 2"
+    },
+    {
+      "hours": "11:00-15:00",
+      "name": "Time of Use 3"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Time of Use": "0.357",
+        "Time of Use 2": "0.357",
+        "Time of Use 3": "0.000001"
+      },
+      "standing": "1.32"
+    }
+  }
+}

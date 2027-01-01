@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "1st Quartz - Tariff 93, Residential Time of Use (TasNetworks) export",
+  "provider": "1st Energy",
+  "direction": "export",
+  "regions": [
+    "AU-TAS"
+  ],
+  "effective_from": "2026-07-07",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Standard feed-in tariff (GST exempt)"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Standard feed-in tariff (GST exempt)": "0.09276"
+      }
+    }
+  }
+}

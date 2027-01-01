@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "name": "Rate Fix  - Peak Only (United Energy)",
+  "provider": "EnergyAustralia",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "energyaustralia/energyaustralia-tru796633mr-vec-export",
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "adjust",
+            "name": "Guaranteed discount",
+            "of": {
+              "kind": "sum",
+              "of": {
+                "energy": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "standing": {
+                  "kind": "per_day"
+                }
+              }
+            },
+            "percent": "-7"
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.248636"
+      },
+      "standing": "1.0829"
+    }
+  }
+}

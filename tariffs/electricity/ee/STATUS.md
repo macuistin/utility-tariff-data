@@ -1,4 +1,4 @@
-Last updated: 2026-12-08
+Last updated: 2027-01-01
 
 # Estonia: electricity tariff status
 
@@ -9,7 +9,7 @@ Last updated: 2026-12-08
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Elektrilevi | Network 1, network and state charges | import | Current | 2026-06-01 | open | 2 | 2026-12-02 | le018d9ac17 |
-| Elektrilevi | Network 2, network and state charges | import | Current | 2026-06-01 | open | 2 | 2026-12-02 | le018d9ac17 |
-| Elektrilevi | Network 4, network and state charges | import | Current | 2026-06-01 | open | 2 | 2026-12-02 | le018d9ac17 |
-| Elektrilevi | Network 5, network and state charges | import | Current | 2026-06-01 | open | 2 | 2026-12-02 | le018d9ac17 |
+| Elektrilevi | Network 1, network and state charges | import | Current | 2026-06-01 | open | 3 | 2027-01-01 | le018d9ac17 |
+| Elektrilevi | Network 2, network and state charges | import | Current | 2026-06-01 | open | 3 | 2027-01-01 | le018d9ac17 |
+| Elektrilevi | Network 4, network and state charges | import | Current | 2026-06-01 | open | 3 | 2027-01-01 | le018d9ac17 |
+| Elektrilevi | Network 5, network and state charges | import | Current | 2026-06-01 | open | 3 | 2027-01-01 | le018d9ac17 |

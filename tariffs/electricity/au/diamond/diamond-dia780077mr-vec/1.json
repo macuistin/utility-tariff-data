@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "name": "Diamond Everyday - Single Rate (Powercor)",
+  "provider": "Diamond Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-07-31",
+  "effective_to": "2027-07-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "diamond/diamond-dia780077mr-vec-export",
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.256545"
+      },
+      "standing": "1.255"
+    }
+  }
+}

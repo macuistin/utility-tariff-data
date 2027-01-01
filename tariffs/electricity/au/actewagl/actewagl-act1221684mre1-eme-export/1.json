@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "Essential Certain Saver - home (Essential Energy Standard) export",
+  "provider": "ActewAGL",
+  "direction": "export",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-15",
+  "effective_to": "2027-07-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Voluntary retailer buyback rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Voluntary retailer buyback rate": "0.025"
+      }
+    }
+  }
+}

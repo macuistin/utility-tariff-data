@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "name": "Kogan Solar Sharer (Energex)",
+  "provider": "Kogan Energy",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2026-12-10",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "kogan/kogan-kog1221646mre1-eme-export",
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "sum",
+                "of": {
+                  "energy1": {
+                    "bands": [
+                      "Peak"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.444563"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy2": {
+                    "bands": [
+                      "Shoulder",
+                      "Shoulder 2"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.240107"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy3": {
+                    "bands": [
+                      "Off Peak"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.073646"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy4": {
+                    "bands": [
+                      "Super Off Peak"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0",
+                        "upto_kwh": "24"
+                      },
+                      "step2": {
+                        "from_kwh": "24",
+                        "price": "0.073646"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "day"
+                  }
+                }
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Shoulder"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Shoulder 2"
+    },
+    {
+      "hours": "11:00-14:00",
+      "name": "Super Off Peak"
+    },
+    {
+      "hours": "14:00-16:00",
+      "name": "Off Peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.073646",
+        "Peak": "0.444563",
+        "Shoulder": "0.240107",
+        "Shoulder 2": "0.240107",
+        "Super Off Peak": "0"
+      },
+      "standing": "1.566846"
+    }
+  }
+}

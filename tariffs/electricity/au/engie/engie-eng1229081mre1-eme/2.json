@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "name": "SA -ENGIE - Movie Perks Elec (SA Power Networks)",
+  "provider": "ENGIE",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "engie/engie-eng1229081mre1-eme-export",
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "adjust",
+            "name": "Guaranteed discount",
+            "of": {
+              "kind": "sum",
+              "of": {
+                "energy": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "standing": {
+                  "kind": "per_day"
+                }
+              }
+            },
+            "percent": "-10"
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "00:00-06:00",
+      "name": "Off-Peak"
+    },
+    {
+      "hours": "10:00-16:00",
+      "name": "Solar Sponge"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.2959",
+        "Peak": "0.5111",
+        "Peak 2": "0.5111",
+        "Solar Sponge": "0.1549"
+      },
+      "standing": "1.6368"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "VIC -ENGIE _ Everyday Elec (Jemena)",
+  "provider": "ENGIE",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-12-22",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "engie/engie-eng819319mr-vec-export",
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "adjust",
+            "name": "Guaranteed discount",
+            "of": {
+              "kind": "sum",
+              "of": {
+                "energy": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "standing": {
+                  "kind": "per_day"
+                }
+              }
+            },
+            "percent": "-12"
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Off-Peak"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Saver"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Off-Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.1978",
+        "Off-Peak 2": "0.1978",
+        "Peak": "0.3415",
+        "Saver": "0.1604"
+      },
+      "standing": "1.1556"
+    }
+  }
+}

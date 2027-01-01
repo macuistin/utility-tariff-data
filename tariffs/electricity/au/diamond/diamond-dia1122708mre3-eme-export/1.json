@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "name": "Diamond Everyday - Daylight (Energex) export",
+  "provider": "Diamond Energy",
+  "direction": "export",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-08-07",
+  "effective_to": "2027-06-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Diamond Feed in Credit"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Diamond Feed in Credit": "0.031"
+      }
+    }
+  }
+}

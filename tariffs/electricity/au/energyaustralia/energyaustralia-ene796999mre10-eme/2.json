@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "name": "Rate Fix (7 day TOU Interval) (Evoenergy)",
+  "provider": "EnergyAustralia",
+  "regions": [
+    "AU-ACT"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "energyaustralia/energyaustralia-ene796999mre10-eme-export",
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "adjust",
+            "name": "Guaranteed discount",
+            "of": {
+              "kind": "sum",
+              "of": {
+                "energy": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "standing": {
+                  "kind": "per_day"
+                }
+              }
+            },
+            "percent": "-3"
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Off Peak"
+    },
+    {
+      "hours": "17:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-15:00",
+      "name": "Shoulder"
+    },
+    {
+      "hours": "07:00-09:00",
+      "name": "Peak 2"
+    },
+    {
+      "hours": "09:00-11:00",
+      "name": "Off Peak 2"
+    },
+    {
+      "hours": "15:00-17:00",
+      "name": "Off Peak 3"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.29234",
+        "Off Peak 2": "0.29234",
+        "Off Peak 3": "0.29234",
+        "Peak": "0.45475",
+        "Peak 2": "0.45475",
+        "Shoulder": "0.1794"
+      },
+      "standing": "1.24"
+    }
+  }
+}

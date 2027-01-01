@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "name": "FREELUNCH Resi (Flexible Rate)-Energex (Energex)",
+  "provider": "Globird Energy",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-12-15",
+  "effective_to": "2027-06-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "sum",
+                "of": {
+                  "energy1": {
+                    "bands": [
+                      "Peak Usage"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.444564"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy2": {
+                    "bands": [
+                      "Off Peak Usage"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.073646"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy3": {
+                    "bands": [
+                      "Shoulder Usage",
+                      "Shoulder Usage 2"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.240108"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy4": {
+                    "bands": [
+                      "Solar Share Free"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0",
+                        "upto_kwh": "24"
+                      },
+                      "step2": {
+                        "from_kwh": "24",
+                        "price": "0.073646"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "day"
+                  }
+                }
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Shoulder Usage"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak Usage"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Shoulder Usage 2"
+    },
+    {
+      "hours": "11:00-14:00",
+      "name": "Solar Share Free"
+    },
+    {
+      "hours": "14:00-16:00",
+      "name": "Off Peak Usage"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak Usage": "0.073646",
+        "Peak Usage": "0.444564",
+        "Shoulder Usage": "0.240108",
+        "Shoulder Usage 2": "0.240108",
+        "Solar Share Free": "0"
+      },
+      "standing": "1.616846"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Freedom Switched On 2.1! (Powercor)",
+  "provider": "Flipped Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-05-31",
+  "effective_to": "2027-06-29",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Overnight"
+    },
+    {
+      "hours": "09:00-17:00",
+      "name": "Day"
+    },
+    {
+      "hours": "17:00-21:00",
+      "name": "Evening"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Overnight 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Day": "0.14719",
+        "Evening": "0.47906",
+        "Overnight": "0.15959",
+        "Overnight 2": "0.15959"
+      },
+      "standing": "0.80392"
+    }
+  }
+}

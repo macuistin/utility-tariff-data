@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "HomeDeal Smart (MyAccount Offer) - Single Rate (AusNet Services (electricity)) export",
+  "provider": "Alinta Energy",
+  "direction": "export",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-11-23",
+  "effective_to": "2027-01-13",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Current FIT policy"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Current FIT policy": "0.0004"
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Origin Go Variable Ongoing (Essential Energy Standard + Essential Energy + Essential Energy Far West)",
+  "provider": "Origin Energy",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "origin/origin-ori1134414mre2-eme-export",
+  "bands": [
+    {
+      "name": "Off peak"
+    },
+    {
+      "hours": "15:00-22:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "10:00-15:00",
+      "name": "Off peak 2"
+    },
+    {
+      "hours": "07:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off peak": "0.2019",
+        "Off peak 2": "0.2019",
+        "Peak": "0.3523",
+        "Peak 2": "0.3523"
+      },
+      "standing": "2.2767"
+    }
+  }
+}

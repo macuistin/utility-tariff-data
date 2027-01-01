@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "name": "Freedom Residential Anytime + CL(41) & CL(61) (TasNetworks)",
+  "provider": "CovaU",
+  "regions": [
+    "AU-TAS"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l350e6d8c97",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "adjust",
+                "name": "Guaranteed discount",
+                "of": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "percent": "-5"
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.2995"
+      },
+      "standing": "1.1046"
+    }
+  }
+}

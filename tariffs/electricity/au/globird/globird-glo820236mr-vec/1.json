@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "name": "GloBird  FOUR4FREE Residential (Flexible Rate) Jemena (Jemena)",
+  "provider": "GloBird Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2026-12-19",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "sum",
+                "of": {
+                  "energy1": {
+                    "bands": [
+                      "Flexible 2"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.42"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy2": {
+                    "bands": [
+                      "Flexible 3"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.000001",
+                        "upto_kwh": "30"
+                      },
+                      "step2": {
+                        "from_kwh": "30",
+                        "price": "0.09"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "day"
+                  },
+                  "energy3": {
+                    "bands": [
+                      "Flexible",
+                      "Flexible 4",
+                      "Flexible 5"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.27"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  }
+                }
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Flexible"
+    },
+    {
+      "hours": "16:00-23:00",
+      "name": "Flexible 2"
+    },
+    {
+      "hours": "11:00-15:00",
+      "name": "Flexible 3"
+    },
+    {
+      "hours": "15:00-16:00",
+      "name": "Flexible 4"
+    },
+    {
+      "hours": "23:00-00:00",
+      "name": "Flexible 5"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Flexible": "0.27",
+        "Flexible 2": "0.42",
+        "Flexible 3": "0.000001",
+        "Flexible 4": "0.27",
+        "Flexible 5": "0.27"
+      },
+      "standing": "1.25"
+    }
+  }
+}

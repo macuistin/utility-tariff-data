@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "The One Plan (Endeavour)",
+  "provider": "OVO Energy",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "ovo-energy/ovo-energy-ovo704497mre24-eme-export",
+  "bands": [
+    {
+      "name": "Off Peak"
+    },
+    {
+      "hours": "10:00-14:00",
+      "name": "Shoulder"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "16:00-20:00",
+      "name": "Peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.2952",
+        "Peak": "0.3852",
+        "Shoulder": "0.1021"
+      },
+      "standing": "1.4474"
+    }
+  }
+}

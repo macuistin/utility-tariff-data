@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "name": "Real Deal (Essential Energy Far West + Essential Energy Standard + Essential Energy)",
+  "provider": "Dodo",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-07-27",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "dodo/dodo-dod1042551mre2-eme-export",
+  "bands": [
+    {
+      "name": "Off Peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "09:00-17:00",
+      "name": "Shoulder"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "17:00-20:00",
+      "name": "Peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "07:00-09:00",
+      "name": "Peak 2"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "20:00-22:00",
+      "name": "Shoulder 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.261453",
+        "Peak": "0.359767",
+        "Peak 2": "0.359767",
+        "Shoulder": "0.359767",
+        "Shoulder 2": "0.359767"
+      },
+      "standing": "1.901512"
+    }
+  }
+}

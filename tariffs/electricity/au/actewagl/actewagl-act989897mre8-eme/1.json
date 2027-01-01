@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "name": "Essential Certain Saver - time-of-use (Essential Energy Standard)",
+  "provider": "ActewAGL",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-12-15",
+  "effective_to": "2027-07-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "actewagl/actewagl-act989897mre8-eme-export",
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "00:00-07:00",
+      "name": "Off-peak"
+    },
+    {
+      "hours": "10:00-15:00",
+      "name": "Off-peak 2"
+    },
+    {
+      "hours": "07:00-10:00",
+      "name": "Peak 2"
+    },
+    {
+      "hours": "22:00-00:00",
+      "name": "Off-peak 3"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-peak": "0.2115",
+        "Off-peak 2": "0.2115",
+        "Off-peak 3": "0.2115",
+        "Peak": "0.365",
+        "Peak 2": "0.365"
+      },
+      "standing": "1.76"
+    }
+  }
+}

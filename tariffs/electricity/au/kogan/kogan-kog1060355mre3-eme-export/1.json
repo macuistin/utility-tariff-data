@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Kogan Energy Basic (Essential Energy + Essential Energy Standard + Essential Energy Far West) export",
+  "provider": "Kogan Energy",
+  "direction": "export",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Voluntary FIT"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Voluntary FIT": "0.01"
+      }
+    }
+  }
+}

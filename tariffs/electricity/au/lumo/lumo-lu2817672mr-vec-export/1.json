@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Lumo Basic (Jemena) export",
+  "provider": "Lumo Energy",
+  "direction": "export",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-12-14",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Current FIT policy"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Current FIT policy": "0.01"
+      }
+    }
+  }
+}

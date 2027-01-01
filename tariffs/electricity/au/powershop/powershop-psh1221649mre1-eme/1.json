@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "name": "Solar Sharer (SA Power Networks)",
+  "provider": "Powershop",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2026-12-10",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "powershop/powershop-psh1221649mre1-eme-export",
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "sum",
+                "of": {
+                  "energy1": {
+                    "bands": [
+                      "Peak",
+                      "Peak 2"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.534927"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy2": {
+                    "bands": [
+                      "Shoulder",
+                      "Shoulder 2"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.178756"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy3": {
+                    "bands": [
+                      "Off Peak"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.319734"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy4": {
+                    "bands": [
+                      "Super Off Peak"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0",
+                        "upto_kwh": "24"
+                      },
+                      "step2": {
+                        "from_kwh": "24",
+                        "price": "0.178756"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "day"
+                  }
+                }
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "00:00-06:00",
+      "name": "Off Peak"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    },
+    {
+      "hours": "12:00-15:00",
+      "name": "Super Off Peak"
+    },
+    {
+      "hours": "10:00-12:00",
+      "name": "Shoulder"
+    },
+    {
+      "hours": "15:00-16:00",
+      "name": "Shoulder 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.319734",
+        "Peak": "0.534927",
+        "Peak 2": "0.534927",
+        "Shoulder": "0.178756",
+        "Shoulder 2": "0.178756",
+        "Super Off Peak": "0"
+      },
+      "standing": "1.586828"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Real Deal (Essential Energy Far West + Essential Energy Standard + Essential Energy) export",
+  "provider": "Dodo",
+  "direction": "export",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-07-27",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "TOU Rate Solar FiT"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "TOU Rate Solar FiT": "0.01"
+      }
+    }
+  }
+}

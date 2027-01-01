@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Suit Yourself Electricity (Powercor)",
+  "provider": "Momentum Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-09-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "momentum/momentum-mom799939mr-vec-export",
+  "bands": [
+    {
+      "name": "Tariff 3"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Tariff 1"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Tariff 2"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Tariff 3 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Tariff 1": "0.379",
+        "Tariff 2": "0.157",
+        "Tariff 3": "0.204",
+        "Tariff 3 2": "0.204"
+      },
+      "standing": "1.255"
+    }
+  }
+}

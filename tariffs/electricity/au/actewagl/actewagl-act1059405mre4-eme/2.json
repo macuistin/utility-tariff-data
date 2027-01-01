@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "name": "Energy Rewards - home 6% off supply & usage (Endeavour)",
+  "provider": "ActewAGL",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2027-01-01",
+  "effective_to": "2027-07-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "actewagl/actewagl-act1059405mre4-eme-export",
+  "reprices": 1,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "adjust",
+            "name": "Guaranteed discount",
+            "of": {
+              "kind": "sum",
+              "of": {
+                "energy": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "standing": {
+                  "kind": "per_day"
+                }
+              }
+            },
+            "percent": "-6"
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.306611"
+      },
+      "standing": "1.683045"
+    }
+  }
+}

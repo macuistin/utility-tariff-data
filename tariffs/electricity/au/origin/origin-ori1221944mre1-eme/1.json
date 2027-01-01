@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "Origin Weekend Shift (Energex)",
+  "provider": "Origin Energy",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "origin/origin-ori1221944mre1-eme-export",
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "hours": "00:00-23:59",
+      "name": "Off peak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off peak": "0.141",
+        "Peak": "0.282"
+      },
+      "standing": "1.552"
+    }
+  }
+}

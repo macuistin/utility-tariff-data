@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "name": "Lumo Basic (SA Power Networks)",
+  "provider": "Lumo Energy (SA)",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "effective_from": "2026-12-15",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "lumo/lumo-lum203103mre24-eme-export",
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "01:00-06:00",
+      "name": "Off-Peak"
+    },
+    {
+      "hours": "10:00-15:00",
+      "name": "Shoulder"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.273",
+        "Peak": "0.4353",
+        "Peak 2": "0.4353",
+        "Shoulder": "0.1653"
+      },
+      "standing": "1.08"
+    }
+  }
+}

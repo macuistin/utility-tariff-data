@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "name": "Freedom Residential TOU (Energex)",
+  "provider": "CovaU",
+  "timezone": "Australia/Brisbane",
+  "regions": [
+    "AU-QLD"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "adjust",
+                "name": "Guaranteed discount",
+                "of": {
+                  "kind": "energy_by_band",
+                  "round_bands": true
+                },
+                "percent": "-18"
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Volume Shoulder Charge"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Volume Peak Charge"
+    },
+    {
+      "hours": "11:00-16:00",
+      "name": "Volume Off-Peak Charge"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Volume Off-Peak Charge": "0.1412",
+        "Volume Peak Charge": "0.4588",
+        "Volume Shoulder Charge": "0.2588"
+      },
+      "standing": "1.56"
+    }
+  }
+}

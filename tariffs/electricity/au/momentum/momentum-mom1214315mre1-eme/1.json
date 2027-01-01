@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "name": "Bill Boss Electricity (Essential Energy + Essential Energy Far West + Essential Energy Standard)",
+  "provider": "Momentum Energy",
+  "regions": [
+    "AU-NSW"
+  ],
+  "effective_from": "2026-11-02",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "momentum/momentum-mom1214315mre1-eme-export",
+  "bands": [
+    {
+      "name": "Off-Peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "09:00-17:00",
+      "name": "Shoulder"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "17:00-20:00",
+      "name": "Peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "07:00-09:00",
+      "name": "Peak 2"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "20:00-22:00",
+      "name": "Shoulder 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.187",
+        "Peak": "0.257",
+        "Peak 2": "0.257",
+        "Shoulder": "0.22",
+        "Shoulder 2": "0.22"
+      },
+      "standing": "2.759"
+    }
+  }
+}

@@ -56,11 +56,11 @@
     },
     "AU": {
       "availability": "partial",
-      "checksum": "sha256:9624bd96e3dba53d06ec0994fe2f5fbac1dad98ca27a0825dbd715b03a5f0f1d",
+      "checksum": "sha256:e8153eb269fafc550c26f3dc80fb809b8b49f206e608612d37bb076c8d025818",
       "path": "au/index.json",
-      "providers": 27,
+      "providers": 28,
       "reason": "Retailer plans. Each sync adds a flat plan, a time of use plan and a plan with free hours for the retailers and networks that lack one. Plans with seasonal prices or demand charges are skipped, and so are plans for a group or for a home with a car, a battery or solar. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.",
-      "tariffs": 394
+      "tariffs": 529
     },
     "AZ": {
       "availability": "partial",
@@ -286,7 +286,7 @@
     },
     "EE": {
       "availability": "partial",
-      "checksum": "sha256:af566ab6ba335661289424b39d219a7217ecd4650cf4130abb03a1ef9a2d12ce",
+      "checksum": "sha256:52778782fddd9fa06f623a3e2d4999864ebad03318e86d06cce860bfacb5371c",
       "path": "ee/index.json",
       "providers": 1,
       "reason": "Only the household network price list of Elektrilevi, the network company for about 85% of customers: the transfer price and the monthly fee by main fuse, in four packages, with the state charges the network company collects (renewable energy fee, excise and security-of-supply charge). It holds no energy price, so pair it with a supplier's plan, and none is held yet (Estonian supply is market contracts). The 1 February 2027 list, other network companies, connections above 63 A and large customers are not held.",

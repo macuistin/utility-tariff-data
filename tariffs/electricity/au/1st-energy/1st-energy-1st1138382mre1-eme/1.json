@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "name": "1st Quartz - Tariff 93, Residential Time of Use (TasNetworks)",
+  "provider": "1st Energy",
+  "regions": [
+    "AU-TAS"
+  ],
+  "effective_from": "2026-07-07",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "1st-energy/1st-energy-1st1138382mre1-eme-export",
+  "bands": [
+    {
+      "name": "Off Peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": "07:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off Peak": "0.154",
+        "Peak": "0.328",
+        "Peak 2": "0.328"
+      },
+      "standing": "1.566"
+    }
+  }
+}

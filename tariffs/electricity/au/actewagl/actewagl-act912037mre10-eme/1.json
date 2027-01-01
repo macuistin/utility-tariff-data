@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "Smart Saver plan time-of-use (Evoenergy)",
+  "provider": "ActewAGL",
+  "regions": [
+    "AU-ACT"
+  ],
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2026-11-11",
+  "effective_to": "2027-07-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "actewagl/actewagl-act912037mre10-eme-export",
+  "bands": [
+    {
+      "name": "Shoulder"
+    },
+    {
+      "hours": "17:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "11:00-15:00",
+      "name": "Off-peak"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Shoulder 2"
+    },
+    {
+      "hours": "07:00-09:00",
+      "name": "Peak 2"
+    },
+    {
+      "hours": "09:00-11:00",
+      "name": "Shoulder 3"
+    },
+    {
+      "hours": "15:00-17:00",
+      "name": "Shoulder 4"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-peak": "0.09",
+        "Peak": "0.3264",
+        "Peak 2": "0.3264",
+        "Shoulder": "0.24",
+        "Shoulder 2": "0.24",
+        "Shoulder 3": "0.24",
+        "Shoulder 4": "0.24"
+      },
+      "standing": "0.92"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "name": "Sumo Summer Saver (SA Power Networks)",
+  "provider": "Sumo",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "effective_from": "2026-12-16",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "00:00-06:00",
+      "name": "Off peak"
+    },
+    {
+      "hours": "10:00-16:00",
+      "name": "Solar sponge"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off peak": "0.2336",
+        "Peak": "0.4035",
+        "Peak 2": "0.4035",
+        "Solar sponge": "0.1223"
+      },
+      "standing": "1.3078"
+    }
+  }
+}

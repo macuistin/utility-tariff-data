@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "The Free 4 Plan - OCT2026 (Citipower)",
+  "provider": "OVO Energy",
+  "regions": [
+    "AU-VIC"
+  ],
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2026-09-30",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "ovo-energy/ovo-energy-ovo803488mr-vec-export",
+  "bands": [
+    {
+      "name": "Tariff 1"
+    },
+    {
+      "hours": "15:00-00:00",
+      "name": "Tariff 1 2"
+    },
+    {
+      "hours": "11:00-15:00",
+      "name": "Tariff 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Tariff 1": "0.2454",
+        "Tariff 1 2": "0.2454",
+        "Tariff 2": "0"
+      },
+      "standing": "1.1453"
+    }
+  }
+}

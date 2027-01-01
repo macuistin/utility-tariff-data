@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "name": "The Free 4 Plan (SA Power Networks)",
+  "provider": "OVO Energy",
+  "timezone": "Australia/Adelaide",
+  "regions": [
+    "AU-SA"
+  ],
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "export": "ovo-energy/ovo-energy-ovo704476mre26-eme-export",
+  "bands": [
+    {
+      "name": "Peak"
+    },
+    {
+      "hours": "00:00-06:00",
+      "name": "Off-Peak"
+    },
+    {
+      "hours": "06:00-10:00",
+      "name": "Peak 2"
+    },
+    {
+      "hours": "11:00-15:00",
+      "name": "Shoulder 1"
+    },
+    {
+      "hours": "10:00-11:00",
+      "name": "Solar Sponge"
+    },
+    {
+      "hours": "15:00-16:00",
+      "name": "Solar Sponge 2"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Off-Peak": "0.2959",
+        "Peak": "0.5111",
+        "Peak 2": "0.5111",
+        "Shoulder 1": "0",
+        "Solar Sponge": "0.1549",
+        "Solar Sponge 2": "0.1549"
+      },
+      "standing": "1.8817"
+    }
+  }
+}

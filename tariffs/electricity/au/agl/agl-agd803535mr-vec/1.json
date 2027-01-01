@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "name": "Residential Three for Free (United Energy)",
+  "provider": "AGL",
+  "regions": [
+    "AU-VIC"
+  ],
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2026-09-30",
+  "effective_to": "2027-06-29",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "charges": {
+          "kind": "tax",
+          "mode": "added",
+          "name": "GST",
+          "of": {
+            "kind": "sum",
+            "of": {
+              "energy": {
+                "kind": "sum",
+                "of": {
+                  "energy1": {
+                    "bands": [
+                      "Off-peak",
+                      "Off-peak 2"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.2206"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy2": {
+                    "bands": [
+                      "Free usage period"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0",
+                        "upto_kwh": "24"
+                      },
+                      "step2": {
+                        "from_kwh": "24",
+                        "price": "0.1762"
+                      }
+                    },
+                    "kind": "tiered_energy",
+                    "limits": "day"
+                  },
+                  "energy3": {
+                    "bands": [
+                      "Solar soak"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.1762"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  },
+                  "energy4": {
+                    "bands": [
+                      "Peak"
+                    ],
+                    "blocks": {
+                      "step1": {
+                        "from_kwh": "0",
+                        "price": "0.3859"
+                      }
+                    },
+                    "kind": "tiered_energy"
+                  }
+                }
+              },
+              "standing": {
+                "kind": "per_day"
+              }
+            }
+          },
+          "percent": "$country.vat_percent"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Off-peak"
+    },
+    {
+      "hours": "16:00-21:00",
+      "name": "Peak"
+    },
+    {
+      "hours": "21:00-00:00",
+      "name": "Off-peak 2"
+    },
+    {
+      "hours": "11:00-14:00",
+      "name": "Free usage period"
+    },
+    {
+      "hours": "14:00-16:00",
+      "name": "Solar soak"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Free usage period": "0",
+        "Off-peak": "0.2206",
+        "Off-peak 2": "0.2206",
+        "Peak": "0.3859",
+        "Solar soak": "0.1762"
+      },
+      "standing": "1.072"
+    }
+  }
+}

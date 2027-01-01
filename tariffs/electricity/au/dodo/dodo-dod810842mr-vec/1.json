@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Real Deal - Single Rate (AusNet Services (electricity))",
+  "provider": "Dodo Power & Gas",
+  "regions": [
+    "AU-VIC"
+  ],
+  "effective_from": "2026-10-16",
+  "source": {
+    "id": "sf2a85e91fb",
+    "url": "https://powercompare.org/country/au/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Base"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Base": "0.261756"
+      },
+      "standing": "0.532293"
+    }
+  }
+}
