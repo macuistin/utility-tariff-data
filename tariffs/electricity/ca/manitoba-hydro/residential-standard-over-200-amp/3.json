@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "name": "Residential standard, over 200 amp",
+  "provider": "Manitoba Hydro",
+  "timezone": "America/Winnipeg",
+  "regions": [
+    "CA-MB"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l2b80949242",
+    "url": "https://powercompare.org/country/ca/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "GST",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "basic": {
+            "amount": "20.44",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          },
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          }
+        }
+      },
+      "percent": "5"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.10355"
+      },
+      "standing": "0"
+    }
+  }
+}

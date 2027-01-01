@@ -1,4 +1,4 @@
-Last updated: 2026-12-16
+Last updated: 2027-01-01
 
 # Canada: electricity tariff status
 
@@ -13,8 +13,8 @@ Last updated: 2026-12-16
 | BC Hydro | Residential tiered (schedule 1101) | import | Current | 2026-11-30 | open | 1 | 2026-11-30 | l719cfbbbbe |
 | Hydro-Québec | Domestic Rate D | import | Current | 2026-04-01 | open | 2 | 2026-12-02 | l52077af3d8 |
 | Hydro-Québec | Domestic Rate Flex D | import | Current | 2026-04-01 | open | 1 | 2026-04-01 | s5698070967 |
-| Manitoba Hydro | Residential standard, up to 200 amp | import | Current | 2026-01-01 | open | 2 | 2026-11-29 | l2b80949242 |
-| Manitoba Hydro | Residential standard, over 200 amp | import | Current | 2026-01-01 | open | 2 | 2026-11-29 | l2b80949242 |
+| Manitoba Hydro | Residential standard, up to 200 amp | import | Current | 2026-01-01 | open | 3 | 2027-01-01 | l2b80949242 |
+| Manitoba Hydro | Residential standard, over 200 amp | import | Current | 2026-01-01 | open | 3 | 2027-01-01 | l2b80949242 |
 | NB Power | Residential, rural or seasonal | import | Current | 2026-04-14 | open | 2 | 2026-12-02 | l664ad30277 |
 | NB Power | Residential, urban | import | Current | 2026-04-14 | open | 2 | 2026-12-02 | l664ad30277 |
 | Toronto Hydro | Residential tiered (Regulated Price Plan) | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | l406b1cae54 |
