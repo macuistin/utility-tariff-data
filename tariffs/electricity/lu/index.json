@@ -53,6 +53,14 @@
             "1": {
               "checksum": "sha256:6b330c76c906d1ea5b1f1c300198327b32c2655b4c96816c9327cee547c056d3",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01",
+              "requires": [
+                "smart_meter"
+              ]
+            },
+            "2": {
+              "checksum": "sha256:6ceb967e516a618427ae1246de7eb0b2ac84c4beb35713b8cec6cef985241044",
+              "effective_from": "2027-01-01",
               "effective_to": null,
               "requires": [
                 "smart_meter"

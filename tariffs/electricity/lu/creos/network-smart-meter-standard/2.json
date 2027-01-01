@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "name": "Network, smart meter, standard client (no overshoot supplement)",
+  "provider": "Creos, Diekirch, Ettelbruck and Sudstroum",
+  "component": "network",
+  "requires": [
+    "smart_meter"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s735437ccf6",
+    "url": "https://powercompare.org/country/lu/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "100kw": {
+      "label": "Reference power 100 kW",
+      "rates": {
+        "All day": "0.0541"
+      },
+      "standing": "4.843726"
+    },
+    "12kw": {
+      "label": "Reference power 12 kW",
+      "rates": {
+        "All day": "0.0541"
+      },
+      "standing": "0.678247"
+    },
+    "17kw": {
+      "label": "Reference power 17 kW",
+      "rates": {
+        "All day": "0.0541"
+      },
+      "standing": "0.914959"
+    },
+    "27kw": {
+      "label": "Reference power 27 kW",
+      "rates": {
+        "All day": "0.0541"
+      },
+      "standing": "1.388384"
+    },
+    "3kw": {
+      "label": "Reference power 3 kW",
+      "rates": {
+        "All day": "0.0541"
+      },
+      "standing": "0.252164"
+    },
+    "43kw": {
+      "label": "Reference power 43 kW",
+      "rates": {
+        "All day": "0.0541"
+      },
+      "standing": "2.145534"
+    },
+    "70kw": {
+      "label": "Reference power 70 kW",
+      "rates": {
+        "All day": "0.0541"
+      },
+      "standing": "3.423781"
+    },
+    "7kw": {
+      "label": "Reference power 7 kW",
+      "rates": {
+        "All day": "0.0541"
+      },
+      "standing": "0.441534"
+    }
+  }
+}

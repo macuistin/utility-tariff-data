@@ -555,7 +555,7 @@
     },
     "LU": {
       "availability": "partial",
-      "checksum": "sha256:1b2b7cdea974a55c42d5c374f4ed52e1b696613a936fd59fea3b9cd4f2170dab",
+      "checksum": "sha256:4fb244af93b6ab1df72c1c6aefccdf20bc6cb7ce4c6f51fbcbbaa5d430e11920",
       "path": "lu/index.json",
       "providers": 1,
       "reason": "Only the network tariff for households with a smart meter, which the regulator sets for the whole country (Creos, Diekirch, Ettelbruck and Sudstroum apply it alike): the fixed fee by reference power (3 to 100 kW) and the volumetric fee. It holds no energy price, so pair it with a supplier's plan, and none is held yet. The supplement on the kWh above the reference power needs the load in each quarter hour, so it is not held and the plan understates the bill of a customer who often draws more than the reference power. The VAT rate of 8% is not confirmed from the tax authority. The storage heating variant, analogue meters and generation sites are not held.",
@@ -891,7 +891,7 @@
     },
     "US": {
       "availability": "partial",
-      "checksum": "sha256:72554409caed007b8c890d9964904b2f394e0343a217159af110f9a177545f89",
+      "checksum": "sha256:851254d9618c82d21d153487d0b3b906786386a253468d389f0b3055ea416b27",
       "path": "us/index.json",
       "providers": 181,
       "reason": "Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. In Ohio the fixed-price offers of the certified suppliers are held too, for the supply part of the bill only. The delivery part is its own tariff, for every large Ohio utility but Duke Energy Ohio. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.",
