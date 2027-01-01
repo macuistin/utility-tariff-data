@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Strom Standard HH",
+  "provider": "N-ERGIE Aktiengesellschaft",
+  "regions": [
+    "DE-BY"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lb3b3fa7916",
+    "url": "https://powercompare.org/country/de/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "0.3757"
+      },
+      "standing": "0.588055"
+    }
+  }
+}

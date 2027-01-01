@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "name": "Ges Furnizare household offer",
+  "provider": "Ges Furnizare",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s21e1302c9e",
+    "url": "https://powercompare.org/country/ro/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "delgaz": {
+      "label": "Delgaz Grid",
+      "rates": {
+        "All day": "1.87166"
+      },
+      "standing": "0"
+    },
+    "deo": {
+      "label": "Distribuție Energie Oltenia",
+      "rates": {
+        "All day": "1.81748"
+      },
+      "standing": "0"
+    },
+    "rer": {
+      "label": "Rețele Electrice România",
+      "rates": {
+        "All day": "1.80984"
+      },
+      "standing": "0"
+    }
+  }
+}

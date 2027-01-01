@@ -245,7 +245,7 @@
     },
     "DE": {
       "availability": "partial",
-      "checksum": "sha256:b26c30da141d40d8fdcbe7350fe83a1275f9bf7b96c0d81f5050e773ed6b51bb",
+      "checksum": "sha256:3233eb8c5544a3c2afe754112d4235a876c6cba5525e83d3f4cd284a7e098e05",
       "complete_bill": true,
       "path": "de/index.json",
       "providers": 40,
@@ -258,7 +258,7 @@
     },
     "DK": {
       "availability": "partial",
-      "checksum": "sha256:f8f1eddcf3811343ad484c69e60d1a4e6c137c2e60b4933fb7ac3828e853fee1",
+      "checksum": "sha256:96fa15a7323c91a6193faf5de9dc0e0087c348b3f631c9d85be683da6295d69e",
       "path": "dk/index.json",
       "providers": 45,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.",
@@ -735,12 +735,12 @@
     },
     "RO": {
       "availability": "partial",
-      "checksum": "sha256:9bd23802036482d121d924430c4114a72966ca6c1da49e0ffb7763fcee29c269",
+      "checksum": "sha256:486deb0ed536754a4a3984606257f79efa6a863880e24c8b1ad161c9b37c6370",
       "complete_bill": true,
       "path": "ro/index.json",
-      "providers": 43,
+      "providers": 45,
       "reason": "The household offers that suppliers file with the regulator's comparison site, at one price all day, and the universal service offer of Electrica Furnizare from its own document. Each holds a whole bill for the four distribution areas: the energy price, the transport, system services and low voltage distribution tariffs, green certificates, cogeneration, excise, the supplier's fixed charge a day, a service charge the offer comes with, and VAT. The comparison site leaves out the contract for difference contribution, about 0.0001 lei per kWh. A county is not mapped to its area, so the area is picked by its distribution operator. Not held: time-of-use offers (the site lists none for homes), offers for homes that sell their own solar, offers for a part of a distribution area, offers paid a year ahead, and a gift of kWh on the first bill.",
-      "tariffs": 76
+      "tariffs": 85
     },
     "RS": {
       "availability": "partial",

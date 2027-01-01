@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "name": "CASNIC01",
+  "provider": "Digi Romania",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s21e1302c9e",
+    "url": "https://powercompare.org/country/ro/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": false
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "deer": {
+      "label": "Distribuție Energie Electrică România",
+      "rates": {
+        "All day": "1.3281"
+      },
+      "standing": "0.2"
+    },
+    "delgaz": {
+      "label": "Delgaz Grid",
+      "rates": {
+        "All day": "1.36596"
+      },
+      "standing": "0.2"
+    },
+    "deo": {
+      "label": "Distribuție Energie Oltenia",
+      "rates": {
+        "All day": "1.31178"
+      },
+      "standing": "0.2"
+    },
+    "rer": {
+      "label": "Rețele Electrice România",
+      "rates": {
+        "All day": "1.30414"
+      },
+      "standing": "0.2"
+    }
+  }
+}

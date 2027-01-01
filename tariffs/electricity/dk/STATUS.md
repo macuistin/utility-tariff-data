@@ -5,7 +5,7 @@ Last updated: 2027-01-01
 [All countries](../STATUS.md)
 
 - Coverage: partial. Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.
-- Held: 45 providers and 69 tariffs. 58 current, 0 upcoming, 11 ended, as of the date above.
+- Held: 45 providers and 69 tariffs. 55 current, 0 upcoming, 14 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ Last updated: 2027-01-01
 | Dinel A/S | Nettarif C (TCL>100_02), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
 | Elektrus A/S | Nettarif C (6000091), with Energinet charges, tax and subscriptions | import | Current | 2026-11-01 | open | 3 | 2027-01-01 | l06c3f40920 |
 | Elnet Midt A/S | Nettarif C (T3001), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
-| Elnet Midt A/S | Nettarif C (T3002), with Energinet charges, tax and subscriptions | import | Current | 2023-07-01 | open | 2 | 2026-05-01 | l06c3f40920 |
+| Elnet Midt A/S | Nettarif C (T3002), with Energinet charges, tax and subscriptions | import | Ended | 2023-07-01 | 2027-01-01 | 2 | 2026-05-01 | l06c3f40920 |
 | Energi Fyn Handel | KvartalsEl | import | Current | 2020-12-18 | open | 1 | 2020-12-18 | l7fe47150fc |
 | Energi Fyn Handel | KvartalsEl | import | Current | 2025-08-01 | open | 1 | 2025-08-01 | l7fe47150fc |
 | Energi Viborg | Dit El | import | Ended | 2026-10-01 | 2027-01-01 | 2 | 2026-12-31 | l7fe47150fc |
@@ -75,6 +75,6 @@ Last updated: 2027-01-01
 | Veksel A/S | Nettarif C (NT-10), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
 | Verdo Go Green | Fast kvartalspris | import | Ended | 2026-10-01 | 2027-01-01 | 2 | 2026-12-31 | l7fe47150fc |
 | Verdo Go Green | Fast kvartalspris Bolig2 | import | Ended | 2026-10-01 | 2027-01-01 | 2 | 2026-12-31 | l7fe47150fc |
-| Vores Elnet A/S | Nettarif C (TNT1009), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | l06c3f40920 |
-| Vores Elnet A/S | Nettarif C (TNT1011), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 2 | 2026-12-02 | l06c3f40920 |
+| Vores Elnet A/S | Nettarif C (TNT1009), with Energinet charges, tax and subscriptions | import | Ended | 2026-10-01 | 2027-01-01 | 2 | 2026-12-02 | l06c3f40920 |
+| Vores Elnet A/S | Nettarif C (TNT1011), with Energinet charges, tax and subscriptions | import | Ended | 2026-10-01 | 2027-01-01 | 2 | 2026-12-02 | l06c3f40920 |
 | Zeanet A/S | Nettarif C (43110), with Energinet charges, tax and subscriptions | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | l06c3f40920 |

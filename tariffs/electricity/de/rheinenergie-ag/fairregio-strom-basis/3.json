@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "FairRegio Strom basis",
+  "provider": "RheinEnergie AG",
+  "regions": [
+    "DE-NW"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lb3b3fa7916",
+    "url": "https://powercompare.org/country/de/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "0.3488"
+      },
+      "standing": "0.759808"
+    }
+  }
+}

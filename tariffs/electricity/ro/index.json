@@ -151,6 +151,11 @@
             "1": {
               "checksum": "sha256:191e191358be090a220acd46caca04b2e62f6b1807da03d9ff70c4ea3866bcb3",
               "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e2538870a12ec6539865238b5ab2d601faab3e970cfb0522659835221ea7bdd7",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -255,6 +260,46 @@
     "eft-power": {
       "name": "EFT Power",
       "tariffs": {
+        "clientii-casnici-jtb": {
+          "name": "CLIENTII CASNICI JTB",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:aa06acfbf41a43078fbb60f6cbd7bfea47c25761f369d5abc2a7b97dd3c8b559",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "clientii-casnici-jtd": {
+          "name": "CLIENTII CASNICI JTD",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7bb2d2992d474aa6187516cf59e47b64913b9a695d7302c1ab110b0e07b23e16",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "clientii-casnici-jtm": {
+          "name": "CLIENTII CASNICI JTM",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0a496f08845964f87d2dafcd7e0380811a5b107e9f3392a7915df5c419dafc63",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "clientii-casnici-jto": {
+          "name": "CLIENTII CASNICI JTO",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7617fc93f001ad3c6798bdf60b66222ad0338d10132beb5a6d6cc9e1e3b5ba61",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "eft-power-household-offer": {
           "name": "EFT Power household offer",
           "revisions": {
@@ -277,6 +322,16 @@
       "name": "Electrica Furnizare",
       "supplier_page": "https://www.electricafurnizare.ro/preturi-si-tarife/oferte-piata-concurentiala/",
       "tariffs": {
+        "electrica-verde-protect-clienti-noi": {
+          "name": "Electrica Verde Protect clienti noi",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a58f14fe04f598fe9212b0e3b69e8df99312a3ebee8927aa1b469063c31d592f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "mobil-30": {
           "name": "Mobil 30",
           "revisions": {
@@ -317,6 +372,36 @@
             },
             "2": {
               "checksum": "sha256:1473f492eaff7b4754c56da4b4243068af953b22c7dde7838d95831789a05e90",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "em-power": {
+      "name": "EM Power",
+      "tariffs": {
+        "casnic-12luni": {
+          "name": "casnic 12luni",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cc867786512d8eb4320693cb0f2484b3c45e94cf665e1d0bae27ae3e9908f534",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "energy-core-development": {
+      "name": "Energy Core Development",
+      "tariffs": {
+        "core-residential": {
+          "name": "CORE RESIDENTIAL",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7b8fce6d896c696805d875180c45f6a07ef0094dc54c93943085138420653abd",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -373,6 +458,11 @@
             "1": {
               "checksum": "sha256:55e055767b3481cdca778d09cf29b805bff084a6d427c7bc2e9c81bf57267e99",
               "effective_from": "2026-12-17",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:52044fb714c0d009f69493b09e5a153b58598bc03ebbced608548434ecc49ce6",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -383,6 +473,11 @@
             "1": {
               "checksum": "sha256:65b70be990be266786df05afa07d363afd18233ea6f7686fe10e9461df9a0ef8",
               "effective_from": "2026-12-17",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:604ff20143d0b65fd3cd88a53422618fb3119df26bfe7d61ce4429f9369cc27b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -393,6 +488,11 @@
             "1": {
               "checksum": "sha256:994c82577fc49a8ca4118759b4515f7f80e19d84baa47ecccdcaee99df04385f",
               "effective_from": "2026-12-18",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:686b96b18b5e87a4bf286581d3b50f9068e7bd7c6dec3be4e707d5234be51dd1",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -403,6 +503,11 @@
             "1": {
               "checksum": "sha256:b799abcd4fe9bdec0dbaa50ebcfe44c91945cc6cf7b8781065cfec6cbb035618",
               "effective_from": "2026-12-17",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:c5169a0033c61a734008eb3561e1138d3d049291e1afdf13a9f0686be83ad096",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -483,6 +588,11 @@
             "1": {
               "checksum": "sha256:b58ca7721e9b9bc4bc2b80c6ef859ff15c852a4c4b2f28ba9d939d6f3ef4c561",
               "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:adf1149d300b784718d27f681cad5260e24972dca654aa18058ebfe24eabeb73",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -498,6 +608,11 @@
             "1": {
               "checksum": "sha256:099c405cdac90f53b1fcac9079b8b15fc9a427588264a5aec6f456a4213334a2",
               "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:91c53dc25b8dd7753051618ed9b7cb75473402b14a70f94c3ff28c8339dca86c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -508,6 +623,11 @@
             "1": {
               "checksum": "sha256:77084674b52577a874dd50e85fcb95ae910ca0a23772c9f3a41265a021368282",
               "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:566b994c7b7726ebe2fabd0d5b79d593bed2b901cbd5ed3a0a68282bb7a9c995",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -555,6 +675,11 @@
             "1": {
               "checksum": "sha256:28790c003ca2491f3f75cf832d7767c7db14080bda4fdd0dfc3f58018c6932a2",
               "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:eda680d39e45ea27837d562e8d1a06c603349a6bea42b77d0b1e3f382263e87b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -570,6 +695,11 @@
             "1": {
               "checksum": "sha256:62c12c6fc498b5ebd45c11db662bf606b429a4d380fc3e356e7d7e8c6237f040",
               "effective_from": "2026-12-29",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:41cb199632b254eccf4c8427a63c3a5ae2235f488c2a5cb1d3550101e3d6c0be",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -685,6 +815,11 @@
             "1": {
               "checksum": "sha256:4c88011a21477b4bb0987e409385337a46d76edbc931621152382f267f90e092",
               "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:65b2a2e35d23967bd022a706370e7974e318ddaa81972f929afcd7b1a83c2ab2",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -695,6 +830,11 @@
             "1": {
               "checksum": "sha256:f32d3028979160ee8b05d89e4ab7bde7f384a180c8f8d060d61fb2428bb43cc6",
               "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:ff832372792f76c0362826b3fe0ea251a21dea18fbf184d1a8a9b9d030d191da",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -834,12 +974,27 @@
     "omv-petrom": {
       "name": "OMV Petrom",
       "tariffs": {
+        "energie-electrica-casnic-0": {
+          "name": "energie electrica casnic 0",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:48f6e334c3663bf4509924179e42a092f625de9554dcd5c48c2125e481586b6f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "omv-petrom-household-offer": {
           "name": "OMV Petrom household offer",
           "revisions": {
             "1": {
               "checksum": "sha256:161703cb462fc56d70fd98b0d8c5522512d91e8654922d7dfc4c6d33986fb861",
               "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:252b9f8045c0b2237970b969644df1113bd143036cc3c2eea8adb7488c22c9cc",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -850,6 +1005,11 @@
             "1": {
               "checksum": "sha256:a99ce24bb498cd0bce83bb4a8e8114488831b05271b7da11ab1ae946f0b89df8",
               "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:5bebad2ec4b7c9b635971942d70a5bf800633ce2c463c9d261dd1f2e10e8fc14",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -899,6 +1059,16 @@
     "ppc-energie": {
       "name": "PPC Energie",
       "tariffs": {
+        "ppc-dobrogrea-universal-service": {
+          "name": "PPC Dobrogrea, universal service",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6988d31e4355508db49c65a21441e3a95c1f4a667968bef04ee22ef42c9f8261",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "ppc-fix": {
           "name": "PPC Fix",
           "revisions": {
@@ -969,6 +1139,11 @@
             "1": {
               "checksum": "sha256:98083cf2e5a563a1ced2db74545a6b0ece2121e0b441b966e530095a720a1a87",
               "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:b910f6147dc235566eacf33f2bbc397670194f4e343054c6ff745d3960f8197d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1032,6 +1207,11 @@
             "1": {
               "checksum": "sha256:3d68c3a1662d66b3c17e48f89144141e7dc88880bc7535ca87017c37c232be7b",
               "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:ca9f4dbd025f9e5991d1559640e92bac7f403b25442e402d79dc26723add2011",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1042,6 +1222,11 @@
             "1": {
               "checksum": "sha256:cd6f1ba7f4ae432732e3284810b6ded0e9f2ea9c732791d89142ce4784557baf",
               "effective_from": "2026-12-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:7b66c1076840a33c9bb2fa4cee3dfcd6ce3ab10f842458456cd212aedb4a2b6c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }

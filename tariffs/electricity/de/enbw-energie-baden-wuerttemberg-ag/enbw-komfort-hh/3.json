@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "EnBW Komfort HH",
+  "provider": "EnBW Energie Baden-Württemberg AG",
+  "regions": [
+    "DE-BW"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "lb3b3fa7916",
+    "url": "https://powercompare.org/country/de/electricity/"
+  },
+  "bands": [
+    {
+      "name": "Single rate"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "Single rate": "0.3438"
+      },
+      "standing": "0.560877"
+    }
+  }
+}
