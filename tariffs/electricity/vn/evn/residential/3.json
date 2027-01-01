@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "Residential tariff, Decision 2892/QD-BCT",
+  "provider": "Vietnam Electricity (EVN)",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "la751155828",
+    "url": "https://powercompare.org/country/vn/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "blocks": {
+          "block_1": {
+            "from_kwh": "0",
+            "price": "1901",
+            "upto_kwh": "100"
+          },
+          "block_2": {
+            "from_kwh": "100",
+            "price": "2289",
+            "upto_kwh": "200"
+          },
+          "block_3": {
+            "from_kwh": "200",
+            "price": "2894",
+            "upto_kwh": "400"
+          },
+          "block_4": {
+            "from_kwh": "400",
+            "price": "3456",
+            "upto_kwh": "700"
+          },
+          "block_5": {
+            "from_kwh": "700",
+            "price": "3844"
+          }
+        },
+        "kind": "tiered_energy",
+        "limits": "month"
+      },
+      "percent": "10"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1901"
+      },
+      "standing": "0"
+    }
+  }
+}

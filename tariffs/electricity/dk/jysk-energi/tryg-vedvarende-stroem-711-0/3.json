@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Tryg Vedvarende Strøm",
+  "provider": "Jysk Energi",
+  "component": "supply",
+  "effective_from": "2027-01-15",
+  "effective_to": "2027-01-16",
+  "source": {
+    "id": "l7fe47150fc",
+    "url": "https://powercompare.org/country/dk/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "1.296"
+      },
+      "standing": "1.288767"
+    }
+  }
+}

@@ -56,10 +56,10 @@
     },
     "AU": {
       "availability": "partial",
-      "checksum": "sha256:ba353071de8d50a5119759f17ae348fe17f81fb85b698c81e24c557e19d4edc1",
+      "checksum": "sha256:9624bd96e3dba53d06ec0994fe2f5fbac1dad98ca27a0825dbd715b03a5f0f1d",
       "path": "au/index.json",
       "providers": 27,
-      "reason": "Retailer plans. Each sync adds a flat and a time of use plan for the retailers and networks that lack one. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped, and so are plans for a group or for a home with a car, a battery or solar. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.",
+      "reason": "Retailer plans. Each sync adds a flat plan, a time of use plan and a plan with free hours for the retailers and networks that lack one. Plans with seasonal prices or demand charges are skipped, and so are plans for a group or for a home with a car, a battery or solar. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.",
       "tariffs": 394
     },
     "AZ": {
@@ -258,7 +258,7 @@
     },
     "DK": {
       "availability": "partial",
-      "checksum": "sha256:72b8e61bdb6c56634c53852094625650bcadda1e1ca50791dc0d35789f51f2ed",
+      "checksum": "sha256:f8f1eddcf3811343ad484c69e60d1a4e6c137c2e60b4933fb7ac3828e853fee1",
       "path": "dk/index.json",
       "providers": 45,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.",
@@ -921,7 +921,7 @@
     },
     "VN": {
       "availability": "partial",
-      "checksum": "sha256:bc53c8d15b90bdb389475237ec76763c9c53bcf02fb6b77f480204bcc08a20b7",
+      "checksum": "sha256:41a33e3e93826f7358295287e192c4f1588f0466726e05a920d9b7316673a840",
       "complete_bill": true,
       "path": "vn/index.json",
       "providers": 1,

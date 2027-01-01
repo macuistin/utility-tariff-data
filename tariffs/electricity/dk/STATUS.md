@@ -5,18 +5,18 @@ Last updated: 2027-01-01
 [All countries](../STATUS.md)
 
 - Coverage: partial. Two kinds of plan are held, and a bill needs one of each. The network companies' plans hold the grid charge, Energinet's transmission and system charges, the electricity tax and both subscriptions, but no energy price. The suppliers' plans hold only the supply price and the supplier's subscription, and only fixed-price products, not spot products. So a bill priced from one plan is not a real bill.
-- Held: 45 providers and 69 tariffs. 49 current, 0 upcoming, 20 ended, as of the date above.
+- Held: 45 providers and 69 tariffs. 58 current, 0 upcoming, 11 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Andel Energi | FastEnergi 12 | import | Ended | 2026-11-20 | 2026-12-17 | 4 | 2026-12-11 | l7fe47150fc |
 | Andel Energi | FastEnergi 6 | import | Ended | 2026-11-20 | 2026-12-17 | 4 | 2026-12-11 | l7fe47150fc |
 | Andel Energi | MånedsEnergi | import | Ended | 2026-11-01 | 2027-01-01 | 3 | 2026-12-31 | l7fe47150fc |
-| AURA | AURA FastEl | import | Ended | 2026-10-01 | 2027-01-01 | 2 | 2026-12-31 | l7fe47150fc |
-| AURA | AURA FastEl | import | Ended | 2026-10-01 | 2027-01-01 | 2 | 2026-12-31 | l7fe47150fc |
-| AURA | AURA FastEl Rabat 500 kr. | import | Ended | 2026-10-01 | 2027-01-01 | 2 | 2026-12-31 | l7fe47150fc |
-| AURA | AURA FastEl Rabat 500 kr | import | Ended | 2026-10-01 | 2027-01-01 | 2 | 2026-12-31 | l7fe47150fc |
-| Bornholms Energi | MånedsEnergi | import | Ended | 2026-11-01 | 2027-01-01 | 3 | 2026-12-31 | l7fe47150fc |
+| AURA | AURA FastEl | import | Current | 2026-10-01 | 2027-04-01 | 3 | 2027-01-01 | l7fe47150fc |
+| AURA | AURA FastEl | import | Current | 2026-10-01 | 2027-04-01 | 3 | 2027-01-01 | l7fe47150fc |
+| AURA | AURA FastEl Rabat 500 kr. | import | Current | 2026-10-01 | 2027-04-01 | 3 | 2027-01-01 | l7fe47150fc |
+| AURA | AURA FastEl Rabat 500 kr | import | Current | 2026-10-01 | 2027-04-01 | 3 | 2027-01-01 | l7fe47150fc |
+| Bornholms Energi | MånedsEnergi | import | Current | 2026-11-01 | 2027-02-01 | 4 | 2027-01-01 | l7fe47150fc |
 | Cerius A/S | Nettarif C (30TR_C_ET), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
 | Dansk Strøm | Fast + Rabat | import | Current | 2026-10-22 | 2029-11-02 | 2 | 2026-10-22 | l7fe47150fc |
 | Dinel A/S | Nettarif C (TCL>100_02), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
@@ -38,7 +38,7 @@ Last updated: 2027-01-01
 | Hammel Elforsyning Net A/S | Nettarif C (C-Tarif), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
 | Jysk Energi | Fast Grøn Strøm | import | Current | 2026-10-01 | 2027-04-01 | 3 | 2026-12-21 | l7fe47150fc |
 | Jysk Energi | Fast Strøm | import | Current | 2026-10-01 | 2027-04-01 | 3 | 2026-12-21 | l7fe47150fc |
-| Jysk Energi | Tryg Vedvarende Strøm | import | Current | 2026-11-04 | 2027-01-15 | 2 | 2026-12-31 | l7fe47150fc |
+| Jysk Energi | Tryg Vedvarende Strøm | import | Current | 2026-11-04 | 2027-01-16 | 3 | 2026-12-31 | l7fe47150fc |
 | Konstant Net A/S - 151 | Nettarif C (C_FBTNTR_B), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
 | Konstant Net A/S - 245 | Nettarif C (C_FBTNTR_B), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
 | L-Net A/S | Nettarif C (3000), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
@@ -51,14 +51,14 @@ Last updated: 2027-01-01
 | Netselskabet Elværk A/S | Nettarif C (5NCFF), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
 | NOE Net A/S | Nettarif C (30030), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
 | Nord Energi Net A/S | Nettarif C (TAC), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
-| Norlys Energi | FastEl 1 år | import | Current | 2026-01-01 | 2027-12-31 | 2 | 2026-12-31 | l7fe47150fc |
-| Norlys Energi | MånedsEl | import | Ended | 2026-11-01 | 2027-01-01 | 3 | 2026-12-31 | l7fe47150fc |
+| Norlys Energi | FastEl 1 år | import | Current | 2026-01-01 | 2028-01-01 | 3 | 2026-12-31 | l7fe47150fc |
+| Norlys Energi | MånedsEl | import | Current | 2026-11-01 | 2027-02-01 | 4 | 2027-01-01 | l7fe47150fc |
 | NRGi Elhandel | NRGi Fast | import | Current | 2025-02-01 | 2027-08-01 | 2 | 2025-02-01 | l7fe47150fc |
 | NRGi Elhandel | NRGi Kvartal | import | Current | 2025-11-08 | 2027-11-13 | 3 | 2026-12-11 | l7fe47150fc |
 | NRGi Elhandel | NRGi Kvartal med klima | import | Current | 2025-11-07 | 2027-04-10 | 4 | 2026-12-11 | l7fe47150fc |
-| Ørsted Erhverv | Fast MånedsEl +Vind | import | Ended | 2026-11-01 | 2027-01-01 | 3 | 2026-12-31 | l7fe47150fc |
-| Ørsted Erhverv | Flexpris | import | Ended | 2026-11-01 | 2027-01-01 | 3 | 2026-12-31 | l7fe47150fc |
-| OK | OK El Fastpris | import | Ended | 2026-11-23 | 2026-12-29 | 5 | 2026-12-28 | l7fe47150fc |
+| Ørsted Erhverv | Fast MånedsEl +Vind | import | Current | 2026-11-01 | 2027-02-01 | 4 | 2027-01-01 | l7fe47150fc |
+| Ørsted Erhverv | Flexpris | import | Current | 2026-11-01 | 2027-02-01 | 4 | 2027-01-01 | l7fe47150fc |
+| OK | OK El Fastpris | import | Current | 2026-11-23 | 2027-01-05 | 6 | 2027-01-01 | l7fe47150fc |
 | Radius Elnet A/S | Nettarif C (DT_C_01), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
 | RAH Net A/S | Nettarif C (RAH-C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
 | Ravdex A/S | Nettarif C (NT-C), with Energinet charges, tax and subscriptions | import | Current | 2026-10-01 | open | 3 | 2027-01-01 | l06c3f40920 |
