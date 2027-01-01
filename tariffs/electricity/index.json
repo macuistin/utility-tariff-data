@@ -331,7 +331,7 @@
     },
     "FI": {
       "availability": "partial",
-      "checksum": "sha256:6e1070372d1566ab1823aa8c115a0aacaa642007ac20b1e53f6f342e1cc788ed",
+      "checksum": "sha256:e86ae3235f4ae6a7b05f08efc27cdad102ec15c0769657d969aa6c11a1cbbe92",
       "complete_bill": "paired",
       "path": "fi/index.json",
       "providers": 34,
@@ -490,7 +490,7 @@
     },
     "JP": {
       "availability": "partial",
-      "checksum": "sha256:32faef3d18de4b48939bd70203c3d358aa9950aa6674f0681f308879e87867f1",
+      "checksum": "sha256:306c49ca5b2d7aad482b7f1b28ecc03935368772b41a2ff920a6bae803c5ac2a",
       "path": "jp/index.json",
       "providers": 7,
       "reason": "The standard household tariffs (10 to 60 amperes) of Hokuriku Electric Power, which supplies Toyama and Ishikawa, from its price page. Also Rakuten Energy's plans S, M and power, with and without the green option, in the nine supply areas. Prices include consumption tax. The newest monthly fuel cost adjustment and the renewable energy levy are added from the company's own table and notice, so each month's change is a new revision. Also what a home with solar under 10 kW is paid under the feed-in tariff, from the solar industry association's guidebook. What a buyer pays after year ten is not held. A government subsidy in some months is not held. Other regions and suppliers are not held yet: several large utilities refuse automated requests.",
@@ -662,7 +662,7 @@
     },
     "NO": {
       "availability": "partial",
-      "checksum": "sha256:838430c71c99628ee6617fdcadf4d339744cde18bbdb9c49c14e5eb14236c0c5",
+      "checksum": "sha256:502cb1057a33f61605401bce74df17e8587b1e24098cb238aa9058c077c3c9aa",
       "path": "no/index.json",
       "providers": 129,
       "reason": "Two kinds of plan are held, and a bill needs one of each. The suppliers' plans hold the energy price and monthly fee of fixed, variable and hourly spot price contracts, from Forbrukerrådet's price comparison. The grid companies' plans (NVE) hold the grid charge for households: energy by hour on a weekday and at the weekend, a monthly fixed part by the household's own peak in kW (the bill needs the peaks of the month), the electricity tax and VAT, but not another season's price or public holidays. An hourly spot contract is priced on the hourly spot price of its price area plus the supplier's markup. A supplier's plan alone leaves out the grid tariff and the electricity tax, so a bill priced from it is below a real bill. Monthly spot price contracts, Norgespris and surplus buy-back are not held. Prices include 25% VAT; the VAT-free prices of Nordland, Troms and Finnmark are not held.",
@@ -735,7 +735,7 @@
     },
     "RO": {
       "availability": "partial",
-      "checksum": "sha256:e39d3446e112b89447434c1805637e0507635b780ecc751f5649c1aff93e3897",
+      "checksum": "sha256:9bd23802036482d121d924430c4114a72966ca6c1da49e0ffb7763fcee29c269",
       "complete_bill": true,
       "path": "ro/index.json",
       "providers": 43,

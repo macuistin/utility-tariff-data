@@ -29,7 +29,7 @@ Last updated: 2027-01-01
 | EFT Power | EFT Power household offer | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | s21e1302c9e |
 | Electrica Furnizare | Mobil 30 | import | Current | 2026-12-22 | open | 2 | 2027-01-01 | s21e1302c9e |
 | Electrica Furnizare | Stabil 30 | import | Current | 2026-12-22 | open | 2 | 2027-01-01 | s21e1302c9e |
-| Electrica Furnizare | Universal service, households | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | l94dcb417f2 |
+| Electrica Furnizare | Universal service, households | import | Current | 2026-11-01 | open | 2 | 2027-01-01 | s01c49aacec |
 | Energy Distribution Services | Energy Distribution Services household offer | import | Current | 2026-12-03 | open | 2 | 2027-01-01 | s21e1302c9e |
 | Energy Tech Entera | entera SWITCH Client Casnic | import | Current | 2026-12-07 | open | 2 | 2027-01-01 | s21e1302c9e |
 | Engie Romania | Ampero Verde | import | Current | 2026-12-17 | open | 1 | 2026-12-17 | s21e1302c9e |

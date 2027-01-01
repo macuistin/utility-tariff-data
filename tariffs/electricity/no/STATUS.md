@@ -178,7 +178,7 @@ Last updated: 2027-01-01
 | Helgeland Kraft Strøm AS | Spotpris privat | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Helgeland Kraft Strøm AS | Trygg innkjøpspris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Helgeland Kraft Strøm AS | Vannkraft | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
-| Helgeland Kraft Strøm AS | Variabel Kraft | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l413a3c3428 |
+| Helgeland Kraft Strøm AS | Variabel Kraft | import | Current | 2026-11-24 | open | 2 | 2027-01-01 | l413a3c3428 |
 | Helgeland Kraft Strøm AS | Variabel Kraft Sør | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l6038efe539 |
 | Helgeland Kraft Strøm AS | VM-Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Helgeland Kraft Strøm AS | Webspot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
@@ -243,7 +243,7 @@ Last updated: 2027-01-01
 | Kraftriket AS | Solstrøm (surplus) | export | Current | 2026-11-30 | open | 1 | 2026-11-30 | l6038efe539 |
 | Kraftriket AS | Spot Ordinær | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Kraftriket AS | Strøm til lavpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
-| Kraftriket AS | Variabelstrøm | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l6038efe539 |
+| Kraftriket AS | Variabelstrøm | import | Current | 2026-11-24 | open | 2 | 2027-01-01 | l6038efe539 |
 | Kraftriket AS | Varmepumpestrøm | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Kvam Kraftverk AS | Kvam Kraftverk Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | KYSTNETT AS | Nettleie husholdning, Nordland | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l1bfae5b37d |
@@ -290,7 +290,7 @@ Last updated: 2027-01-01
 | NTE Marked AS | Spotpris | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | NTE Marked AS | Spotpris privat individuell  | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | NTE Marked AS | Spotpris privat individuell uten fastbeløp | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
-| NTE Marked AS | Variabel | import | Current | 2026-11-24 | open | 1 | 2026-11-24 | l6038efe539 |
+| NTE Marked AS | Variabel | import | Current | 2026-11-24 | open | 2 | 2027-01-01 | l6038efe539 |
 | Polar Kraft AS | Idrettsstrøm Spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Polar Kraft AS | Luftambulansestrøm spot | import | Current | 2026-11-28 | open | 1 | 2026-11-28 | l6038efe539 |
 | Polar Kraft AS | Polar Fast 5 år | import | Current | 2026-07-02 | open | 1 | 2026-07-02 | l413a3c3428 |

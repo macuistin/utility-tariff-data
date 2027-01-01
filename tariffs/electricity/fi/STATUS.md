@@ -1,4 +1,4 @@
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 # Finland: electricity tariff status
 
@@ -41,11 +41,11 @@ Last updated: 2026-12-31
 | Hehku Energia | Hehku KIINTEÄ 36 kk - Tarjous! Perusmaksu 0€ ensimmäiset 6KK! (over 24 months) | import | Current | 2026-12-22 | open | 1 | 2026-12-22 | s5d2ab16a24 |
 | Hehku Energia | Hehku PÖRSSI - MARGINAALI VAIN 0,26 SNT/KWH JA PERUSMAKSU 0€ ENSIMMÄISET 4 KK! (open-ended) | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | s5d2ab16a24 |
 | Hehku Energia | Hehku Spot (open-ended) | import | Current | 2026-03-04 | open | 1 | 2026-03-04 | s5d2ab16a24 |
-| Helen | Basic Electricity, continuous, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 1 | 2026-12-02 | lf46192489d |
+| Helen | Basic Electricity, continuous, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 2 | 2027-01-01 | lf46192489d |
 | Helen | Fixed-term Basic Electricity, 1 year, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 4 | 2026-12-31 | lf46192489d |
 | Helen | Fixed-term Basic Electricity, 2 years, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 4 | 2026-12-31 | lf46192489d |
 | Helen | Fixed-term Basic Electricity, 6 months, energy and basic fee (supply) | import | Current | 2026-12-02 | open | 2 | 2026-12-15 | lf46192489d |
-| Helen | Markkinahintasähkö (open-ended) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s5d2ab16a24 |
+| Helen | Markkinahintasähkö (open-ended) | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
 | Helen | Pörssisähkö (open-ended) | import | Current | 2025-10-02 | open | 1 | 2025-10-02 | s5d2ab16a24 |
 | Helen | Pörssisähkö (open-ended), new customer offer | import | Current | 2026-11-11 | open | 1 | 2026-11-11 | s5d2ab16a24 |
 | Herrfors | Spot+ (open-ended) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
@@ -54,27 +54,27 @@ Last updated: 2026-12-31
 | Imatran Seudun Sähkö | Huoleton (open-ended) | import | Current | 2026-12-10 | open | 1 | 2026-12-10 | s5d2ab16a24 |
 | Imatran Seudun Sähkö | Voima 12 kk (12 months) | import | Current | 2026-12-30 | open | 1 | 2026-12-30 | s5d2ab16a24 |
 | Imatran Seudun Sähkö | Voima 24 kk (24 months) | import | Current | 2026-12-22 | open | 1 | 2026-12-22 | s5d2ab16a24 |
-| Keravan Energia | Biokvartaalisähkö (open-ended) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
+| Keravan Energia | Biokvartaalisähkö (open-ended) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
 | Keravan Energia | Fiksusähkö luonnonvoima (open-ended) | import | Current | 2026-07-30 | open | 1 | 2026-07-30 | s5d2ab16a24 |
 | Keravan Energia | Fiksusähkö (open-ended) | import | Current | 2026-06-02 | open | 1 | 2026-06-02 | s5d2ab16a24 |
-| Keravan Energia | Kvartaalisähkö (aika) (open-ended, day and night) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
-| Keravan Energia | Kvartaalisähkö (open-ended) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
+| Keravan Energia | Kvartaalisähkö (aika) (open-ended, day and night) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Keravan Energia | Kvartaalisähkö (open-ended) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
 | Keravan Energia | Perussähkö luonnonvoima 12 kk (12 months) | import | Current | 2026-12-11 | open | 1 | 2026-12-11 | s5d2ab16a24 |
 | Keravan Energia | Perussähkö luonnonvoima 24 kk (24 months) | import | Current | 2026-12-30 | open | 1 | 2026-12-30 | s5d2ab16a24 |
 | Keravan Energia | Perussähkö Yleis 6 kk (6 months) | import | Current | 2026-12-30 | open | 1 | 2026-12-30 | s5d2ab16a24 |
 | Keravan Energia | Perussähkö (yleissähkö) (24 months) | import | Current | 2026-12-30 | open | 1 | 2026-12-30 | s5d2ab16a24 |
-| Keravan Energia | Tuulikvartaalisähkö (open-ended) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
+| Keravan Energia | Tuulikvartaalisähkö (open-ended) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
 | Keuruun Sähkö | Kausisähkö (open-ended, seasonal) | import | Current | 2024-09-03 | open | 1 | 2024-09-03 | s5d2ab16a24 |
 | Keuruun Sähkö | Spot sähkö (open-ended) | import | Current | 2024-09-03 | open | 1 | 2024-09-03 | s5d2ab16a24 |
 | Koillis-Satakunnan Sähkö | PörssiWirta (open-ended) | import | Current | 2026-12-08 | open | 1 | 2026-12-08 | s5d2ab16a24 |
-| Kokkolan Energia | Ranta 12 kk (12 months) | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s5d2ab16a24 |
-| Kokkolan Energia | Ranta 18 kk (fixed term) | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s5d2ab16a24 |
-| Kokkolan Energia | Ranta 24 kk (24 months) | import | Current | 2026-12-29 | open | 1 | 2026-12-29 | s5d2ab16a24 |
+| Kokkolan Energia | Ranta 12 kk (12 months) | import | Current | 2026-12-23 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Kokkolan Energia | Ranta 18 kk (fixed term) | import | Current | 2026-12-23 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Kokkolan Energia | Ranta 24 kk (24 months) | import | Current | 2026-12-29 | open | 2 | 2027-01-01 | s5d2ab16a24 |
 | Kokkolan Energia | Surffari (open-ended) | import | Current | 2026-08-20 | open | 1 | 2026-08-20 | s5d2ab16a24 |
 | Kokkolan Energia | Surffari Uusiutuva (open-ended) | import | Current | 2026-08-05 | open | 1 | 2026-08-05 | s5d2ab16a24 |
-| Kokkolan Energia | Tyyni (open-ended) | import | Current | 2026-12-16 | open | 1 | 2026-12-16 | s5d2ab16a24 |
-| Kokkolan Energia | Vuodenaika (open-ended) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s5d2ab16a24 |
-| Kokkolan Energia | Vuodenaika uusiutuva (open-ended) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s5d2ab16a24 |
+| Kokkolan Energia | Tyyni (open-ended) | import | Current | 2026-12-16 | open | 2 | 2026-12-31 | s5d2ab16a24 |
+| Kokkolan Energia | Vuodenaika (open-ended) | import | Current | 2026-12-01 | open | 2 | 2026-12-31 | s5d2ab16a24 |
+| Kokkolan Energia | Vuodenaika uusiutuva (open-ended) | import | Current | 2026-12-01 | open | 2 | 2026-12-31 | s5d2ab16a24 |
 | Korpelan Energia | Korpela Kesto Kiinteä 12 kk (12 months) | import | Current | 2026-09-10 | open | 1 | 2026-09-10 | s5d2ab16a24 |
 | Korpelan Energia | Korpela Kesto Kiinteä 24 kk (24 months) | import | Current | 2026-12-11 | open | 1 | 2026-12-11 | s5d2ab16a24 |
 | Korpelan Energia | Korpela Spotti (open-ended) | import | Current | 2025-07-25 | open | 1 | 2025-07-25 | s5d2ab16a24 |
@@ -93,9 +93,9 @@ Last updated: 2026-12-31
 | Lammaisten Energia | IISI-HELPPOSÄHKÖ KAUSISÄHKÖ 24 kk (24 months, seasonal) | import | Current | 2026-10-29 | open | 1 | 2026-10-29 | s5d2ab16a24 |
 | Lammaisten Energia | IISI-HELPPOSÄHKÖ YLEISSÄHKÖ 12 kk (12 months) | import | Current | 2026-09-11 | open | 1 | 2026-09-11 | s5d2ab16a24 |
 | Lammaisten Energia | IISI-HELPPOSÄHKÖ YLEISSÄHKÖ 24 kk (24 months) | import | Current | 2026-10-29 | open | 1 | 2026-10-29 | s5d2ab16a24 |
-| Lammaisten Energia | Toimitusvelvollinen Aikasähkö (open-ended, day and night) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
-| Lammaisten Energia | Toimitusvelvollinen Kausisähkö (open-ended, seasonal) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
-| Lammaisten Energia | Toimitusvelvollinen Yleissähkö (open-ended) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
+| Lammaisten Energia | Toimitusvelvollinen Aikasähkö (open-ended, day and night) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Lammaisten Energia | Toimitusvelvollinen Kausisähkö (open-ended, seasonal) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Lammaisten Energia | Toimitusvelvollinen Yleissähkö (open-ended) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
 | Lammaisten Energia | WIKSU-MARKKINASÄHKÖ (open-ended) | import | Current | 2025-06-07 | open | 1 | 2025-06-07 | s5d2ab16a24 |
 | Nordic Green Energy | Kiinteä Sähkö 12 kk (12 months, up to 20,000 kWh a year) | import | Current | 2026-12-11 | open | 1 | 2026-12-11 | s5d2ab16a24 |
 | Nordic Green Energy | Kiinteä Sähkö 24 kk (24 months, up to 20,000 kWh a year) | import | Current | 2026-12-22 | open | 1 | 2026-12-22 | s5d2ab16a24 |
@@ -120,7 +120,7 @@ Last updated: 2026-12-31
 | Omavoima | OMA 24kk yleis (24 months) | import | Current | 2026-12-08 | open | 1 | 2026-12-08 | s5d2ab16a24 |
 | Omavoima | OMA 24kk yöpäivä (24 months, day and night) | import | Current | 2026-12-08 | open | 1 | 2026-12-08 | s5d2ab16a24 |
 | Omavoima | OMA Optio (open-ended) | import | Current | 2026-10-21 | open | 1 | 2026-10-21 | s5d2ab16a24 |
-| Oomi | Oomi Aktiivinen (open-ended) | import | Current | 2026-12-18 | open | 1 | 2026-12-18 | s5d2ab16a24 |
+| Oomi | Oomi Aktiivinen (open-ended) | import | Current | 2026-12-18 | open | 2 | 2026-12-31 | s5d2ab16a24 |
 | Oomi | Oomi Kiinteä 12 kk (12 months) | import | Current | 2026-12-18 | open | 1 | 2026-12-18 | s5d2ab16a24 |
 | Oomi | Oomi Kiinteä 24 kk (24 months) | import | Current | 2026-12-23 | open | 1 | 2026-12-23 | s5d2ab16a24 |
 | Oomi | Oomi Vakaa (open-ended) | import | Current | 2026-02-28 | open | 1 | 2026-02-28 | s5d2ab16a24 |
@@ -133,14 +133,14 @@ Last updated: 2026-12-31
 | Paneliankosken Voima | Kosken vuosiWoima 12 kk (12 months, seasonal) | import | Current | 2026-09-17 | open | 1 | 2026-09-17 | s5d2ab16a24 |
 | Paneliankosken Voima | Kosken vuosiWoima 24 kk (24 months) | import | Current | 2026-09-17 | open | 1 | 2026-09-17 | s5d2ab16a24 |
 | Paneliankosken Voima | Kosken vuosiWoima 24 kk (24 months, seasonal) | import | Current | 2026-09-17 | open | 1 | 2026-09-17 | s5d2ab16a24 |
-| Parikkalan Valo | Spot Valo (open-ended) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s5d2ab16a24 |
-| Pohjois-Karjalan Sähkö | Oiva (open-ended, up to 2,500 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
-| Pohjois-Karjalan Sähkö | Oiva plus (open-ended, day and night, from 2,500 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
-| Pohjois-Karjalan Sähkö | Oiva plus (open-ended, from 2,500 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
-| Pohjois-Karjalan Sähkö | Oiva plus (open-ended, seasonal, from 2,500 kWh a year) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
-| Pohjois-Karjalan Sähkö | Optimi kuukausi (open-ended) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s5d2ab16a24 |
-| Pohjois-Karjalan Sähkö | Optimi kuukausi (open-ended, day and night) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s5d2ab16a24 |
-| Pohjois-Karjalan Sähkö | Optimi kuukausi (open-ended, seasonal) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s5d2ab16a24 |
+| Parikkalan Valo | Spot Valo (open-ended) | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Pohjois-Karjalan Sähkö | Oiva (open-ended, up to 2,500 kWh a year) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Pohjois-Karjalan Sähkö | Oiva plus (open-ended, day and night, from 2,500 kWh a year) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Pohjois-Karjalan Sähkö | Oiva plus (open-ended, from 2,500 kWh a year) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Pohjois-Karjalan Sähkö | Oiva plus (open-ended, seasonal, from 2,500 kWh a year) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Pohjois-Karjalan Sähkö | Optimi kuukausi (open-ended) | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Pohjois-Karjalan Sähkö | Optimi kuukausi (open-ended, day and night) | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Pohjois-Karjalan Sähkö | Optimi kuukausi (open-ended, seasonal) | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
 | Pohjois-Karjalan Sähkö | Optimi takuu 12 kuukautta (12 months) | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | s5d2ab16a24 |
 | Pohjois-Karjalan Sähkö | Optimi takuu 12 kuukautta (12 months, day and night) | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | s5d2ab16a24 |
 | Pohjois-Karjalan Sähkö | Optimi takuu 12 kuukautta (12 months, seasonal) | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | s5d2ab16a24 |
@@ -172,12 +172,12 @@ Last updated: 2026-12-31
 | Vaasan Sähkö Myynti | Kiinteä 24 kk (yösähkö) (24 months, day and night) | import | Current | 2026-12-10 | open | 1 | 2026-12-10 | s5d2ab16a24 |
 | Vaasan Sähkö Myynti | Kiinteä 6 kk (yleissähkö) (6 months) | import | Current | 2026-12-10 | open | 1 | 2026-12-10 | s5d2ab16a24 |
 | Vaasan Sähkö Myynti | Kiinteä 6 kk (yösähkö) (6 months, day and night) | import | Current | 2026-12-10 | open | 1 | 2026-12-10 | s5d2ab16a24 |
-| Vaasan Sähkö Myynti | Perussähkö (yleissähkö) (open-ended) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
-| Vaasan Sähkö Myynti | Perussähkö (yösähkö) (open-ended, day and night) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
+| Vaasan Sähkö Myynti | Perussähkö (yleissähkö) (open-ended) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Vaasan Sähkö Myynti | Perussähkö (yösähkö) (open-ended, day and night) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
 | Vaasan Sähkö Myynti | Pörssisähkö Fiksu (open-ended) | import | Current | 2026-10-21 | open | 1 | 2026-10-21 | s5d2ab16a24 |
 | Vaasan Sähkö Myynti | Pörssisähkö Tuuli (open-ended) | import | Current | 2025-11-01 | open | 1 | 2025-11-01 | s5d2ab16a24 |
-| Vaasan Sähkö Myynti | Tuulisähkö (yleissähkö) (open-ended) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
-| Vaasan Sähkö Myynti | Tuulisähkö (yösähkö) (open-ended, day and night) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s5d2ab16a24 |
+| Vaasan Sähkö Myynti | Tuulisähkö (yleissähkö) (open-ended) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
+| Vaasan Sähkö Myynti | Tuulisähkö (yösähkö) (open-ended, day and night) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s5d2ab16a24 |
 | Vattenfall | Helppo Pörssisähkö - Perusmaksu -50% 3kk (open-ended, up to 4,200 kWh a year) | import | Current | 2026-11-23 | open | 1 | 2026-11-23 | s5d2ab16a24 |
 | Vattenfall | Hintavarma 24 kk - Perusmaksu nyt -50% (24 months) | import | Current | 2026-12-15 | open | 1 | 2026-12-15 | s5d2ab16a24 |
 | Vattenfall | Hintavarma 6 kk (6 months, up to 20,000 kWh a year) | import | Current | 2026-12-22 | open | 1 | 2026-12-22 | s5d2ab16a24 |

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Vuodenaika (open-ended)",
+  "provider": "Kokkolan Energia",
+  "component": "supply",
+  "effective_from": "2026-12-31",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "reprices": 1,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.11553785"
+      },
+      "standing": "0.066277"
+    }
+  }
+}

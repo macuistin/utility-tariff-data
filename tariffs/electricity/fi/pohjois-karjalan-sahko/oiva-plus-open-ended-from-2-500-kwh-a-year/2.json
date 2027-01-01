@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Oiva plus (open-ended, from 2,500 kWh a year)",
+  "provider": "Pohjois-Karjalan Sähkö",
+  "component": "supply",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "reprices": 1,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.12733068"
+      },
+      "standing": "0.119456"
+    }
+  }
+}

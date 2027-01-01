@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Variabel Kraft",
+  "provider": "Helgeland Kraft Strøm AS",
+  "component": "supply",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l413a3c3428",
+    "url": "https://powercompare.org/country/no/electricity/"
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "no4": {
+      "label": "NO4 Nord",
+      "rates": {
+        "All day": "0.9125"
+      },
+      "region": "NO4",
+      "standing": "0"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "name": "Spot Valo (open-ended)",
+  "provider": "Parikkalan Valo",
+  "component": "supply",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s5d2ab16a24",
+    "url": "https://powercompare.org/country/fi/electricity/"
+  },
+  "prices_include_tax": false,
+  "reprices": 1,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "adder": "0.00286853",
+            "kind": "series_energy",
+            "series": "entsoe_day_ahead"
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "fi": {
+      "label": "Finland",
+      "rates": {
+        "All day": "0"
+      },
+      "standing": "0.121814"
+    }
+  }
+}
