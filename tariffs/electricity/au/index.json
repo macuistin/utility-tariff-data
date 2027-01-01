@@ -5,7 +5,7 @@
   "timezone": "Australia/Sydney",
   "vat_percent": "10",
   "availability": "partial",
-  "reason": "Retailer plans. Each sync adds a flat and a time of use plan for the retailers and networks that lack one. Plans with seasonal periods, volume tiers or weekday and weekend windows are skipped, and so are plans for a group or for a home with a car, a battery or solar. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.",
+  "reason": "Retailer plans. Each sync adds a flat plan, a time of use plan and a plan with free hours for the retailers and networks that lack one. Plans with seasonal prices or demand charges are skipped, and so are plans for a group or for a home with a car, a battery or solar. Western Australia (Synergy A1 and A2) and the Northern Territory (Jacana) hold the regulated residential tariffs only. A plan outside the country time zone carries its own.",
   "inputs": {
     "bill_start_day": {
       "default": 1,
