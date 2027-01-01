@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "name": "Residential Service RS-1",
+  "provider": "Florida Power & Light",
+  "regions": [
+    "US-FL"
+  ],
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s9f4e35fe90",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "capacity": {
+          "amount": "0.00049",
+          "kind": "per_kwh"
+        },
+        "conservation": {
+          "amount": "0.0013",
+          "kind": "per_kwh"
+        },
+        "energy_1": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.08391",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "from_kwh": "1000",
+              "price": "0.09391"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "environmental": {
+          "amount": "0.0032",
+          "kind": "per_kwh"
+        },
+        "fixed": {
+          "amount": "11.19",
+          "kind": "per_period",
+          "per": "month",
+          "share": "whole"
+        },
+        "fuel": {
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.02375",
+              "upto_kwh": "1000"
+            },
+            "block2": {
+              "from_kwh": "1000",
+              "price": "0.03375"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        },
+        "storm_protection": {
+          "amount": "0.01088",
+          "kind": "per_kwh"
+        },
+        "storm_restoration": {
+          "amount": "0.00348",
+          "kind": "per_kwh"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.08391"
+      },
+      "standing": "0"
+    }
+  }
+}

@@ -328,8 +328,8 @@ Last updated: 2027-01-01
 | Eversource | Residential Rate R (New Hampshire) | import | Current | 2026-12-29 | open | 1 | 2026-12-29 | sc949393adf |
 | Fayetteville Public Works Commission | Electric Rate Schedule RL Residential Service | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | l3d0a025121 |
 | Florida Keys El Coop Assn, Inc | Rate Code 1 - Residential Service | import | Current | 2025-07-01 | open | 1 | 2025-07-01 | l9dd1a4169b |
-| Florida Power & Light | Residential Service RS-1 | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | ldf8c7fdd18 |
-| Florida Power & Light | Residential Service RS-1 (Northwest Florida) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l24f057a101 |
+| Florida Power & Light | Residential Service RS-1 | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s9f4e35fe90 |
+| Florida Power & Light | Residential Service RS-1 (Northwest Florida) | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s9f4e35fe90 |
 | Frontier Utilities | Frontier Power Saver 12, AEP Texas Central | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | lac33353d78 |
 | Frontier Utilities | Frontier Power Saver 12, AEP Texas North | import | Current | 2026-11-17 | open | 1 | 2026-11-17 | lafe904af03 |
 | Frontier Utilities | Frontier Power Saver 12, CenterPoint Houston | import | Current | 2026-11-13 | open | 1 | 2026-11-13 | l2d667691d9 |
@@ -583,8 +583,8 @@ Last updated: 2027-01-01
 | Rocky Mountain Power (PacifiCorp) | Schedule 1 Residential Service (Utah) | import | Current | 2026-08-10 | open | 1 | 2026-08-10 | l9c8db3938a |
 | Rocky Mountain Power (PacifiCorp) | Schedule 1 Residential Service, Time-of-Use Option (Utah) | import | Current | 2026-08-10 | open | 1 | 2026-08-10 | l9c8db3938a |
 | Rocky Mountain Power (PacifiCorp) | Schedule 2 Residential Service (Wyoming) | import | Current | 2025-11-17 | open | 1 | 2025-11-17 | l923c4f8307 |
-| Sacramento Municipal Utility District | Residential Service Rate Schedule R, Fixed Rate (RF01) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb3bb997bb4 |
-| Sacramento Municipal Utility District | Residential Time-of-Day (5-8 p.m.) Rate Schedule R-TOD (RT02) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf50f07523e |
+| Sacramento Municipal Utility District | Residential Service Rate Schedule R, Fixed Rate (RF01) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s9f4e35fe90 |
+| Sacramento Municipal Utility District | Residential Time-of-Day (5-8 p.m.) Rate Schedule R-TOD (RT02) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s9f4e35fe90 |
 | Sawnee Electric Membership Corporation | Residential Service Schedule H-26 | import | Current | 2026-01-02 | open | 1 | 2026-01-02 | l680e566ed4 |
 | Shrewsbury Electric and Cable Operations (SELCO) | Residential bill code 1R | import | Current | 2026-11-01 | open | 1 | 2026-11-01 | la309d4ade8 |
 | Sierra Pacific Power Company d/b/a NV Energy | Domestic Service (D-1) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | la0b72f20f3 |
