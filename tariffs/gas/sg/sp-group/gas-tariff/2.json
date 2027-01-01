@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "Gas tariff",
+  "provider": "SP Group",
+  "service": "gas",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l6a83bb995f",
+    "url": "https://powercompare.org/country/sg/gas/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.2232"
+      },
+      "standing": "0"
+    }
+  }
+}

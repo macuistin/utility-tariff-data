@@ -1,4 +1,4 @@
-Last updated: 2026-12-08
+Last updated: 2027-01-01
 
 # Singapore: gas tariff status
 
@@ -7,4 +7,4 @@ Last updated: 2026-12-08
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SP Group | Gas tariff | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l6a83bb995f |
+| SP Group | Gas tariff | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | l6a83bb995f |

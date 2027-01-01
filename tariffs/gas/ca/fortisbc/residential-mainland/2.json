@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Residential, Mainland and Vancouver Island",
+  "provider": "FortisBC",
+  "service": "gas",
+  "timezone": "America/Vancouver",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l62086c8c92",
+    "url": "https://powercompare.org/country/ca/gas/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.04896"
+      },
+      "standing": "0.4216"
+    }
+  }
+}

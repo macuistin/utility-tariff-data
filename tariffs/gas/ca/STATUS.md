@@ -1,4 +1,4 @@
-Last updated: 2026-12-08
+Last updated: 2027-01-01
 
 # Canada: gas tariff status
 
@@ -7,5 +7,5 @@ Last updated: 2026-12-08
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FortisBC | Residential, Fort Nelson | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l62086c8c92 |
-| FortisBC | Residential, Mainland and Vancouver Island | import | Current | 2026-07-01 | open | 1 | 2026-07-01 | l62086c8c92 |
+| FortisBC | Residential, Fort Nelson | import | Current | 2026-07-01 | open | 2 | 2027-01-01 | l62086c8c92 |
+| FortisBC | Residential, Mainland and Vancouver Island | import | Current | 2026-07-01 | open | 2 | 2027-01-01 | l62086c8c92 |
