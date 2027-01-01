@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "Toplofikatsia Sofia",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "s20440ac7ef",
+    "url": "https://powercompare.org/country/bg/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "sofia": {
+      "label": "Sofia",
+      "rates": {
+        "Heat": "0.0733"
+      },
+      "standing": "0"
+    }
+  }
+}

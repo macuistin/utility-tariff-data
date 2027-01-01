@@ -1,6 +1,14 @@
 {
   "schema": 1,
   "countries": {
+    "BG": {
+      "availability": "partial",
+      "checksum": "sha256:07f30d814c44e1cd283ef7c38a485d3b9d3b08b6a9c8d0f4842000a4b6bc050e",
+      "path": "bg/index.json",
+      "providers": 11,
+      "reason": "The highest price per MWh the regulator (KEVR) lets each town's district heating company charge, which homes and businesses both pay. The yearly charge for sharing a building's heat between its flats is not held, nor are factories and greenhouses that sell heat.",
+      "tariffs": 11
+    },
     "EE": {
       "availability": "partial",
       "checksum": "sha256:43a5e53a9b597d8353b37d1ef8d94418fde63a9ad00540840f9ee688729453ee",
@@ -9,6 +17,14 @@
       "reason": "The maximum district heating price of each network, as the Competition Authority approves it. A supplier may charge less. The state's payment to households for heat above 110 EUR per MWh, from December 2026 to March 2027, is not held, so a home on a dearer network pays less than shown. A network with a charge per kW is not held.",
       "tariffs": 60
     },
+    "FI": {
+      "availability": "partial",
+      "checksum": "sha256:c96cb780d2e51f59241bfb74edfe1c9ebaccd004b682acabcf2362d5092d7a4e",
+      "path": "fi/index.json",
+      "providers": 1,
+      "reason": "Helen's district heating for homes in Helsinki: a price for each month and a basic fee by the heat a home uses in a year. Only confirmed months are held, never the forecast. Homes that use 50 MWh a year or more, which pay for each kW, and the other Finnish suppliers are not held.",
+      "tariffs": 1
+    },
     "LV": {
       "availability": "partial",
       "checksum": "sha256:5295c02ff65369e6a26f328a0d1a60510f6229b607a7917628a45cfcef52c00f",
@@ -16,6 +32,14 @@
       "providers": 56,
       "reason": "The district heating tariff of each supplier the national regulator (SPRK) regulates, by the place served, with the 12% VAT rate on heat for homes. A business pays the standard rate. Tariffs with a separate charge for capacity are not held.",
       "tariffs": 56
+    },
+    "NL": {
+      "availability": "partial",
+      "checksum": "sha256:5cb33175b750587c5b0c262392eadab0b73bef45f1854164320caf6e07f973d1",
+      "path": "nl/index.json",
+      "providers": 1,
+      "reason": "The legal maximum any district heating supplier may charge a home with a connection up to 100 kW: the price per GJ, the yearly fixed charge and the metering charge, as the regulator (ACM) sets them for each year. A supplier may charge less, and no supplier's own price is held. The rent of a heat delivery set, low-temperature heat and cooling are not held.",
+      "tariffs": 1
     }
   }
 }

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "name": "Monthly Heating Home",
+  "provider": "Helen",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "effective_to": "2027-07-01",
+  "source": {
+    "id": "scd475f91c0",
+    "url": "https://powercompare.org/country/fi/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "January"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        2
+      ],
+      "name": "February"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        3
+      ],
+      "name": "March"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        4
+      ],
+      "name": "April"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        5
+      ],
+      "name": "May"
+    },
+    {
+      "hours": "00:00-23:59",
+      "months": [
+        6
+      ],
+      "name": "June"
+    }
+  ],
+  "areas": {
+    "l": {
+      "label": "Group L, 35 to 50 MWh a year",
+      "rates": {
+        "April": "0.05812",
+        "February": "0.10402",
+        "January": "0.11011",
+        "June": "0.03353",
+        "March": "0.0801",
+        "May": "0.03997"
+      },
+      "standing": "2.776838"
+    },
+    "m": {
+      "label": "Group M, 25 to 35 MWh a year",
+      "rates": {
+        "April": "0.05812",
+        "February": "0.10402",
+        "January": "0.11011",
+        "June": "0.03353",
+        "March": "0.0801",
+        "May": "0.03997"
+      },
+      "standing": "2.305299"
+    },
+    "s": {
+      "label": "Group S, up to 25 MWh a year",
+      "rates": {
+        "April": "0.05812",
+        "February": "0.10402",
+        "January": "0.11011",
+        "June": "0.03353",
+        "March": "0.0801",
+        "May": "0.03997"
+      },
+      "standing": "1.912351"
+    }
+  }
+}

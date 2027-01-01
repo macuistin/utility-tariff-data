@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "Toplofikatsia Pernik",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2026-07-01",
+  "source": {
+    "id": "s20440ac7ef",
+    "url": "https://powercompare.org/country/bg/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "pernik": {
+      "label": "Pernik",
+      "rates": {
+        "Heat": "0.0602"
+      },
+      "standing": "0"
+    }
+  }
+}

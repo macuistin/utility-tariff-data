@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "country": "FI",
+  "currency": "EUR",
+  "timezone": "Europe/Helsinki",
+  "vat_percent": "25.5",
+  "availability": "partial",
+  "reason": "Helen's district heating for homes in Helsinki: a price for each month and a basic fee by the heat a home uses in a year. Only confirmed months are held, never the forecast. Homes that use 50 MWh a year or more, which pay for each kW, and the other Finnish suppliers are not held.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {
+    "helen": {
+      "name": "Helen",
+      "tariffs": {
+        "monthly-heating-home": {
+          "name": "Monthly Heating Home",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6cd40ae267804d7c36a011d86dcf8627cfbd787c96a616aec9f716cc1121f212",
+              "effective_from": "2027-01-01",
+              "effective_to": "2027-07-01"
+            }
+          }
+        }
+      }
+    }
+  }
+}

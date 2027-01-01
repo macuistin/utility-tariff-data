@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "country": "BG",
+  "currency": "EUR",
+  "timezone": "Europe/Sofia",
+  "vat_percent": "20",
+  "availability": "partial",
+  "reason": "The highest price per MWh the regulator (KEVR) lets each town's district heating company charge, which homes and businesses both pay. The yearly charge for sharing a building's heat between its flats is not held, nor are factories and greenhouses that sell heat.",
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {
+    "evn-bulgaria-toplofikatsia": {
+      "name": "EVN Bulgaria Toplofikatsia",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b4d2d057ac59cec455a92e7a23e14e28a0dbb2bc707a755ff9957a02907b66ae",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "toplofikatsia-burgas": {
+      "name": "Toplofikatsia Burgas",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:57409e3fc59f20ba662953d4f060853a10df0c640014345ea5f79a9ef71d89db",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "toplofikatsia-pernik": {
+      "name": "Toplofikatsia Pernik",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7b9b3e2e5cc9128d61b099520f87a871c2090c5f4e27c78692838be5ef87937c",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "toplofikatsia-pleven": {
+      "name": "Toplofikatsia Pleven",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:001f1bbfe941b0f95a25d3bfa8dd7b3116eba8052e644b9cad38f68707bac6f4",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "toplofikatsia-razgrad": {
+      "name": "Toplofikatsia Razgrad",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:22156b39245741a402e187faadb83934de6a7dac9a6b21bf06d2e60dc3fcdd16",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "toplofikatsia-ruse": {
+      "name": "Toplofikatsia Ruse",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:770be70cd4f61834366563104d7724a52192e75f642bbbb449a76faa85fbf0b5",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "toplofikatsia-sliven": {
+      "name": "Toplofikatsia Sliven",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4fbb08ef99d1053b3826610b960384fd881373933b63952ae560e5fac61266f6",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "toplofikatsia-sofia": {
+      "name": "Toplofikatsia Sofia",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:66daebcf765015eaf4dc0f79dfa1ae6ae09b1a637443a41bf717e6eb08ae769d",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "toplofikatsia-vratsa": {
+      "name": "Toplofikatsia Vratsa",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b70968cedbd6561f312a9051a9e581b33ec818fe6e54af173c22e64ea476069a",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "toplofikatsia-vt": {
+      "name": "Toplofikatsia VT",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f07fabce9abfe3c40eb8952521281393c93085246353fcf65fab099cfd75d512",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "veolia-energy-varna": {
+      "name": "Veolia Energy Varna",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, maximum price",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5b1c1e91316a920b2a27bb914e68e365a0fb60705fee50b47057052953ad9f2f",
+              "effective_from": "2026-07-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

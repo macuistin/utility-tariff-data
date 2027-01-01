@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "District heating, maximum price",
+  "provider": "Legal maximum (any heat supplier)",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "effective_to": "2028-01-01",
+  "source": {
+    "id": "s9e8c289073",
+    "url": "https://powercompare.org/country/nl/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "heating-and-hot-water": {
+      "label": "Heating and hot water",
+      "rates": {
+        "Heat": "0.176472"
+      },
+      "standing": "1.629041"
+    },
+    "heating-only": {
+      "label": "Heating only",
+      "rates": {
+        "Heat": "0.176472"
+      },
+      "standing": "0.854712"
+    },
+    "hot-water-only": {
+      "label": "Hot water only",
+      "rates": {
+        "Heat": "0.176472"
+      },
+      "standing": "0.854712"
+    }
+  }
+}
