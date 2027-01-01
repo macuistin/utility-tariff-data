@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "Acueducto y alcantarillado, Copacabana, estrato 6",
+  "provider": "EPM",
+  "service": "water",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s6f9f1f16a6",
+    "url": "https://powercompare.org/country/co/water/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "wastewater": {
+          "amount": "7808.8",
+          "kind": "per_kwh",
+          "round": "none"
+        },
+        "wastewater_fixed": {
+          "amount": "7773.13",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        },
+        "water": {
+          "amount": "10213.54",
+          "kind": "per_kwh",
+          "round": "none"
+        },
+        "water_fixed": {
+          "amount": "17292.8",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Agua"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Copacabana",
+      "rates": {
+        "Agua": "18022.34"
+      },
+      "standing": "0"
+    }
+  }
+}

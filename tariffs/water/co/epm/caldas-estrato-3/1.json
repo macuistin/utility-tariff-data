@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "name": "Acueducto y alcantarillado, Caldas, estrato 3",
+  "provider": "EPM",
+  "service": "water",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s6f9f1f16a6",
+    "url": "https://powercompare.org/country/co/water/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "wastewater": {
+          "blocks": {
+            "above": {
+              "from_kwh": "13",
+              "price": "4411.75"
+            },
+            "basic": {
+              "from_kwh": "0",
+              "price": "4191.16",
+              "upto_kwh": "13"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month",
+          "round": "none"
+        },
+        "wastewater_fixed": {
+          "amount": "4215.94",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        },
+        "water": {
+          "amount": "5291.99",
+          "kind": "per_kwh",
+          "round": "none"
+        },
+        "water_fixed": {
+          "amount": "8960",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Agua"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Caldas",
+      "rates": {
+        "Agua": "9703.74"
+      },
+      "standing": "0"
+    }
+  }
+}

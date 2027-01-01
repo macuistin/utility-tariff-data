@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "Acueducto y alcantarillado, Envigado, estrato 6",
+  "provider": "EPM",
+  "service": "water",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s6f9f1f16a6",
+    "url": "https://powercompare.org/country/co/water/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "wastewater": {
+          "amount": "7058.8",
+          "kind": "per_kwh",
+          "round": "none"
+        },
+        "wastewater_fixed": {
+          "amount": "7026.56",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        },
+        "water": {
+          "amount": "8467.18",
+          "kind": "per_kwh",
+          "round": "none"
+        },
+        "water_fixed": {
+          "amount": "14336",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Agua"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Envigado",
+      "rates": {
+        "Agua": "15525.98"
+      },
+      "standing": "0"
+    }
+  }
+}

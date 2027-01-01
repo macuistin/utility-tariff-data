@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "name": "Acueducto y alcantarillado, El Retiro, estrato 3",
+  "provider": "EPM",
+  "service": "water",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s6f9f1f16a6",
+    "url": "https://powercompare.org/country/co/water/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "wastewater": {
+          "blocks": {
+            "above": {
+              "from_kwh": "11",
+              "price": "4411.75"
+            },
+            "basic": {
+              "from_kwh": "0",
+              "price": "3749.99",
+              "upto_kwh": "11"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month",
+          "round": "none"
+        },
+        "wastewater_fixed": {
+          "amount": "3732.86",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        },
+        "water": {
+          "blocks": {
+            "above": {
+              "from_kwh": "11",
+              "price": "5291.99"
+            },
+            "basic": {
+              "from_kwh": "0",
+              "price": "4498.19",
+              "upto_kwh": "11"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month",
+          "round": "none"
+        },
+        "water_fixed": {
+          "amount": "7616",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Agua"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "El Retiro",
+      "rates": {
+        "Agua": "9703.74"
+      },
+      "standing": "0"
+    }
+  }
+}

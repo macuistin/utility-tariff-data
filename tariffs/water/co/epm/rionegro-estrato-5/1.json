@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "name": "Acueducto y alcantarillado, Rionegro, estrato 5",
+  "provider": "EPM",
+  "service": "water",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s6f9f1f16a6",
+    "url": "https://powercompare.org/country/co/water/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "wastewater": {
+          "amount": "6617.63",
+          "kind": "per_kwh",
+          "round": "none"
+        },
+        "wastewater_fixed": {
+          "amount": "6587.4",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        },
+        "water": {
+          "amount": "7937.99",
+          "kind": "per_kwh",
+          "round": "none"
+        },
+        "water_fixed": {
+          "amount": "13440",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Agua"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Rionegro",
+      "rates": {
+        "Agua": "14555.62"
+      },
+      "standing": "0"
+    }
+  }
+}

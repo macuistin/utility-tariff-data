@@ -41,5 +41,731 @@
       "display": "m3"
     }
   },
-  "providers": {}
+  "providers": {
+    "epm": {
+      "name": "EPM",
+      "tariffs": {
+        "barbosa-estrato-1": {
+          "name": "Acueducto y alcantarillado, Barbosa, estrato 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1eb9fc5096a0b63b3fbe1a0dbf0a674bede57a26143a4cd1224b90ec5c19f054",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "barbosa-estrato-2": {
+          "name": "Acueducto y alcantarillado, Barbosa, estrato 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:060dc423cfdb5a4b7c13a3b205a4f216ea7ac57aeed86898840592688ec4b50a",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "barbosa-estrato-3": {
+          "name": "Acueducto y alcantarillado, Barbosa, estrato 3",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f71e14872461beb77fb6e30b88c0741eb7cc920f82fe4b12ae495fd935d879c8",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "barbosa-estrato-4": {
+          "name": "Acueducto y alcantarillado, Barbosa, estrato 4",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:432de1a8b0c5d4b2dc03b200f4802dafce66f07824121111283d764d77deb275",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "barbosa-estrato-5": {
+          "name": "Acueducto y alcantarillado, Barbosa, estrato 5",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:87d7faca28f66a6ff78e7fa1d06b501ffda9af3ee1c1db2980c01954405ffa56",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "barbosa-estrato-6": {
+          "name": "Acueducto y alcantarillado, Barbosa, estrato 6",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d8a9cac3d6f6dac7eb582f4763484979be558d57ff046e1239147d770392d8db",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "bello-estrato-1": {
+          "name": "Acueducto y alcantarillado, Bello, estrato 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:05c91f3b135b41e98ff08d21ba8150871216a2d792b4f607686bd63882dbe4da",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "bello-estrato-2": {
+          "name": "Acueducto y alcantarillado, Bello, estrato 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8fb8e691bb24b70754aaa6be689738717f28463caa24eed312acec5af1b8e258",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "bello-estrato-3": {
+          "name": "Acueducto y alcantarillado, Bello, estrato 3",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a40963796daa3bbae247f37694c3c1eefda0a76eaf216e38f4033a36e8dc2bff",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "bello-estrato-4": {
+          "name": "Acueducto y alcantarillado, Bello, estrato 4",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bc621785cfbef257f56ad52e4d2efe7d30ed80ad1fa283a55ce2fc4579e735e1",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "bello-estrato-5": {
+          "name": "Acueducto y alcantarillado, Bello, estrato 5",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:49cea627c6e183463e22fa00380d9b08d26fbb511ac202079ce355485a25b187",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "bello-estrato-6": {
+          "name": "Acueducto y alcantarillado, Bello, estrato 6",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bbaba952e943bd9aa7ec9fd7796052b5a35195b6e59f1ca92e9e17aa07a00db1",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "caldas-estrato-1": {
+          "name": "Acueducto y alcantarillado, Caldas, estrato 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:323829c51194c76a142139380075f85f56a2157b554e4924737e9658bf47d6dd",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "caldas-estrato-2": {
+          "name": "Acueducto y alcantarillado, Caldas, estrato 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:68c362eca429a95d3c49b11636da92b5e0bc902918434ab05ddd29663093c189",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "caldas-estrato-3": {
+          "name": "Acueducto y alcantarillado, Caldas, estrato 3",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1d7970a5fd744ed426ce1a43516875522c68b5e27822c365b1e4a832b14889b3",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "caldas-estrato-4": {
+          "name": "Acueducto y alcantarillado, Caldas, estrato 4",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cbe039188bd64268552c2ef25c10f8adeb9f920a29fe26d07699102ece8a19b8",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "caldas-estrato-5": {
+          "name": "Acueducto y alcantarillado, Caldas, estrato 5",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d41534d6a95046f0590826900a7045928cd3a658ed603779f6b53780af3ab3ff",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "caldas-estrato-6": {
+          "name": "Acueducto y alcantarillado, Caldas, estrato 6",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:169a145b8fcc5aab034402797b957fd0dde81151adb38b15fffaa3bdedbc40c8",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "copacabana-estrato-1": {
+          "name": "Acueducto y alcantarillado, Copacabana, estrato 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f7ecddfdf21ff21a1e3eb673d859887ff68ab6707defdacc8468c894e232fffc",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "copacabana-estrato-2": {
+          "name": "Acueducto y alcantarillado, Copacabana, estrato 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:686248014006370a9555184ca486ba858eff4518daa2f33bb2bb2d3714b5e9b4",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "copacabana-estrato-3": {
+          "name": "Acueducto y alcantarillado, Copacabana, estrato 3",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a69b6d3ba618dbabde5b3a73a240829a24aa0ee122e8b10a510ca1375dea88c0",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "copacabana-estrato-4": {
+          "name": "Acueducto y alcantarillado, Copacabana, estrato 4",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1b480a22d5b115d8f2fd21e1cf7c126361f4f62aabcd3251db306071f4cb3a1b",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "copacabana-estrato-5": {
+          "name": "Acueducto y alcantarillado, Copacabana, estrato 5",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b59d8e93c20f77a4e630831fd3aac454a8486ab56a11a870c8004f98399fba87",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "copacabana-estrato-6": {
+          "name": "Acueducto y alcantarillado, Copacabana, estrato 6",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cba1f85051cd15afd2a6b5125d4006556d3debd19a7c461f450365d4755c808f",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "el-retiro-estrato-1": {
+          "name": "Acueducto y alcantarillado, El Retiro, estrato 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:616ea37e5c0883cf8f327d5adc5fd26a6cddc89abded082d2a8ea677999c679c",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "el-retiro-estrato-2": {
+          "name": "Acueducto y alcantarillado, El Retiro, estrato 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:74c36e6536ebb422f6ad49564dc8b27c51af11d2c91066b9ed31501fae2906af",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "el-retiro-estrato-3": {
+          "name": "Acueducto y alcantarillado, El Retiro, estrato 3",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d27c339bd79c669ede85d311afce438d7f7af8d291db99e2fbc81911a41bfc79",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "el-retiro-estrato-4": {
+          "name": "Acueducto y alcantarillado, El Retiro, estrato 4",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:41e5e4090b5559d081722f78992b0261a55f9b4d80f1038fca716f061b9263fd",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "el-retiro-estrato-5": {
+          "name": "Acueducto y alcantarillado, El Retiro, estrato 5",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0959d3a6c3460f9db9fbc48c7132dbd20338a7dfdc1cfea47c5dec37ff4d34db",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "el-retiro-estrato-6": {
+          "name": "Acueducto y alcantarillado, El Retiro, estrato 6",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ec3f4a72b932e2fbdff415ae1c2394fce664382dbd2a986a282216fb46d70b7e",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "envigado-estrato-1": {
+          "name": "Acueducto y alcantarillado, Envigado, estrato 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fc6f482a02468b6ed8fb9f32d56522dfe6c13e042d48da9eccfc1a15c5e34fe3",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "envigado-estrato-2": {
+          "name": "Acueducto y alcantarillado, Envigado, estrato 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c3029450f44b74a01f8de495c148fc2fb53b82f8b680353f349831219c61939d",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "envigado-estrato-3": {
+          "name": "Acueducto y alcantarillado, Envigado, estrato 3",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:75e799bfbcb5feb10cf7ced9f6e35bac85deadfd1df24c738c2ce2ff257e868f",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "envigado-estrato-4": {
+          "name": "Acueducto y alcantarillado, Envigado, estrato 4",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7c051304158c9e168909b3c4073930131994a154d07ab22cc0dbd5263af24983",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "envigado-estrato-5": {
+          "name": "Acueducto y alcantarillado, Envigado, estrato 5",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:da83d12b17dbefece99f52e1e3395aeabae1305d03512ac024f310da21dd8cb7",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "envigado-estrato-6": {
+          "name": "Acueducto y alcantarillado, Envigado, estrato 6",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cceb8026ce82a3f08d6b65e2ac5d237a85d2fbe1b722f2fa9a91d1b81f2fa436",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "girardota-estrato-1": {
+          "name": "Acueducto y alcantarillado, Girardota, estrato 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0a99c442950745c758599b01ef2e4268810755df42172c2c1261695683fc745e",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "girardota-estrato-2": {
+          "name": "Acueducto y alcantarillado, Girardota, estrato 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8e23354ac16eac62cde91b719868a0be6227e8620929b44276f14e7dfa7b07ea",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "girardota-estrato-3": {
+          "name": "Acueducto y alcantarillado, Girardota, estrato 3",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:531f0bee35b3c1a264769816ba07ff875932b7d990e31fba3d89bcb93a26b118",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "girardota-estrato-4": {
+          "name": "Acueducto y alcantarillado, Girardota, estrato 4",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:73a2a200fd5d860f25dec88f553c44f049f7984be5ae9b567fdc05ee59d2b65d",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "girardota-estrato-5": {
+          "name": "Acueducto y alcantarillado, Girardota, estrato 5",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:73050363ee728ce67b0b97de0461438cc5aea95dc21b5fb729f4a7ae4178402f",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "girardota-estrato-6": {
+          "name": "Acueducto y alcantarillado, Girardota, estrato 6",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:079b33e0e7ef916817a512770018256280c9e5f4174ec3115cfdf562a593d5b5",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "itagui-estrato-1": {
+          "name": "Acueducto y alcantarillado, Itaguí, estrato 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:93a0479bb1bcd53df499848120b43228813a17fd6e9e38ba65bb07824a70e046",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "itagui-estrato-2": {
+          "name": "Acueducto y alcantarillado, Itaguí, estrato 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:98804cf491746841a6b005e8ba5154431d65e67cfc40115e8c35edc749155641",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "itagui-estrato-3": {
+          "name": "Acueducto y alcantarillado, Itaguí, estrato 3",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:847672ee730d25487496d8cf6ce415e5aba0954e1a75cd81fac410e8b8d80097",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "itagui-estrato-4": {
+          "name": "Acueducto y alcantarillado, Itaguí, estrato 4",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:85bfe22dab637fae2fce7edf6441f1db225d13caa2125748f583e77d01b8a1ed",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "itagui-estrato-5": {
+          "name": "Acueducto y alcantarillado, Itaguí, estrato 5",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:871ae5ed92bbf18db02d1e99c0d03186baad1c4c7634da682c67a53876447685",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "itagui-estrato-6": {
+          "name": "Acueducto y alcantarillado, Itaguí, estrato 6",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7e925363fdaebb344f16c09cf5bc6c67cd973b22d4de6578925138606d9f2dd1",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "la-estrella-estrato-1": {
+          "name": "Acueducto y alcantarillado, La Estrella, estrato 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a358eea5094d7353edbe52442ce238eff2f2f2e64695cd6ea1973c723faa87ac",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "la-estrella-estrato-2": {
+          "name": "Acueducto y alcantarillado, La Estrella, estrato 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ae95c40a209f8c57c83284d412e1f162cc926d137dce4267de8480051fd763f3",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "la-estrella-estrato-3": {
+          "name": "Acueducto y alcantarillado, La Estrella, estrato 3",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f9f5783d1ad2d4576207966ce2833dc062ef902810f255b1f75d7a32f7ce4900",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "la-estrella-estrato-4": {
+          "name": "Acueducto y alcantarillado, La Estrella, estrato 4",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:869c30624159f0059c2ff200c2f002dae90e2e837fb894e41aa65e19179676c8",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "la-estrella-estrato-5": {
+          "name": "Acueducto y alcantarillado, La Estrella, estrato 5",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8501784293dbe75466e5527ea693d7d84394fe6eb27e2b29f465a6c44433b81c",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "la-estrella-estrato-6": {
+          "name": "Acueducto y alcantarillado, La Estrella, estrato 6",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3070f839639608502a2e356b04f90872debf1d0cfb24e788eb43e2430386d9c9",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "medellin-estrato-1": {
+          "name": "Acueducto y alcantarillado, Medellín, estrato 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:036412f232a02970f09f64049b9bf18bd60e669dceea1469ba4a8cf587f10876",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "medellin-estrato-2": {
+          "name": "Acueducto y alcantarillado, Medellín, estrato 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:81a28ca77485226edaf4aa05c9e58fb5a4aee33c14df0b99b19bf5ea58486a0c",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "medellin-estrato-3": {
+          "name": "Acueducto y alcantarillado, Medellín, estrato 3",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6b2361a4ab67dde531d707f2188747a310ac40a52149e524f85d17dac88c4055",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "medellin-estrato-4": {
+          "name": "Acueducto y alcantarillado, Medellín, estrato 4",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6ca2daffec8ca859d8bfb0293292662890e0fa7a93aa38beff926813c5a65fb2",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "medellin-estrato-5": {
+          "name": "Acueducto y alcantarillado, Medellín, estrato 5",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:708cd06f2be5ce71e8807183d826d4e0e521cf855d1a56b1bd388916162adb79",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "medellin-estrato-6": {
+          "name": "Acueducto y alcantarillado, Medellín, estrato 6",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8b2c50ef52528fa6227adcb809ac6acc8dea3fc7bad7fef9a27b4f9e29104df9",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "rionegro-estrato-1": {
+          "name": "Acueducto y alcantarillado, Rionegro, estrato 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:af041c7409caaa7d2e7979c7198a80eaba469f42d3f7c9272557b4b63d59f13f",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "rionegro-estrato-2": {
+          "name": "Acueducto y alcantarillado, Rionegro, estrato 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:047d152ae0b34482f652a4f48fcc4b9958dee56d3cf618198a1ec9445a91aad1",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "rionegro-estrato-3": {
+          "name": "Acueducto y alcantarillado, Rionegro, estrato 3",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:62a2d1594f9dc90aaaa9fb321afa8c4e5f4a10023bd5e630212c58a91811e9d9",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "rionegro-estrato-4": {
+          "name": "Acueducto y alcantarillado, Rionegro, estrato 4",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:11cd5a9e5d96888786714ff10cc2654df8d65f6955fc1ee3c9729cf3bdfe9540",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "rionegro-estrato-5": {
+          "name": "Acueducto y alcantarillado, Rionegro, estrato 5",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4e1a0df53c8cf4cd1e49d48d327ad3fc4f5043ddc9956cb7e7f971a271d3b128",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "rionegro-estrato-6": {
+          "name": "Acueducto y alcantarillado, Rionegro, estrato 6",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:52643a154e0fd3cd2d2fe03cb6061d7a5390291913b1e109e0ab3bb0742d3baf",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "sabaneta-estrato-1": {
+          "name": "Acueducto y alcantarillado, Sabaneta, estrato 1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3b42896c8a633f3899f7eb0a58444d616b114a77a06711dce17be44194fb5fb4",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "sabaneta-estrato-2": {
+          "name": "Acueducto y alcantarillado, Sabaneta, estrato 2",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e6c2ae31ccdf515a3c35a69a3fdb327b516c7a9842e81439e2a2412218922834",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "sabaneta-estrato-3": {
+          "name": "Acueducto y alcantarillado, Sabaneta, estrato 3",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:26cbd9f1b799f198e60651d956a5ded30064cc113e3d602b996e2592d7c40553",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "sabaneta-estrato-4": {
+          "name": "Acueducto y alcantarillado, Sabaneta, estrato 4",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cd71727b0e7a78522cf92536a3becc733c6de7f2720f7ccc2d9b75ea15b21461",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "sabaneta-estrato-5": {
+          "name": "Acueducto y alcantarillado, Sabaneta, estrato 5",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d175d3dc48fa477f72ff649726e30cb05f99105433c754d7b3d69e5fb9ec7626",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "sabaneta-estrato-6": {
+          "name": "Acueducto y alcantarillado, Sabaneta, estrato 6",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4cd5c3ba5bc20532c9bbd1e193d9925a0fbd86f279bb4bb81d71b4b0c834c8e3",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

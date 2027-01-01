@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "name": "Acueducto y alcantarillado, Medellín, estrato 2",
+  "provider": "EPM",
+  "service": "water",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "s6f9f1f16a6",
+    "url": "https://powercompare.org/country/co/water/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "wastewater": {
+          "blocks": {
+            "above": {
+              "from_kwh": "13",
+              "price": "4411.75"
+            },
+            "basic": {
+              "from_kwh": "0",
+              "price": "2647.05",
+              "upto_kwh": "13"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month",
+          "round": "none"
+        },
+        "wastewater_fixed": {
+          "amount": "2634.96",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        },
+        "water": {
+          "blocks": {
+            "above": {
+              "from_kwh": "13",
+              "price": "5291.99"
+            },
+            "basic": {
+              "from_kwh": "0",
+              "price": "3175.19",
+              "upto_kwh": "13"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month",
+          "round": "none"
+        },
+        "water_fixed": {
+          "amount": "5376",
+          "kind": "per_period",
+          "per": "month",
+          "round": "none",
+          "share": "whole"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "Agua"
+    }
+  ],
+  "areas": {
+    "all": {
+      "label": "Medellín",
+      "rates": {
+        "Agua": "9703.74"
+      },
+      "standing": "0"
+    }
+  }
+}
