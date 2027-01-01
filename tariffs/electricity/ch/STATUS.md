@@ -5,13 +5,16 @@ Last updated: 2027-01-01
 [All countries](../STATUS.md)
 
 - Coverage: partial. Grid operators' standard household tariffs are held where the regulator's figures show one rate for all hours, with energy, grid, metering, the federal levy and the municipal charge included. Where an operator prices day and night apart or by season, the tariff is held only when the operator's own tariff file gives the hours and the regulator's figures confirm it. The others are not held. Two utilities are held from their own tariff files without metering and municipal charges, so a bill priced from them is below a real bill. One tariff with a new price each quarter hour is held, Primeo Dynamisch in Region Basel and Gretzenbach, from 1 January 2027, with every charge but not checked against a real bill. The dynamic tariffs of other companies are not.
-- Held: 284 providers and 285 tariffs. 285 current, 0 upcoming, 0 ended, as of the date above.
+- Held: 346 providers and 347 tariffs. 347 current, 0 upcoming, 0 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AEW Energie AG | AEW Classic - Tarif E + AEW Classic - Tarif NN | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | AEW Energie AG | AEW Classic | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l422155cc0e |
 | Alpen Energie Dorfgemeinde Meiringen | Easy | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l7897a8616b |
 | Arni Energie AG | Standard Energie (GV) + Standard (Haushalt) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lf9aac7ed66 |
+| Azienda Comunale di Stabio | Energia 7S05 + Rete 7S05 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Azienda elettrica comunale Airolo | Tariffa per consumo permanente Energia 2027 + Tariffa per consumo permanente Rete 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Azienda Elettrica Comunale Bedretto, Commercio Energia Elettrica | Primaria + Trasporto Energia | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Azienda Elettrica Grevasalvas | Tarif 1 NS, Einheitstarif | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l8e5f58ea68 |
 | Azienda energia comunale | Tariffa per consumo permanente | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lc5df5ad9ee |
@@ -23,6 +26,7 @@ Last updated: 2027-01-01
 | Comune di Bregaglia, Azienda Elettrica | Tariffa 1 | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | la8ae7f2e70 |
 | Comune di Buseno, Azienda Elettrica | Categoria A | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lcde4da9547 |
 | Consorzio Energia Elettrica Calanca | Categoria A | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
+| Cooperativa Elettrica di Faido | CASA NE7 Energia 2027 + CASA NE7 Rete 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Dorfkorporation Mosnang, Elektrizitäts- und Wasserversorgung | Haushalt < 50 MWh | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l99519e8735 |
 | Einheitsgemeinde Ermatingen, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l134db0c582 |
 | Einheitsgemeinde Müllheim, Elektrizitätsversorgung | Grundpreis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l4dc7087ec7 |
@@ -64,11 +68,14 @@ Last updated: 2027-01-01
 | Einwohnergemeinde Zeiningen, Elektrizitätsversorgung | KN-2027-Basic | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | EKZ (Elektrizitätswerke des Kantons Zürich) | EKZ Energie Erneuerbar + EKZ Netz 400ST | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l8e42bfe888 |
 | EKZ Einsiedeln AG | EKZ Energie Erneuerbar + EKZ Netz 400ST + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s2cabe343e2 |
+| Elektra Andwil | E - Basis Einfachtarif bis 50'000 kWh - 2027 + N - Basis Einfachtarif bis 50'000 kWh - 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Elektra Andwil Stromversorgung | Basis-Einfachtarif <50'000 kWh | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l766766cbad |
 | Elektra Berg SG, Stromversorgung | Haushalt (Leistungstarif < 50‘000 kWh) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lb6cf5a2aa5 |
 | Elektra Berneck | E - Basis Einfachtarif bis 50'000 kWh - 2026 + N - Basis Einfachtarif bis 50'000 kWh - 2026 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | s2cabe343e2 |
 | Elektra Berneck, Stromversorgung | Doppeltarif T02 | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l1b97e5cb1f |
 | Elektra Böttstein | KN-26 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l6a625a9114 |
+| Elektra Eggersriet | E - Basis Einfachtarif bis 50'000 kWh - 2027 + N - Basis Einfachtarif bis 50'000 kWh - 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Genossenschaft Elektra Ehrendingen | Lägerestrom Basic (<50 MWh) + N Lägerestrom Netznutzung | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | ELEKTRA ENERGIE Genossenschaft | easy + NS DT | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Elektra Fulenbach (EFU) | Basistarif | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l00c87ee161 |
 | Elektra Gams Genossenschaft | E-DT 02 + N-DT 02 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb957d62a4a |
@@ -81,31 +88,39 @@ Last updated: 2027-01-01
 | Elektra-Genossenschaft Rottenschwil-Werd | Basistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb4051aa4c0 |
 | Elektra-Genossenschaft Schönholzerswilen | Standard A | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Elektra Hergiswil-Dorf Genossenschaft | Basistarif Energie + Basistarif Netznutzung | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf82eeccba6 |
+| Genossenschaft Elektra, Jegenstorf | elektra standard + elektra b | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Elektra Kesswil | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l8c5e840664 |
 | Elektra Korporation EKW | EKW basic Energie + EKW basic Netz | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l944cbb99d3 |
 | Elektra-Korporation Wolfhalden EKW | EKw-Basic Energie 2027 + EKw-Basic Netz 2027 | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s2cabe343e2 |
 | Elektra Luthern Genossenschaft | Einheitstarif E | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Elektra Mettauertal und Umgebung | E EMU-Flex 2026 + N EMU-Flex 2026 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | s2cabe343e2 |
 | Elektra Niederbuchsiten (ENI) | Standard | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | ld1b68a4dda |
+| Elektra Oberwil-Lieli | Tarif KN (E) + Tarif KN (N) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Elektra-Genossenschaft Olsberg | EH/GH 2027 (E) + EH/GH 2027 (N) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | ELEKTRA REMETSCHWIL, Genossenschaft | NSN  (E) + NSN (N) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l8a61774c3c |
 | Elektra Seeberg-Grasswil-Riedtwil Genossenschaft | Standard + NS Standard | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lb1d6f83c73 |
-| Elektra Steinebrunn | ELS 01 Haushalt(Basistarif) E + ELS 01 Haushalt(Basistarif) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l87bd4ee4c2 |
+| Einwohnergemeinde Sisseln, Strom | NSO 2027 (E) + NSO 2027 (N) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Elektra Steinach | Naturstrom (Kundengruppe S) + Kundengruppe S (N) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Elektra Steinebrunn | ELS 01 (E) + ELS 01 (N) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s2cabe343e2 |
 | ELEKTRA UFHUSEN Genossenschaft | Kern / Sonne | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l32bd38144c |
 | Elektra Untereggen | Haushalt | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | ld6a0860038 |
 | Elektra Walzenhausen | Haushalt und Gewerbe | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lc397673380 |
 | Elektra Widen Betriebs AG | Widen Grüen + Haushalt / Gewerbe | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l0f58d61cd6 |
 | Elektra Wolfwil AG | Basistarif | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l2dce830b9c |
+| Elektra Zeiningen | KN-2027-Basic-Energie + KN-2027-Basic-Netz | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Elektra Zihlschlacht | Tarif H - Haushalt + Tarif H - Haushalt | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s2cabe343e2 |
 | Elektra Zihlschlacht-Riet | Haushalt | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | ld5c357cc0d |
 | Elektragenossenschaft Mellikon | Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le7b7fe5bb5 |
 | ELEKTRAGENOSSENSCHAFT OLSBERG | EH/GH (E) + EH/GH (N) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | laf25b5db07 |
 | Elektrakorporation Wagerswil Wagerswil | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7c6e39c1e6 |
+| Elektrizität Wasser Neuenhof ewn | primastrom 2027 + OL7 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Elektrizität Wasser Neuenhof ewn | primastrom + OL7 | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lb1f9d51c03 |
 | Elektrizitäts-Genossenschaft Benzenschwil | Privat und Gewerbekunden bis 50'000 kWh Jahresverbrauch | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lc5e75c2951 |
 | Elektrizitäts-Genossenschaft Boswil-Bünzen | KN (E) + KN (N) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l4fbdadcf7d |
 | Elektrizitäts-Genossenschaft (EGO) Oberwil i.S. | ego power + NS ego power | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l4810e912e6 |
 | Elektrizitäts-Genossenschaft Riniken (EGR) | Basistarif | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Elektrizitäts- und Wasserwerk (EW Sevelen) | easy | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l1f928385f5 |
+| Elektrizitäts- und Wasserwerk Niederwil (EWN) | Kleinbezüger (E) + Kleinbezüger (N) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Elektrizitätsgenossenschaft Binn | easy light + NS ET1 | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | la611d0da75 |
 | Elektrizitätsgenossenschaft Brüschwil-Sonnenberg | Tarif B | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l025f492842 |
 | Elektrizitätsgenossenschaft Gsteig | Gsteigstrom Haushalt | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
@@ -114,46 +129,71 @@ Last updated: 2027-01-01
 | Elektrizitätsgenossenschaft Otelfingen | WT Opt + Wahltarif WT Opt | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lfdcba16ae1 |
 | Elektrizitätsgenossenschaft Schangnau | easy light + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l65ae853b9f |
 | Elektrizitätsgenossenschaft Schüpbach | Einheitstarif + NS Einheitstarif | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l784f59e92d |
+| Elektrizitäts-Genossenschaft Siggenthal | Haushalt Energie  + HH und Gewerbe bis 50 000 kWh Netz | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Elektrizitätsgenossenschaft Sins | Sins Regenbogen (E) + Haushalt | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | la694807370 |
+| Gemeinde Albula/Alvra | Energie, Tarif A NE7 (2027) + Netznutzung, Tarif A NE7 (2027) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Elektrizitätsversorgung Altendorf AG | EMN 050 Energie 2027 + EMN 050 Netz 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Elektrizitätsversorgung Egerkingen | Energie_Haushalt + Gewerbe + ÖB + Netz_Haushalt + Gewerbe + ÖB | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l62e14688b8 |
+| Elektrizitätsversorgung Häggenschwil | Niederspannung Haushalt (Basistarif) (E) + Niederspannung Haushalt (Basistarif) (N) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Elektrizitätsversorgung Kaisten | Tarif ET 2027 + Tarif ET 2027 (1) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Elektrizitäts-Versorgung Killwangen | primastrom 2027 + OL7 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Elektrizitätsversorgung Mörschwil | Naturstrom Basic (Standardstromprodukt) + Niederspannung S (N) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Elektrizitätsversorgung Oberbuchsiten | E_Haushalt-/Gewerbekunden_ET + NS_Haushalt-/Gewerbekunden_ET | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Elektrizitätsversorgung Ried-St. Stephan AG | Standard | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l8277aaedc9 |
+| Elektrizitätsversorgung Thalheim | EVT Basis + EVT Basis | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Elektrizitätsversorgung Ueken | KN 2027 (E) + KN 2027 (N) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Elektrizitätsversorgung Villigen (EVV) | Haushalt + Haushalt | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Politische Gemeinde Wilen b. Wil, Elektrizitätsversorgung | E - Haushalt und Kleingewerbe bis 50'000 kWh - 2027 + N - Haushalt und Kleingewerbe bis 50'000 kWh - 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Elektrizitätswerk Göschenen | Energie Basis + Basis | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l1f0e1c6707 |
+| Elektrizitätswerk der Gemeinde Güttingen | E - Grundpreis ≤ 50'000 kWh - 2027 + N - Grundpreis ≤ 50'000 kWh - 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Elektrizitätswerk Herrliberg | E Herrli.basis Economy + N Economy | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Elektrizitaetswerk Langrickenbach | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l918772816b |
+| Elektrizitätswerk Mellingen | primastrom 2027 + OL7 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Elektrizitätswerk Obergoms AG | H - Einfachtarifzähler ohne Leistungsabrechnung | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l391798bbd4 |
 | Elektrizitätswerk, Ortsgemeinde Quarten | Privatkunden | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Elektrizitätswerk Sennwald Genossenschaft | Standard 01 E + Standard 01 NN | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l65d7934cd9 |
+| Elektrizitätswerk Wangen | EMN 050 Energietarif + EMN 050 Netznutzung | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Elektro-Genossenschaft Ulisbach | Haushalt Basis | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7e47c90303 |
 | Elektro- und Wasserkorporation Wartau EW Wartau | Strommix Basic + Standard | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Elektrogenossenschaft Bisisthal | Haushalt | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lee71088f17 |
 | Elektrogenossenschaft Moos-Dieselbach | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l129daeff60 |
 | Elektrokorporation Wald - St. Peterzell | Haushalt H1N7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | ldaaf60c3d2 |
 | EnerCom Kirchberg AG | EnerCom fix blau + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | led5eaf7812 |
+| EE-ENERGIA ENGIADINA | H1-C7  Energie + H1-C2 Netz  | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Energie AG Sumiswald | Standard + Standard NS | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | le7c4770c2e |
+| Energie Freiamt AG | Basis-Econo Energie 2027 + Basis-Econo Netznutzung 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Energie Grosshöchstetten AG | Standard + NS Standard | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | la6e1b07a6b |
 | Energie Hunzenschwil AG (ENH) | KN-S + KN-S (c + n + n+) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l54246cffa3 |
 | Energie Kestenholz | Basistarif | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l0ba2ee4cdc |
 | Energie Münchenbuchsee AG | Buchsi Erneuerbar + Privat und Gewerbe | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l4fda741321 |
 | Energie Opfikon AG | NSAT | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
+| Energie Service Biel / Bienne | Classique Seeland   + Classique  | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Energie Service Biel/Bienne (ESB) | Classique Seeland + Classique | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lf0a8510ba3 |
 | Energie Thun AG | Grundpfuus + Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lfaac4b408f |
 | Energie Versorgung Riggisberg (EVR) AG | Haushalt erneuerbar + NS ET | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l7e95e909a9 |
 | Energie Wasser Bern | ewb.Natur.STROM + Home | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lf58a70a8f3 |
+| Energie Wettingen AG | 2027 Basic Energie "wasserstrom" + 2027 Basic Netznutzung | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Energie Wettingen AG | WASSERSTROM + BASIC | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lad6d2f967e |
 | Energiegenossenschaft Diemtigtal | easy + NS DT | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lb2ea7ffb09 |
 | EV Energieversorgung Biberist | Biberstrom 2027 + Netznutzung Basistarif < 50'000 kWh 2027 | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s2cabe343e2 |
 | Energieversorgung Büren AG | evb.haushalt.blau + evb.ns.et | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | ldaa96398bd |
 | eug Elektra Untergäu Genossenschaft | eug BasisMix + eug Basis | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | EV Energieversorgung Biberist | Biberstrom + Basistarif < 50'000 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
+| EV Gebenstorf AG | Tarif KN 27 + Tarif KN 27 (1) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | EV Gebenstorf AG | Tarif KN | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | la86128f3ec |
+| Evolon AG | Standard + NS ET | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Evolon AG | Einheitstarif + NS ET | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lcb178eac2f |
+| EW Lachen AG | EMN 050 Energietarif + EMN 050 Netznutzung | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | EW Lachen AG | EMN 050 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | EW Oftringen AG | EWO Energie small + EWO Netz home & business | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | la6987f7873 |
+| EW Rothrist AG | EWR.Energie S Basis + EWR.Netz S | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | EW Rothrist AG | EWR.Energie S Basis + EWR.Netz S | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l20f1784ac3 |
 | EW WALD AG | Haushalt & Kleingewerbe ecco + Haushalt & Kleingewerbe | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l0e7950f7d0 |
 | EWD | EWD Basis + NST 4 nicht steuerbar | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l3737b2f6d2 |
+| Kantonales Elektrizitätswerk Nidwalden | 2027 Standardstrom 50 + 2027 NN Netzebene 7 Standardstrom 50 / Naturstrom 50 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | EWS Energie AG | EWS Basic Energie + EWS Basic Netz | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | le8ed02c06a |
 | Feuerschaugemeinde Appenzell, Energie- und Wasserversorgung | Basis + SDN400 | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l7331b2a1de |
+| Forces Motrices de l'Avançon SA | Simple M1 Energie Suisse + Simple M1 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | GEBNET AG | Standard Energie (GV) + Standard | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | la0d580dcbc |
 | Gemeinde Albula/Alvra | Tarif A NS, Einheitstarif | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lc10d6a2ba0 |
 | Gemeinde Amlikon-Bissegg, Stromversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l538590a274 |
@@ -195,7 +235,10 @@ Last updated: 2027-01-01
 | Gemeinde Warth-Weiningen, Elektrizitätsversorgung | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | ledfde2656f |
 | Gemeinde Wuppenau, Elektrizitätsversorgung | Standard Wasser | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Gemeindebetriebe Lotzwil, Elektrizitätsversorgung | Standard | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l3662868c86 |
+| Gemeindewerke Erstfeld | Kraftpaket Standard - 2027 + Netznutzung NS Basis - 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Gemeindewerke Rüti | GWR Aqua Schweiz HGL 2027 + GWR NN HGL 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Gemeindewerke Rüti (ZH) | GWR Aqua Schweiz (HGL) + Haushalt, Gewerbe und Landwirtschaft (HGL) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lc787b04f27 |
+| Gemeindewerke Schübelbach | EMN 050 + EMN 050 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Genedis | S1 Energie + S1 Acheminement | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s2cabe343e2 |
 | Genossenschaft "Elektra" Buchen-Teuffenthal (EBT) | Naturstrom H + Haushalt | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | genossenschaft elektra busslingen | KN-E + KN-N | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l928dc8c600 |
@@ -213,8 +256,10 @@ Last updated: 2027-01-01
 | Genossenschaft EW Romanshorn | Haushalt | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l7e24352c20 |
 | Genossenschaft Werk Bichelsee-Balterswil | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l9874dc7a85 |
 | HEnergie Härkingen HEH | E_Haushaltkunden + NS_Haushaltkunden | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
+| IB Langenthal AG | IBL BasisStrom < 50 MWh + NS T1 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | IB Langenthal AG | BasisStrom bis 50 MWh + NS T1 | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l29236c6b8a |
 | IBB Strom AG | Basis | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l32ae7fd5d9 |
+| IBC Energie Wasser Chur | VivaPower Grischa NE7 + Netznutzung H NE7 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | IBC Energie Wasser Chur (IBC) | VivaPower Grischa + Stromnetz H | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l65f07e56bc |
 | Impianti elettrici Bivio società cooperativa | Tarif 1 NS | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | ldcbd9f51ec |
 | Industrielle Betriebe Huttwil AG | easy + NS Standard | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l3283c0f5ed |
@@ -222,11 +267,17 @@ Last updated: 2027-01-01
 | Industrielle Betriebe Kloten AG | ibk.classic Energie + 7 ibk.classic Netz | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Infrastruktur Zürichsee AG | Basis erneuerbar + Basis SMART | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | InfraWerkeMünsingen (IWM) | BASIS INFRABLAU + BASIS | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l767d146714 |
+| Société des Forces Electriques de La Goule | Tarif unique (Energy Blue) + Basse tension tarif unique (BT TU) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Licht- und Wasserwerk AG Kandersteg | 2027 Energietarif NS ET + 2027 Netznutzungstarif NS ET ganzjährige Nutzung | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Localnet AG | Energie Standard + NS | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Localnet AG | Standard + NS | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lecc70bf693 |
 | LST Energie AG | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l0673251878 |
 | Media Mesolcina Energia | Categoria A | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l30bd2b061a |
+| Monthey Energies SA | Energie Consommation modérée + Réseau Consommation modérée | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Munizipalgemeinde Eisten, Stromversorgung | NS Kunden mit Einheitstarifzähler < 60A | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf11c6e3f2e |
+| NetZulg AG | Mischstrom H + Einfach Haushalt | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | NetZulg AG | Mischstrom H + Haushalt | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
+| Ovra electrica Medel | Energie Niederspannung NE7 2027 + Netznutzung Niederspannung NE7 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Ovra Electrica Medel, Elektrizitätswerk | Netzebene 7 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Polit. Gemeinde Münsterlingen, Elektra | Haushalt | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l3bbc929502 |
 | Politische Gemeinde Basadingen-Schlattingen , Elektrizität | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l83bc5fc992 |
@@ -268,16 +319,26 @@ Last updated: 2027-01-01
 | Politische Gemeinde Wilen b. Wil, Elektrizitätsversorgung | Haushalt & Kleingewerbe | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lbf40c8d8de |
 | Primeo Energie | Primeo Dynamisch (Region Basel) | import | Current | 2027-01-01 | 2028-01-01 | 1 | 2027-01-01 | s995552d2b4 |
 | Primeo Energie | Primeo Dynamisch (Gretzenbach) | import | Current | 2027-01-01 | 2028-01-01 | 1 | 2027-01-01 | s995552d2b4 |
+| Regio Energie Amriswil (REA) | Strom Small Standard 27 + Strom Small Standard 27 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Regio Energie Amriswil (REA) | Strom Small Standard | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lb9d6a75583 |
+| Regio Energie Solothurn | Haushalte und Kleingewerbe - so regional + NST 1 - Netz | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Regionalwerke AG Baden | primastrom + Netz - OL7 | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf6640acd45 |
+| Regionalwerke AG Baden | primastrom 2027 + OL7 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Repower AG | Grischunpower + Basis | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
+| Romande Energie SA | Simple Energie Suisse + Simple | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Services Industriels de Lausanne | Duo | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l41a3fe6ce5 |
+| Services industriels de Delémont | SID SIMPLE TOPAZE + SID SIMPLE | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Services Industriels de la Commune de Fully | S1 Energie + S1 Acheminement | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s2cabe343e2 |
 | Services Industriels de Nyon | Energie Utilisation Modérée Simple Tarif + Réseau Utilisation Modérée Simple Tarif | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | s2cabe343e2 |
+| Sinergy Infrastructure SA | Energie - Catégorie 1 - 2027 + Acheminement - Catégorie 1 - 2027 | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Sinergy Infrastructure SA | Catégorie 1 | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l8ab5b4fad9 |
 | Société des Forces Électriques de La Goule SA | La Goule Energy Blue, Tarif unique + BT TU | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l1d5e82fa11 |
 | Società Semplice Tra I Comuni, Concedenti Elin, Prestazioni di Servizio | Categoria A | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l6eb5ed87e1 |
+| Städtische Elektrizitätsversorgung Laufenburg | Basistarif Haushalt und Gewerbe Energie + Basistarif Haushalt und Gewerbe Netz | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | StWZ Energie AG | ECO + Haushalt & Gewerbe | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | le05e81eb6d |
+| tba energie ag | small + private | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | tba energie ag | energie small + tba private | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lc693268de3 |
+| TBS Strom AG | Standard Blu -ETHG, ETB,ETHS, ETöB + Grundtarif Niederspannung (ETHG) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | TBS Strom AG | ETHG blu + Haushalt/Gewerbe (ETHG) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Technische Betriebe Altstätten | Energie Basis + Einfachtarif 01 Netz | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | lbc438b15a2 |
 | Technische Betriebe Glarus | tb.grid mix | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l8551acb92d |
@@ -287,6 +348,7 @@ Last updated: 2027-01-01
 | Technische Betriebe Seon AG | .basic (E) + EH (N) | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Technische Gemeindebetriebe Hauptwil-Gottshaus, Elektrizitätsversorgung | Grundpreistarif | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | le5531f69fe |
 | Thurplus | Tarif 1 | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l99f75ce51c |
+| Wasser- und Elektrizitätswerk Steinhausen AG | 2027 Energie Standard + 2027 Privat und Gewerbe - Netz | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s2cabe343e2 |
 | Wasser- und Elektrizitätswerk Steinhausen AG | Haushalte Standard | import | Current | 2027-01-01 | open | 1 | 2027-01-01 | s92dd59c32c |
 | Werkbetrieb der Dorfgemeinde Matzingen | Haushalt (E) + Haushalt (N) | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | ld921f5fd80 |
 | Werkbetriebe Wynau (WBW) | Standard | import | Current | 2026-01-01 | open | 2 | 2027-01-01 | l83249972b6 |

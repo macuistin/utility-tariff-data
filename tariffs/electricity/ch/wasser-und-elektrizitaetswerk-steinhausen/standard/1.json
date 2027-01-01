@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "2027 Energie Standard + 2027 Privat und Gewerbe - Netz",
+  "provider": "Wasser- und Elektrizitätswerk Steinhausen AG",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s2cabe343e2",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All year"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All year": "0.2025"
+      },
+      "standing": "0"
+    }
+  }
+}

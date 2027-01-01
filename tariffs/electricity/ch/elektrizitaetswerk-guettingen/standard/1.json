@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "E - Grundpreis ≤ 50'000 kWh - 2027 + N - Grundpreis ≤ 50'000 kWh - 2027",
+  "provider": "Elektrizitätswerk der Gemeinde Güttingen",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s2cabe343e2",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All year"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All year": "0.2367"
+      },
+      "standing": "0.164384"
+    }
+  }
+}

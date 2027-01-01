@@ -133,6 +133,21 @@
     "yverdon-energies": "https://www.yverdon-energies.ch/electricite/"
   },
   "providers": {
+    "aew": {
+      "name": "AEW Energie AG",
+      "tariffs": {
+        "standard": {
+          "name": "AEW Classic - Tarif E + AEW Classic - Tarif NN",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:476f0d19618430bce9d85b5dfc25cc57e4dc0eaf680a3bed32fce1799ba49707",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "aew-energie-ag": {
       "name": "AEW Energie AG",
       "supplier_page": "https://www.aew.ch/privatkunden/strom/strom-beziehen",
@@ -188,6 +203,36 @@
             },
             "2": {
               "checksum": "sha256:971f27035bc99e3339bdd385d290502d11e8c51345fe5a605554a50caa4899b8",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "azienda-comunale-di-stabio": {
+      "name": "Azienda Comunale di Stabio",
+      "tariffs": {
+        "standard": {
+          "name": "Energia 7S05 + Rete 7S05",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6efc1f26c9299d68ee0586a76b65d8c8614bc3e642269243f30760b7d27b0564",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "azienda-elettrica-comunale-airolo": {
+      "name": "Azienda elettrica comunale Airolo",
+      "tariffs": {
+        "standard": {
+          "name": "Tariffa per consumo permanente Energia 2027 + Tariffa per consumo permanente Rete 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:16d7acdbf7df6c8ff09b14ef45a820e0b87053c3ab92d1038b6bc5f45ce877c4",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -386,6 +431,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:be5bcd9c10f26954d29d787cb8c5515defcba9e27ca9401ae7e2415222cdb88e",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "cooperativa-elettrica-di-faido": {
+      "name": "Cooperativa Elettrica di Faido",
+      "tariffs": {
+        "standard": {
+          "name": "CASA NE7 Energia 2027 + CASA NE7 Rete 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bbb7a4820e05a17c3ebcfe2c08448aa0eceb5f0ba708b45d3e7ef05c90275c5c",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -1140,6 +1200,21 @@
         }
       }
     },
+    "elektra-andwil": {
+      "name": "Elektra Andwil",
+      "tariffs": {
+        "standard": {
+          "name": "E - Basis Einfachtarif bis 50'000 kWh - 2027 + N - Basis Einfachtarif bis 50'000 kWh - 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:83eab663c36a39a7d1468d584f93bff57e18fe53da1c0f1a482002da323ec8fe",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektra-andwil-stromversorgung": {
       "name": "Elektra Andwil Stromversorgung",
       "tariffs": {
@@ -1224,6 +1299,36 @@
             "1": {
               "checksum": "sha256:5361ee4a9dbc831e50ddd2d8b6fa770bf0e4de5b8fb8e83bfd7780abfdbc9bab",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektra-eggersriet": {
+      "name": "Elektra Eggersriet",
+      "tariffs": {
+        "standard": {
+          "name": "E - Basis Einfachtarif bis 50'000 kWh - 2027 + N - Basis Einfachtarif bis 50'000 kWh - 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d623594b4c7be25fc2f4336ccfb7d8703e947382d8f2205c7f85da7bf2014250",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektra-ehrendingen": {
+      "name": "Genossenschaft Elektra Ehrendingen",
+      "tariffs": {
+        "standard": {
+          "name": "Lägerestrom Basic (<50 MWh) + N Lägerestrom Netznutzung",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e9dd993ce1e936486aa5c0861dcb2d496186eab1516b9feb0e0c1ee557384a76",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1443,6 +1548,21 @@
         }
       }
     },
+    "elektra-jegenstorf": {
+      "name": "Genossenschaft Elektra, Jegenstorf",
+      "tariffs": {
+        "standard": {
+          "name": "elektra standard + elektra b",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6304740083d945299d43f98b41e5b5e8f9af96d450477e35f6e318f2c411de2b",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektra-kesswil": {
       "name": "Elektra Kesswil",
       "tariffs": {
@@ -1555,6 +1675,36 @@
         }
       }
     },
+    "elektra-oberwil-lieli": {
+      "name": "Elektra Oberwil-Lieli",
+      "tariffs": {
+        "standard": {
+          "name": "Tarif KN (E) + Tarif KN (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cf071d74e21d196c35123a81ca7184260e8742fdaf71f5d23aa70f74308010de",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektra-olsberg": {
+      "name": "Elektra-Genossenschaft Olsberg",
+      "tariffs": {
+        "standard": {
+          "name": "EH/GH 2027 (E) + EH/GH 2027 (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:549912b5025fedf220ecdb9bc6c84bf1e787a9a081e79371f0b503a4b4bf6c2e",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektra-remetschwil-genossenschaft": {
       "name": "ELEKTRA REMETSCHWIL, Genossenschaft",
       "supplier_page": "https://www.remetschwil.ch/verwaltung/elektrizitaetsversorgung/",
@@ -1591,15 +1741,50 @@
         }
       }
     },
+    "elektra-sisseln": {
+      "name": "Einwohnergemeinde Sisseln, Strom",
+      "tariffs": {
+        "standard": {
+          "name": "NSO 2027 (E) + NSO 2027 (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3a490795451191a6a781905477f7b7091fe5b4318baa16573f2341970924b8bc",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektra-steinach": {
+      "name": "Elektra Steinach",
+      "tariffs": {
+        "standard": {
+          "name": "Naturstrom (Kundengruppe S) + Kundengruppe S (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:71c11ea5525789e386f46cd3eecaf8793cc799a8aa18ba1e68161cc45bcdf369",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektra-steinebrunn": {
       "name": "Elektra Steinebrunn",
       "tariffs": {
         "standard": {
-          "name": "ELS 01 Haushalt(Basistarif) E + ELS 01 Haushalt(Basistarif)",
+          "name": "ELS 01 (E) + ELS 01 (N)",
           "revisions": {
             "1": {
               "checksum": "sha256:50e5a63358d6d623292aa4f8ee48e41dc128dad07e1f29daffab3b6df1695d57",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:535b0de2b53af890e2abd7f6061db86b09a639d5ed74f2baacfe4e071f95e86c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1709,6 +1894,21 @@
         }
       }
     },
+    "elektra-zeiningen": {
+      "name": "Elektra Zeiningen",
+      "tariffs": {
+        "standard": {
+          "name": "KN-2027-Basic-Energie + KN-2027-Basic-Netz",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6927536023ddb0e40ecc8187c8e6d93dec72f6b23a3d897c7beee8151d5bdb54",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektra-zihlschlacht": {
       "name": "Elektra Zihlschlacht",
       "supplier_page": "https://www.elektra-zihlschlacht.ch/elektra-zihlschlacht/energie-und-netzpreise/",
@@ -1795,6 +1995,21 @@
             "1": {
               "checksum": "sha256:2e27606149ff5775e5fc64371537f319e000679e1d0964cf2f220c825259258e",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaet-wasser-neuenhof": {
+      "name": "Elektrizität Wasser Neuenhof ewn",
+      "tariffs": {
+        "standard": {
+          "name": "primastrom 2027 + OL7 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1da64c2d475266d3663578145c0dbe47ec0662af0f4d9f63823020198e5bf957",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1905,6 +2120,21 @@
             },
             "2": {
               "checksum": "sha256:14c178f8c00986ae924705cd310f167d67904917c51d2587659012cc4781f3a4",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaets-und-wasserwerk-niederwil": {
+      "name": "Elektrizitäts- und Wasserwerk Niederwil (EWN)",
+      "tariffs": {
+        "standard": {
+          "name": "Kleinbezüger (E) + Kleinbezüger (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d159915543d919b5c0ed05b2083a53d8ef892891a464eea8acded330166ae3ee",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -2065,6 +2295,21 @@
         }
       }
     },
+    "elektrizitaetsgenossenschaft-siggenthal": {
+      "name": "Elektrizitäts-Genossenschaft Siggenthal",
+      "tariffs": {
+        "standard": {
+          "name": "Haushalt Energie  + HH und Gewerbe bis 50 000 kWh Netz",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1e9cfbf1203072afe33123bfabfad89ae7bdd31d28d59c38de82db05590c56a9",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektrizitaetsgenossenschaft-sins": {
       "name": "Elektrizitätsgenossenschaft Sins",
       "supplier_page": "https://www.elektra-sins.ch/produktuebersicht/",
@@ -2086,6 +2331,36 @@
         }
       }
     },
+    "elektrizitaetsversorgung-albula-alvra": {
+      "name": "Gemeinde Albula/Alvra",
+      "tariffs": {
+        "standard": {
+          "name": "Energie, Tarif A NE7 (2027) + Netznutzung, Tarif A NE7 (2027)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:643c40aeb743308ff932b44f22b4b1c82a6c1d2de4a3ef2ff9be066cf87994fc",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetsversorgung-altendorf": {
+      "name": "Elektrizitätsversorgung Altendorf AG",
+      "tariffs": {
+        "standard": {
+          "name": "EMN 050 Energie 2027 + EMN 050 Netz 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:650611b1d3e134bcdd9364322285a6dd2c9048522acdd2ab52dc17db2ce573db",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektrizitaetsversorgung-egerkingen": {
       "name": "Elektrizitätsversorgung Egerkingen",
       "supplier_page": "https://www.evegerkingen.ch/strompreise/",
@@ -2100,6 +2375,66 @@
             },
             "2": {
               "checksum": "sha256:fd1e5ec440ee7dda7966385b3ffca3199d2a5708409a3bab8fb23e9b487a9ae1",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetsversorgung-haeggenschwil": {
+      "name": "Elektrizitätsversorgung Häggenschwil",
+      "tariffs": {
+        "standard": {
+          "name": "Niederspannung Haushalt (Basistarif) (E) + Niederspannung Haushalt (Basistarif) (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:6f4de21a298f4ecefc04bdbf2883a29baba39c630dff99b796d7523a7cfade2a",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetsversorgung-kaisten": {
+      "name": "Elektrizitätsversorgung Kaisten",
+      "tariffs": {
+        "standard": {
+          "name": "Tarif ET 2027 + Tarif ET 2027 (1)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:977fd4f16d9e86e1b8188d352d46c81729f4df7b3b26223c8153bc9549f6c993",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetsversorgung-killwangen": {
+      "name": "Elektrizitäts-Versorgung Killwangen",
+      "tariffs": {
+        "standard": {
+          "name": "primastrom 2027 + OL7 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:06921bb7f295b78ec25f4c80ddb25fe38bd540d6cf794bb8ad68f29a2c047ccd",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetsversorgung-moerschwil": {
+      "name": "Elektrizitätsversorgung Mörschwil",
+      "tariffs": {
+        "standard": {
+          "name": "Naturstrom Basic (Standardstromprodukt) + Niederspannung S (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:01587262e2e47579f1090eab8b5dbe4820cd35ebb782c1c8c72325646fa77798",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -2142,6 +2477,66 @@
         }
       }
     },
+    "elektrizitaetsversorgung-thalheim-ag": {
+      "name": "Elektrizitätsversorgung Thalheim",
+      "tariffs": {
+        "standard": {
+          "name": "EVT Basis + EVT Basis",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fa3775ac0d552b27e2881406322261f7882f5f927e11d0d38827e6108b187e98",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetsversorgung-ueken": {
+      "name": "Elektrizitätsversorgung Ueken",
+      "tariffs": {
+        "standard": {
+          "name": "KN 2027 (E) + KN 2027 (N)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f9a4b7f6963c84e55751eefd9897c8adc0dab8dac1b215d36a0e372d4edbf510",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetsversorgung-villigen": {
+      "name": "Elektrizitätsversorgung Villigen (EVV)",
+      "tariffs": {
+        "standard": {
+          "name": "Haushalt + Haushalt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d6db8dd2b8b8ce653a5e0c95cd486e53ed703e3ee2c3a9dc5889862b7b134e76",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetsversorgung-wilen-bei-wil": {
+      "name": "Politische Gemeinde Wilen b. Wil, Elektrizitätsversorgung",
+      "tariffs": {
+        "standard": {
+          "name": "E - Haushalt und Kleingewerbe bis 50'000 kWh - 2027 + N - Haushalt und Kleingewerbe bis 50'000 kWh - 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ad0bf809051d3aab6b4158e02ce2a432aacd973da4c76bef179e65e9339dbcb2",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektrizitaetswerk-goeschenen": {
       "name": "Elektrizitätswerk Göschenen",
       "tariffs": {
@@ -2162,6 +2557,36 @@
         }
       }
     },
+    "elektrizitaetswerk-guettingen": {
+      "name": "Elektrizitätswerk der Gemeinde Güttingen",
+      "tariffs": {
+        "standard": {
+          "name": "E - Grundpreis ≤ 50'000 kWh - 2027 + N - Grundpreis ≤ 50'000 kWh - 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0b2feb4f332e38c30a2f972941e627ac99f8321b901152502167797a2fd0636b",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetswerk-herrliberg": {
+      "name": "Elektrizitätswerk Herrliberg",
+      "tariffs": {
+        "standard": {
+          "name": "E Herrli.basis Economy + N Economy",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:469ff2ca4f28f51e41611aa836543b0489cb1c5483b773264f287e81b87bbbcc",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "elektrizitaetswerk-langrickenbach": {
       "name": "Elektrizitaetswerk Langrickenbach",
       "tariffs": {
@@ -2171,6 +2596,21 @@
             "1": {
               "checksum": "sha256:bc22447ede817941120d1451a715fec7fc6ebc18374ee01f775156394a84a2f0",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetswerk-mellingen": {
+      "name": "Elektrizitätswerk Mellingen",
+      "tariffs": {
+        "standard": {
+          "name": "primastrom 2027 + OL7 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1e974f047c705e2f535418cb2ff533717e2bc067a3ce2aba738ad4bb9568293e",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2221,6 +2661,21 @@
             "1": {
               "checksum": "sha256:f180dd32e7fc3e215484c4c025f027ada9c7d748ff887d2ad0bf9b889c91bfc4",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "elektrizitaetswerk-wangen": {
+      "name": "Elektrizitätswerk Wangen",
+      "tariffs": {
+        "standard": {
+          "name": "EMN 050 Energietarif + EMN 050 Netznutzung",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f60f1cdafefd78f76b79687a0d1824e1986d10d5d925aef1ccb93c4b7d91aa7a",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2322,6 +2777,21 @@
         }
       }
     },
+    "energia-engiadina": {
+      "name": "EE-ENERGIA ENGIADINA",
+      "tariffs": {
+        "standard": {
+          "name": "H1-C7  Energie + H1-C2 Netz ",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0c64a1b781f521ce68e036f58d106e6eb99c3154b46a3fa23ebb333e9d1a825c",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "energie-ag-sumiswald": {
       "name": "Energie AG Sumiswald",
       "supplier_page": "https://www.energieag.ch/energie-und-netztarife.html",
@@ -2336,6 +2806,21 @@
             },
             "2": {
               "checksum": "sha256:ce8be91be91eb1a85257a01dab2deb0a5d8e1b9fb45d5a68e92d63559fb284e8",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "energie-freiamt": {
+      "name": "Energie Freiamt AG",
+      "tariffs": {
+        "standard": {
+          "name": "Basis-Econo Energie 2027 + Basis-Econo Netznutzung 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:36649c89ed5131d96551885eedbfb6a5c33c0475fc8a2b57f33a7ae595ee92bb",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -2435,6 +2920,21 @@
         }
       }
     },
+    "energie-service-biel-bienne": {
+      "name": "Energie Service Biel / Bienne",
+      "tariffs": {
+        "standard": {
+          "name": "Classique Seeland   + Classique ",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1ab856f65b65e4cca69c6c0b8f411d87f5c7a0eda7b7ba9366a9dc39ded39c09",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "energie-service-biel-bienne-esb": {
       "name": "Energie Service Biel/Bienne (ESB)",
       "supplier_page": "https://www.esb.ch/de/angebote/strom/stromprodukte",
@@ -2506,6 +3006,21 @@
             },
             "2": {
               "checksum": "sha256:c9c680476866614d7c461ca5235ceb2011f90df761c61dcbe7b5890a8acd1d60",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "energie-wettingen": {
+      "name": "Energie Wettingen AG",
+      "tariffs": {
+        "standard": {
+          "name": "2027 Basic Energie \"wasserstrom\" + 2027 Basic Netznutzung",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:12a6d6cedb6afdb4e6de5c63954d8ce36ae5a3193954312a040eb64907455b88",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -2624,6 +3139,21 @@
         }
       }
     },
+    "ev-gebenstorf": {
+      "name": "EV Gebenstorf AG",
+      "tariffs": {
+        "standard": {
+          "name": "Tarif KN 27 + Tarif KN 27 (1)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cdd9ce303ce4f302c80d51110e42359318ec19abb0a484d646b1c579128c6f50",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "ev-gebenstorf-ag": {
       "name": "EV Gebenstorf AG",
       "supplier_page": "https://evgebenstorf.ch/tarifaenderungen-2027/",
@@ -2645,6 +3175,21 @@
         }
       }
     },
+    "evolon": {
+      "name": "Evolon AG",
+      "tariffs": {
+        "standard": {
+          "name": "Standard + NS ET",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:de6e82d23f3bccaad022149337f9dce7c82a9a74507a900113c6c15fcdc9ce30",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "evolon-ag": {
       "name": "Evolon AG",
       "tariffs": {
@@ -2654,6 +3199,21 @@
             "1": {
               "checksum": "sha256:3452ad34321396a3e57989199ff5ff60f4dbedac75acb92c8e4f631984d31541",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ew-lachen": {
+      "name": "EW Lachen AG",
+      "tariffs": {
+        "standard": {
+          "name": "EMN 050 Energietarif + EMN 050 Netznutzung",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c00948d2f93a40d2a4d12d61d8538a691504490ef67a54c81ddb7467ee8a3c73",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2685,6 +3245,21 @@
             "1": {
               "checksum": "sha256:11cc876fdf26fa82bccc1881604eb86f99d62509ec2eecad5423701e74c906d7",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ew-rothrist": {
+      "name": "EW Rothrist AG",
+      "tariffs": {
+        "standard": {
+          "name": "EWR.Energie S Basis + EWR.Netz S",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1a7ba9a7cef9b72540b62e0d32b61dba36751e4ae2680e1daf3dd756938c1615",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -2744,6 +3319,21 @@
         }
       }
     },
+    "ewn-nidwalden": {
+      "name": "Kantonales Elektrizitätswerk Nidwalden",
+      "tariffs": {
+        "standard": {
+          "name": "2027 Standardstrom 50 + 2027 NN Netzebene 7 Standardstrom 50 / Naturstrom 50",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a6b31857d84bbf76e0c70cb7636496c1c3058e887328e2bfb3605daa4d083837",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "ews-energie-ag": {
       "name": "EWS Energie AG",
       "supplier_page": "https://www.ews-energie.ch/de/energie/strompreise2025/",
@@ -2778,6 +3368,21 @@
             },
             "2": {
               "checksum": "sha256:7c382c24aec1d1c91175893ef7c6887ca910fed9ed736b5224dc4cc9a4018d8c",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "forces-motrices-de-l-avancon": {
+      "name": "Forces Motrices de l'Avançon SA",
+      "tariffs": {
+        "standard": {
+          "name": "Simple M1 Energie Suisse + Simple M1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1957a597fe88965b135bf1cd0136a568809aa9c041c703b7683035d87650fe0d",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -3537,6 +4142,36 @@
         }
       }
     },
+    "gemeindewerke-erstfeld": {
+      "name": "Gemeindewerke Erstfeld",
+      "tariffs": {
+        "standard": {
+          "name": "Kraftpaket Standard - 2027 + Netznutzung NS Basis - 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d76d9c234146f635eb7052d6530e2a8ae29303b7fac23091e31d80b460395778",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gemeindewerke-rueti": {
+      "name": "Gemeindewerke Rüti",
+      "tariffs": {
+        "standard": {
+          "name": "GWR Aqua Schweiz HGL 2027 + GWR NN HGL 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2ed70f617e74c02bc74b3443f41851716f1588488c2d5a2975e8692422e23ad3",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "gemeindewerke-rueti-zh": {
       "name": "Gemeindewerke Rüti (ZH)",
       "supplier_page": "https://www.gwrueti.ch/strom/angebot-preise.html/482",
@@ -3551,6 +4186,21 @@
             },
             "2": {
               "checksum": "sha256:ce6d6a86d77a46667aaaa73c2fcba22352a91079ae7d8c5eaf21b11be4a00ea8",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "gemeindewerke-schuebelbach": {
+      "name": "Gemeindewerke Schübelbach",
+      "tariffs": {
+        "standard": {
+          "name": "EMN 050 + EMN 050",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:81ed912abbf176d0ddf83044fbb6b4a06cedb5285873a75ee5fea1448fa26177",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -3855,6 +4505,21 @@
         }
       }
     },
+    "ib-langenthal": {
+      "name": "IB Langenthal AG",
+      "tariffs": {
+        "standard": {
+          "name": "IBL BasisStrom < 50 MWh + NS T1",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:84ddaaf742143288fefeb724cb9260b6b287e4f2b72966268cab68025f7a6d15",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "ib-langenthal-ag": {
       "name": "IB Langenthal AG",
       "supplier_page": "https://ib-langenthal.ch/privatkunden/stromversorgung-in-langenthal",
@@ -3889,6 +4554,21 @@
             },
             "2": {
               "checksum": "sha256:1f6bd505340bc9b71870a7f890f99a386493f1bb4eef9643671921a627ac33ad",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ibc-chur": {
+      "name": "IBC Energie Wasser Chur",
+      "tariffs": {
+        "standard": {
+          "name": "VivaPower Grischa NE7 + Netznutzung H NE7",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:58ffdaa1e077c99618bc7fd80f9e9cea42ae53a75b6136192f32096c6430263a",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -4028,6 +4708,51 @@
         }
       }
     },
+    "la-goule": {
+      "name": "Société des Forces Electriques de La Goule",
+      "tariffs": {
+        "standard": {
+          "name": "Tarif unique (Energy Blue) + Basse tension tarif unique (BT TU)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:db34d2f1117cf7af93ce2286130b17ca8819c28a6692e642e81a566a554d9939",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "licht-und-wasserwerk-kandersteg": {
+      "name": "Licht- und Wasserwerk AG Kandersteg",
+      "tariffs": {
+        "standard": {
+          "name": "2027 Energietarif NS ET + 2027 Netznutzungstarif NS ET ganzjährige Nutzung",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ba9f56063829fb67df79f03af57d7bed00ee1bbb1a415231e76356e2d09ea25b",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "localnet": {
+      "name": "Localnet AG",
+      "tariffs": {
+        "standard": {
+          "name": "Energie Standard + NS",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ba60f62e300563e050c522c53f467eccd90b8257d74866818bd5ebfd2ed0c297",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "localnet-ag": {
       "name": "Localnet AG",
       "supplier_page": "https://my.localnet.ch/de/services/zuzug.php",
@@ -4085,6 +4810,21 @@
         }
       }
     },
+    "monthey-energies": {
+      "name": "Monthey Energies SA",
+      "tariffs": {
+        "standard": {
+          "name": "Energie Consommation modérée + Réseau Consommation modérée",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1272ddb4f6e11ae68996f986bfaea83239e3bd130ed645f0948dad51a1667b04",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "munizipalgemeinde-eisten-stromversorgung": {
       "name": "Munizipalgemeinde Eisten, Stromversorgung",
       "tariffs": {
@@ -4100,6 +4840,21 @@
         }
       }
     },
+    "netzulg": {
+      "name": "NetZulg AG",
+      "tariffs": {
+        "standard": {
+          "name": "Mischstrom H + Einfach Haushalt",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:459f727492642cf9b2470b7cdf55d2c8f36368bdfd068fd074b3d3fa51d2478d",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "netzulg-ag": {
       "name": "NetZulg AG",
       "tariffs": {
@@ -4108,6 +4863,21 @@
           "revisions": {
             "1": {
               "checksum": "sha256:1d833a69b15727760cf95f6dc68075e23050e74add199346d775fb0afc341352",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "ovra-electrica-medel": {
+      "name": "Ovra electrica Medel",
+      "tariffs": {
+        "standard": {
+          "name": "Energie Niederspannung NE7 2027 + Netznutzung Niederspannung NE7 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b0d812ecc38c7dba68031c021051aa679ea16e65e7a57fd96573c7f9b48779e8",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -4836,6 +5606,21 @@
         }
       }
     },
+    "regio-energie-amriswil": {
+      "name": "Regio Energie Amriswil (REA)",
+      "tariffs": {
+        "standard": {
+          "name": "Strom Small Standard 27 + Strom Small Standard 27",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d4fe6855557cda9489d368e9cdbdf78dc8f9364ce0754ad1bf34b7b9111dc386",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "regio-energie-amriswil-rea": {
       "name": "Regio Energie Amriswil (REA)",
       "tariffs": {
@@ -4849,6 +5634,21 @@
             },
             "2": {
               "checksum": "sha256:571d6899a1487027d5e5a0fc8791295b8a3529819c5af5212c6ca8095fe81c63",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "regio-energie-solothurn": {
+      "name": "Regio Energie Solothurn",
+      "tariffs": {
+        "standard": {
+          "name": "Haushalte und Kleingewerbe - so regional + NST 1 - Netz",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:161860716ca6aa20c228f6da16099e099badb12fc4773895850018a8005371ba",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -4872,6 +5672,51 @@
         }
       }
     },
+    "regionalwerke-baden": {
+      "name": "Regionalwerke AG Baden",
+      "tariffs": {
+        "standard": {
+          "name": "primastrom 2027 + OL7 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9a369e6dfb3637b4e040bc5080c757154ea5eb26106026bd4098f1c4fc94fca7",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "repower": {
+      "name": "Repower AG",
+      "tariffs": {
+        "standard": {
+          "name": "Grischunpower + Basis",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5dd0da0c00e0300b6aeef4143a46aa95e0a26f10b86732206c9a0a01905e552b",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "romande-energie": {
+      "name": "Romande Energie SA",
+      "tariffs": {
+        "standard": {
+          "name": "Simple Energie Suisse + Simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7f63bc6c729b7b1adfcaba00b0b14c50b05fa7e04dc9edeb5669b51f9be95ff1",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "services-industriels-de-lausanne": {
       "name": "Services Industriels de Lausanne",
       "supplier_page": "https://www.lausanne.ch/vie-pratique/energies-et-eau/services-industriels/particuliers/je-choisis-mon-offre/electricite?tab=tarifs",
@@ -4882,6 +5727,21 @@
             "1": {
               "checksum": "sha256:858c1a6428c52cdd2ce39d1de29602e17ea804fd2bda01b3f12ec983fea0a1e4",
               "effective_from": "2026-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "services-industriels-delemont": {
+      "name": "Services industriels de Delémont",
+      "tariffs": {
+        "standard": {
+          "name": "SID SIMPLE TOPAZE + SID SIMPLE",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:02898254911a5b630c5eec01686480c6478389f39b6f638a62169c6d3bbfab61",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -4922,6 +5782,21 @@
             },
             "2": {
               "checksum": "sha256:ec8ecf325d788ade8f1a8927ff7e1f33915f092be4fee304c8d0abddfe12f1da",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "sinergy-infrastructure": {
+      "name": "Sinergy Infrastructure SA",
+      "tariffs": {
+        "standard": {
+          "name": "Energie - Catégorie 1 - 2027 + Acheminement - Catégorie 1 - 2027",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:577eff8755c77c21f2129561bc0f56f515597b2300f7dc4b747562093546336d",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -4990,6 +5865,21 @@
         }
       }
     },
+    "staedtische-elektrizitaetsversorgung-laufenburg": {
+      "name": "Städtische Elektrizitätsversorgung Laufenburg",
+      "tariffs": {
+        "standard": {
+          "name": "Basistarif Haushalt und Gewerbe Energie + Basistarif Haushalt und Gewerbe Netz",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:15fb46c20f8616e36e4307400293152e6da8c4d9937e19376ab31a7ed1e5f7c4",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "stwz-energie-ag": {
       "name": "StWZ Energie AG",
       "supplier_page": "https://www.stwz.ch/de/energie_bestellen.html",
@@ -5011,6 +5901,21 @@
         }
       }
     },
+    "tba-energie": {
+      "name": "tba energie ag",
+      "tariffs": {
+        "standard": {
+          "name": "small + private",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5a913faae142841b525f12dbc3820e359636c8dcdc2f2bbbb1e2f2868e5d5e90",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
     "tba-energie-ag": {
       "name": "tba energie ag",
       "supplier_page": "https://www.tba-energie.ch/de/strom/tarife/",
@@ -5025,6 +5930,21 @@
             },
             "2": {
               "checksum": "sha256:56536be67f1a90c36d170364e16fc5e8ada3e6a8d1028be67bd4b3587215f056",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "tbs-strom": {
+      "name": "TBS Strom AG",
+      "tariffs": {
+        "standard": {
+          "name": "Standard Blu -ETHG, ETB,ETHS, ETöB + Grundtarif Niederspannung (ETHG)",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b3f8f2f50a4378e2ec0d5c44a3a99ec5ec4c12a3a9f9774408206781662c4fb5",
               "effective_from": "2027-01-01",
               "effective_to": null
             }
@@ -5177,6 +6097,21 @@
             },
             "2": {
               "checksum": "sha256:07012bf1611af63e13e0c5c9fc0f1523a3db1d4256a5940e6500cc55422e6816",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "wasser-und-elektrizitaetswerk-steinhausen": {
+      "name": "Wasser- und Elektrizitätswerk Steinhausen AG",
+      "tariffs": {
+        "standard": {
+          "name": "2027 Energie Standard + 2027 Privat und Gewerbe - Netz",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fcf0f4c41e0303737eb2ad119e67cf7211f52d8ada9d1674d971f24830653103",
               "effective_from": "2027-01-01",
               "effective_to": null
             }

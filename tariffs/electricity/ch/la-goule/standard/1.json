@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "Tarif unique (Energy Blue) + Basse tension tarif unique (BT TU)",
+  "provider": "Société des Forces Electriques de La Goule",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s2cabe343e2",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All year"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All year": "0.1915"
+      },
+      "standing": "0.369863"
+    }
+  }
+}

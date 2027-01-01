@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "Lägerestrom Basic (<50 MWh) + N Lägerestrom Netznutzung",
+  "provider": "Genossenschaft Elektra Ehrendingen",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s2cabe343e2",
+    "url": "https://powercompare.org/country/ch/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All year"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All year": "0.216"
+      },
+      "standing": "0.443836"
+    }
+  }
+}
