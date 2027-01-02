@@ -72,6 +72,20 @@
       "name": "Elegant",
       "supplier_page": "https://www.elegant.be/tariefkaarten",
       "tariffs": {
+        "budget-fix": {
+          "component": "supply",
+          "name": "Budget Fix",
+          "regions": [
+            "BE-VLG"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e3fc66564d072bc669645fc0d4eba6d5a57907a9b3ad4a643eca6a142323bf22",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "zeker-vast": {
           "component": "supply",
           "name": "Zeker & Vast",
@@ -123,6 +137,11 @@
             "3": {
               "checksum": "sha256:f47c82d179959e33e8db1f0dec72398665dee114ca03340de68763b57fc564c9",
               "effective_from": "2026-12-31",
+              "effective_to": "2027-01-01"
+            },
+            "4": {
+              "checksum": "sha256:0a246c7a9e9e2c3a081fcf85ac5d89d38aea3fc19640afe1f6e262428d45fdd9",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }

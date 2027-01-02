@@ -499,7 +499,7 @@ Last updated: 2027-01-02
 | Pepco Maryland | Pepco Maryland standard offer supply, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s6c85a9e741 |
 | Pepco Maryland | Pepco Maryland delivery, residential | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | s6c85a9e741 |
 | Piedmont Electric Membership Corporation | Residential Service Schedule RS | import | Current | 2026-05-01 | open | 1 | 2026-05-01 | l44ca1d9672 |
-| Portland General Electric | Residential Time of Day (Schedule 7) | import | Current | 2026-07-08 | open | 1 | 2026-07-08 | s1439ef0447 |
+| Portland General Electric | Residential Time of Day (Schedule 7) | import | Current | 2026-07-08 | open | 2 | 2027-01-01 | s1439ef0447 |
 | Potomac Edison Maryland | Potomac Edison Maryland Residential SOS, Schedule R electric supply charge | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | ld890fae965 |
 | Potomac Edison Maryland | Potomac Edison Maryland delivery, Residential Service Schedule R | import | Current | 2026-06-01 | open | 1 | 2026-06-01 | ld890fae965 |
 | The Potomac Edison Company | Residential Service Rate Schedule R | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | l71025a58ff |
