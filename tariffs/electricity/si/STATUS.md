@@ -1,4 +1,4 @@
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 
 # Slovenia: electricity tariff status
 
@@ -10,4 +10,4 @@ Last updated: 2027-01-01
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Energy Agency of Slovenia (AGEN-RS) | Network charge, energy only, low-voltage connection | import | Current | 2027-01-01 | 2028-01-01 | 2 | 2027-01-01 | s7ef726b6d1 |
-| GEN-I | Regular price list, single tariff | import | Current | 2025-03-01 | open | 1 | 2025-03-01 | la044999910 |
+| GEN-I | Regular price list, single tariff | import | Current | 2025-03-01 | open | 2 | 2027-01-01 | la044999910 |

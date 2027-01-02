@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "Regular price list, single tariff",
+  "provider": "GEN-I",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "la044999910",
+    "url": "https://powercompare.org/country/si/electricity/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "monthly_fee": {
+            "amount": "1.99",
+            "kind": "per_period",
+            "per": "month",
+            "share": "days_in_period"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.13799"
+      },
+      "standing": "0"
+    }
+  }
+}
