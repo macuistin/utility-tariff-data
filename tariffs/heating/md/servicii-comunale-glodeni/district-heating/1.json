@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "District heating",
+  "provider": "Servicii Comunale Glodeni",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2026-10-01",
+  "source": {
+    "id": "s97451ffc12",
+    "url": "https://powercompare.org/country/md/heating/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "all-networks": {
+      "label": "All networks",
+      "rates": {
+        "Heat": "3.716251"
+      },
+      "standing": "0"
+    }
+  }
+}

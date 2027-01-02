@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "country": "SK",
+  "currency": "EUR",
+  "timezone": "Europe/Bratislava",
+  "vat_percent": "23",
+  "availability": "partial",
+  "reason": "District heating from the city heat company in Košice: a price per kWh and a price per kW of regulated connected load a year, the maximum the regulator (ÚRSO) set. Other Slovak suppliers are not held.",
+  "reason_local": {
+    "language": "sk",
+    "text": "Teplo od Bytového podniku mesta Košice: cena za kWh a ročná cena za kW regulačného príkonu, maximálna cena určená ÚRSO. Ostatní dodávatelia nie sú zahrnutí."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {
+    "bytovy-podnik-mesta-kosice": {
+      "name": "Bytový podnik mesta Košice",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, Košice",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:de3819d6ff7074f17a193711b6258ad033f419f0ae281f4eac3783007c0b7414",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

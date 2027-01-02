@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "District heating, metered homes",
+  "provider": "Jizzax viloyati Issiqlik taʼminoti",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2026-12-10",
+  "source": {
+    "id": "s6c7c7a672a",
+    "url": "https://powercompare.org/country/uz/heating/"
+  },
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "jizzax-viloyati": {
+      "label": "Jizzax viloyati",
+      "rates": {
+        "Heat": "100.16939"
+      },
+      "standing": "0"
+    }
+  }
+}

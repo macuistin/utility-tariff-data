@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "District heating, metered homes",
+  "provider": "Davlatobod tumani Issiqlik taʼminoti",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2026-12-10",
+  "source": {
+    "id": "s6c7c7a672a",
+    "url": "https://powercompare.org/country/uz/heating/"
+  },
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "namangan-viloyati": {
+      "label": "Namangan viloyati",
+      "rates": {
+        "Heat": "134.306105"
+      },
+      "standing": "0"
+    }
+  }
+}

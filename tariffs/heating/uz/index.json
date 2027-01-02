@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "country": "UZ",
+  "currency": "UZS",
+  "timezone": "Asia/Tashkent",
+  "vat_percent": "12",
+  "availability": "partial",
+  "reason": "The household district heating tariff of each supplier in Cabinet of Ministers resolution 644, for a home with a heat meter, per kWh with VAT included. Homes without a meter pay by floor area, which is not held.",
+  "reason_local": {
+    "language": "uz",
+    "text": "Vazirlar Mahkamasining 644-son qarori bo‘yicha har bir issiqlik ta’minoti korxonasining aholi uchun tarifi, hisoblagichli uy uchun, QQS bilan, 1 kWh hisobida. Hisoblagichsiz uylar maydon bo‘yicha to‘laydi va bu yerda yo‘q."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "included",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {
+    "andijon-viloyati-issiqlik-taminoti": {
+      "name": "Andijon viloyati Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1934be4b355f33c73355458bf38b654f59d825fe0445bd3163c4e0828a42c820",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "angren-shahar-issiqlik-taminoti": {
+      "name": "Angren shahar Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:0232cd0240c4df4163d1c39f483f787767426d8aa326c59c6215ef91829a8cdd",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "buxoro-viloyati-issiqlik-taminoti": {
+      "name": "Buxoro viloyati Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d44fb00f7df98c8a4129623f885965de14af9f4b5e87f26de0acb2cd6b646df3",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "buxoroenergomarkaz": {
+      "name": "Buxoroenergomarkaz",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d1ddb663a51c73be497abf90d2236191bd61db7e3f2aaf1c62ad37b0524fb222",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "chirchiq-shahar-issiqlik-taminoti": {
+      "name": "Chirchiq shahar Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4ee06a07638201b33651bbb4e75bb9f1d6008026fe676adce25642f4b5b967a6",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "davlatobod-tumani-issiqlik-taminoti": {
+      "name": "Davlatobod tumani Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e3a2d2f38eb7e7b59333fea6988252b3eeb47ec3fb61301fa54d373136335ca5",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "fargona-viloyati-issiqlik-taminoti": {
+      "name": "Fargʻona viloyati Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7c03e7b7c3d0831f9be1201d1d68b21510e4e9f9b8861bcf37473ec497b4f11f",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "jizzax-viloyati-issiqlik-taminoti": {
+      "name": "Jizzax viloyati Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2e4825dec5e75c619a674b644e896e7018a47f34dcc41d4d3d9a9249e88c3e3b",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "kommunal-issiqlik-taminoti": {
+      "name": "Kommunal issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:cd6b86d9e517e45ed86edc2dcb0fc153f21cb9860433479e408c307c3505fd53",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "namangan-viloyati-issiqlik-taminoti": {
+      "name": "Namangan viloyati Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a735b5b0b3f0ab53c89d8dcd771d2d463a37db5f69cf70d633c325f9a8dcacd7",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "navoiy-viloyati-issiqlik-taminoti": {
+      "name": "Navoiy viloyati Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:885d340aaee3c6768b045363ae5c0feab156e031bbd822d58ac0bb00a210cf29",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "olmaliq-shahar-issiqlik-taminoti": {
+      "name": "Olmaliq shahar Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:fd321f948d0d83388dad2aeee1c190797f2a2f483b0b377e3e6cfdf364e430e6",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "qashqadaryo-viloyati-issiqlik-taminoti": {
+      "name": "Qashqadaryo viloyati Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ed9902e6693debd91e7b7be5299bf35b7e20fc0e9d4a609bf02615e5b61c8d05",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "qirguli-issiqlik-manbai": {
+      "name": "Qirguli issiqlik manbai",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:01a687b16b99c1b4b4e0b2267652047aa18f697f3acdc9c27e4c5706d1b7e1e4",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "samarqand-viloyati-issiqlik-taminoti": {
+      "name": "Samarqand viloyati Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1d1da6d2c2ce0afaf6df316c6dea3c0b0a145e42c0346c14d3fc8b179ae950f2",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "sirdaryo-viloyati-issiqlik-taminoti": {
+      "name": "Sirdaryo viloyati Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d483bc548db2abc9024ebc544fcff1494b2ba45e6309be29f84530b4a44086e1",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "surxondaryo-viloyati-issiqlik-taminoti": {
+      "name": "Surxondaryo viloyati Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f87c1540b91cad0b6923a8a56d14ed389e64e13791e916d78d97706ab157faba",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "taxiatash-issilik-tarmaklari": {
+      "name": "Taxiatash issilik tarmaklari",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e518cd16dccfcc8d395ba323406ad1ead1e7729c055e42dfcabc4134aef3ed50",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "toshkent-viloyati-issiqlik-taminoti": {
+      "name": "Toshkent viloyati Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:86b124ef67e716a28abb605aca9faeba561c4d059b8cd357ad105c9c3607e412",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "veolia-energy-tashkent": {
+      "name": "Veolia Energy Tashkent",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:dc13ac6c36a2156ea30b14f778ccf0048512f37ec11b5d5eaab0be860ff51911",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "xorazm-viloyati-issiqlik-taminoti": {
+      "name": "Xorazm viloyati Issiqlik taʼminoti",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating, metered homes",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d5e4c0f392e92b243e1361c2566a04800b3743511a1231f7d65234f6f5994c90",
+              "effective_from": "2026-12-10",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "name": "District heating, Košice",
+  "provider": "Bytový podnik mesta Košice",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "s036d93c70c",
+    "url": "https://powercompare.org/country/sk/heating/"
+  },
+  "prices_include_tax": false,
+  "bill": {
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "power": {
+            "bands": {
+              "all": {
+                "price": "290.9046"
+              }
+            },
+            "kind": "connected_load",
+            "load": "contracted_power",
+            "per": "year"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "kosice": {
+      "label": "Košice",
+      "rates": {
+        "Heat": "0.0973"
+      },
+      "standing": "0"
+    }
+  }
+}

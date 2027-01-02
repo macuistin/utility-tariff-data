@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "country": "MD",
+  "currency": "MDL",
+  "timezone": "Europe/Chisinau",
+  "vat_percent": "0",
+  "availability": "partial",
+  "reason": "The district heating tariff of each licensed supplier, as the energy regulator (ANRE) approves it, per kWh of heat. Heat carries no VAT, which was read from the state news agency's report of August 2026 and not from the Tax Code. A home with its own heat meter is billed this way. How a block shares its bill between flats is not modelled.",
+  "reason_local": {
+    "language": "ro",
+    "text": "Tariful de încălzire centralizată al fiecărui furnizor licențiat, aprobat de ANRE, pe kWh de căldură. Căldura nu are TVA, conform agenției de știri de stat (august 2026), nu citit din Codul fiscal. Nu este modelat modul în care un bloc împarte factura între apartamente."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {
+    "antermo": {
+      "name": "Antermo",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:a9d5b03b10cf56760ddaf5b891dd9617c9ac8821f627287c325facc08938e6e7",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "apa-canal-chisinau": {
+      "name": "Apă-Canal Chişinău",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9c4709670d23311e54a123a1125bc3110da067abe3a8a56b93bc0501c27acd2c",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "cet-nord": {
+      "name": "CET-Nord",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d148a087ad619a245d5fe8658e9c5119fc4e8eb86f57a384e5d460920d519da4",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "comgaz-plus": {
+      "name": "Comgaz-Plus",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:83b5a188c64e3cee8f492450b465854a3775488db5b9ff0fcc6de66b7754d56d",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "rct-comrat": {
+      "name": "RCT Comrat",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ddf964e7017cb427cddbb71e2a292a097221165a63bd3b75ad4f88f05dd833eb",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "servicii-comunale-glodeni": {
+      "name": "Servicii Comunale Glodeni",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:9ddb02d76f9da7d5eda56ada982bf47759a3bc9078f6b08b5ccd3994d490138f",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "termoelectrica": {
+      "name": "Termoelectrica",
+      "tariffs": {
+        "district-heating": {
+          "name": "District heating",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:441a05bd6304c7995df32d358ed4c770fcda81dafb61585bd7bd3fce194a47bb",
+              "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

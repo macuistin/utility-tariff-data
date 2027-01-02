@@ -25,6 +25,18 @@
       "reason": "Helen's district heating for homes in Helsinki: a price for each month and a basic fee by the heat a home uses in a year. Only confirmed months are held, never the forecast. Homes that use 50 MWh a year or more, which pay for each kW, and the other Finnish suppliers are not held.",
       "tariffs": 1
     },
+    "HR": {
+      "availability": "partial",
+      "checksum": "sha256:c634d368f49fa2e6e16ee388e073e2dd5188c03a352ba3598fd7fea20cfbbc61",
+      "path": "hr/index.json",
+      "providers": 1,
+      "reason": "HEP Toplinarstvo's district heating for homes on its central systems in Zagreb, Osijek, Sisak, Samobor and Velika Gorica: a price per kWh, a price per connected kW a month and a supply fee a month. VAT on heat is 5% until 31 March 2027. The fee per m² that homes on a shared meter also pay is not held, nor Osijek's substation upkeep per m², nor other suppliers.",
+      "reason_local": {
+        "language": "hr",
+        "text": "Toplinska energija HEP Toplinarstva za kućanstva na centralnim toplinskim sustavima u Zagrebu, Osijeku, Sisku, Samoboru i Velikoj Gorici: cijena po kWh, po kW priključne snage mjesečno i mjesečna naknada za opskrbu. PDV na toplinu je 5 % do 31. ožujka 2027. Naknada po m² za kupce na zajedničkom mjerilu nije uključena, kao ni održavanje podstanice po m² u Osijeku ni drugi opskrbljivači."
+      },
+      "tariffs": 5
+    },
     "LV": {
       "availability": "partial",
       "checksum": "sha256:5295c02ff65369e6a26f328a0d1a60510f6229b607a7917628a45cfcef52c00f",
@@ -33,6 +45,18 @@
       "reason": "The district heating tariff of each supplier the national regulator (SPRK) regulates, by the place served, with the 12% VAT rate on heat for homes. A business pays the standard rate. Tariffs with a separate charge for capacity are not held.",
       "tariffs": 56
     },
+    "MD": {
+      "availability": "partial",
+      "checksum": "sha256:60669d354f204fc665b548f15527cbce622458b7a48cb9c81ab29b2c1c26f5e7",
+      "path": "md/index.json",
+      "providers": 7,
+      "reason": "The district heating tariff of each licensed supplier, as the energy regulator (ANRE) approves it, per kWh of heat. Heat carries no VAT, which was read from the state news agency's report of August 2026 and not from the Tax Code. A home with its own heat meter is billed this way. How a block shares its bill between flats is not modelled.",
+      "reason_local": {
+        "language": "ro",
+        "text": "Tariful de încălzire centralizată al fiecărui furnizor licențiat, aprobat de ANRE, pe kWh de căldură. Căldura nu are TVA, conform agenției de știri de stat (august 2026), nu citit din Codul fiscal. Nu este modelat modul în care un bloc împarte factura între apartamente."
+      },
+      "tariffs": 7
+    },
     "NL": {
       "availability": "partial",
       "checksum": "sha256:5cb33175b750587c5b0c262392eadab0b73bef45f1854164320caf6e07f973d1",
@@ -40,6 +64,30 @@
       "providers": 1,
       "reason": "The legal maximum any district heating supplier may charge a home with a connection up to 100 kW: the price per GJ, the yearly fixed charge and the metering charge, as the regulator (ACM) sets them for each year. A supplier may charge less, and no supplier's own price is held. The rent of a heat delivery set, low-temperature heat and cooling are not held.",
       "tariffs": 1
+    },
+    "SK": {
+      "availability": "partial",
+      "checksum": "sha256:0dabea1a06119f62453ea6f8abf2f80d06ddea10ac579cf5ad325da8788c394a",
+      "path": "sk/index.json",
+      "providers": 1,
+      "reason": "District heating from the city heat company in Košice: a price per kWh and a price per kW of regulated connected load a year, the maximum the regulator (ÚRSO) set. Other Slovak suppliers are not held.",
+      "reason_local": {
+        "language": "sk",
+        "text": "Teplo od Bytového podniku mesta Košice: cena za kWh a ročná cena za kW regulačného príkonu, maximálna cena určená ÚRSO. Ostatní dodávatelia nie sú zahrnutí."
+      },
+      "tariffs": 1
+    },
+    "UZ": {
+      "availability": "partial",
+      "checksum": "sha256:f79f885a794933d5f687fd97f14722296dcee65ceb3d9cfba35ed8ce5f0edf80",
+      "path": "uz/index.json",
+      "providers": 21,
+      "reason": "The household district heating tariff of each supplier in Cabinet of Ministers resolution 644, for a home with a heat meter, per kWh with VAT included. Homes without a meter pay by floor area, which is not held.",
+      "reason_local": {
+        "language": "uz",
+        "text": "Vazirlar Mahkamasining 644-son qarori bo‘yicha har bir issiqlik ta’minoti korxonasining aholi uchun tarifi, hisoblagichli uy uchun, QQS bilan, 1 kWh hisobida. Hisoblagichsiz uylar maydon bo‘yicha to‘laydi va bu yerda yo‘q."
+      },
+      "tariffs": 21
     }
   }
 }

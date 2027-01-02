@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "District heating, metered homes",
+  "provider": "Navoiy viloyati Issiqlik taʼminoti",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2026-12-10",
+  "source": {
+    "id": "s6c7c7a672a",
+    "url": "https://powercompare.org/country/uz/heating/"
+  },
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "konimex-tuman-filiali": {
+      "label": "Konimex tuman filiali",
+      "rates": {
+        "Heat": "235.989682"
+      },
+      "standing": "0"
+    },
+    "navoiy-shahar-filiali": {
+      "label": "Navoiy shahar filiali",
+      "rates": {
+        "Heat": "122.063629"
+      },
+      "standing": "0"
+    },
+    "uchquduq-shahar-filiali": {
+      "label": "Uchquduq shahar filiali",
+      "rates": {
+        "Heat": "358.05331"
+      },
+      "standing": "0"
+    },
+    "zarafshon-shahar-filiali": {
+      "label": "Zarafshon shahar filiali",
+      "rates": {
+        "Heat": "325.503009"
+      },
+      "standing": "0"
+    }
+  }
+}

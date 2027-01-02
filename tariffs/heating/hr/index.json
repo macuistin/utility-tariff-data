@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "country": "HR",
+  "currency": "EUR",
+  "timezone": "Europe/Zagreb",
+  "vat_percent": "5",
+  "availability": "partial",
+  "reason": "HEP Toplinarstvo's district heating for homes on its central systems in Zagreb, Osijek, Sisak, Samobor and Velika Gorica: a price per kWh, a price per connected kW a month and a supply fee a month. VAT on heat is 5% until 31 March 2027. The fee per m² that homes on a shared meter also pay is not held, nor Osijek's substation upkeep per m², nor other suppliers.",
+  "reason_local": {
+    "language": "hr",
+    "text": "Toplinska energija HEP Toplinarstva za kućanstva na centralnim toplinskim sustavima u Zagrebu, Osijeku, Sisku, Samoboru i Velikoj Gorici: cijena po kWh, po kW priključne snage mjesečno i mjesečna naknada za opskrbu. PDV na toplinu je 5 % do 31. ožujka 2027. Naknada po m² za kupce na zajedničkom mjerilu nije uključena, kao ni održavanje podstanice po m² u Osijeku ni drugi opskrbljivači."
+  },
+  "inputs": {
+    "bill_start_day": {
+      "default": 1,
+      "max": 28,
+      "min": 1,
+      "type": "integer"
+    }
+  },
+  "bill": {
+    "period": {
+      "rule": "monthly",
+      "start_day": "$input.bill_start_day"
+    },
+    "total": {
+      "kind": "tax",
+      "mode": "added",
+      "name": "VAT",
+      "of": {
+        "kind": "sum",
+        "of": {
+          "energy": {
+            "kind": "energy_by_band",
+            "round_bands": true
+          },
+          "standing": {
+            "kind": "per_day"
+          }
+        }
+      },
+      "percent": "$country.vat_percent"
+    }
+  },
+  "providers": {
+    "hep-toplinarstvo": {
+      "name": "HEP Toplinarstvo",
+      "tariffs": {
+        "district-heating-osijek": {
+          "name": "District heating, Osijek",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d3ca645379694c379b89448796c9865e865ecf2c015e808fcd8edf4ed5387e20",
+              "effective_from": "2025-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "district-heating-samobor": {
+          "name": "District heating, Samobor",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e754248586339bf963924dc545377ff071cee37ed6e1f4bce1a248254e7423f7",
+              "effective_from": "2025-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "district-heating-sisak": {
+          "name": "District heating, Sisak",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:99b9fefef901bf7b70fd7d01f82808f32a0e4ca097a2f6e70cdadb7685144e87",
+              "effective_from": "2025-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "district-heating-velika-gorica": {
+          "name": "District heating, Velika Gorica",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e75cb94c570efdd037773c81196194f2e6c71f043dd50b3209964f866e0c080c",
+              "effective_from": "2025-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "district-heating-zagreb": {
+          "name": "District heating, Zagreb",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b0e582042dd2092df90e8511df1198a0becf88a33c6252a18b9c8d8442ae75c6",
+              "effective_from": "2025-10-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

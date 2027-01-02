@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "name": "District heating, metered homes",
+  "provider": "Samarqand viloyati Issiqlik taʼminoti",
+  "service": "custom",
+  "unit": "kWh",
+  "effective_from": "2026-12-10",
+  "source": {
+    "id": "s6c7c7a672a",
+    "url": "https://powercompare.org/country/uz/heating/"
+  },
+  "bands": [
+    {
+      "name": "Heat"
+    }
+  ],
+  "areas": {
+    "nurobod-shahar-filiali": {
+      "label": "Nurobod shahar filiali",
+      "rates": {
+        "Heat": "410.60963"
+      },
+      "standing": "0"
+    },
+    "samarqand-shahar-filiali": {
+      "label": "Samarqand shahar filiali",
+      "rates": {
+        "Heat": "146.245916"
+      },
+      "standing": "0"
+    }
+  }
+}
