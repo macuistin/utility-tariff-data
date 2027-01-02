@@ -340,7 +340,7 @@
     },
     "FR": {
       "availability": "partial",
-      "checksum": "sha256:e4472ea0e5bdd5cdc059f7da028e5b3c92511572013eca5fe73e74e7e34e737e",
+      "checksum": "sha256:e2d12975a781e574603faa44ade2135a68f3339363060b8e3873190143268dc2",
       "complete_bill": true,
       "path": "fr/index.json",
       "providers": 18,
@@ -891,10 +891,10 @@
     },
     "US": {
       "availability": "partial",
-      "checksum": "sha256:851254d9618c82d21d153487d0b3b906786386a253468d389f0b3055ea416b27",
+      "checksum": "sha256:1452476853f23435427fbe4b11b21b0d7d8b369296bd2a8b77e1a3f5c3c20ae2",
       "path": "us/index.json",
       "providers": 181,
-      "reason": "Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. In Ohio the fixed-price offers of the certified suppliers are held too, for the supply part of the bill only. The delivery part is its own tariff, for every large Ohio utility but Duke Energy Ohio. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.",
+      "reason": "Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. In Ohio the fixed-price offers of the certified suppliers are held too, for the supply part of the bill only. The delivery part is its own tariff, for every large Ohio utility but Duke Energy Ohio. In Illinois the default supply price of ComEd and Ameren Illinois is held, without their delivery charges. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.",
       "tariffs": 672
     },
     "UY": {

@@ -1,4 +1,4 @@
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 
 # France: electricity tariff status
 
@@ -35,15 +35,15 @@ Last updated: 2027-01-01
 | EDF (market offers) | Vert Electrique, option Base, 3 kVA | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | s2e87e0828f |
 | EDF (market offers) | Vert Electrique, option Base, 6 kVA | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | s2e87e0828f |
 | EDF (market offers) | Vert Electrique, option Base, 9 kVA | import | Current | 2026-09-15 | open | 1 | 2026-09-15 | s2e87e0828f |
-| EDF (market offers) | Zen Fixe, option Base, 12 kVA | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s2e87e0828f |
-| EDF (market offers) | Zen Fixe, option Base, 15 kVA | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s2e87e0828f |
-| EDF (market offers) | Zen Fixe, option Base, 18 kVA | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s2e87e0828f |
-| EDF (market offers) | Zen Fixe, option Base, 24 kVA | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s2e87e0828f |
-| EDF (market offers) | Zen Fixe, option Base, 30 kVA | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s2e87e0828f |
-| EDF (market offers) | Zen Fixe, option Base, 36 kVA | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s2e87e0828f |
-| EDF (market offers) | Zen Fixe, option Base, 3 kVA | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s2e87e0828f |
-| EDF (market offers) | Zen Fixe, option Base, 6 kVA | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s2e87e0828f |
-| EDF (market offers) | Zen Fixe, option Base, 9 kVA | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | s2e87e0828f |
+| EDF (market offers) | Zen Fixe, option Base, 12 kVA | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s2e87e0828f |
+| EDF (market offers) | Zen Fixe, option Base, 15 kVA | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s2e87e0828f |
+| EDF (market offers) | Zen Fixe, option Base, 18 kVA | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s2e87e0828f |
+| EDF (market offers) | Zen Fixe, option Base, 24 kVA | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s2e87e0828f |
+| EDF (market offers) | Zen Fixe, option Base, 30 kVA | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s2e87e0828f |
+| EDF (market offers) | Zen Fixe, option Base, 36 kVA | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s2e87e0828f |
+| EDF (market offers) | Zen Fixe, option Base, 3 kVA | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s2e87e0828f |
+| EDF (market offers) | Zen Fixe, option Base, 6 kVA | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s2e87e0828f |
+| EDF (market offers) | Zen Fixe, option Base, 9 kVA | import | Current | 2026-10-01 | open | 2 | 2027-01-01 | s2e87e0828f |
 | EDF (market offers) | Zen Online, option Base, 12 kVA | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | s2e87e0828f |
 | EDF (market offers) | Zen Online, option Base, 15 kVA | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | s2e87e0828f |
 | EDF (market offers) | Zen Online, option Base, 3 kVA | import | Current | 2026-08-01 | open | 1 | 2026-08-01 | s2e87e0828f |
