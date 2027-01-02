@@ -1,4 +1,4 @@
-Last updated: 2026-12-31
+Last updated: 2027-01-02
 
 # Greece: electricity tariff status
 
@@ -12,7 +12,7 @@ Last updated: 2026-12-31
 | HERON | Basic Home | import | Current | 2026-11-28 | open | 2 | 2026-12-02 | l09755c3335 |
 | HERON | Yellow One Home | import | Current | 2026-11-28 | open | 2 | 2026-12-02 | l728177dba4 |
 | Protergia | Value Balance 12M 2.0 | import | Current | 2026-12-31 | open | 1 | 2026-12-31 | sc6c4c0c30e |
-| Protergia | Value Lite 2.0 | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | sc6c4c0c30e |
-| Protergia | Value Special (paid on time) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | sc6c4c0c30e |
-| Protergia | Value Standard 2.0 (paid on time) | import | Current | 2026-12-01 | open | 1 | 2026-12-01 | sc6c4c0c30e |
+| Protergia | Value Lite 2.0 | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | sc6c4c0c30e |
+| Protergia | Value Special (paid on time) | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | sc6c4c0c30e |
+| Protergia | Value Standard 2.0 (paid on time) | import | Current | 2026-12-01 | open | 2 | 2027-01-01 | sc6c4c0c30e |
 | Protergia | Value Sure 12M 5.0 (paid on time) | import | Current | 2026-12-31 | open | 1 | 2026-12-31 | sc6c4c0c30e |
