@@ -5,7 +5,7 @@ Last updated: 2027-01-02
 [All countries](../STATUS.md)
 
 - Coverage: partial. Tariffs of a few dozen utilities are held, a sample of their residential rates, not every utility. In Ohio the fixed-price offers of the certified suppliers are held too, for the supply part of the bill only. The delivery part is its own tariff, for every large Ohio utility but Duke Energy Ohio. In Illinois the default supply price of ComEd and Ameren Illinois is held, without their delivery charges. Sales tax differs by state and is not in the prices. A bill carries a tax line only for the Michigan plans. The United States keeps four main time zones, so a tariff names its own.
-- Held: 181 providers and 672 tariffs. 671 current, 0 upcoming, 1 ended, as of the date above.
+- Held: 183 providers and 674 tariffs. 673 current, 0 upcoming, 1 ended, as of the date above.
 
 | Provider | Tariff | Direction | Status today | Valid from | Valid to | Revisions | Last changed | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -50,6 +50,7 @@ Last updated: 2027-01-02
 | Aiken Electric Coop Inc | SINGLE-PHASE SERVICE AP | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | l418d01dd0e |
 | Alabama Power Co | Large Farm Service | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | lf4e47eee8a |
 | Alabama Power Co | Rate RTA Energy | import | Current | 2025-01-01 | open | 1 | 2025-01-01 | l372d79143b |
+| Ameren Illinois | Ameren Illinois default supply, residential price to compare | import | Current | 2027-01-01 | 2027-06-01 | 1 | 2027-01-01 | sf953d21620 |
 | Ameren Missouri | Service Classification 1(M) Residential Anytime Service | import | Current | 2025-06-01 | open | 2 | 2026-12-02 | lde7a828c8c |
 | Amigo Energy | Basics PTC - 24, AEP Texas Central | import | Current | 2026-12-28 | open | 1 | 2026-12-28 | s27e907fdee |
 | Amigo Energy | Basics PTC - 24, AEP Texas North | import | Current | 2026-12-28 | open | 1 | 2026-12-28 | s27e907fdee |
@@ -208,6 +209,7 @@ Last updated: 2027-01-02
 | Cobb Electric Membership Corporation | Residential Service Schedule R-12 (Rate 10) | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | l662ffd0488 |
 | Colorado Springs Utilities | Fixed Seasonal Option (ETR-F) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l33be96a220 |
 | Colorado Springs Utilities | Energy Wise Standard Time-of-Day Option (ETR) | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l33be96a220 |
+| ComEd | ComEd default supply, residential price to compare | import | Current | 2027-01-01 | 2027-06-01 | 1 | 2027-01-01 | sf953d21620 |
 | Commonwealth Edison (ComEd) | ComEd price to compare, residential | import | Current | 2026-10-01 | open | 1 | 2026-10-01 | l193f8e096a |
 | Commonwealth Edison (ComEd) | ComEd delivery, residential single family without electric space heat | import | Current | 2026-01-01 | open | 1 | 2026-01-01 | lf55bf33291 |
 | Companion Energy | Companion + Perks 12, AEP Texas Central | import | Current | 2026-11-05 | open | 1 | 2026-11-05 | l38f27c2ccb |

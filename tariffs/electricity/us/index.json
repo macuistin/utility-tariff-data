@@ -1368,6 +1368,25 @@
         }
       }
     },
+    "ameren-illinois": {
+      "name": "Ameren Illinois",
+      "tariffs": {
+        "default-supply-price-to-compare": {
+          "component": "supply",
+          "name": "Ameren Illinois default supply, residential price to compare",
+          "regions": [
+            "US-IL"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:7848f55205fea6d255f6399fc2c9ccf858989dac9ef1e4530dcb27c165495591",
+              "effective_from": "2027-01-01",
+              "effective_to": "2027-06-01"
+            }
+          }
+        }
+      }
+    },
     "ameren-missouri": {
       "name": "Ameren Missouri",
       "supplier_page": "https://www.ameren.com/missouri/residential/rates",
@@ -4180,6 +4199,25 @@
               "checksum": "sha256:0551d0144dfbb2af72f019a3db97acf7c42c6c317e019e08ac4be3df774152cf",
               "effective_from": "2026-10-01",
               "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "comed": {
+      "name": "ComEd",
+      "tariffs": {
+        "default-supply-price-to-compare": {
+          "component": "supply",
+          "name": "ComEd default supply, residential price to compare",
+          "regions": [
+            "US-IL"
+          ],
+          "revisions": {
+            "1": {
+              "checksum": "sha256:015b3cb9294bee12126c37fad7c3ee9406e3b609c0166ee3d3f8d23c1c093d78",
+              "effective_from": "2027-01-01",
+              "effective_to": "2027-06-01"
             }
           }
         }

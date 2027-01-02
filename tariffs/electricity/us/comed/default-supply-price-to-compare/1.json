@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "ComEd default supply, residential price to compare",
+  "provider": "ComEd",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-IL"
+  ],
+  "effective_from": "2027-01-01",
+  "effective_to": "2027-06-01",
+  "source": {
+    "id": "sf953d21620",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "kind": "energy_by_band"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.10158"
+      },
+      "standing": "0"
+    }
+  }
+}

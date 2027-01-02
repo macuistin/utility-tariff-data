@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "name": "Ameren Illinois default supply, residential price to compare",
+  "provider": "Ameren Illinois",
+  "component": "supply",
+  "timezone": "America/Chicago",
+  "regions": [
+    "US-IL"
+  ],
+  "effective_from": "2027-01-01",
+  "effective_to": "2027-06-01",
+  "source": {
+    "id": "sf953d21620",
+    "url": "https://powercompare.org/country/us/electricity/"
+  },
+  "bill": {
+    "total": {
+      "kind": "sum",
+      "of": {
+        "energy": {
+          "bands": [
+            "All day"
+          ],
+          "blocks": {
+            "block1": {
+              "from_kwh": "0",
+              "price": "0.10582",
+              "upto_kwh": "800"
+            },
+            "block2": {
+              "from_kwh": "800",
+              "price": "0.08403"
+            }
+          },
+          "kind": "tiered_energy",
+          "limits": "month"
+        }
+      }
+    }
+  },
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "all": {
+      "rates": {
+        "All day": "0.10582"
+      },
+      "standing": "0"
+    }
+  }
+}
