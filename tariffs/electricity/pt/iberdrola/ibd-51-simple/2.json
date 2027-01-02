@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "name": "Mais Potência - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), simple",
+  "provider": "Iberdrola",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l465105b74c",
+    "url": "https://powercompare.org/country/pt/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "1-15-kva": {
+      "label": "1.15 kVA",
+      "rates": {
+        "All day": "0.2097"
+      },
+      "standing": "0.1581"
+    },
+    "10-35-kva": {
+      "label": "10.35 kVA",
+      "rates": {
+        "All day": "0.2097"
+      },
+      "standing": "0.8343"
+    },
+    "13-8-kva": {
+      "label": "13.8 kVA",
+      "rates": {
+        "All day": "0.2097"
+      },
+      "standing": "1.1283"
+    },
+    "17-25-kva": {
+      "label": "17.25 kVA",
+      "rates": {
+        "All day": "0.2097"
+      },
+      "standing": "1.437"
+    },
+    "2-3-kva": {
+      "label": "2.3 kVA",
+      "rates": {
+        "All day": "0.2097"
+      },
+      "standing": "0.2242"
+    },
+    "20-7-kva": {
+      "label": "20.7 kVA",
+      "rates": {
+        "All day": "0.2097"
+      },
+      "standing": "1.8633"
+    },
+    "3-45-kva": {
+      "label": "3.45 kVA",
+      "rates": {
+        "All day": "0.2097"
+      },
+      "standing": "0.2757"
+    },
+    "4-6-kva": {
+      "label": "4.6 kVA",
+      "rates": {
+        "All day": "0.2097"
+      },
+      "standing": "0.3822"
+    },
+    "5-75-kva": {
+      "label": "5.75 kVA",
+      "rates": {
+        "All day": "0.2097"
+      },
+      "standing": "0.4631"
+    },
+    "6-9-kva": {
+      "label": "6.9 kVA",
+      "rates": {
+        "All day": "0.2097"
+      },
+      "standing": "0.577"
+    }
+  }
+}

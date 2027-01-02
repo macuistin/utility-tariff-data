@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "name": "TOP T3 - Fixo de 12 meses, two-rate, daily cycle",
+  "provider": "Audax Renovables",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l465105b74c",
+    "url": "https://powercompare.org/country/pt/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Day"
+    },
+    {
+      "hours": "22:00-08:00",
+      "name": "Off-peak"
+    }
+  ],
+  "areas": {
+    "1-15-kva": {
+      "label": "1.15 kVA",
+      "rates": {
+        "Day": "0.2339",
+        "Off-peak": "0.2108"
+      },
+      "standing": "0.3169"
+    },
+    "10-35-kva": {
+      "label": "10.35 kVA",
+      "rates": {
+        "Day": "0.2339",
+        "Off-peak": "0.2108"
+      },
+      "standing": "0.7484"
+    },
+    "13-8-kva": {
+      "label": "13.8 kVA",
+      "rates": {
+        "Day": "0.2339",
+        "Off-peak": "0.2108"
+      },
+      "standing": "0.9102"
+    },
+    "17-25-kva": {
+      "label": "17.25 kVA",
+      "rates": {
+        "Day": "0.2339",
+        "Off-peak": "0.2108"
+      },
+      "standing": "1.072"
+    },
+    "2-3-kva": {
+      "label": "2.3 kVA",
+      "rates": {
+        "Day": "0.2339",
+        "Off-peak": "0.2108"
+      },
+      "standing": "0.3709"
+    },
+    "20-7-kva": {
+      "label": "20.7 kVA",
+      "rates": {
+        "Day": "0.2339",
+        "Off-peak": "0.2108"
+      },
+      "standing": "1.2338"
+    },
+    "3-45-kva": {
+      "label": "3.45 kVA",
+      "rates": {
+        "Day": "0.2339",
+        "Off-peak": "0.2108"
+      },
+      "standing": "0.4248"
+    },
+    "4-6-kva": {
+      "label": "4.6 kVA",
+      "rates": {
+        "Day": "0.2339",
+        "Off-peak": "0.2108"
+      },
+      "standing": "0.4787"
+    },
+    "5-75-kva": {
+      "label": "5.75 kVA",
+      "rates": {
+        "Day": "0.2339",
+        "Off-peak": "0.2108"
+      },
+      "standing": "0.5327"
+    },
+    "6-9-kva": {
+      "label": "6.9 kVA",
+      "rates": {
+        "Day": "0.2339",
+        "Off-peak": "0.2108"
+      },
+      "standing": "0.5866"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "name": "Eletricidade - Oferta de Preço Fixo durante 12 meses, simple",
+  "provider": "EDP Comercial",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l465105b74c",
+    "url": "https://powercompare.org/country/pt/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "1-15-kva": {
+      "label": "1.15 kVA",
+      "rates": {
+        "All day": "0.2009"
+      },
+      "standing": "0.139"
+    },
+    "10-35-kva": {
+      "label": "10.35 kVA",
+      "rates": {
+        "All day": "0.2006"
+      },
+      "standing": "0.633"
+    },
+    "13-8-kva": {
+      "label": "13.8 kVA",
+      "rates": {
+        "All day": "0.2006"
+      },
+      "standing": "0.8156"
+    },
+    "17-25-kva": {
+      "label": "17.25 kVA",
+      "rates": {
+        "All day": "0.1973"
+      },
+      "standing": "1.1404"
+    },
+    "2-3-kva": {
+      "label": "2.3 kVA",
+      "rates": {
+        "All day": "0.2009"
+      },
+      "standing": "0.1944"
+    },
+    "20-7-kva": {
+      "label": "20.7 kVA",
+      "rates": {
+        "All day": "0.1973"
+      },
+      "standing": "1.405"
+    },
+    "3-45-kva": {
+      "label": "3.45 kVA",
+      "rates": {
+        "All day": "0.2006"
+      },
+      "standing": "0.2593"
+    },
+    "4-6-kva": {
+      "label": "4.6 kVA",
+      "rates": {
+        "All day": "0.2006"
+      },
+      "standing": "0.3291"
+    },
+    "5-75-kva": {
+      "label": "5.75 kVA",
+      "rates": {
+        "All day": "0.2006"
+      },
+      "standing": "0.3889"
+    },
+    "6-9-kva": {
+      "label": "6.9 kVA",
+      "rates": {
+        "All day": "0.2006"
+      },
+      "standing": "0.4459"
+    }
+  }
+}

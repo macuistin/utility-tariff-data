@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "name": "PLANO LUZ FIXO, simple",
+  "provider": "Luzigás",
+  "effective_from": "2026-12-01",
+  "source": {
+    "id": "l465105b74c",
+    "url": "https://powercompare.org/country/pt/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "All day"
+    }
+  ],
+  "areas": {
+    "1-15-kva": {
+      "label": "1.15 kVA",
+      "rates": {
+        "All day": "0.1899"
+      },
+      "standing": "0.1394"
+    },
+    "10-35-kva": {
+      "label": "10.35 kVA",
+      "rates": {
+        "All day": "0.1899"
+      },
+      "standing": "0.6674"
+    },
+    "13-8-kva": {
+      "label": "13.8 kVA",
+      "rates": {
+        "All day": "0.1899"
+      },
+      "standing": "0.8652"
+    },
+    "17-25-kva": {
+      "label": "17.25 kVA",
+      "rates": {
+        "All day": "0.1899"
+      },
+      "standing": "1.0588"
+    },
+    "2-3-kva": {
+      "label": "2.3 kVA",
+      "rates": {
+        "All day": "0.1899"
+      },
+      "standing": "0.2022"
+    },
+    "20-7-kva": {
+      "label": "20.7 kVA",
+      "rates": {
+        "All day": "0.1899"
+      },
+      "standing": "1.2496"
+    },
+    "3-45-kva": {
+      "label": "3.45 kVA",
+      "rates": {
+        "All day": "0.1899"
+      },
+      "standing": "0.2617"
+    },
+    "4-6-kva": {
+      "label": "4.6 kVA",
+      "rates": {
+        "All day": "0.1899"
+      },
+      "standing": "0.3466"
+    },
+    "5-75-kva": {
+      "label": "5.75 kVA",
+      "rates": {
+        "All day": "0.1899"
+      },
+      "standing": "0.4094"
+    },
+    "6-9-kva": {
+      "label": "6.9 kVA",
+      "rates": {
+        "All day": "0.1899"
+      },
+      "standing": "0.4745"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "name": "Eletricidade Campanha desconto para sempre DD ou FE (desconto por débito direto ou fatura eletrónica), two-rate, daily cycle",
+  "provider": "EDP Comercial",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l465105b74c",
+    "url": "https://powercompare.org/country/pt/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Day"
+    },
+    {
+      "hours": "22:00-08:00",
+      "name": "Off-peak"
+    }
+  ],
+  "areas": {
+    "10-35-kva": {
+      "label": "10.35 kVA",
+      "rates": {
+        "Day": "0.2193",
+        "Off-peak": "0.1376"
+      },
+      "standing": "0.6014"
+    },
+    "13-8-kva": {
+      "label": "13.8 kVA",
+      "rates": {
+        "Day": "0.2193",
+        "Off-peak": "0.1376"
+      },
+      "standing": "0.7748"
+    },
+    "17-25-kva": {
+      "label": "17.25 kVA",
+      "rates": {
+        "Day": "0.2028",
+        "Off-peak": "0.1534"
+      },
+      "standing": "1.0834"
+    },
+    "20-7-kva": {
+      "label": "20.7 kVA",
+      "rates": {
+        "Day": "0.2028",
+        "Off-peak": "0.1534"
+      },
+      "standing": "1.3348"
+    },
+    "3-45-kva": {
+      "label": "3.45 kVA",
+      "rates": {
+        "Day": "0.2193",
+        "Off-peak": "0.1376"
+      },
+      "standing": "0.2463"
+    },
+    "4-6-kva": {
+      "label": "4.6 kVA",
+      "rates": {
+        "Day": "0.2193",
+        "Off-peak": "0.1376"
+      },
+      "standing": "0.3126"
+    },
+    "5-75-kva": {
+      "label": "5.75 kVA",
+      "rates": {
+        "Day": "0.2193",
+        "Off-peak": "0.1376"
+      },
+      "standing": "0.3695"
+    },
+    "6-9-kva": {
+      "label": "6.9 kVA",
+      "rates": {
+        "Day": "0.2193",
+        "Off-peak": "0.1376"
+      },
+      "standing": "0.4236"
+    }
+  }
+}

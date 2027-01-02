@@ -105,7 +105,8 @@
               "effective_to": "2026-12-14"
             },
             "3": {
-              "checksum": "sha256:cd2d38f3feea1e931e48da5301eb3921a090cee0672d62239f621d310db93fba",
+              "checksum": "sha256:cd846921ff2ef50f83d04df645c440effd4a546300471a8a46e778bcf2d9d56f",
+              "closed_to_new": true,
               "effective_from": "2026-12-14",
               "effective_to": null
             }
@@ -125,14 +126,15 @@
               "effective_to": "2026-12-14"
             },
             "3": {
-              "checksum": "sha256:ccc2df1147cb03b75a22a648bdf6a9c7f1251e180427d013982009f5f3dec66d",
+              "checksum": "sha256:844968ab70bce6e3512726e8c8ac5d69089c6dfcc9ca796f2d5a9bd22cfb87c2",
+              "closed_to_new": true,
               "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
         },
         "audax-02-simple": {
-          "name": "TOP T1 - Fixo de 12 meses, simple",
+          "name": "TOP T0 - Fixo de 12 meses, simple",
           "revisions": {
             "1": {
               "checksum": "sha256:644899f57e651231e5313c06971ead990215ac2b62000c8b39b3470f416382e4",
@@ -147,12 +149,17 @@
             "3": {
               "checksum": "sha256:e723f4bf6a57b3efcecc0cec00dfa8752256745cf451711c642382bbac8c5778",
               "effective_from": "2026-12-14",
+              "effective_to": "2027-01-01"
+            },
+            "4": {
+              "checksum": "sha256:59d35715c48729efa85753d60f25b1021354f0a5d3c8520a1b4e6777b557ffc7",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
         },
         "audax-02-two-rate-daily": {
-          "name": "TOP T1 - Fixo de 12 meses, two-rate, daily cycle",
+          "name": "TOP T0 - Fixo de 12 meses, two-rate, daily cycle",
           "revisions": {
             "1": {
               "checksum": "sha256:6b8f708204dc1332aee1c1a04a2d9ee79fb403c04ac61ce16f5b0607a7b8a55e",
@@ -167,6 +174,11 @@
             "3": {
               "checksum": "sha256:7a1a495dd30b7ee952803069193c98e287feaaa4378a8a569278951c9d92ee0e",
               "effective_from": "2026-12-14",
+              "effective_to": "2027-01-01"
+            },
+            "4": {
+              "checksum": "sha256:33679ade94186d559bcd0151f423592640a428f5d702bf6a368419fb91559780",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -185,7 +197,8 @@
               "effective_to": "2026-12-14"
             },
             "3": {
-              "checksum": "sha256:7594717d8a74fa2223a49f05b499033feae7aba74031d268fa6b75dc182af23c",
+              "checksum": "sha256:d5934ebf777f7a79f6970a4129a5338963f99d07dd1d44254fd54f4ee4834361",
+              "closed_to_new": true,
               "effective_from": "2026-12-14",
               "effective_to": null
             }
@@ -205,14 +218,15 @@
               "effective_to": "2026-12-14"
             },
             "3": {
-              "checksum": "sha256:465b60602a6d4af6f67a0f994920b974639955a6462d50b8fa8406a249f390a1",
+              "checksum": "sha256:d34e410b38814846b8d3496392f7c8474dbed07b67a2e065ce84a88b4267378a",
+              "closed_to_new": true,
               "effective_from": "2026-12-14",
               "effective_to": null
             }
           }
         },
         "audax-04-simple": {
-          "name": "TOP T3 - Fixo de 12 meses, simple",
+          "name": "TOP T1 - Fixo de 12 meses, simple",
           "revisions": {
             "1": {
               "checksum": "sha256:4e27943ac4b6a48df304addacdac999362c12c99dadc4334544d9196199e48e0",
@@ -227,12 +241,17 @@
             "3": {
               "checksum": "sha256:617e0e34b50f00378f2c4d906f8a6249b5e9e819cc1f4f0f0604d80dc1803ea0",
               "effective_from": "2026-12-14",
+              "effective_to": "2027-01-01"
+            },
+            "4": {
+              "checksum": "sha256:4098d4e89ae14bf24630c593613c2788654d248ca2c4d9f202029a5d0568f1f3",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
         },
         "audax-04-two-rate-daily": {
-          "name": "TOP T3 - Fixo de 12 meses, two-rate, daily cycle",
+          "name": "TOP T1 - Fixo de 12 meses, two-rate, daily cycle",
           "revisions": {
             "1": {
               "checksum": "sha256:85d16cdf68b0168bf3e9f6a570c39bbab0c55a3298234b586f44923ca8f59e69",
@@ -247,6 +266,11 @@
             "3": {
               "checksum": "sha256:097f5aec3d8d20bfa6a9f0f4d14b03f045c8f323d0e9fd3823d5ffb0800dc1ac",
               "effective_from": "2026-12-14",
+              "effective_to": "2027-01-01"
+            },
+            "4": {
+              "checksum": "sha256:a61ec2d8ed97bc380a7ad685217981f6bb3019decc63cf1800d15abba14e6999",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -265,7 +289,8 @@
               "effective_to": "2026-12-14"
             },
             "3": {
-              "checksum": "sha256:425700b43a4887b743ccd2612fc29392ec4b052a55f431e4997218bbb0d2c437",
+              "checksum": "sha256:6d1b78b6323dee8b4aca7118a4f5c1c41f0c5341c321fe7835fc163fc6bd1deb",
+              "closed_to_new": true,
               "effective_from": "2026-12-14",
               "effective_to": null
             }
@@ -285,8 +310,69 @@
               "effective_to": "2026-12-14"
             },
             "3": {
-              "checksum": "sha256:71e2767ca6b88d0d603bc2b1ed74ac48dac21313564bcfa21e2290e3f51814fa",
+              "checksum": "sha256:9d323546808f3e5eaaff3f65ee03a872c5cb9e0b724ea253af09dd33b9df31ce",
+              "closed_to_new": true,
               "effective_from": "2026-12-14",
+              "effective_to": null
+            }
+          }
+        },
+        "audax-06-simple": {
+          "name": "TOP T2 - Fixo de 12 meses, simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:45454c69b4350a919d5918d74597052570c10e0f14cbe1c4ff0ecf662d076048",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "audax-06-two-rate-daily": {
+          "name": "TOP T2 - Fixo de 12 meses, two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3abe220273979ec0810af21050aa7ca3ec20223e42ffb6a1e37cced235a5aa6a",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "audax-08-simple": {
+          "name": "TOP T3 - Fixo de 12 meses, simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:76844d3d14ea3cabaf2f689bb20e88ee55eb88d2ed013689586ccd079831d29e",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "audax-08-two-rate-daily": {
+          "name": "TOP T3 - Fixo de 12 meses, two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:53d5311458d2fd62e6de6e308b4e23d27cc4854278f4fc4e31bc6ef03c384a6f",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "audax-10-simple": {
+          "name": "TOP T4 - Fixo de 12 meses, simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:02ab0591194a3d72f78da4692784b473094d974b75112bf406031d61c6715e5d",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "audax-10-two-rate-daily": {
+          "name": "TOP T4 - Fixo de 12 meses, two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:086c537cf68fea00ca62face6e3895a65671f88e9da489f539c2f118ae9120c3",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -303,6 +389,11 @@
             "1": {
               "checksum": "sha256:7870c3490e522924226fdeb2e9b13cc9bf84966750e74139a0e6194f82d920bf",
               "effective_from": "2026-05-07",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:d01c9cd687d1bc774dda2f526ef8626e52247737511484e4c0d501d4a0844758",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -313,6 +404,11 @@
             "1": {
               "checksum": "sha256:083f99f1462c5db5353c5c37f23188d0a4657caede382feb91a190ed3d121904",
               "effective_from": "2026-05-07",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:0cfd0146a76f4a452172308dd5cfa039480ae576744d93fd8a26447343053c80",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -323,6 +419,11 @@
             "1": {
               "checksum": "sha256:1c55b17104a2e36497b250790cc48eb09d6813e93f910fdafe8756d3af6fe22e",
               "effective_from": "2026-05-07",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:dcdf0635576aaff8f713e531f510a384a09a38286c4f1639ff8414fb583c7254",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -333,6 +434,11 @@
             "1": {
               "checksum": "sha256:10bfb15b318cd2b0b892e75e48c8e5062507c204de6a942d636a64c6b5ce5109",
               "effective_from": "2026-05-07",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:f08d777d7a6ca73d337864c3f808ab52d551785e824c4df673b23394b0d014b1",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -343,6 +449,11 @@
             "1": {
               "checksum": "sha256:d802ee481f7de6cc57c7afeebfb5eef1433d52aa840ad019bdce336014918905",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:0eede635ba324fb3901b1f129c09366878f8f8bea0ff7a02c06904531ceeebeb",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -353,6 +464,11 @@
             "1": {
               "checksum": "sha256:9005010a912da24e30800a5b556b92b1477349eed870423dcc17b7a93d2866e3",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:ae73d4c4d380743d30d6dc83bf232d3e96ca6138630d3e0a654804e6a36cbb7a",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -363,6 +479,11 @@
             "1": {
               "checksum": "sha256:a39d878fa65ac19b430fc8f6efb1d3777e483c8881591e90ab31109fa44039c5",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:46b1b6a05c5ac363fe4ec18dd6fa851ca7b8af4f80e64c68ff35d9d781991ad3",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -373,6 +494,11 @@
             "1": {
               "checksum": "sha256:82e576fae5fbbcb31766345a983850324a3051995688c87c9cf637c7f29b6db0",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:10f2b89be9fcdef7ea1b659258b1faae5b03da7d2159faa80f96839728f8b76d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -383,6 +509,11 @@
             "1": {
               "checksum": "sha256:c0a1f9fad8f7a22eb6fea303e460a27daa9ed8a3d40562ca60a44538a2c557fa",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:73c3aa9451fa0e56d91671096e236988608f12e9ffb06039bee1cebc582481e1",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -393,6 +524,11 @@
             "1": {
               "checksum": "sha256:0ee0ee173161d1765da9c996750cdd79647aa135dc4ffae473dc3662f9865114",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:b41e8c16dfe90e4d471d6979a27d8b395486748fc12abd8954f6857fadbc4c49",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -403,6 +539,11 @@
             "1": {
               "checksum": "sha256:7b088bc1c16dac6ecc2ef47fd65a4b715273004167a0495ca7168797dbf51db0",
               "effective_from": "2026-07-07",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:2c7670f7c3cf0630136ec0dba14226c50b029c81401c9516f27f0f8ee388b554",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -413,6 +554,11 @@
             "1": {
               "checksum": "sha256:14d6078a0779b25a965085f99f3fa9b52756c5f0b1b73b2c070a48f206d9a4d7",
               "effective_from": "2026-07-07",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:db88a5163ec814688dc7e7dfe96a78f8f8bd6578443949e86c2dd6093227af54",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -423,6 +569,11 @@
             "1": {
               "checksum": "sha256:12a989eacc8da6552d36d17ae9df97a31b1822906f876ea869013a763930408c",
               "effective_from": "2026-10-06",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:f5a11028c55fe37c313393cafa702a74e13c2236271c40128a0fb667d14d9ed9",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -433,6 +584,11 @@
             "1": {
               "checksum": "sha256:f3ec42d5e8843ab00baea563c7395f80e972e7d53f9a125f5d899996e0cd1a5c",
               "effective_from": "2026-10-06",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:3c85fc96eaa97108cd20af97dff941dc221ef0fc421c486750f27b7edf8e6208",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -443,6 +599,11 @@
             "1": {
               "checksum": "sha256:1a87a00be7a24e459379d3c1a409ccffae56f2c9f215a7fe71f280d8953d48ac",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e833a227ce4ff1761b721975d903efcd5e7e242e16fd5bf4f461fb864415e2c3",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -453,6 +614,11 @@
             "1": {
               "checksum": "sha256:d0122c8ec9a5dc2f2d10f2c06f6589ad8802e1d2c07386a2c0eeb97ba4af6970",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:0bbffe46b963192ee96784e3a0de365b8a65d0999d5ae3f06a49366d45afcab6",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -463,6 +629,11 @@
             "1": {
               "checksum": "sha256:f20c24a57e6a8a89fc72fc225c4c0cbe9e3b08402c73cd30d347310b4c36530c",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:1aa1f3e332ed04ee93f64217f4b832d80c78eae76e4beb71b0a1fb10e96a1fa3",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -473,6 +644,11 @@
             "1": {
               "checksum": "sha256:493e8e48c7b6785c5e6426c9926e0142bf43816092249c79bc3e442adfdaaab3",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:40076aa1f425cdd3ed991d467b26ecb0c0125f3bf7cb36957f5ca1a3ba5fbfca",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -483,6 +659,11 @@
             "1": {
               "checksum": "sha256:cf22eb379a1d8452ff48c079345101d9d7c940540092c7b2d8777914f368c176",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:69347f5e88a2d7ee4f50f7a8f4727e14dac5dabbe5237ed8c33db02356fb4a52",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -493,6 +674,11 @@
             "1": {
               "checksum": "sha256:5fe45962c49727e1f9b3ea7a576560c67964c7d111293a499aa94b1777f449a3",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:f500326c92adebd093400f6f3cb85bde2f73924c6e71100ea584d0a916a92a17",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -503,6 +689,11 @@
             "1": {
               "checksum": "sha256:62896a6aff4a732710e50820f48065b64792b88ba9a863f7f519f8ab98521409",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e78f3ff2efb611bed9e64b920383c021ff1ba0468a936f6eff6f7be91b3f27b2",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -513,6 +704,11 @@
             "1": {
               "checksum": "sha256:67b6a12c93ae65f0f380856e3a6d677ba6e8764a2c4a0091e96a2bd9f493757f",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:ea27617522e7f1ab1d330d2997c7a454b87c805de08a19a1529dce6650089096",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -523,6 +719,11 @@
             "1": {
               "checksum": "sha256:9835f988022b03a99c53732afec4232a56836c3400cbb03fcef19fcc132f87aa",
               "effective_from": "2026-01-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:9e869c5849bed21b7c46b4b50990e197a3110e07aecc36ab008506ddf531ee0c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -537,7 +738,8 @@
           "name": "Quero+ Luz, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:53396daaadff0999b5448271027a355457a9b8703e74fa3ed5fcbb2503a1e299",
+              "checksum": "sha256:955c65f9d45af4588a8348aee91f1d5a10b93043db2956f60c120b4b79531d2c",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -547,7 +749,8 @@
           "name": "Quero+ Luz, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:cd4aaad75c08035b900a05809aaa233d9e2017a43658229d453189fa01a9a6af",
+              "checksum": "sha256:8833a503ba17e283f0a6d538189c6a6b20c08867bea00a79bc9a08934fdfda19",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -557,7 +760,8 @@
           "name": "Quero+ Luz + Plano Amigo, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:a239aeba774ee7ddf50cece113e160a217013a114cb23b73a8457b423b17d6fa",
+              "checksum": "sha256:b6c7cc00338b1e7f3b629e6ad252e88d58f7ce83cb000b5348bc242426852ad1",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -567,7 +771,8 @@
           "name": "Quero+ Luz + Plano Amigo, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:ff847ec6f74d9a69e9b6fa149b06742ff110d4a463ee709e6dbda30fddacddfb",
+              "checksum": "sha256:5313af2ba5c880db60060a55e93ec9f62db24a5fae39c6f15c93da6aef341f36",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -577,7 +782,8 @@
           "name": "Quero+ Luz (DD), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:6c14eb350ed3b1524dcd6817abbc0e0f6c4e1d13c946dd25a245688e8fbf9997",
+              "checksum": "sha256:34b841e6db334055487407909da5bb8542de63d3f185fc084212456e77e02cd4",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -587,7 +793,8 @@
           "name": "Quero+ Luz (DD), two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:d43114d36a1f722c8997293e0ee248f0afcbe2321aee6b57120984422dcc5110",
+              "checksum": "sha256:9deb3987dd3d2d7767cdb2301771400f1ba28e9806dcb0f9dc6976776d21ea76",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -597,7 +804,8 @@
           "name": "Quero+ Luz + Plano Amigo (DD), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:e0dc1d52a26a825cd54316aa2ea5de3ff27094c9a24286b791e9e2a69455498a",
+              "checksum": "sha256:ee1983f69647edc3c71bbbe9f3310a8e578edc280726e017e8586b13b5b1a358",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -607,7 +815,8 @@
           "name": "Quero+ Luz + Plano Amigo (DD), two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:d7a37eb10b44f92360075de38fe9dc2ffc4f2b2cae21b55d2b2248de8689ffb8",
+              "checksum": "sha256:c1c3747a8cb356b39f6af15ebccf3fe6f2de6093808f73deb28f521624a37dbf",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -617,7 +826,8 @@
           "name": "Tarifa Stores luz + Plano Amigo, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:999527ee12e3a0c4cb1654e0a48b9661dc5afc2716fe9c7891828807428e13eb",
+              "checksum": "sha256:023fb246a68f649070cbb2bc93dd310cd128e7fa2da6934c06ce812a144654ce",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -627,7 +837,8 @@
           "name": "Tarifa Stores luz + Plano Amigo, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:3fec28bcdf33a8c2bbc95807b5466fb23b4e178889a9c84513d571d782afbfdf",
+              "checksum": "sha256:43b49c6a9e3d653f09837c16700d54a6fd35cd4d75bd2764a393e824a852ba76",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -642,7 +853,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:98a8a830f82ee665ff72a69fcd23772fbb2b23915fa6e0a096612edff090307e",
+              "checksum": "sha256:c6e94723383eae65370d3c0cc0ce5b984336b31a024565208cb7ab290e2d779f",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -657,7 +869,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:40af4377442251f08df4de1c685722435a8280f5c463deac43a6ce0e21b0afd1",
+              "checksum": "sha256:9e064fce144e3e4502dc7df37f40f189e327707a3ba5550aabe79cbc0b35b2c7",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -667,7 +880,8 @@
           "name": "Quero+ Luz (FD), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:0fbc19b1e737fd0a4e1e1c7a618c78480c141710b2a2da521270db1b90ecf9af",
+              "checksum": "sha256:8acdff43b07a13de44395316c79225c4a512aa11e627af98fe6ae3381549c054",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -677,7 +891,8 @@
           "name": "Quero+ Luz (FD), two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:3d8ab17e887e9c8d43ac847bf2f0bec4e883b93bfd5ca4ea8e7e3be40e8d89df",
+              "checksum": "sha256:39bd65e7f02a2af8c4a51a1fdff54ba0209972c89e0d1ec16c73b4bc20719a49",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -687,7 +902,8 @@
           "name": "Quero+ Luz + Plano Amigo (FD), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:a4f09149d52c1c420a69a1f4f4cd39ec63788c3c90efc65c0c3e5eeb8d2f5289",
+              "checksum": "sha256:12a1beb1cabd30972c61ce9a00a74dcae4f4e75674735762c50d130503f5e25a",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -697,7 +913,8 @@
           "name": "Quero+ Luz + Plano Amigo (FD), two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:1e10ab53fc6956a3d7a2c0dfd77624c99b1ce3fc5600a445119d29fcffa88b9f",
+              "checksum": "sha256:6b88041a0991110a3874fa8c74b763786d70fdceeb05f3510ef54f7fb7ba002e",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -707,7 +924,8 @@
           "name": "Quero+ Luz (FD+DD), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:6cefe6ecbddc14a8ac236ce48bd618d0bd56f6c8e29c278d18dfd143e1a1b39f",
+              "checksum": "sha256:7cd0e32df14dfe20707140c5505e29eba14ba75406e429ed30f992529a5b8443",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -717,7 +935,8 @@
           "name": "Quero+ Luz (FD+DD), two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:7efc4900b253d7c3b90d8c2db69de98676bc0d7bdb2da657c45839a60beb4c87",
+              "checksum": "sha256:c797660608d17d1968387b67a030e3ab67b071e9a4b8d7b5297367d5d59a2cf6",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -727,7 +946,8 @@
           "name": "Quero+ Luz + Plano Amigo (FD+DD), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:737e1aa0e2aba1e46ebaf26133f12aace7776e2e43424de41cbf164282d9c9f4",
+              "checksum": "sha256:b0ae3bfd5955dfdadc3a6c229a3f0d21e4b84f65d0508f02d5a0c8862e9b1644",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -737,7 +957,8 @@
           "name": "Quero+ Luz + Plano Amigo (FD+DD), two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:8e27605c415ba5da025824e759f96bf96e15dcde0e7ba448a27bcb37ff0f296f",
+              "checksum": "sha256:2794188e68670631f00b80fddd17f346f591194d020dfd6dc18a8be858f26d7a",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -747,7 +968,8 @@
           "name": "Tarifa A Sua Empresa, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:2caedcf9a8443ee1b593a94111b47d3722496c589443191a174562bb3042e505",
+              "checksum": "sha256:04510b1b1369ce04c7aa5bb4d3448d5854dfdcb122ff1cf2f6c4c0618a838075",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -757,7 +979,8 @@
           "name": "Tarifa A Sua Empresa, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:5b565d9585ba799f53a116c3ff66db7490303f42a29a87985628b2e59e0b41af",
+              "checksum": "sha256:ddf2fad4b8bddd191f92f2435f5fd07409b04df770f34708bb0469dd9b8e68a4",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -767,7 +990,8 @@
           "name": "Tarifa Aniversário, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:ae3a058920336cfc7a0dde8f7b91cc7849e04df23e80a9e7aa15b77e952f7371",
+              "checksum": "sha256:ad0fd1669464aae53063752bf3bf9fff7d23d3d4cf149e34ebd9b08ad12c1a3f",
+              "closed_to_new": true,
               "effective_from": "2026-11-06",
               "effective_to": null
             }
@@ -777,7 +1001,8 @@
           "name": "Tarifa Aniversário + Plano Amigo, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:eae9ee99b4e1d4aeae34a6f8b4da8d43684a7e0efa93c8f52a4178962f5d99d5",
+              "checksum": "sha256:2003b0ed0cde92cf8ab3765623e9dffa4bb009c93de4944db7b4c97d75220433",
+              "closed_to_new": true,
               "effective_from": "2026-11-06",
               "effective_to": null
             }
@@ -787,7 +1012,8 @@
           "name": "Tarifa Digital luz, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:060ca0f33a82868dded844c8d023867d4b3aaa902dbbc5da4fb8a97edb8218b3",
+              "checksum": "sha256:a352d0d37b0efea7c0dc5950e45d9ed3bc624ab5d5f2a7d88df102f857491cd3",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -797,7 +1023,8 @@
           "name": "Tarifa Digital luz, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:ce859ac3b02e2068dab24f87425936ed7d663409f8cb699476bb0e692773cc68",
+              "checksum": "sha256:3875b79f1705b268e95791d0e711c7b4f6622109c1371be3aebeae006b4f5a60",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -807,7 +1034,8 @@
           "name": "Tarifa Digital luz + Plano Amigo, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:cb926194e6b910f97daa163b5638d3c8f9a0ee874ec37cab59a4df0a8ffdc053",
+              "checksum": "sha256:393ddd2bb800d7fa36c2f4ef31ede324d52e5694852615a0ba3faa733a3a71af",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -817,7 +1045,8 @@
           "name": "Tarifa Digital luz + Plano Amigo, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:474b169160551aebbf0d009148aaa34d2ef5270ff1a01a2e14c050491faf08a2",
+              "checksum": "sha256:4642204f6a79dbfc95cfa41cb4c7e07b950daca0c245562575a4ecf8e627d46e",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -827,7 +1056,8 @@
           "name": "Tarifa Happy, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:99cd0f7a9bc81341154b7f92ce1cff3756d4f88163119c4afb8547f93d3688f2",
+              "checksum": "sha256:645e68c2a63b09dad6513d6e123dcf11cb838f2b9d975a0952dda7c235e4d7d2",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -837,7 +1067,8 @@
           "name": "Tarifa Happy, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:bf87ecd47dfab852225a64450e9b7b893e0f63634d357afc2a11631fc731ada1",
+              "checksum": "sha256:9ebbdbb773b4bf849aa43e712a1950fca95afbeb76ee35281415a5b383c49531",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -847,7 +1078,8 @@
           "name": "Tarifa Happy + Plano Amigo, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:3dd0f9108419a6d20352d7058072a3f58258c401ba307ddf33afb6df2459ca56",
+              "checksum": "sha256:23d34a56adcf575d6855679256cf14b1bcdc25fdb82d571a7d79524d7ad110b2",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -857,7 +1089,8 @@
           "name": "Tarifa Happy + Plano Amigo, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:cec458d9adda9de355eb18a23cb3748f7035d7991f53274f3c037dd5ad56b60c",
+              "checksum": "sha256:bd73c4e99bdd75659b9486d4052b162597d0c271e6641a992b0c6933d5dca837",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -867,7 +1100,8 @@
           "name": "Tarifa Simples, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:dc033f09b9d26de5cf6bc6f534f2f14c10e8ff81e574d5f0fa1c8b4fa95daa05",
+              "checksum": "sha256:f294bf4adb97dab68c9623ec83730eff2a1c19958d451ce147aa25a79bcaab3a",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -877,7 +1111,8 @@
           "name": "Tarifa Simples + Plano Amigo, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:d990091a6ef8fa959ebe434b18b0c44d27bf82c5edcbfd84e931a575133f9fbf",
+              "checksum": "sha256:844cbb65d84fbf4ee4f1f623ba3b23b0f2a8c4e558b5fabfc4f1dafc725bedfb",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -892,7 +1127,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:9cd8e50ab9f2ef05307b105c80621433f933d07de527e2d319ee1b67759aa691",
+              "checksum": "sha256:4bb003d80a3dbf66e2d218971d7599d0ea38ee5d9eafcf50a7342b6150c8ec1d",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -907,7 +1143,8 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:8dac534c6aaa534d9dd60766b7bafedb57b717568520e7015dd0a75404f8dfc9",
+              "checksum": "sha256:66b3db81a71ce0d71f62def7bc76b471cae730c535a8f95ef86b78ba8c99e733",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -917,7 +1154,8 @@
           "name": "Tarifa Stores luz, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:87bd08d38a2020e610f2aa013210ae8117bd5f5e68144a18a5103ec33fa3600f",
+              "checksum": "sha256:085918532f966efd95656096b8993295120e01618c8cbc546370ddc04d737fda",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -927,7 +1165,8 @@
           "name": "Tarifa Stores luz, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:8b64293c45d6d726ebee1d00a54fb4ec351f3691944390e43375ccc98fccffc6",
+              "checksum": "sha256:5b05e1609247e5c49c86e7d4107a024a9af3a4e6bdd9b399d2961cadad6a9fbb",
+              "closed_to_new": true,
               "effective_from": "2026-10-15",
               "effective_to": null
             }
@@ -959,6 +1198,11 @@
             "1": {
               "checksum": "sha256:9b9451ef5ad016170a567eb9ca933e05cd21346b60e7652419261fbdc77f5abf",
               "effective_from": "2026-08-17",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:81ae59ffd928f6eed50310740696e59c211000ed6ef616a8817a9633568251c4",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -969,6 +1213,11 @@
             "1": {
               "checksum": "sha256:6963fa810a12876a23a5d0c7195491fd6259204ca2388127e8585ab3f2bb090c",
               "effective_from": "2026-08-17",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:9bae44216e617be64dc217508cbdb94d030dc26352d4544535bf2b3c6132c3ca",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -979,6 +1228,11 @@
             "1": {
               "checksum": "sha256:57cbd907adb7d1cb554449ccb40e5a68e75f4079da8b7bd3d3f13cf187aeda7e",
               "effective_from": "2026-08-17",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a2d2d9f60825a71d2814469e1d454f338cb3a2ac697efd60051681915910dacd",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -989,6 +1243,56 @@
             "1": {
               "checksum": "sha256:76eaf41c553a458cc56a4b80ba72ae722c038a36a987f8ab68849481e7b2943f",
               "effective_from": "2026-08-17",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:05546dfed912da91f925eff713e4b852e94667beffff1304c5babc916f322084",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        }
+      }
+    },
+    "galp": {
+      "name": "Galp",
+      "tariffs": {
+        "galp-13-simple": {
+          "name": "Casa & Estrada Eletricidade Verde & Combustível (DD) (Inclui descontos associados ao pagamento por débito direto), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4a4a34ea245497dcf697c77eaf130d6bfde9943d1afeb5144291be2f1b9c58a7",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "galp-13-two-rate-daily": {
+          "name": "Casa & Estrada Eletricidade Verde & Combustível (DD) (Inclui descontos associados ao pagamento por débito direto), two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:55f2136089914506d88fd2eacc54e67c4d83f4e677b3d9e16721a96ee7feb2d8",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "galp-24-simple": {
+          "name": "Casa & Estrada Eletricidade Verde & Combustível, simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:f974c4225b0454502e5f7f8420c40baf07baa87aa16e4ab5a18adcc60913f7c0",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "galp-24-two-rate-daily": {
+          "name": "Casa & Estrada Eletricidade Verde & Combustível, two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:8dea9f166777471c346fb8286e0b33c303039795902b3cada1db46fab282be6d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1043,11 +1347,32 @@
             }
           }
         },
+        "gold-108-simple": {
+          "name": "Preço Fixo a Prazo, simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3ad8bc0896396596a1a7a72c2eacfd30e7ea86d6e4579bf43ae3c28fee0255ec",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "gold-108-two-rate-daily": {
+          "name": "Preço Fixo a Prazo, two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:5ee76d218ab2371b17091537189730eba9596190e49cac806ebb2c9f74d63ad1",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "gold-97-simple": {
           "name": "Preço Fixo a Prazo, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:bd769be38a7f19f6e857f5dc8e9671708409f63ea7953b30f4d4033121878abd",
+              "checksum": "sha256:0f039c923585f380607ef2f716b824ea3f7aa7a940e985b5ddb7ab6804518b64",
+              "closed_to_new": true,
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1057,7 +1382,8 @@
           "name": "Preço Fixo a Prazo, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:ec9d36c8c3cd41b82150f3db2d27d155e7298a31f8fc6136c5f85a5ecd86e340",
+              "checksum": "sha256:aa5a88aaab95ae7a174fd31ed1cff6aca588018a7960e80662f7e5c339fbb94d",
+              "closed_to_new": true,
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1124,6 +1450,11 @@
             "1": {
               "checksum": "sha256:6d3eb0f1a9b4abe8c6b829e3d7282bf793c8dc50a36bfad203ddbeb304ebd6d1",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:dd4bf0a2ba10186cd1f867cdc66570eba9e5e21473eccc5130180c0f2eacc18e",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1134,6 +1465,11 @@
             "1": {
               "checksum": "sha256:2ff1de13a721ed578260087672d539dd425a31e8ecb4473f8da71e1bdb152441",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a427d916aae84b833bfa60e763c775f94f888828cff11d96e7385a9f6fc1003d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1144,6 +1480,11 @@
             "1": {
               "checksum": "sha256:6b15efbd343d37389fe7667232160161d4c71e74041b359364cde6ae57f56865",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a80115f3e2309ab021cf79b3bb56fd366e4d10f2cd8e26b3f2196bb9887c9f67",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1154,6 +1495,11 @@
             "1": {
               "checksum": "sha256:0979f2d43021c51bb6d78b2be45113cde39bd0abd5c2a31799f11c473862862a",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:bd85560eeb8c3644fd28b7f0a5d743cf2e41f0d6433d1993172dc319fd0170d4",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1164,6 +1510,11 @@
             "1": {
               "checksum": "sha256:3b134fc5964716f5231be585b9bddb14797d30de50ec960fc520981df5cf22a5",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:46360f82b87bcb13df2ac098f47f5c919b2b7f201f69b56c97c11228fa91b7e0",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1174,6 +1525,11 @@
             "1": {
               "checksum": "sha256:0b7b73aac83308b0ccebaa430c496a83f0ccff3a0cf607de9d2165f4fef7fba5",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:83b62d488dd1183faf3bbe419e7a654954f14603d4560913ea8d0dbc199b4cba",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1184,6 +1540,11 @@
             "1": {
               "checksum": "sha256:a6bf9a07e7f667047205df5c6a0424d3857c7f08eae518659b2b858c5306af20",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:256a6beb59340c8bbf2ab9cc5451182bc3279fc9be5fa318d3b65c053ac89849",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1194,6 +1555,11 @@
             "1": {
               "checksum": "sha256:cab9cd2dde64b17288fbaf9b958ac3e091d72f42c22de1c2ed12dc4f50e4b2a7",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:3e0da96764fe8e346ae2112aee184a3c833aa590a6488f7268ae55c92b11ae66",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1204,6 +1570,11 @@
             "1": {
               "checksum": "sha256:5508432ebb17cfc6541225acdad31887c22a477c9e8eea3b1ac640c89b6d995c",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:64c5201a63c87382733dd9c96cb503972456180407b133f7972c3297408da267",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1214,6 +1585,11 @@
             "1": {
               "checksum": "sha256:1e83c0cd354e11f91d460be132e32aa323f5c3b19efa3712356ebc4991c82159",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:9eaba8721bf1d87972c09d67619066a056be860792892123ce993578a997f5d0",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1224,6 +1600,11 @@
             "1": {
               "checksum": "sha256:85679e0439253c639aa1c56171910379c40d9158ce74e51abb6629529e190505",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:77118720df05ff087de5b3275c7326d60d35248fa025d29265c56a628a848e1d",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1234,6 +1615,11 @@
             "1": {
               "checksum": "sha256:ef26cbd9793eb51fc21a17165d6d2cee3423bb014fc04d109df367a0743582a3",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a38f6d6f8bf3c01cc41b214eab56278be15e81c27cedbb46bf11308358d866ae",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1244,6 +1630,11 @@
             "1": {
               "checksum": "sha256:7feb08cefc6a4500f3aefd569f61e51a2cbc197c83fc7186d8f0ae2cf27bf339",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:3cc4e984d32db13383198cf7cec009f52605af8535a853e36160b3cdbea2c883",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1254,6 +1645,11 @@
             "1": {
               "checksum": "sha256:6bfb06dad77a4ca1bd708b157d9a8d3196450d9bc8a725cba7adc25fc74cb1d7",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:ab5d57927b7ca55f348ad068b5ced1abf98f85f164ea59dc280f05615b781147",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1264,6 +1660,11 @@
             "1": {
               "checksum": "sha256:4470a5ee5532bfb72bdca7d500bc96fc376cebfbb57f73b694f9ff472121c29b",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:ff7364f68062157fd45679b60abc973bf8bf963d6771f3f24ac4f51c0b2c9247",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1274,6 +1675,11 @@
             "1": {
               "checksum": "sha256:b41c34e22d7b30112cd9e256c0d83d370eba345599ad0bd4bce21b7e2f7d7f62",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:4697a4d25cc7acfad212c22a2ac77c7820ea07eb426bdb9792010bf2b09c0a8f",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1284,6 +1690,11 @@
             "1": {
               "checksum": "sha256:42d9e2b7fbc76f0324453637b49244716ef1b0985c18c519515a99e2f3ea59b8",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:35c39bf4eee7719016244b74ec3ca36d683748e049e838bedff9e1d2fb903437",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1294,6 +1705,11 @@
             "1": {
               "checksum": "sha256:3744636572b96495a9cd86120a87882ef82e2baf39d320f1c8f70fc2e6912afb",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:f746e3cdf0f6eb80fbb57f7fddbabdba63410908c180caaf3d645226d5a2c07c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1302,7 +1718,8 @@
           "name": "Mais Energia Amigo (Oferta 30€) - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:87dd643dad59f648254970f101beaf697c20b75672d5702f86d5b7bbe8165f72",
+              "checksum": "sha256:add5f034ccfd120b6305b50e1ce0f49c9d7c058f13d4a85e1d354c0fbcb23e25",
+              "closed_to_new": true,
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1312,8 +1729,49 @@
           "name": "Mais Energia Amigo (Oferta 30€) - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:0e8fdc2030fcf53fc29e72db4bbfd0b8a2519bc096196ad45858929f4c3a02a0",
+              "checksum": "sha256:55958a7ae449f9aa9708ca448c2ae13976233f7fea84b3194cecbcddc0589f18",
+              "closed_to_new": true,
               "effective_from": "2026-10-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ibd-39-simple": {
+          "name": "Mais Energia Amigo (Oferta 30€) - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c265c513dab53fac0f51f34f76d125b74899dc76312654221c3d408738969b72",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ibd-39-two-rate-daily": {
+          "name": "Mais Energia Amigo (Oferta 30€) - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:60209c508567b90cc936ef5801aad08d2af85238c926bbc55f3eabf1a1e63eb1",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ibd-40-simple": {
+          "name": "Mais Energia Amigo (Oferta 30€) - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c265c513dab53fac0f51f34f76d125b74899dc76312654221c3d408738969b72",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ibd-40-two-rate-daily": {
+          "name": "Mais Energia Amigo (Oferta 30€) - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:60209c508567b90cc936ef5801aad08d2af85238c926bbc55f3eabf1a1e63eb1",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1322,18 +1780,34 @@
           "name": "Poupança Inteligente - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:fe764a9b4524cdd84b24f0b8110e9de68d2f2286a24f9b131649d5d86f882757",
+              "checksum": "sha256:640aaff0631a504ee4ad740e706258c3a8ab5ff8590d6c976760dc79354617c2",
+              "closed_to_new": true,
               "effective_from": "2026-10-01",
               "effective_to": null
             }
           }
         },
         "ibd-51-simple": {
-          "name": "Poupança Inteligente - FE ou DDC (Com adesão a fatura eletrónica ou domiciliação bancária), simple",
+          "name": "Mais Potência - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:afb287fc7ec1391f77e56c815a83ae4dcc86d216e13bd98d9f843111bc215d08",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:4479c5236080d6311558353343b190749632e59cbd7bf0b8a532860b68efb83e",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ibd-51-two-rate-daily": {
+          "name": "Mais Potência - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2eb0ce91fdd20e2d07e882b57ff0526b257b67cdce5ab81a767e7caed7e22570",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1342,7 +1816,8 @@
           "name": "Poupança Inteligente Amigo (Oferta 30€) - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:3741ceb953be3b9b7f3fbb81f5ec2a8d46c73363b6a3bf546383d5779b1a8ca5",
+              "checksum": "sha256:9a0f061d9e39ce3bc3e4f8a06fd27c702c35db0e4bdfe2b7ae8ef3cde76e4a6c",
+              "closed_to_new": true,
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1352,7 +1827,8 @@
           "name": "Poupança Inteligente Amigo (Oferta 30€) - FE ou DDC (Com adesão a fatura eletrónica ou domiciliação bancária), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:c204761817150887706b0041cf2e91a2c3ab6dc12fdf6f4e16effe0dd781d1c3",
+              "checksum": "sha256:9a205286b616e999dcb51615df70d1edcdbe748ae4606bbf54de8762c53479d1",
+              "closed_to_new": true,
               "effective_from": "2026-10-01",
               "effective_to": null
             }
@@ -1362,18 +1838,94 @@
           "name": "Poupança Inteligente Amigo (Oferta 30€) (Sem adesões obrigatórias), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:d62229b4ead096184f5052e0f30e0af95a41ca646e9b66afc7e5455dd4ed6af7",
+              "checksum": "sha256:1517a92565f9d0182271ddad83a5c1b27a3dbd25267614a42963b88fc92a5f14",
+              "closed_to_new": true,
               "effective_from": "2026-10-01",
               "effective_to": null
             }
           }
         },
+        "ibd-57-simple": {
+          "name": "Poupança Inteligente - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:198edb00aa411ab5dd325adce95cb671107fd7144f0e00fbf58b477dd8eebeab",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ibd-58-simple": {
+          "name": "Poupança Inteligente - FE ou DDC (Com adesão a fatura eletrónica ou domiciliação bancária), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:66d065274b61b1cf4864d5946416921d585782a285377b9aa48cc375c8969cac",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ibd-59-simple": {
+          "name": "Poupança Inteligente Amigo (Oferta 30€) - FE e DDC (Com adesão a fatura eletrónica e domiciliação bancária), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:38116591c34f1ade00106ecc2f07af92e4e60160eb542f4e9e89121af63244d9",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ibd-60-simple": {
+          "name": "Poupança Inteligente Amigo (Oferta 30€) - FE ou DDC (Com adesão a fatura eletrónica ou domiciliação bancária), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:493faa134e68bf0e7ab38e3fc0c11b781817bcffda97ef7f05efd575f7055118",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "ibd-61-simple": {
-          "name": "Poupança Inteligente (Sem adesões obrigatórias), simple",
+          "name": "Poupança Inteligente Amigo (Oferta 30€) (Sem adesões obrigatórias), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:6689d39638b4a88059454b2fb714a8014f39dd486af4a8954c1fcb63105e4ddf",
               "effective_from": "2026-10-01",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:2b7c1d641517f12e9dd018149df0ae20fc7b74b62f7baf81f263a6ca4710a081",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ibd-68-simple": {
+          "name": "Poupança Inteligente (Sem adesões obrigatórias), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:3feb33d28d05528f1ae0565fe637012502e1784cb140426f61f1cc377680141d",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ibd-70-two-rate-daily": {
+          "name": "Veículo Elétrico - FE + DDC (Com adesão a fatura eletrónica e domiciliação bancária), two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:c63485a79cb2b2adcb4768c1c45cd9a3773e0db33b27a8658eaf5a61a04109ac",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "ibd-72-two-rate-daily": {
+          "name": "Veículo Elétrico Amigo (Oferta 30€) - FE + DDC (Com adesão a fatura eletrónica e domiciliação bancária), two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:58cd2b6cb9146f4120d0ba0ae3e9225e44114cdeaf734081f93540324fb8bf3a",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1388,7 +1940,8 @@
           "name": "Mais Energia, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:b9abcd22a78b6b1e4ff96b801beaf17408e364dcd2c46db394b86bdaeb5765f2",
+              "checksum": "sha256:20105ba6ce22fd3f8cb3d335756268b83d03b35e1f3b9e45d605aade387c1a3c",
+              "closed_to_new": true,
               "effective_from": "2026-09-25",
               "effective_to": null
             }
@@ -1398,7 +1951,8 @@
           "name": "Mais Energia, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:2b85d7e63ef901026c113e6e42aa5d7da71f681776fdebe99388b25f8794f5e5",
+              "checksum": "sha256:cec42938ceca5243b6f1f35f422736646227e056f4f11de21100cfba7559f1a1",
+              "closed_to_new": true,
               "effective_from": "2026-09-25",
               "effective_to": null
             }
@@ -1413,7 +1967,8 @@
           "name": "ROCKWATT POP, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:4ba1c0a6edf897639768b23861bddd96460182b394a5a9ff1567dfcc8ccd531e",
+              "checksum": "sha256:adc5b68fce91e47ebf841078bd5e6317687360a67e0b1bae7fa9d6c2a89c44ac",
+              "closed_to_new": true,
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -1423,7 +1978,8 @@
           "name": "ROCKWATT POP, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:014ef9dca2d7206812422197a4290b4cc21588046a9d6b8cfec16952c21ac2f2",
+              "checksum": "sha256:f1fbac6cb87bbc21cf0c40a1d039dc6d0d6bd46efb1d3fbf67c9bbd3f3941a65",
+              "closed_to_new": true,
               "effective_from": "2026-01-01",
               "effective_to": null
             }
@@ -1436,12 +1992,27 @@
       "supplier_page": "https://www.luzigas.pt/inicio/adesao-online/",
       "tariffs": {
         "luzigas-02-simple": {
-          "name": "SUPER LIG FIXO, simple",
+          "name": "PLANO LUZ FIXO, simple",
           "revisions": {
             "1": {
               "checksum": "sha256:84fb3e6e1bf6436b24572ec141db86103ec9131cca46c52199c2dc03de2a1721",
               "closed_to_new": true,
               "effective_from": "2026-11-01",
+              "effective_to": "2026-12-01"
+            },
+            "2": {
+              "checksum": "sha256:67c9c153103f7902d6f7316e36843f936252d41add998a7901ad3ef04871a313",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            }
+          }
+        },
+        "luzigas-02-two-rate-daily": {
+          "name": "PLANO LUZ FIXO, two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b1968993792e90e4b0d3eb20dbd3ae1687a6951244911831d7a7209adfda054d",
+              "effective_from": "2026-12-01",
               "effective_to": null
             }
           }
@@ -1452,22 +2023,52 @@
       "name": "MEO Energia",
       "supplier_page": "https://www.meoenergia.pt/eletricidade",
       "tariffs": {
-        "meoenergia-02-simple": {
+        "meoenergia-01-simple": {
           "name": "MEO + MEO Energia FIXA DD FE M4 11.26 (aplicável exclusivamente a clientes com adesão à fatura eletrónica e débito direto e, ainda, com serviço de comunicações eletrónicas da MEO ativo), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:e255996a29e6a47162ab58d5474c60910d3c7afe5f5cb374529e99eb813f469b",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "meoenergia-01-two-rate-daily": {
+          "name": "MEO + MEO Energia FIXA DD FE M4 11.26 (aplicável exclusivamente a clientes com adesão à fatura eletrónica e débito direto e, ainda, com serviço de comunicações eletrónicas da MEO ativo), two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:41b27407d99305bf37bbb98bc8f97bdab58369b9a412dedc865fdeb04595101d",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "meoenergia-02-simple": {
+          "name": "MEO Energia FIXA DD FE 11.26 (Aplicável exclusivamente a clientes com adesão à fatura eletrónica e débito direto), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:118e39fa4504ef0c85a998375fa5cdfccee2b67e249c80e256dededd0c737511",
               "effective_from": "2026-11-16",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:7eb157a284ca9c413b5490863526ae6a488b60e84cc84c6d68534c966316dd70",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
         },
         "meoenergia-02-two-rate-daily": {
-          "name": "MEO + MEO Energia FIXA DD FE M4 11.26 (aplicável exclusivamente a clientes com adesão à fatura eletrónica e débito direto e, ainda, com serviço de comunicações eletrónicas da MEO ativo), two-rate, daily cycle",
+          "name": "MEO Energia FIXA DD FE 11.26 (Aplicável exclusivamente a clientes com adesão à fatura eletrónica e débito direto), two-rate, daily cycle",
           "revisions": {
             "1": {
               "checksum": "sha256:09a646cd2d194387842538944bf61cd1cf9f282de5b3911ac78051b1430c6adb",
               "effective_from": "2026-11-16",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:25b67acfdd3b93538957b3944e29cbdc077b808a53c63a12d0023245f61ac6c9",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1476,7 +2077,8 @@
           "name": "MEO Energia FIXA DD FE 11.26 (Aplicável exclusivamente a clientes com adesão à fatura eletrónica e débito direto), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:a506ab7eb14ad123c9980c39dbafa37ff50612aa1939474035219f4a64a88876",
+              "checksum": "sha256:4814cbbebdf5a19f37f8f1f8c30026880d5b58e5241d22a9c669c5b576cbdeb5",
+              "closed_to_new": true,
               "effective_from": "2026-11-16",
               "effective_to": null
             }
@@ -1486,7 +2088,8 @@
           "name": "MEO Energia FIXA DD FE 11.26 (Aplicável exclusivamente a clientes com adesão à fatura eletrónica e débito direto), two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:7c974c7ffa2aeec176915ed21ec14925b8a2cfffe6749cb41a551bc90d99808a",
+              "checksum": "sha256:056e5c1243319fe58c83cab856f99e600a35b6a2b5cc10a0f6a2087da25afe04",
+              "closed_to_new": true,
               "effective_from": "2026-11-16",
               "effective_to": null
             }
@@ -1502,7 +2105,8 @@
           "name": "PRIME, simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:ae20ac6825c2194bf6ae07956bc325bfac546e63feae06502438993bd86c4573",
+              "checksum": "sha256:33c2ab8a1fce2841b2bb70a040f6e680efaae1ba0062ca248f960b756f6c5358",
+              "closed_to_new": true,
               "effective_from": "2026-09-01",
               "effective_to": null
             }
@@ -1512,7 +2116,8 @@
           "name": "PRIME, two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:a9686cb010dd18b16b17957e91fd5049d949a34a1f0b595cdc3aedcf2e9023d4",
+              "checksum": "sha256:28ad80a86e6251f7adc8bd1f6c09aa51ff8563776034d25cb8ee2d71dacd849b",
+              "closed_to_new": true,
               "effective_from": "2026-09-01",
               "effective_to": null
             }
@@ -1546,11 +2151,32 @@
             }
           }
         },
+        "repsol-103-simple": {
+          "name": "VIVA+ Eletricidade DD (VIVA+ Eletricidade - 13% Desc (DD)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:b7e8335ae8ff5c7233d38db99e844537629ffe23f53a4ce6af2c5844f95cb040",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-104-simple": {
+          "name": "VIVA+ Eletricidade DD + FE (VIVA+ Eletricidade - 15% Desc (DD + FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:639f0ea30fe35965ac7a3c4045f810cf706f3540f233cddf825ead7b4103e4b3",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "repsol-105-simple": {
           "name": "VIVA+ Eletricidade DD (VIVA+ Eletricidade - 13% Desc (DD)), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:95fcd0421416e6cea5f7d48f751911260b1fa4e46ef0e097d3a7051b95a9f3fe",
+              "checksum": "sha256:02f52b04870a0d35fb1a3fc404a94dd7f58d1847f23ce4ba7d2cab5a693992f2",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1560,8 +2186,29 @@
           "name": "VIVA+ Eletricidade DD + FE (VIVA+ Eletricidade - 15% Desc (DD + FE)), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:3f8b8069dff6ba3db9c56e57a4f9829223055a3e1703c1b5cae7ae6e0f0b1567",
+              "checksum": "sha256:11dd5f9219b68f421acc9bc1481f81650bb96624dc8db72f8cde093aba246699",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-107-simple": {
+          "name": "VIVA+ Eletricidade (VIVA+ Eletricidade - 5% Desc (Bem-vindo à Repsol)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:4457a54bc24ed475200f66a3feea89ba0e79e7d53928051ab240314363f204c8",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-108-simple": {
+          "name": "VIVA+ Eletricidade FE (VIVA+ Eletricidade - 7% Desc (FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:bc8befbd0b3fc98a422a9d673ab1acc8909ea46c78aa1bd1305ff472b7f43d2c",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1570,18 +2217,24 @@
           "name": "VIVA+ Eletricidade (VIVA+ Eletricidade - 5% Desc (Bem-vindo à Repsol)), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:09deedde95ebac2d6c5708b0cbf358f220160fb07b9dca15c86e44e68263132d",
+              "checksum": "sha256:357d9b4bfae4f6fac48baa6b0c40931d1a11202e982a1fb8165c188f9e4c549e",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
         },
         "repsol-11-simple": {
-          "name": "Tarifa Santander Eletricidade FE (Tarifa Santander Eletricidade - 10% Desc (FE)), simple",
+          "name": "Tarifa Santander Eletricidade DD (Tarifa Santander Eletricidade - 13% Desc (DD)), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:3ad5aed2d6cc16db7923e62838717c7b7ad01b82f43bde1dcad5a828afcaf2ba",
               "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:08484826e3113d83bd766426cbb2c9728ce88faf191e8d731fc8b26230127c12",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1590,19 +2243,25 @@
           "name": "VIVA+ Eletricidade FE (VIVA+ Eletricidade - 7% Desc (FE)), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:6c3648da123d60220e258e5c8a750eb60ea83791f0f58141da43c594c4b3259c",
+              "checksum": "sha256:490e316ec773e635f8fe2de393f5391d4e1ce3e338f9292dfea748fc4150fd1c",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
         },
         "repsol-12-simple": {
-          "name": "Tarifa Santander Eletricidade DD (Tarifa Santander Eletricidade - 16% Desc (DD)), simple",
+          "name": "Tarifa Santander Eletricidade DD + FE (Tarifa Santander Eletricidade - 15% Desc (DD + FE)), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:6229594a9dbd4b5f53b00da24bdcc6ffd7e12cd3b2fe5fd1bd69adb7b9ff7bd4",
               "closed_to_new": true,
               "effective_from": "2026-10-19",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e4f65202c891c845ea9da5685715150fe6324a15bf933e1a2d62051697eaae0b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1666,7 +2325,8 @@
           "name": "VIVA+ Parcerias Eletricidade FE (VIVA+ Parcerias Eletricidade - 10% Desc (FE)), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:b758f3a155e562628b7d20cf0df42e1a2310b20b3ab4042ffe5e98a6af30770d",
+              "checksum": "sha256:bfdfde8ee478c3d0255ffd531953f54b4172b9a3e3532eef000e8d1fb811f91a",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1676,7 +2336,8 @@
           "name": "Tarifa Santander Eletricidade DD (Tarifa Santander Eletricidade - 16% Desc (DD)), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:9a800b1ca20f021e2d73b06fa13cf16713880f5e761722e568ee6680b696e04e",
+              "checksum": "sha256:b27fd1c5b7b8c281749d21b072275506d23f0e7f0c3f66093cd21cc317234a57",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1686,7 +2347,8 @@
           "name": "VIVA+ Parcerias Eletricidade DD (VIVA+ Parcerias Eletricidade - 16% Desc (DD)), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:0661f417ff36dd567274564b94a1fcf2df7611af193a1c540a31937467c551ad",
+              "checksum": "sha256:437b40de0e99cfc64602dd472e280161fdcf2d31154a43cb4d9f88a3a0c38abc",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1696,7 +2358,8 @@
           "name": "VIVA+ Parcerias Eletricidade DD + FE (VIVA+ Parcerias Eletricidade - 18% Desc (DD + FE)), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:57c6853da80cbe89db5aa7c849363b609d7c9783e9d24f60b97d430b46402026",
+              "checksum": "sha256:293dc148688dddea8bf57ecd3ea6c1492d42f417a93e736c74be77b2c2ae35c0",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1706,29 +2369,40 @@
           "name": "VIVA+ Parcerias Eletricidade (VIVA+ Parcerias Eletricidade - 8% Desc), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:3fbcf332f81ae0819d84e8fa7103ca258681ba03c4a04e7a3c4875a8a87b4bff",
+              "checksum": "sha256:afb052fbbd66c923f815b701bbc6418badee03516f320e5017495df60debab4d",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
         },
         "repsol-15-simple": {
-          "name": "Tarifa Santander Eletricidade DD + FE (Tarifa Santander Eletricidade - 18% Desc (DD + FE)), simple",
+          "name": "Tarifa Santander Eletricidade (Tarifa Santander Eletricidade - 5% Desc), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:1b90c6c84651386a931d9337121d703de4d32107c6bbaeefd416781e3f17d95b",
               "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:a8b9cf6496021b21af77636226790680ea88227d625c541534e0d3b516cc234a",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
         },
         "repsol-16-simple": {
-          "name": "Tarifa Santander Eletricidade (Tarifa Santander Eletricidade - 8% Desc), simple",
+          "name": "Tarifa Santander Eletricidade FE (Tarifa Santander Eletricidade - 7% Desc (FE)), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:f9f1234bcc4bba75179892509353e2fcae7ba1ec5cf963df9eb4441f16d38710",
               "closed_to_new": true,
               "effective_from": "2026-10-19",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:5b9e72e67827574bb9ecf9379163e63252debd269a8769bd78487c1d475cdde1",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1737,7 +2411,8 @@
           "name": "Tarifa Santander Eletricidade (Tarifa Santander Eletricidade - 8% Desc), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:9964f8327b69314554fdde1be75603f01146ffe9365d43710a4f53c17ee45e99",
+              "checksum": "sha256:87a935122473a3887ec8c93909680ad4037ebec7db969b37256f3cb7916db4b3",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1777,22 +2452,32 @@
           }
         },
         "repsol-43-simple": {
-          "name": "Tarifa Vodafone Eletricidade FE (Tarifa Vodafone Eletricidade - 10% Desc (FE)), simple",
+          "name": "Tarifa Vodafone Eletricidade - 13% Desc (DD) + 30€ Saldo My Repsol (Tarifa Vodafone Eletricidade - 13% Desc (DD) + 30€ Saldo My Repsol), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:81ed618180e04f49f7653890d693a8431e328717505fcda8eed13a7a98a195ea",
               "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:6cae8c967d6bf48ad01949f129fd3a7d8a92bf3b43ce26283d6e0b16d8141a7b",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
         },
         "repsol-44-simple": {
-          "name": "Tarifa Vodafone Eletricidade (Tarifa Vodafone Eletricidade - 8% Desc), simple",
+          "name": "Tarifa Vodafone Eletricidade - 15% Desc (DD + FE) + 30€ Saldo My Repsol (Tarifa Vodafone Eletricidade - 15% Desc (DD + FE) + 30€ Saldo My Repsol), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:667ed835a78f4439aa49401f10a5f7279e683fbccf3b74a5e159383b5a5a2cde",
               "closed_to_new": true,
               "effective_from": "2026-10-19",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:f93f218e19dfc45f2f2c0017316e85e23755ca7fe880b6f70c4b120c5645bcd5",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1801,18 +2486,34 @@
           "name": "Tarifa Vodafone Eletricidade DD (Tarifa Vodafone Eletricidade - 16% Desc (DD)), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:584bc9271b980921216b14538f24c78f085b668a56619ca68d1f26ccb52a219a",
+              "checksum": "sha256:78a05fe52f94b12de43f19fb070594b3cc4c5bcbfd6a9d95258e2e349f3c131e",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
           }
         },
         "repsol-47-simple": {
-          "name": "Tarifa Vodafone Eletricidade DD + FE (Tarifa Vodafone Eletricidade - 18% Desc (DD + FE)), simple",
+          "name": "Tarifa Vodafone Eletricidade - 5% Desc + 30€ Saldo My Repsol (Tarifa Vodafone Eletricidade - 5% Desc + 30€ Saldo My Repsol), simple",
           "revisions": {
             "1": {
               "checksum": "sha256:be90d37112b38e36590b6113576d36b2e5e0a3c42f2364c3028f37959e17a8fe",
               "effective_from": "2026-12-03",
+              "effective_to": "2027-01-01"
+            },
+            "2": {
+              "checksum": "sha256:e788593144fbd021057e83f8bd40441bb56e23e12bb94dc8e74a7d5abd7520ff",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-48-simple": {
+          "name": "Tarifa Vodafone Eletricidade - 7% Desc (FE) + 30€ Saldo My Repsol (Tarifa Vodafone Eletricidade - 7% Desc (FE) + 30€ Saldo My Repsol), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:d55cf7b91a2e680e12df407076b7b261f0a9aa87beb2b88638f92a26c334befb",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1821,7 +2522,8 @@
           "name": "Tarifa Vodafone Eletricidade (Tarifa Vodafone Eletricidade - 8% Desc), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:2388d13b3fce712351d3474075aa1b592c814a248da05de313e1310fdb851733",
+              "checksum": "sha256:ae7d592bdf2ef9823bd47a6a6515f45aff7700718a62b5c799cbc166e65c4801",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1849,6 +2551,16 @@
             }
           }
         },
+        "repsol-69-simple": {
+          "name": "VIVA Eletricidade DD + FE (VIVA Eletricidade - 10% Desc (DD + FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:1a1012225be07e9f6e069327d4b7c3fa5c0a56e33062300aed7244b5ad326aec",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "repsol-71-simple": {
           "name": "VIVA Eletricidade DD + FE (VIVA Eletricidade - 10% Desc (DD + FE)), simple",
           "revisions": {
@@ -1858,8 +2570,19 @@
               "effective_to": "2026-12-03"
             },
             "2": {
-              "checksum": "sha256:54651724099896e3248b7274bf9b084e15d7e9bcda0493a4882ba47ef291cbf2",
+              "checksum": "sha256:3ee1eb817729f0468208ae955d48fb6998a9b1ca47f6f3e49514263e0f4c0e80",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-72-simple": {
+          "name": "VIVA Eletricidade FE (VIVA Eletricidade - 2% Desc (FE)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:69330d68fff1e21e24a35fcf907d3fecebfd40b263247357b105b5b7b75d2e44",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1868,8 +2591,19 @@
           "name": "VIVA Eletricidade FE (VIVA Eletricidade - 2% Desc (FE)), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:daaf6ff25b908520c868ba83cde8b95045200863df25afb44d2b64d852d0f42c",
+              "checksum": "sha256:3a288b085a8bd0f6f3bb358751e123d892d15ab0c7a24b8952a8125bec47836c",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-75-simple": {
+          "name": "VIVA Eletricidade DD (VIVA Eletricidade - 8% Desc (DD)), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:2573bcf365c73d0dca9e533caa5e272cc319b22ec5b0773a9bc09088d875b5e5",
+              "effective_from": "2027-01-01",
               "effective_to": null
             }
           }
@@ -1878,7 +2612,8 @@
           "name": "VIVA Eletricidade DD (VIVA Eletricidade - 8% Desc (DD)), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:662862de09aa43c68af3be01829425f485be25cb789efc235a63a85bfe4ef12a",
+              "checksum": "sha256:99c9d3fd7b7cdcbc4d24ffac53f712dc911bf63d7087fff7009ce40e92e9ef87",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1906,11 +2641,32 @@
             }
           }
         },
+        "repsol-92-simple": {
+          "name": "VIVA Eletricidade (VIVA Eletricidade), simple",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:ea42a8b554c8a69dbd6fb7fccab52286e0254e71a291f0c3038c845933729bff",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
+        "repsol-92-two-rate-daily": {
+          "name": "VIVA Eletricidade (VIVA Eletricidade), two-rate, daily cycle",
+          "revisions": {
+            "1": {
+              "checksum": "sha256:099d023b983f10ff68fb514130da72b14be8b692a49301da250b619ae8188534",
+              "effective_from": "2027-01-01",
+              "effective_to": null
+            }
+          }
+        },
         "repsol-94-simple": {
           "name": "VIVA Eletricidade (VIVA Eletricidade), simple",
           "revisions": {
             "1": {
-              "checksum": "sha256:aa96f1d3a563b2c2a460c64266ab04710861c1121ba557aa99d0e6836a15972d",
+              "checksum": "sha256:5e5358d597ebbabdb74ccf0dc2431b123e021a0afae7e22c769b27c3e0fe0f70",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1920,7 +2676,8 @@
           "name": "VIVA Eletricidade (VIVA Eletricidade), two-rate, daily cycle",
           "revisions": {
             "1": {
-              "checksum": "sha256:b7414ff0889ea8e31daac4afdf07a942244584b0db5db6aeb44dfb22dae659ba",
+              "checksum": "sha256:43795ac84c0bd9f9dde95be7fb58f6868b24f9480009edb13b0e29be55537862",
+              "closed_to_new": true,
               "effective_from": "2026-12-03",
               "effective_to": null
             }
@@ -1974,7 +2731,8 @@
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:4beba6f7874a4c6c29de265b33e192e02f09342ea6e57f0cdbf9b168dddf494e",
+              "checksum": "sha256:c4c6ed569c0e96ded556d4b226226c69b14e2cf518a55f586ef2ea72b7208e52",
+              "closed_to_new": true,
               "effective_from": "2026-12-01",
               "effective_to": null
             }
@@ -1989,7 +2747,8 @@
               "effective_to": "2026-12-01"
             },
             "2": {
-              "checksum": "sha256:e7fbf414c860217b043ddd1b97bf2bcc7be0c62205a3065ed71e56746e564da9",
+              "checksum": "sha256:122e2ddc26eccb58acaedf18a881de6d341ba93654bccd938489e47a7e78f69f",
+              "closed_to_new": true,
               "effective_from": "2026-12-01",
               "effective_to": null
             }

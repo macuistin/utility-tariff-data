@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "name": "Casa & Estrada Eletricidade Verde & Combustível (DD) (Inclui descontos associados ao pagamento por débito direto), two-rate, daily cycle",
+  "provider": "Galp",
+  "effective_from": "2027-01-01",
+  "source": {
+    "id": "l465105b74c",
+    "url": "https://powercompare.org/country/pt/electricity/"
+  },
+  "prices_include_tax": false,
+  "bands": [
+    {
+      "name": "Day"
+    },
+    {
+      "hours": "22:00-08:00",
+      "name": "Off-peak"
+    }
+  ],
+  "areas": {
+    "1-15-kva": {
+      "label": "1.15 kVA",
+      "rates": {
+        "Day": "0.223156",
+        "Off-peak": "0.15134"
+      },
+      "standing": "0.229736"
+    },
+    "10-35-kva": {
+      "label": "10.35 kVA",
+      "rates": {
+        "Day": "0.18565",
+        "Off-peak": "0.1316"
+      },
+      "standing": "0.816578"
+    },
+    "13-8-kva": {
+      "label": "13.8 kVA",
+      "rates": {
+        "Day": "0.185462",
+        "Off-peak": "0.143068"
+      },
+      "standing": "1.04011"
+    },
+    "17-25-kva": {
+      "label": "17.25 kVA",
+      "rates": {
+        "Day": "0.185462",
+        "Off-peak": "0.143068"
+      },
+      "standing": "1.301994"
+    },
+    "2-3-kva": {
+      "label": "2.3 kVA",
+      "rates": {
+        "Day": "0.223156",
+        "Off-peak": "0.15134"
+      },
+      "standing": "0.276548"
+    },
+    "20-7-kva": {
+      "label": "20.7 kVA",
+      "rates": {
+        "Day": "0.185462",
+        "Off-peak": "0.143068"
+      },
+      "standing": "1.631088"
+    },
+    "3-45-kva": {
+      "label": "3.45 kVA",
+      "rates": {
+        "Day": "0.192324",
+        "Off-peak": "0.154442"
+      },
+      "standing": "0.335956"
+    },
+    "4-6-kva": {
+      "label": "4.6 kVA",
+      "rates": {
+        "Day": "0.192418",
+        "Off-peak": "0.154442"
+      },
+      "standing": "0.385306"
+    },
+    "5-75-kva": {
+      "label": "5.75 kVA",
+      "rates": {
+        "Day": "0.192418",
+        "Off-peak": "0.154442"
+      },
+      "standing": "0.467086"
+    },
+    "6-9-kva": {
+      "label": "6.9 kVA",
+      "rates": {
+        "Day": "0.185744",
+        "Off-peak": "0.1316"
+      },
+      "standing": "0.625664"
+    }
+  }
+}
